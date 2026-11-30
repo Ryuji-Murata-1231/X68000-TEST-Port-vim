@@ -1,0 +1,1 @@
+Incomplete diagnostic of fixed binary ada50960. Stopped after reproducing and fixing an expired zero-time input poll becoming an infinite wait. The following complete run uses the new UI fix. Do not interpret this diagnostic as a passing test suite.

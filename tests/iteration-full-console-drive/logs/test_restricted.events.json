@@ -1,0 +1,97 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_restricted_cscope()",
+      "Test_restricted_diff()",
+      "Test_vim9_storeenv_sandbox()",
+      "Test_restricted_grep()",
+      "Test_restricted_env()",
+      "Test_restricted_mode()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_restricted_cscope()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_restricted_cscope(): cscope feature missing",
+    "test": "Test_restricted_cscope()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_restricted_diff()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_restricted_diff()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_restricted_env()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_restricted_env()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_restricted_grep()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_restricted_grep(): cannot make screendumps",
+    "test": "Test_restricted_grep()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_restricted_mode()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_restricted_mode()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_vim9_storeenv_sandbox()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_vim9_storeenv_sandbox()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_vim9_storeenv_sandbox(): Vim(call):E482: Can't create file Xtest_storeenv_sandbox.vim @ command line..script L:/src5/testdir/runtest.vim[666]..function RunTheTest[65]..Test_vim9_storeenv_sandbox, line 37"
+    ],
+    "event": "end"
+  },
+  {
+    "fail": 1,
+    "pending_errors": [],
+    "done": 6,
+    "skipped": [
+      "SKIPPED Test_restricted_cscope(): cscope feature missing",
+      "SKIPPED Test_restricted_grep(): cannot make screendumps"
+    ],
+    "errors": [
+      "Found errors in Test_vim9_storeenv_sandbox():",
+      "Caught exception in Test_vim9_storeenv_sandbox(): Vim(call):E482: Can't create file Xtest_storeenv_sandbox.vim @ command line..script L:/src5/testdir/runtest.vim[666]..function RunTheTest[65]..Test_vim9_storeenv_sandbox, line 37"
+    ],
+    "event": "finish"
+  }
+]

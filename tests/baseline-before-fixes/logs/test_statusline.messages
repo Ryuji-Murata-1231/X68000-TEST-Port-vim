@@ -1,0 +1,62 @@
+
+
+From test_statusline.vim:
+Executed Test_caught_error_in_statusline()
+Executed Test_statusline()
+Executed Test_statusline_after_split_vsplit()
+Executed Test_statusline_click_handler()
+Executed Test_statusline_click_linebreak_still_works()
+Executed Test_statusline_click_multiline()
+Executed Test_statusline_click_multiple_regions()
+Executed Test_statusline_click_option_validation()
+Executed Test_statusline_click_region_extends_to_end()
+Executed Test_statusline_empty()
+    Skipped
+Executed Test_statusline_highlight_group_cleared()
+    Skipped
+Executed Test_statusline_highlight_truncate()
+Executed Test_statusline_in_sandbox()
+Executed Test_statusline_mbyte_fillchar()
+    Skipped
+Executed Test_statusline_removed_group()
+    Skipped
+Executed Test_statusline_showcmd()
+Executed Test_statusline_showcmd_cmd_mapping()
+    Skipped
+Executed Test_statusline_showcmd_nop_map()
+Executed Test_statusline_singlebyte_negative()
+Executed Test_statusline_trailing_percent_zero()
+    Skipped
+Executed Test_statusline_using_mode()
+Executed Test_statusline_verylong_filename()
+Executed Test_statusline_visual()
+    Skipped
+Executed Test_statusline_vsep_borrow_hl()
+    Skipped
+Executed Test_statusline_vsep_borrow_hl_mode_change()
+Executed Test_statusline_vsep_borrow_zero_width_window()
+Executed Test_statusline_will_be_disabled_with_error()
+Executed Test_statuslineopt_fixed_win_exchange()
+Executed Test_statuslineopt_fixed_win_rotate()
+Executed Test_statuslineopt_win_exchange()
+Executed Test_tabline_click_handler()
+Executed Test_window_cmd_ls0_splitmove()
+Executed 32 tests
+2 FAILED:
+Found errors in Test_statusline():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_statusline line 28: Pattern '^52888,CE98\\s*$' does not match ',\[  occurs 95 times]'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_statusline line 30: Pattern '^43889,AB71\\s*$' does not match ',\[  occurs 95 times]'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_statusline line 32: Pattern '^43889,AB71\\s*$' does not match ',\[  occurs 95 times]'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_statusline line 41: Pattern '/testdir/Xstatusline\\s*$' does not match 'E:/X68_DEV/projects/vim/t/src/testdir0/Xstatusline\[  occurs 46 times]'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_statusline line 80: Pattern '^\\[Help\\],HLP\\s*$' does not match ',\[  occurs 95 times]'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_statusline line 149: Pattern '^\\[RO\\],RO\\s*$' does not match ',\[  occurs 95 times]'
+Found errors in Test_statusline_in_sandbox():
+Caught exception in Test_statusline_in_sandbox(): Vim(call):E482: Can't create file Xsandboxstatusline_write @ command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_statusline_in_sandbox[52]..Check_statusline_in_sandbox, line 7
+SKIPPED Test_statusline_highlight_group_cleared(): cannot make screendumps
+SKIPPED Test_statusline_highlight_truncate(): cannot make screendumps
+SKIPPED Test_statusline_removed_group(): cannot make screendumps
+SKIPPED Test_statusline_showcmd(): cannot make screendumps
+SKIPPED Test_statusline_showcmd_nop_map(): cannot run Vim in a terminal window
+SKIPPED Test_statusline_using_mode(): cannot make screendumps
+SKIPPED Test_statusline_vsep_borrow_hl(): cannot make screendumps
+SKIPPED Test_statusline_vsep_borrow_hl_mode_change(): cannot make screendumps

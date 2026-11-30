@@ -1,0 +1,467 @@
+[
+  {
+    "file": "test_writefile.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 13.015,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_write_file_mtime()",
+          "Test_write_autocmd_unloadbuf_lockmark()",
+          "Test_write_pipe_to_cmd()",
+          "Test_write_defer_delete_chdir()",
+          "Test_write_file_encoding()",
+          "Test_writefile_fails_gently()",
+          "Test_write_quit_split()",
+          "Test_write_acwrite_error()",
+          "Test_backupcopy_auto_restrictive_umask()",
+          "Test_writefile_ignore_regexp_error()",
+          "Test_writefile()",
+          "Test_write_readonly_dir()",
+          "Test_write_readonly()",
+          "Test_patchmode()",
+          "Test_nowrite_quit_split()",
+          "Test_read_write_bin()",
+          "Test_write_invalid_encoding()",
+          "Test_write_BufWritePre_cd_away()",
+          "Test_writefile_sync_dev_stdout()",
+          "Test_write_with_deferred_delete()",
+          "Test_wq_quitpre_autocommand()",
+          "Test_writefile_fails_conversion()",
+          "Test_write_backup_symlink()",
+          "Test_writefile_sync_arg()",
+          "Test_backupcopy()",
+          "Test_writefile_autowrite_nowrite()",
+          "Test_write_errors()",
+          "Test_write_utf16()",
+          "Test_readwrite_file_with_bom()",
+          "Test_write_binary_file()",
+          "Test_write_with_xattr_support()",
+          "Test_saveas()",
+          "Test_writefile_autowrite()",
+          "Test_write_autocmd_add_remove_lines()",
+          "Test_writefile_fails_conversion2()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_backupcopy()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_backupcopy(): only works on Unix",
+        "test": "Test_backupcopy()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_backupcopy_auto_restrictive_umask()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_backupcopy_auto_restrictive_umask(): only works on Unix",
+        "test": "Test_backupcopy_auto_restrictive_umask()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_nowrite_quit_split()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_nowrite_quit_split()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_patchmode()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_patchmode()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_read_write_bin()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_read_write_bin()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_readwrite_file_with_bom()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_readwrite_file_with_bom()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_saveas()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_saveas()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_wq_quitpre_autocommand()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_wq_quitpre_autocommand()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_write_BufWritePre_cd_away()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_write_BufWritePre_cd_away()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_write_acwrite_error()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_write_acwrite_error()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_write_autocmd_add_remove_lines()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_write_autocmd_add_remove_lines()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_write_autocmd_unloadbuf_lockmark()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_write_autocmd_unloadbuf_lockmark()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_write_backup_symlink()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_write_backup_symlink(): only works on Unix",
+        "test": "Test_write_backup_symlink()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_write_binary_file()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_write_binary_file()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_write_defer_delete_chdir()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_write_defer_delete_chdir()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_write_errors()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_write_errors()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_write_file_encoding()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_write_file_encoding(): only works on MS-Windows",
+        "test": "Test_write_file_encoding()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_write_file_mtime()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_write_file_mtime(): cannot run Vim in a terminal window",
+        "test": "Test_write_file_mtime()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_write_invalid_encoding()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_write_invalid_encoding()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_write_pipe_to_cmd()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_write_pipe_to_cmd(): only works on Unix",
+        "test": "Test_write_pipe_to_cmd()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_write_quit_split()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_write_quit_split()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_write_readonly()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_write_readonly()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_write_readonly_dir()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_write_readonly_dir(): only works on Unix",
+        "test": "Test_write_readonly_dir()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_write_utf16()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_write_utf16()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_write_with_deferred_delete()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_write_with_deferred_delete()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_write_with_xattr_support()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_write_with_xattr_support(): only works on Linux",
+        "test": "Test_write_with_xattr_support()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_writefile()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_writefile()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_writefile_autowrite()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_writefile_autowrite()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_writefile_autowrite_nowrite()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_writefile_autowrite_nowrite()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_writefile_fails_conversion()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_writefile_fails_conversion()",
+        "skipped": false,
+        "errors": [
+          "Caught exception in Test_writefile_fails_conversion(): Vim(call):E484: Can't open file Xwfcfile~ @ command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_writefile_fails_conversion, line 22"
+        ],
+        "event": "end"
+      },
+      {
+        "test": "Test_writefile_fails_conversion2()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_writefile_fails_conversion2()",
+        "skipped": false,
+        "errors": [
+          "Caught exception in Test_writefile_fails_conversion2(): Vim(call):E484: Can't open file Xwf2con~ @ command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_writefile_fails_conversion2, line 15"
+        ],
+        "event": "end"
+      },
+      {
+        "test": "Test_writefile_fails_gently()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_writefile_fails_gently()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_writefile_ignore_regexp_error()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_writefile_ignore_regexp_error()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_writefile_sync_arg()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_writefile_sync_arg()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_writefile_sync_dev_stdout()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_writefile_sync_dev_stdout(): only works on Unix",
+        "test": "Test_writefile_sync_dev_stdout()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 2,
+        "pending_errors": [],
+        "done": 35,
+        "skipped": [
+          "SKIPPED Test_backupcopy(): only works on Unix",
+          "SKIPPED Test_backupcopy_auto_restrictive_umask(): only works on Unix",
+          "SKIPPED Test_write_backup_symlink(): only works on Unix",
+          "SKIPPED Test_write_file_encoding(): only works on MS-Windows",
+          "SKIPPED Test_write_file_mtime(): cannot run Vim in a terminal window",
+          "SKIPPED Test_write_pipe_to_cmd(): only works on Unix",
+          "SKIPPED Test_write_readonly_dir(): only works on Unix",
+          "SKIPPED Test_write_with_xattr_support(): only works on Linux",
+          "SKIPPED Test_writefile_sync_dev_stdout(): only works on Unix"
+        ],
+        "errors": [
+          "Found errors in Test_writefile_fails_conversion():",
+          "Caught exception in Test_writefile_fails_conversion(): Vim(call):E484: Can't open file Xwfcfile~ @ command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_writefile_fails_conversion, line 22",
+          "Found errors in Test_writefile_fails_conversion2():",
+          "Caught exception in Test_writefile_fails_conversion2(): Vim(call):E484: Can't open file Xwf2con~ @ command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_writefile_fails_conversion2, line 15"
+        ],
+        "event": "finish"
+      }
+    ],
+    "res": false,
+    "messages": "\r\n\r\nFrom test_writefile.vim:\r\n    Skipped\r\nExecuted Test_backupcopy()                         in   0.030000 seconds\r\n    Skipped\r\nExecuted Test_backupcopy_auto_restrictive_umask()  in   0.030000 seconds\r\nExecuted Test_nowrite_quit_split()                 in   0.640000 seconds\r\nExecuted Test_patchmode()                          in   0.100000 seconds\r\nExecuted Test_read_write_bin()                     in   0.060000 seconds\r\nExecuted Test_readwrite_file_with_bom()            in   0.370000 seconds\r\nExecuted Test_saveas()                             in   2.840000 seconds\r\nExecuted Test_wq_quitpre_autocommand()             in   0.240000 seconds\r\nExecuted Test_write_BufWritePre_cd_away()          in   0.250000 seconds\r\nExecuted Test_write_acwrite_error()                in   0.220000 seconds\r\nExecuted Test_write_autocmd_add_remove_lines()     in   0.250000 seconds\r\nExecuted Test_write_autocmd_unloadbuf_lockmark()   in   0.220000 seconds\r\n    Skipped\r\nExecuted Test_write_backup_symlink()               in   0.050000 seconds\r\nExecuted Test_write_binary_file()                  in   0.220000 seconds\r\nExecuted Test_write_defer_delete_chdir()           in   0.050000 seconds\r\nExecuted Test_write_errors()                       in   0.640000 seconds\r\n    Skipped\r\nExecuted Test_write_file_encoding()                in   0.040000 seconds\r\n    Skipped\r\nExecuted Test_write_file_mtime()                   in   0.040000 seconds\r\nExecuted Test_write_invalid_encoding()             in   0.220000 seconds\r\n    Skipped\r\nExecuted Test_write_pipe_to_cmd()                  in   0.050000 seconds\r\nExecuted Test_write_quit_split()                   in   0.260000 seconds\r\nExecuted Test_write_readonly()                     in   0.440000 seconds\r\n    Skipped\r\nExecuted Test_write_readonly_dir()                 in   0.030000 seconds\r\nExecuted Test_write_utf16()                        in   0.220000 seconds\r\nExecuted Test_write_with_deferred_delete()         in   0.040000 seconds\r\n    Skipped\r\nExecuted Test_write_with_xattr_support()           in   0.040000 seconds\r\nExecuted Test_writefile()                          in   0.060000 seconds\r\nExecuted Test_writefile_autowrite()                in   0.490000 seconds\r\nExecuted Test_writefile_autowrite_nowrite()        in   0.440000 seconds\r\nExecuted Test_writefile_fails_conversion()         in   0.250000 seconds\r\nExecuted Test_writefile_fails_conversion2()        in   0.250000 seconds\r\nExecuted Test_writefile_fails_gently()             in   0.060000 seconds\r\nExecuted Test_writefile_ignore_regexp_error()      in   0.250000 seconds\r\nExecuted Test_writefile_sync_arg()                 in   0.030000 seconds\r\n    Skipped\r\nExecuted Test_writefile_sync_dev_stdout()          in   0.040000 seconds\r\nExecuted 35 tests                        in  12.390000 seconds\r\n2 FAILED:\r\nFound errors in Test_writefile_fails_conversion():\r\nCaught exception in Test_writefile_fails_conversion(): Vim(call):E484: Can't open file Xwfcfile~ @ command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_writefile_fails_conversion, line 22\r\nFound errors in Test_writefile_fails_conversion2():\r\nCaught exception in Test_writefile_fails_conversion2(): Vim(call):E484: Can't open file Xwf2con~ @ command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_writefile_fails_conversion2, line 15\r\nSKIPPED Test_backupcopy(): only works on Unix\r\nSKIPPED Test_backupcopy_auto_restrictive_umask(): only works on Unix\r\nSKIPPED Test_write_backup_symlink(): only works on Unix\r\nSKIPPED Test_write_file_encoding(): only works on MS-Windows\r\nSKIPPED Test_write_file_mtime(): cannot run Vim in a terminal window\r\nSKIPPED Test_write_pipe_to_cmd(): only works on Unix\r\nSKIPPED Test_write_readonly_dir(): only works on Unix\r\nSKIPPED Test_write_with_xattr_support(): only works on Linux\r\nSKIPPED Test_writefile_sync_dev_stdout(): only works on Unix\r\n",
+    "test.log": "\r\n\r\nFrom test_writefile.vim:\r\nFound errors in Test_writefile_fails_conversion():\r\nCaught exception in Test_writefile_fails_conversion(): Vim(call):E484: Can't open file Xwfcfile~ @ command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_writefile_fails_conversion, line 22\r\nFound errors in Test_writefile_fails_conversion2():\r\nCaught exception in Test_writefile_fails_conversion2(): Vim(call):E484: Can't open file Xwf2con~ @ command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_writefile_fails_conversion2, line 15\r\n"
+  }
+]

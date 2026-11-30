@@ -1,0 +1,166 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_maplist()",
+      "Test_vim9_maparg()",
+      "Test_maparg()",
+      "Test_mapcheck()",
+      "Test_map_restore_sid()",
+      "Test_range_map()",
+      "Test_map_restore()",
+      "Test_map_restore_with_rhs_match_lhs()",
+      "Test_map_restore_negative_sid()",
+      "Test_mapset_arg1_dir()",
+      "Test_mapset()",
+      "Test_map_local()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_map_local()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_map_local()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_map_restore()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_map_restore()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_map_restore_negative_sid()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_map_restore_negative_sid()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_map_restore_negative_sid(): Vim(call):E484: Can't open file Xresult @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_map_restore_negative_sid, line 16"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_map_restore_sid()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_map_restore_sid()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_map_restore_with_rhs_match_lhs()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_map_restore_with_rhs_match_lhs()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_maparg()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_maparg()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_mapcheck()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_mapcheck()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_maplist()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_maplist()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_mapset()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_mapset()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_mapset_arg1_dir()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_mapset_arg1_dir()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_range_map()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_range_map()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_vim9_maparg()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_vim9_maparg()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 1,
+    "pending_errors": [],
+    "done": 12,
+    "skipped": [],
+    "errors": [
+      "Found errors in Test_map_restore_negative_sid():",
+      "Caught exception in Test_map_restore_negative_sid(): Vim(call):E484: Can't open file Xresult @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_map_restore_negative_sid, line 16"
+    ],
+    "event": "finish"
+  }
+]

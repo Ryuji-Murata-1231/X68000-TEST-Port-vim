@@ -1,0 +1,72 @@
+[0m[H[2J[>5l[31;1H"test_history.vim" [unix] 318L, 10558BExecuting Test_History()
+
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_History:[0m
+line    8:
+[7mE730: Using a List as a String[0m
+line   10:
+[7mE730: Using a List as a String[0m
+line   12:
+[7mE730: Using a List as a String[0m
+line   13:
+[7mE488: Trailing characters: xyz[0m
+line   14:
+[7mE488: Trailing characters: abc[0m
+line   15:
+[7mE53: Unmatched \%(Executing Test_Search_history_window()
+[0m[31;1H[K[31;1H/a[31;1H[K[31;1H/b[31;1H[K[31;1H/[0m[H[2J[1;1Ha
+b
+a
+b
+[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7m[No Name] [+]                                                                 1,1            All[0m[17;1H[1m~
+~
+~
+~
+~[0m
+[7m[No Name]                                                                     0,0-1          All[0m[23;1H[1m/[0mtext_2
+[1m/[0mtext_3
+[1m/[0mtext_4
+[1m/[0ma
+[1m/[0mb
+[1m/
+~[0m
+[1m[7m[Command Line]                                                                6,0-1          All[>5h[28;2H[>5l[30;79H5,1  [27;2H[>5h[>5l[30;79H4[26;2H[>5h[>5l[0m[31;86H^M[26;2H[31;86H  [26;2H[31;1H/aExecuting Test_history_completion()
+[31;1H[K[31;1H:history .../ : = > ? @ all cmd debug expr input search:"history / : = > ? @ all cmd debug expr input search:"Executing Test_history_crypt_key()
+[31;1H[K[31;1H:set bs=2 key=abc ts=8[31;1H[K[31;1H:set bs=2 key-=abc ts=8
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_history_crypt_key:[0m
+line    6:
+[7mE474: Invalid argument: key-=abc Executing Test_history_max_val()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_history_max_val:[0m
+line    3:
+[7mE1510: Value too large: 2147483648Executing Test_history_search()
+[0m[31;1H[K[31;1H/pat2[31;1H[K[31;1H=SavePat()/[31;2H[K[31;2Hpat1[31;1H[K[31;1H=SavePat()/[31;2H[K[31;2Hpat2[31;2H[K[31;2H[31;1H[K[31;1H=SavePat()/[31;2H[K[31;2H[31;1H[K[31;1H/a1b2[7msearch hit BOTTOM, continuing at TOPError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_history_search:[0m
+line   17:
+[7mE486: Pattern not found: a1b2[0m[31;1H[K[31;1H//abc[7msearch hit BOTTOM, continuing at TOP[0mline   23:[31;11H[K[31;1H
+[7mE486: Pattern not found: abc[0m[31;1H[K[31;1H/pat21[31;2H[K[31;2H/abc[7msearch hit BOTTOM, continuing at TOP[0mline   32:[31;11H[K[31;1H
+[7mE486: Pattern not found: abc[0m[31;1H[K[31;1H/<cr>[31;1H[K[31;1H/pat7654[7msearch hit BOTTOM, continuing at TOP[0m[31;1H[K[31;1H/pat4765674[31;2H[K[31;2H/pat4[7msearch hit BOTTOM, continuing at TOP[0m[31;1H[K[31;1H/def//def [7msearch hit BOTTOM, continuing at TOP[0mline   53:[31;11H[K[31;1H
+[7mE486: Pattern not found: def[0m[31;1H[K[31;1H?def??def [7msearch hit TOP, continuing at BOTTOM[0mline   54:[31;11H[K[31;1H
+[7mE486: Pattern not found: def[0m[31;1H[K[31;1H/ghi?[7msearch hit BOTTOM, continuing at TOP[0mline   57:[31;11H[K[31;1H
+[7mE486: Pattern not found: ghi?[0m[31;1H[K[31;1H?ghi\??ghi? [7msearch hit TOP, continuing at BOTTOM[0mline   58:[31;11H[K[31;1H
+[7mE486: Pattern not found: ghi?Executing Test_history_size()
+[0m[31;1H[K[31;1H:history'[31;9H' option is zeroExecuting Test_history_truncates_long_entry()
+
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir2/runtest.vim[699]..function FinishTesting[3]..Delete_Xtest_Files:[0m
+line   12:
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/v968533/0"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/v968533/1"[0m[31;69H[K[31;1H"test_history.res" [New][31;25H[K[31;20H[K[31;20H[New] 0L, 0B written
+Executed 8 tests"messages" [New][31;12H[K[31;12H[New] 12L, 322B written[>5h[0m

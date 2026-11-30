@@ -1,0 +1,23 @@
+python3 prepare_iconv.py
+make[1]: Entering directory '/e/X68_DEV/projects/vim/build/libiconv/lib'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/e/X68_DEV/projects/vim/build/libiconv/lib'
+python3 tests/check.py
+Traceback (most recent call last):
+  File "/e/X68_DEV/projects/vim/tests/check.py", line 82, in <module>
+    ex('backup_default',r'''call assert_equal('~', &backupext)
+    ~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    call assert_equal(1, &shortname)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    endfor
+    ^^^^^^
+    call writefile(glob('bdef/*/*', 0, 1), 'bdef-names.txt')''')
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/e/X68_DEV/projects/vim/tests/check.py", line 24, in ex
+    invoke(name,args)
+    ~~~~~~^^^^^^^^^^^
+  File "/e/X68_DEV/projects/vim/tests/check.py", line 14, in invoke
+    raise AssertionError(f'{name}: exit {r.returncode}: '+r.stdout.decode('cp932',errors='replace')[-1800:])
+AssertionError: backup_default: exit 17: 
+make: *** [Makefile:54: check] Error 1

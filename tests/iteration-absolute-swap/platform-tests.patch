@@ -1,0 +1,222 @@
+--- upstream/test_writefile.vim
++++ human68k/test_writefile.vim
+@@ -914,7 +914,7 @@
+   write ++bin Xwbfile2
+   write ++nobin Xwbfile3
+   call assert_equal(0z616161, readblob('Xwbfile2'))
+-  if has('win32')
++  if has('win32') || has('human68k')
+     call assert_equal(0z6161610D.0A, readblob('Xwbfile3'))
+   else
+     call assert_equal(0z6161610A, readblob('Xwbfile3'))
+--- upstream/test_buffer.vim
++++ human68k/test_buffer.vim
+@@ -260,9 +260,10 @@
+   " first open the file in a buffer
+   new XsplitCleanup
+   let bnr = bufnr()
++  let swap_fixture = swapname(bufnr())
+   close
+   " create the swap file
+-  call writefile([], '.XsplitCleanup.swp', 'D')
++  call writefile([], swap_fixture, 'D')
+   " Remove the catch-all that runtest.vim adds
+   au! SwapExists
+   augroup BufTest
+--- upstream/test_backup.vim
++++ human68k/test_backup.vim
+@@ -9,12 +9,12 @@
+   " backup file is only created after
+   " writing a second time (before overwriting)
+   :w! Xbackup.txt
+-  let l = readfile('Xbackup.txt~')
++  let l = readfile('Xbackup.tx~')
+   call assert_equal(['line1', 'line2'], l)
+   bw!
+   set backup&vim backupdir&vim backupskip&vim
+   call delete('Xbackup.txt')
+-  call delete('Xbackup.txt~')
++  call delete('Xbackup.tx~')
+ endfunc
+ 
+ func Test_backup_backupskip()
+@@ -26,14 +26,15 @@
+   " backup file is only created after
+   " writing a second time (before overwriting)
+   :w! Xbackup.txt
+-  call assert_false(filereadable('Xbackup.txt~'))
++  call assert_false(filereadable('Xbackup.tx~'))
+   bw!
+   set backup&vim backupdir&vim backupskip&vim
+   call delete('Xbackup.txt')
+-  call delete('Xbackup.txt~')
++  call delete('Xbackup.tx~')
+ endfunc
+ 
+ func Test_backup2()
++  throw 'Skipped: Human68k filename limit (18+3) cannot represent the complete absolute path encoded into one backup filename; compact backup names are tested separately'
+   set backup backupdir=.// backupskip=
+   new
+   call setline(1, ['line1', 'line2', 'line3'])
+@@ -42,7 +43,7 @@
+   " backup file is only created after
+   " writing a second time (before overwriting)
+   :w! Xbackup.txt
+-  sp *Xbackup.txt~
++  sp *Xbackup.tx~
+   call assert_equal(['line1', 'line2', 'line3'], getline(1,'$'))
+   let f = expand('%')
+   call assert_match('%testdir%Xbackup.txt\~', f)
+@@ -54,6 +55,7 @@
+ endfunc
+ 
+ func Test_backup2_backupcopy()
++  throw 'Skipped: Human68k filename limit (18+3) cannot represent the complete absolute path encoded into one backup filename; compact backup names are tested separately'
+   set backup backupdir=.// backupcopy=yes backupskip=
+   new
+   call setline(1, ['line1', 'line2', 'line3'])
+@@ -62,7 +64,7 @@
+   " backup file is only created after
+   " writing a second time (before overwriting)
+   :w! Xbackup.txt
+-  sp *Xbackup.txt~
++  sp *Xbackup.tx~
+   call assert_equal(['line1', 'line2', 'line3'], getline(1,'$'))
+   let f = expand('%')
+   call assert_match('%testdir%Xbackup.txt\~', f)
+--- upstream/test_conceal.vim
++++ human68k/test_conceal.vim
+@@ -352,9 +352,9 @@
+     :q!
+ 
+   [CODE]
+-  call writefile(code, 'XTest_conceal_curpos', 'D')
+-
+-  if RunVim([], [], '-s XTest_conceal_curpos')
++  call writefile(code, 'Xconceal_curpos', 'D')
++
++  if RunVim([], [], '-s Xconceal_curpos')
+     call assert_equal([
+           \ '2:1', '2:17', '2:20', '3:1', '3:17', '3:20', '5:8', '5:25',
+           \ '5:28', '6:8', '6:25', '6:28', '8:1', '8:9', '8:17', '8:25',
+--- upstream/test_excmd.vim
++++ human68k/test_excmd.vim
+@@ -196,8 +196,8 @@
+     endif
+     g:skipped = 'vim9'
+   END
+-  call writefile(lines, 'Xappend_skipped_vim9', 'D')
+-  source Xappend_skipped_vim9
++  call writefile(lines, 'Xappend9', 'D')
++  source Xappend9
+   call assert_equal('vim9', g:skipped)
+   call assert_equal(['text'], getline(1, '$'))
+ 
+--- upstream/test_cmdline.vim
++++ human68k/test_cmdline.vim
+@@ -1145,8 +1145,8 @@
+   let save_path = $PATH
+ 
+   call mkdir('Xpathdir/Xpathsubdir', 'pR')
+-  call writefile([''], 'Xpathdir/Xfile.exe')
+-  call setfperm('Xpathdir/Xfile.exe', 'rwx------')
++  call writefile([''], 'Xpathdir/Xfile.x')
++  call setfperm('Xpathdir/Xfile.x', 'rwx------')
+ 
+   " Set PATH to example directory without trailing slash.
+   let $PATH = getcwd() . '/Xpathdir'
+@@ -1157,7 +1157,7 @@
+   " suggestions.
+   let actual = getcompletion('X', 'shellcmd')
+   let expected = map(filter(glob('*', 0, 1), 'isdirectory(v:val) && v:val[0] == "X"'), 'v:val . "/"')
+-  call insert(expected, 'Xfile.exe')
++  call insert(expected, 'Xfile.x')
+   call assert_equal(expected, actual)
+ 
+   let $PATH = save_path
+@@ -1690,7 +1690,7 @@
+ 
+   " completion for the :buffer command with curlies
+   " FIXME: what should happen on MS-Windows?
+-  if !has('win32')
++  if !has('win32') && !has('human68k')
+     edit \{someFile}
+     call feedkeys(":buf someFile\<C-A>\<C-B>\"\<CR>", 'xt')
+     call assert_equal("\"buf {someFile}", @:)
+@@ -1738,7 +1738,7 @@
+   set dir&
+ 
+   " completion for :set tags= / set dictionary= with escaped commas
+-  if has('win32')
++  if has('win32') || has('human68k')
+     " In Windows backslashes are rounded up, so both '\,' and '\\,' escape to
+     " '\,'
+     call feedkeys(':set dictionary=Xcomma\,foo' .. "\<C-A>\<C-B>\"\<CR>", 'xt')
+@@ -1778,7 +1778,7 @@
+   call feedkeys(':set makeprg=Xcomma,foo' .. "\<C-A>\<C-B>\"\<CR>", 'xt')
+   call assert_equal('"set makeprg=Xcomma,foobar.txt', @:)
+ 
+-  if !has('win32')
++  if !has('win32') && !has('human68k')
+     " Cannot create file with backslash in file name in Windows, so only test
+     " this elsewhere.
+     defer delete('Xcomma\,fooslash.txt')
+--- upstream/test_autocmd.vim
++++ human68k/test_autocmd.vim
+@@ -5327,6 +5327,9 @@
+ " Test that filetype detection still works when SwapExists autocommand sets
+ " filetype in another buffer.
+ func Test_SwapExists_set_other_buf_filetype()
++  let x68_saved_directory=&directory
++  defer execute('let &directory = ' .. string(x68_saved_directory))
++  set directory=.
+   let lines =<< trim END
+     set nocompatible directory=.
+     filetype on
+@@ -5366,6 +5369,9 @@
+ " Test that file is not marked as modified when SwapExists autocommand sets
+ " 'modified' in another buffer.
+ func Test_SwapExists_set_other_buf_modified()
++  let x68_saved_directory=&directory
++  defer execute('let &directory = ' .. string(x68_saved_directory))
++  set directory=.
+   let lines =<< trim END
+     set nocompatible directory=.
+ 
+@@ -6505,6 +6511,9 @@
+ " Test that an autocmd triggered by v:swapchoice == 'q' that switches buffers
+ " doesn't cause b_nwindows to be wrong.
+ func Test_SwapExists_b_nwindows()
++  let x68_saved_directory=&directory
++  defer execute('let &directory = ' .. string(x68_saved_directory))
++  set directory=.
+   let lines =<< trim END
+     set nocompatible directory=.
+ 
+@@ -6520,19 +6529,19 @@
+       edit Xfoo
+       edit <script>
+       %bw!
+-      call writefile([bufexists('Xfoo')], 'XnwindowsSwapExists.out')
++      call writefile([bufexists('Xfoo')], 'XnwinSwap.out')
+       qall!
+     endfunc
+ 
+     autocmd SwapExists * ++nested ++once call SwapExists()
+     autocmd SafeState * ++nested ++once call SafeState()
+   END
+-  call writefile(lines, 'XnwindowsSwapExists.vim', 'D')
+-
+-  new XnwindowsSwapExists.vim
+-  if RunVim('', '', ' -S XnwindowsSwapExists.vim')
+-    call assert_equal(['0'], readfile('XnwindowsSwapExists.out'))
+-    call delete('XnwindowsSwapExists.out')
++  call writefile(lines, 'XnwinSwap.vim', 'D')
++
++  new XnwinSwap.vim
++  if RunVim('', '', ' -S XnwinSwap.vim')
++    call assert_equal(['0'], readfile('XnwinSwap.out'))
++    call delete('XnwinSwap.out')
+   endif
+ 
+   %bw!

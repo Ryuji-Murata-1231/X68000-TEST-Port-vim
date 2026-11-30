@@ -1,0 +1,106 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_unlet_complete()",
+      "Test_existing()",
+      "Test_unlet_env()",
+      "Test_unlet_nonexisting_key()",
+      "Test_not_existing()",
+      "Test_unlet_fails()",
+      "Test_read_only()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_existing()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_existing()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_not_existing()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_not_existing()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_read_only()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_read_only()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_unlet_complete()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_unlet_complete()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_unlet_env()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_unlet_env()",
+    "skipped": false,
+    "errors": [
+      "command line..script L:/src5/testdir/runtest.vim[666]..function RunTheTest[65]..Test_unlet_env line 10: Expected 1 but got 0"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_unlet_fails()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_unlet_fails()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_unlet_nonexisting_key()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_unlet_nonexisting_key()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 1,
+    "pending_errors": [],
+    "done": 7,
+    "skipped": [],
+    "errors": [
+      "Found errors in Test_unlet_env():",
+      "command line..script L:/src5/testdir/runtest.vim[666]..function RunTheTest[65]..Test_unlet_env line 10: Expected 1 but got 0"
+    ],
+    "event": "finish"
+  }
+]

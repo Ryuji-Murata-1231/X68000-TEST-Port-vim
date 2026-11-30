@@ -1,0 +1,221 @@
+[0m[H[2J[>5l[31;1H"test_menu.vim" [unix] 659L, 24084BExecuting Test_menu_commands()
+:let g:did_menu = 'normal'[31;1H[K[31;1H:menu Test.FooB...ar[31;18H[K[31;18H:"menu Test.FooBar:"[31;1H[K[31;1H:let g:did_menu = 'visual'[31;1H[K[31;1H:let g:did_menu = 'select'[31;1H[K[31;1H:let g:did_menu = 'op-pending'[31;1H[K[31;1H:let g:did_menu = 'terminal'[31;1H[K[31;1H:let g:did_menu = 'insert'[31;1H[K[31;1H:let g:did_menu = 'cmdline'
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir1/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_menu_commands:[0m
+line   28:
+[7mE335: Menu not defined for Normal mode[0m
+line   30:
+[7mE335: Menu not defined for Visual mode[0m
+line   33:
+[7mE335: Menu not defined for Select mode[0m
+line   35:
+[7mE335: Menu not defined for Op-pending mode[0m
+line   37:
+[7mE335: Menu not defined for Insert mode[0m
+line   39:
+[7mE335: Menu not defined for Cmdline mode[0m
+line   41:
+[7mE335: Menu not defined for Terminal mode[0m
+line   44:
+[7mE334: Menu not found: Test.FooBar[0m
+line   47:
+[7mE333: Menu path must lead to a menu itemExecuting Test_menu_errors()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir1/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_menu_errors:[0m
+line    4:
+[7mE475: Invalid argument: .Test.Foo :ls<CR>[0m
+line    5:
+[7mE330: Menu path must not lead to a sub-menu[0m
+line    6:
+[7mE331: Must not add menu items directly to menu bar[0m
+line    7:
+[7mE488: Trailing characters: abc[0m
+line    8:
+[7mE792: Empty menu name[0m
+line    9:
+[7mE792: Empty menu name[0m
+line   10:
+[7mE327: Part of menu-item path is not sub-menu[0m
+line   11:
+[7mE332: Separator cannot be part of a menu path[0m
+line   12:
+[7mE332: Separator cannot be part of a menu path[0m
+line   13:
+[7mE327: Part of menu-item path is not sub-menu[0m
+line   14:
+[7mE329: No menu "T"[0m
+line   15:
+[7mE327: Part of menu-item path is not sub-menu[0m
+line   16:
+[7mE328: Menu only exists in another mode[0m
+line   17:
+[7mE329: No menu "Bar"[0m
+line   18:
+[7mE327: Part of menu-item path is not sub-menu[0m
+line   19:
+[7mE328: Menu only exists in another mode[0m
+line   20:
+[7mE475: Invalid argument: x Test.Foo[0m
+line   21:
+[7mE327: Part of menu-item path is not sub-menu[0m
+[7mE334: Menu not found: Test.Foo.Bar[0m
+line   22:
+[7mE474: Invalid argumentExecuting Test_menu_expand()
+[0m[31;1H[K[31;1H:emenu Xmenu.A...1[31;17H[K[31;17H[30;1H[1m[7mA1.  A2.  A3.  A4.  [0mA1.[30;21H[1m[7m                                                                            [31;17H[0m...A1B1[30;1H[1m[7mA1B1  A1B2  A1B3  A1B4[0mA1B1[30;25H[1m[7m                                                                        [31;21H[30;1HA1B1[0m[30;7HA1B2[30;25H[1m[7m                                                                        [0m[31;20H2x[31;21H[K[31;21H:"emenu Xmenu.A1.A1B2:"[31;1H[K[31;1H:emenu Xmenu.A...1[31;17H[K[31;17H[30;3H[1m[7m.  A2.  A3.  A4.  [0mA1.[30;21H[1m[7m                                                                            [31;17H[30;1HA1.[0m[30;6HA2.[30;21H[1m[7m                                                                            [0m[31;15H2.[30;6H[1m[7mA2.[0m[30;11HA3.[30;21H[1m[7m                                                                            [0m[31;15H3....A3B1[30;2H[1m[7m3B1  A3B2  A3B3  A3B4[0mA3B1[30;25H[1m[7m                                                                        [31;21H[0m... A3B2 A3B3 A3B4:"emenu Xmenu.A3.A3B1 A3B2 A3B3 A3B4:"[31;1H[K[31;1H:emenu Xmenu.A...1[31;17H[K[31;17H[30;1H[1m[7mA1.  A2.  A3.  A4.  [0mA1.[30;21H[1m[7m                                                                            [31;17H[0m...A1B1[30;1H[1m[7mA1B1  A1B2  A1B3  A1B4[0mA1B1[30;25H[1m[7m                                                                        [31;21H[0m...[31;17H[K[31;17H[30;1H[1m[7mA1.  A2.  A3.  A4.  [0mA1.[30;21H[1m[7m                                                                            [31;17H[30;1HA1.[0m[30;6HA2.[30;21H[1m[7m                                                                            [0m[31;15H2.[30;6H[1m[7mA2.[0m[30;11HA3.[30;21H[1m[7m                                                                            [0m[31;15H3.[30;11H[1m[7mA3.[0m[30;6HA2.[30;21H[1m[7m                                                                            [0m[31;15H2....A2B1[30;2H[1m[7m2B1  A2B2  A2B3  A2B4[0mA2B1[30;25H[1m[7m                                                                        [31;21H[0m... A2B2 A2B3 A2B4:"emenu Xmenu.A2.A2B1 A2B2 A2B3 A2B4:"[31;1H[K[31;1H:emenu Xmenu.A...1[31;17H[K[31;17H[30;1H[1m[7mA1.  A2.  A3.  A4.  [0mA1.[30;21H[1m[7m                                                                            [31;17H[0m...A1B1[30;1H[1m[7mA1B1  A1B2  A1B3  A1B4[0mA1B1[30;25H[1m[7m                                                                        [31;21H[0m...[31;17H[K[31;17H[30;1H[1m[7mA1.  A2.  A3.  A4.  [0mA1.[30;21H[1m[7m                                                                            [31;17H[0m...[31;8HDummy[31;14H[K[31;14H[30;1H[1m[7mDummy.  Xmenu.  [0mDummy.[30;17H[1m[7m                                                                                [31;14H[0m...[31;14H[K[31;14H[30;1H[1m[7mDummy.[0mDummy.[30;17H[1m[7m                                                                                [31;14H[0m... Xmenu.:"emenu Dummy. Xmenu.:"[31;1H[K[31;1H:popup Xmenu....A1 A2 A3 A4:"popup Xmenu.A1 A2 A3 A4:"[31;1H[K[31;1H:menu enable Xmenu....A1. A2. A3. A4.:"menu enable Xmenu.A1. A2. A3. A4.:"[31;1H[K[31;1H:menu disable Xmenu....A1. A2. A3. A4.:"menu disable Xmenu.A1. A2. A3. A4.:"[31;1H[K[31;1H:menu xyz.:"menu xyz.:"[31;1H[K[31;1H:menu Xmenu.A1.A1B1.xyz.:"menu Xmenu.A1.A1B1.xyz.:"[31;1H[K[31;1H:popup Xmenu....foo:"popup Xmenu.foo:"Executing Test_menu_icon()
+Executing Test_menu_info()
+
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir1/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_menu_info:[0m
+line   29:
+[7mE730: Using a List as a String[0m
+line   30:
+[7mE730: Using a List as a StringExecuting Test_menu_special()
+[0m[31;1H[K[31;1H:emenu n Test.Sign[31;1H[K[31;1H:emenu n Test.SignExecuting Test_only_modifier()
+Executing Test_popup_menu()
+Executing Test_popup_menu_truncated()
+[1;1H[7m0  
+1  
+2  
+3  
+4  
+5  
+6  
+7  
+8  
+9  
+10 
+11 
+12 
+13 
+14 
+15 
+16 
+17 
+18 
+19 
+20 
+21 
+22 
+23 
+24 
+25 
+26 
+27 
+28 
+29 [1;1H0  
+1  
+2  
+3  
+4  
+5  
+6  
+7  
+8  
+9  
+10 
+11 
+12 
+13 
+14 
+15 
+16 
+17 
+18 
+19 
+20 
+21 
+22 
+23 
+24 
+25 
+26 
+27 
+28 
+29 [1;1H
+0  
+1  
+2  
+3  
+4  
+5  
+6  
+7  
+8  
+9  
+10 
+11 
+12 
+13 
+14 
+15 
+16 
+17 
+18 
+19 
+20 
+21 
+22 
+23 
+24 
+25 
+26 
+27 
+28 
+29 [1;1H
+0  
+1  
+2  
+3  
+4  
+5  
+6  
+7  
+8  
+9  
+10 
+11 
+12 
+13 
+14 
+15 
+16 
+17 
+18 
+19 
+20 
+21 
+22 
+23 
+24 
+25 
+26 
+27 
+28 
+29 [1;1HExecuting Test_popupmenu_cmdline()
+Executing Test_show_menus()
+Executing Test_tmenu()
+Executing Test_translate_menu()
+Executing Test_unmenu_range_errors()
+[0m[31;1H[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir1/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_unmenu_range_errors:[0m
+line    2:
+[7mE481: No range allowed: 42unmenu[0m
+[7mE481: No range allowed: 42aunmenu[0m
+[7mE481: No range allowed: 42cunmenu[0m
+[7mE481: No range allowed: 42iunmenu[0m
+[7mE481: No range allowed: 42nunmenu[0m
+[7mE481: No range allowed: 42sunmenu[0m
+[7mE481: No range allowed: 42tunmenu[0m
+[7mE481: No range allowed: 42tlunmenu[0m
+[7mE481: No range allowed: 42vunmenu[0m
+[7mE481: No range allowed: 42xunmenuExecuting Test_unmenu_while_listing_menus()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir1/run[0m
+[30;96H[7mt[31;1Hest.vim[699]..function FinishTesting[3]..Delete_Xtest_Files:[0m
+line   12:
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir1/v969507/0"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir1/v969507/1"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir1/v969507/2"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir1/v969507/3"[0m[31;69H[K[31;1H"test_menu.res" [New][31;22H[K[31;17H[K[31;17H[New] 0L, 0B written
+Executed 15 tests"messages" [New][31;17H[K[31;12H[K[31;12H[New] 30L, 987B written[>5h[0m

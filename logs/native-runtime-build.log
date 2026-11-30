@@ -1,0 +1,4 @@
+m68k-xelf-gcc -m68000 -O2 -g -Wall -Wextra -ffunction-sections -fdata-sections -o tools/cat.x tools/nativefs.c
+cp tools/cat.x tools/cp.x
+cp tools/cat.x tools/mv.x
+python3 prepare_runtime.py

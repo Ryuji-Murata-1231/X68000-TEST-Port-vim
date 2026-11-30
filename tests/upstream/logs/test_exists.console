@@ -1,0 +1,42 @@
+[0m[H[2J[>5l[31;1H"test_exists.vim" [unix] 409L, 14644BExecuting Test_exists()
+Executing Test_exists_class_object()
+
+*s:my_script_func: 1
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_exists_class_object[43]..<SNR>9_C[0m
+[30;96H[7mh[31;1HeckSourceSuccess[1]..<SNR>9_CheckSourceScriptSuccess[6]..script :source buffer=3:[0m
+line   16:
+[7mE1375: Class variable "var2" accessible only using class "A"[0m
+line   17:
+[7mE1326: Variable "var3" not found in object "A"[0m
+line   19:
+[7mE1376: Object variable "var1" accessible only using class "A" object[0m
+line   20:
+[7mE1337: Class variable "var3" not found in class "A"[0m
+line   23:
+[7mE1326: Variable "Barz" not found in object "A"[0m
+line   24:
+[7mE1326: Variable "Foo" not found in object "A"[0m
+line   26:
+[7mE1337: Class variable "Bar" not found in class "A"[0m
+line   27:
+[7mE1337: Class variable "Barz" not found in class "A"[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_exists_class_object[43]..<SNR>9_C[0m
+[30;96H[7mh[31;1HeckSourceSuccess[1]..<SNR>9_CheckSourceScriptSuccess[6]..script :source buffer=3[40]..function [0m
+[30;96H[7m<[31;1HSNR>11_Baz:[0m
+line    4:
+[7mE1376: Object variable "var1" accessible only using class "A" object[0m
+line    5:
+[7mE1337: Class variable "var3" not found in class "A"[0m
+line    8:
+[7mE1337: Class variable "Bar" not found in class "A"[0m
+line    9:
+[7mE1337: Class variable "Barz" not found in class "A"Executing Test_exists_funcarg()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[699]..function FinishTesting[3]..Delete_Xtest_Files:[0m
+line   12:
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968356/0"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968356/1"[0m[31;69H[K[31;1H"test_exists.res" [New][31;24H[K[31;19H[K[31;19H[New] 0L, 0B written
+Executed 3 tests"messages" [New][31;12H[K[31;12H[New] 7L, 138B written[>5h[0m

@@ -1,0 +1,19 @@
+
+
+From test_fnamemodify.vim:
+Executed Test_fnamemodify()                        in   0.170000 seconds
+Executed Test_fnamemodify_er()                     in   0.090000 seconds
+Executed Test_fnamemodify_fail()                   in   0.100000 seconds
+Executed 3 tests                         in   1.380000 seconds
+1 FAILED:
+Found errors in Test_fnamemodify():
+command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify line 12: Expected 'W://' but got 'W:/src2/../'
+command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify line 13: Expected 'W://' but got 'W:/src2/..'
+command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify line 50: Expected '''abc def''' but got '"abc def"'
+command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify line 51: Expected '''abc" "def''' but got '"abc"" ""def"'
+command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify line 52: Expected '''abc"%"def''' but got '"abc""%""def"'
+command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify line 53: Expected '''abc''\\'''' ''\\''''def''' but got '"abc'' ''def"'
+command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify line 54: Expected '''abc''\\''''%''\\''''def''' but got '"abc''%''def"'
+command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify line 57: Expected 'test_alot,''test_alot'',test_alot.vim' but got 'test_alot,"test_alot",test_alot.vim'
+command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify line 60: Expected '''abc\ndef''' but got '"abc\ndef"'
+command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify line 62: Expected '''abc\\\ndef''' but got '"abc\\\ndef"'

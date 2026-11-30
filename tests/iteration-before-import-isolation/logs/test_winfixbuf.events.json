@@ -1,0 +1,2758 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_normal_ctrl_hat()",
+      "Test_wprevious()",
+      "Test_cfile()",
+      "Test_pythonx_pyxfile()",
+      "Test_buffer_same_buffer()",
+      "Test_bufdo_choose_available_window()",
+      "Test_edit_different_buffer_on_disk_and_relative_path_to_disk()",
+      "Test_lNext()",
+      "Test_lexpr()",
+      "Test_vimgrepadd()",
+      "Test_normal_square_bracket_right_ctrl_d()",
+      "Test_pedit()",
+      "Test_ldo()",
+      "Test_visual()",
+      "Test_sblast()",
+      "Test_lfdo()",
+      "Test_browse_edit_pass()",
+      "Test_ex()",
+      "Test_sbprevious()",
+      "Test_bnext()",
+      "Test_lrewind()",
+      "Test_cNfile()",
+      "Test_edit_first_buffer()",
+      "Test_args()",
+      "Test_ltag()",
+      "Test_cdo_make_new_window()",
+      "Test_pop()",
+      "Test_lbuffer()",
+      "Test_ijump()",
+      "Test_tlast()",
+      "Test_bNext()",
+      "Test_argdo_choose_available_window()",
+      "Test_pythonx_vim_current_buffer()",
+      "Test_snext()",
+      "Test_laddexpr()",
+      "Test_normal_ctrl_w_g_ctrl_square_bracket_right()",
+      "Test_split_window()",
+      "Test_exitfree_no_error()",
+      "Test_marks_mappings_fail()",
+      "Test_edit_same_buffer_on_disk_absolute_path()",
+      "Test_normal_v_ctrl_square_bracket_right()",
+      "Test_first()",
+      "Test_wnext()",
+      "Test_normal_ctrl_square_bracket_right()",
+      "Test_next()",
+      "Test_llast()",
+      "Test_lNfile()",
+      "Test_short_option()",
+      "Test_arglocal()",
+      "Test_windo()",
+      "Test_normal_ctrl_w_ctrl_square_bracket_right()",
+      "Test_lfile()",
+      "Test_normal_ctrl_o_fail()",
+      "Test_drop()",
+      "Test_wNext()",
+      "Test_ctrl_w_f()",
+      "Test_brewind()",
+      "Test_rewind()",
+      "Test_Next()",
+      "Test_remap_key_fail()",
+      "Test_argglobal()",
+      "Test_balt()",
+      "Test_mksession()",
+      "Test_blast()",
+      "Test_previous()",
+      "Test_pbuffer()",
+      "Test_crewind()",
+      "Test_cfdo_make_new_window()",
+      "Test_buffer()",
+      "Test_edit()",
+      "Test_tprevious()",
+      "Test_lvimgrepadd()",
+      "Test_view()",
+      "Test_bufdo_make_new_window()",
+      "Test_tjump()",
+      "Test_bprevious()",
+      "Test_cbuffer()",
+      "Test_tabdo_no_new_window()",
+      "Test_pythonx_pyxdo()",
+      "Test_normal_ctrl_rightmouse()",
+      "Test_bmodified()",
+      "Test_browse_edit_fail()",
+      "Test_bfirst()",
+      "Test_cnext_make_new_window()",
+      "Test_quickfix_switchbuf_invalid_prevwin()",
+      "Test_normal_gF()",
+      "Test_cnext()",
+      "Test_cfirst()",
+      "Test_edit_same_buffer_in_memory()",
+      "Test_cexpr()",
+      "Test_argedit()",
+      "Test_normal_gf()",
+      "Test_cpfile()",
+      "Test_badd()",
+      "Test_cnext_no_previous_window()",
+      "Test_listdo_goto_prevwin()",
+      "Test_lvimgrep()",
+      "Test_cnfile()",
+      "Test_last()",
+      "Test_normal_square_bracket_right_ctrl_i()",
+      "Test_argdo_make_new_window()",
+      "Test_tabdo_stay_in_winfixbuf_window()",
+      "Test_cNext()",
+      "Test_enew()",
+      "Test_cfdo_choose_available_window()",
+      "Test_lprevious()",
+      "Test_caddexpr()",
+      "Test_cprevious()",
+      "Test_normal_g_ctrl_square_bracket_right()",
+      "Test_djump()",
+      "Test_normal_square_bracket_left_f()",
+      "Test_ll()",
+      "Test_edit_no_arguments()",
+      "Test_normal_ctrl_i_pass()",
+      "Test_windo_no_new_window()",
+      "Test_normal_square_bracket_left_ctrl_d()",
+      "Test_normal_g_rightmouse()",
+      "Test_normal_square_bracket_left_ctrl_i()",
+      "Test_lua_command()",
+      "Test_edit_different_buffer_on_disk_and_relative_path_to_memory()",
+      "Test_lpfile()",
+      "Test_tnext()",
+      "Test_lnfile()",
+      "Test_cdo_choose_available_window()",
+      "Test_vimgrep()",
+      "Test_grep()",
+      "Test_cc()",
+      "Test_normal_gt()",
+      "Test_normal_v_g_ctrl_square_bracket_right()",
+      "Test_normal_ctrl_o_pass()",
+      "Test_remap_key_pass()",
+      "Test_tag()",
+      "Test_find()",
+      "Test_normal_ctrl_t()",
+      "Test_tNext()",
+      "Test_next_same_buffer()",
+      "Test_clast()",
+      "Test_tfirst()",
+      "Test_lnext()",
+      "Test_normal_square_bracket_right_f()",
+      "Test_bufdo_cnext_splitwin_fails()",
+      "Test_quickfix_changed_split_failed()",
+      "Test_marks_mappings_pass_intra_move()",
+      "Test_normal_g_square_bracket_right()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "columns": 80,
+    "test": "Test_Next()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_Next()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_argdo_choose_available_window()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_argdo_choose_available_window()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_argdo_make_new_window()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_argdo_make_new_window()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_argedit()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_argedit()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_argglobal()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_argglobal()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_arglocal()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_arglocal()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_args()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_args()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_bNext()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_bNext()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_badd()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_badd()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_balt()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_balt()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_bfirst()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_bfirst()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_blast()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_blast()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_bmodified()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_bmodified()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_bnext()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_bnext()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_bprevious()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_bprevious()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_brewind()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_brewind()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_browse_edit_fail()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_browse_edit_fail()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_browse_edit_pass()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_browse_edit_pass()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_bufdo_choose_available_window()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_bufdo_choose_available_window()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_bufdo_cnext_splitwin_fails()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_bufdo_cnext_splitwin_fails()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_bufdo_make_new_window()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_bufdo_make_new_window()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_buffer()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_buffer()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_buffer_same_buffer()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_buffer_same_buffer()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_cNext()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_cNext()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_cNfile()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_cNfile()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_caddexpr()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_caddexpr()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_cbuffer()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_cbuffer()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_cc()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_cc()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_cdo_choose_available_window()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_cdo_choose_available_window()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_cdo_make_new_window()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_cdo_make_new_window()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_cexpr()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_cexpr()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_cfdo_choose_available_window()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_cfdo_choose_available_window()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_cfdo_make_new_window()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_cfdo_make_new_window()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_cfile()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_cfile()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_cfirst()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_cfirst()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_clast()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_clast()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_cnext()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_cnext()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_cnext_make_new_window()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_cnext_make_new_window()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_cnext_no_previous_window()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_cnext_no_previous_window()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_cnfile()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_cnfile()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_cpfile()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_cpfile()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_cprevious()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_cprevious()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_crewind()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_crewind()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_ctrl_w_f()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_ctrl_w_f()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_djump()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_djump()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_drop()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_drop()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_edit()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_edit()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_edit_different_buffer_on_disk_and_relative_path_to_disk()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_edit_different_buffer_on_disk_and_relative_path_to_disk()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_edit_different_buffer_on_disk_and_relative_path_to_memory()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_edit_different_buffer_on_disk_and_relative_path_to_memory()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_edit_first_buffer()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_edit_first_buffer()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_edit_no_arguments()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_edit_no_arguments()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_edit_same_buffer_in_memory()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_edit_same_buffer_in_memory()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_edit_same_buffer_on_disk_absolute_path()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_edit_same_buffer_on_disk_absolute_path()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_enew()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_enew()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_ex()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_ex()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_exitfree_no_error()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_exitfree_no_error()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_find()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_find()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_first()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_first()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_grep()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_grep()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_ijump()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_ijump()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_lNext()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_lNext()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_lNfile()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_lNfile()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_laddexpr()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_laddexpr()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_last()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_last()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_lbuffer()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_lbuffer()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_ldo()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_ldo()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_lexpr()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_lexpr()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_lfdo()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_lfdo()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_lfile()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_lfile()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_listdo_goto_prevwin()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_listdo_goto_prevwin()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_ll()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_ll()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_llast()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_llast()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_lnext()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_lnext()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_lnfile()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_lnfile()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_lpfile()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_lpfile()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_lprevious()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_lprevious()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_lrewind()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_lrewind()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_ltag()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_ltag()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_lua_command()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_lua_command(): lua feature missing",
+    "test": "Test_lua_command()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_lvimgrep()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_lvimgrep()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_lvimgrepadd()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_lvimgrepadd()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_marks_mappings_fail()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_marks_mappings_fail()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_marks_mappings_pass_intra_move()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_marks_mappings_pass_intra_move()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_mksession()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_mksession()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_next()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_next()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_next_same_buffer()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_next_same_buffer()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_normal_ctrl_hat()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_normal_ctrl_hat()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_normal_ctrl_i_pass()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_normal_ctrl_i_pass()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_normal_ctrl_o_fail()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_normal_ctrl_o_fail()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_normal_ctrl_o_pass()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_normal_ctrl_o_pass()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_normal_ctrl_rightmouse()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_normal_ctrl_rightmouse()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_normal_ctrl_square_bracket_right()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_normal_ctrl_square_bracket_right()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_normal_ctrl_t()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_normal_ctrl_t()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_normal_ctrl_w_ctrl_square_bracket_right()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_normal_ctrl_w_ctrl_square_bracket_right()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_normal_ctrl_w_g_ctrl_square_bracket_right()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_normal_ctrl_w_g_ctrl_square_bracket_right()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_normal_gF()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_normal_gF()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_normal_g_ctrl_square_bracket_right()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_normal_g_ctrl_square_bracket_right()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_normal_g_rightmouse()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_normal_g_rightmouse()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_normal_g_square_bracket_right()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_normal_g_square_bracket_right()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_normal_gf()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_normal_gf()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_normal_gt()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_normal_gt()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_normal_square_bracket_left_ctrl_d()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_normal_square_bracket_left_ctrl_d()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_normal_square_bracket_left_ctrl_i()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_normal_square_bracket_left_ctrl_i()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_normal_square_bracket_left_f()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_normal_square_bracket_left_f()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_normal_square_bracket_right_ctrl_d()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_normal_square_bracket_right_ctrl_d()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_normal_square_bracket_right_ctrl_i()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_normal_square_bracket_right_ctrl_i()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_normal_square_bracket_right_f()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_normal_square_bracket_right_f()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_normal_v_ctrl_square_bracket_right()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_normal_v_ctrl_square_bracket_right()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_normal_v_g_ctrl_square_bracket_right()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_normal_v_g_ctrl_square_bracket_right()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_pbuffer()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_pbuffer()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_pedit()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_pedit()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_pop()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_pop()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_previous()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_previous()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_pythonx_pyxdo()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_pythonx_pyxdo(): pythonx feature missing",
+    "test": "Test_pythonx_pyxdo()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_pythonx_pyxfile()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_pythonx_pyxfile(): pythonx feature missing",
+    "test": "Test_pythonx_pyxfile()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_pythonx_vim_current_buffer()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_pythonx_vim_current_buffer(): pythonx feature missing",
+    "test": "Test_pythonx_vim_current_buffer()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_quickfix_changed_split_failed()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_quickfix_changed_split_failed()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_quickfix_switchbuf_invalid_prevwin()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_quickfix_switchbuf_invalid_prevwin()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_remap_key_fail()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_remap_key_fail()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_remap_key_pass()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_remap_key_pass()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_rewind()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_rewind()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_sblast()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_sblast()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_sbprevious()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_sbprevious()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_short_option()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_short_option()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_snext()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_snext()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_split_window()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_split_window()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_tNext()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_tNext()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_tabdo_no_new_window()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_tabdo_no_new_window()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_tabdo_stay_in_winfixbuf_window()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_tabdo_stay_in_winfixbuf_window()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_tag()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_tag()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_tfirst()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_tfirst()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_tjump()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_tjump()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_tlast()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_tlast()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_tnext()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_tnext()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_tprevious()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_tprevious()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_view()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_view()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_vimgrep()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_vimgrep()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_vimgrepadd()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_vimgrepadd()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_visual()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_visual()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_wNext()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_wNext()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_windo()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_windo()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_windo_no_new_window()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_windo_no_new_window()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_wnext()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_wnext()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "columns": 80,
+    "test": "Test_wprevious()",
+    "regexpengine": 0,
+    "winheight": 1,
+    "winminheight": 1,
+    "event": "begin",
+    "lines": 24,
+    "scrolloff": 0,
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_wprevious()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 0,
+    "pending_errors": [],
+    "done": 144,
+    "skipped": [
+      "SKIPPED Test_lua_command(): lua feature missing",
+      "SKIPPED Test_pythonx_pyxdo(): pythonx feature missing",
+      "SKIPPED Test_pythonx_pyxfile(): pythonx feature missing",
+      "SKIPPED Test_pythonx_vim_current_buffer(): pythonx feature missing"
+    ],
+    "errors": [],
+    "event": "finish"
+  }
+]

@@ -1,0 +1,80 @@
+
+
+From test_spell.vim:
+Executed Test_compl_with_CTRL_X_CTRL_K_using_spell() in   2.480000 seconds
+Executed Test_compl_with_CTRL_X_s()                in  14.420000 seconds
+Executed Test_curswant()                           in   2.300000 seconds
+Executed Test_region_error()                       in   0.120000 seconds
+Executed Test_spell_camelcase()                    in   2.150000 seconds
+    Skipped
+Executed Test_spell_compatible()                   in   0.110000 seconds
+Executed Test_spell_dump_word_length()             in  13.000000 seconds
+Executed Test_spell_file_missing()                 in   2.170000 seconds
+Executed Test_spell_file_missing_bwipe()           in   0.220000 seconds
+Executed Test_spell_file_missing_z_equal()         in   0.130000 seconds
+Executed Test_spell_good_word_invalid()            in  14.570000 seconds
+Executed Test_spell_good_word_slash()              in   2.140000 seconds
+Executed Test_spell_long_word()                    in   2.370000 seconds
+    Skipped
+Executed Test_spell_screendump()                   in   0.110000 seconds
+    Skipped
+Executed Test_spell_screendump_spellcap()          in   0.100000 seconds
+Executed Test_spellbadword()                       in   2.160000 seconds
+Executed Test_spelldump()                          in  52.500000 seconds
+Executed Test_spelldump_bang()                     in  87.530000 seconds
+    Skipped
+Executed Test_spelldump_prefixtree_overflow()      in   0.100000 seconds
+Executed Test_spellfile_value()                    in   0.110000 seconds
+Executed Test_spellinfo()                          in   8.720000 seconds
+Executed Test_spelllang_inv_region()               in   2.470000 seconds
+Executed Test_spellrepall()                        in  14.940000 seconds
+Executed Test_spellsuggest()                       in  14.600000 seconds
+Executed Test_spellsuggest_expr_errors()           in   2.070000 seconds
+Executed Test_spellsuggest_option_expr()           in  13.950000 seconds
+Executed Test_spellsuggest_option_file()           in  22.910000 seconds
+Executed Test_spellsuggest_option_methods()        in  15.230000 seconds
+Executed Test_spellsuggest_option_number()         in  41.480000 seconds
+Executed Test_spellsuggest_timeout()               in   0.160000 seconds
+Executed Test_spellsuggest_too_deep()              in   2.970000 seconds
+Executed Test_spellsuggest_visual_end_of_line()    in   2.040000 seconds
+Executed Test_suggest_spell_restore()              in   2.030000 seconds
+Executed Test_wrap_search()                        in   2.000000 seconds
+Executed Test_z_equal_on_invalid_utf8_word()       in   2.050000 seconds
+Executed Test_z_equal_on_single_character()        in   2.110000 seconds
+Executed Test_z_equal_with_large_count()           in   2.150000 seconds
+Executed Test_zeq_crash()                          in   2.500000 seconds
+Executed Test_zeq_no_spelllang()                   in   0.140000 seconds
+Executed Test_zeq_nospell()                        in  13.930000 seconds
+Executed Test_zz_NOSLITSUGS()                      in   0.260000 seconds
+Executed Test_zz_Numbers()                         in   0.270000 seconds
+Executed Test_zz_affix()                           in   2.090000 seconds
+Executed Test_zz_affix_flags()                     in   0.380000 seconds
+Executed Test_zz_basic()                           in   1.000000 seconds
+Executed Test_zz_compound()                        in   6.250000 seconds
+Executed Test_zz_prefixes()                        in   0.560000 seconds
+Executed Test_zz_sal_and_addition()                in   2.430000 seconds
+Executed 48 tests                        in 390.540000 seconds
+8 FAILED:
+Found errors in Test_compl_with_CTRL_X_s():
+command line..script J:/src4/testdir/runtest.vim[666]..function RunTheTest[65]..Test_compl_with_CTRL_X_s line 6: Expected ['Theater'] but got ['Cheater']
+Caught exception in Test_compl_with_CTRL_X_s(): Vim(call):E121: Undefined variable: g:msg @ command line..script J:/src4/testdir/runtest.vim[666]..function RunTheTest[65]..Test_compl_with_CTRL_X_s, line 7
+Found errors in Test_spell_camelcase():
+command line..script J:/src4/testdir/runtest.vim[666]..function RunTheTest[65]..Test_spell_camelcase line 14: Expected ['', ''] but got ['Http', 'local']
+Found errors in Test_spellrepall():
+command line..script J:/src4/testdir/runtest.vim[666]..function RunTheTest[65]..Test_spellrepall line 7: Expected 'A spelling mistake. The same speling mistake.' but got 'A opening mistake. The same speling mistake.'
+command line..script J:/src4/testdir/runtest.vim[666]..function RunTheTest[65]..Test_spellrepall line 10: Expected 'A spelling mistake. The same spelling mistake.' but got 'A opening mistake. The same opening mistake.'
+command line..script J:/src4/testdir/runtest.vim[666]..function RunTheTest[65]..Test_spellrepall line 11: Expected 'Another spelling mistake.' but got 'Another opening mistake.'
+Found errors in Test_spellsuggest():
+Caught exception in Test_spellsuggest(): Vim:Interrupt @ command line..script J:/src4/testdir/runtest.vim[666]..function RunTheTest[65]..Test_spellsuggest, line 3
+Found errors in Test_spellsuggest_option_expr():
+Caught exception in Test_spellsuggest_option_expr(): Vim:Interrupt @ command line..script J:/src4/testdir/runtest.vim[666]..function RunTheTest[65]..Test_spellsuggest_option_expr[13]..MySuggest, line 3
+Found errors in Test_spellsuggest_option_file():
+Caught exception in Test_spellsuggest_option_file(): Vim:Interrupt @ command line..script J:/src4/testdir/runtest.vim[666]..function RunTheTest[65]..Test_spellsuggest_option_file, line 19
+Found errors in Test_spellsuggest_option_methods():
+Caught exception in Test_spellsuggest_option_methods(): Vim:Interrupt @ command line..script J:/src4/testdir/runtest.vim[666]..function RunTheTest[65]..Test_spellsuggest_option_methods, line 7
+Found errors in Test_spellsuggest_option_number():
+Caught exception in Test_spellsuggest_option_number(): Vim:Interrupt @ command line..script J:/src4/testdir/runtest.vim[666]..function RunTheTest[65]..Test_spellsuggest_option_number, line 32
+SKIPPED Test_spell_compatible(): cannot make screendumps
+SKIPPED Test_spell_screendump(): cannot make screendumps
+SKIPPED Test_spell_screendump_spellcap(): cannot make screendumps
+SKIPPED Test_spelldump_prefixtree_overflow(): only works on Unix

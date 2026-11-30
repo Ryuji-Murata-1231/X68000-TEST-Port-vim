@@ -1,0 +1,218 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_source_cmd_full_path()",
+      "Test_source_autocmd_sfile()",
+      "Test_source_autocmd()",
+      "Test_source_sandbox()",
+      "Test_source_cmd_patterns()",
+      "Test_source_file_ignores_modifiers()",
+      "Test_source_ignore_shebang()",
+      "Test_source_error()",
+      "Test_source_buffer_vim9()",
+      "Test_nested_script()",
+      "Test_source_buffer_long_line()",
+      "Test_source_buffer_with_NUL_char()",
+      "Test_source_buffer()",
+      "Test_source_buffer_line_after_long_line()",
+      "Test_different_script()",
+      "Test_source_cmd()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_different_script()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_different_script()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_nested_script()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_nested_script(): cannot run Vim in a terminal window",
+    "test": "Test_nested_script()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_source_autocmd()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_source_autocmd()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_source_autocmd_sfile()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_source_autocmd_sfile()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_source_buffer()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_source_buffer()",
+    "skipped": false,
+    "errors": [
+      "command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_source_buffer line 269: Expected ':source buffer=3' but got 'W::source buffer=3'",
+      "command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_source_buffer line 270: Expected ':source buffer=3' but got 'W::source buffer=3'"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_source_buffer_line_after_long_line()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_source_buffer_line_after_long_line()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_source_buffer_long_line()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_source_buffer_long_line()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_source_buffer_vim9()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_source_buffer_vim9()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_source_buffer_with_NUL_char()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_source_buffer_with_NUL_char()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_source_cmd()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_source_cmd()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_source_cmd_full_path()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_source_cmd_full_path()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_source_cmd_patterns()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_source_cmd_patterns()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_source_error()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_source_error()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_source_file_ignores_modifiers()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_source_file_ignores_modifiers()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_source_ignore_shebang()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_source_ignore_shebang()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_source_sandbox()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_source_sandbox()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 1,
+    "pending_errors": [],
+    "done": 16,
+    "skipped": [
+      "SKIPPED Test_nested_script(): cannot run Vim in a terminal window"
+    ],
+    "errors": [
+      "Found errors in Test_source_buffer():",
+      "command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_source_buffer line 269: Expected ':source buffer=3' but got 'W::source buffer=3'",
+      "command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_source_buffer line 270: Expected ':source buffer=3' but got 'W::source buffer=3'"
+    ],
+    "event": "finish"
+  }
+]

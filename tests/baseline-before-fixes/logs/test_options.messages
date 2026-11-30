@@ -1,0 +1,171 @@
+
+
+From test_options.vim:
+Executed Test_000_term_option_verbose()
+Executed Test_VIM_POSIX()
+Executed Test_backupskip()
+Executed Test_binary_depending_options()
+Executed Test_buf_copy_winopt()
+Executed Test_buftype()
+Executed Test_cinkeys()
+Executed Test_comma_option_key_value()
+Executed Test_complete()
+Executed Test_copy_context()
+Executed Test_debug_option()
+Executed Test_default_keyprotocol()
+Executed Test_delcombine()
+Executed Test_dictionary()
+Executed Test_endoffile_default()
+Executed Test_filetype_valid()
+Executed Test_formatexpr_insecure_copied_to_new_buffer()
+Executed Test_includeexpr_insecure_copied_to_new_buffer()
+Executed Test_insecure_flag_copied_to_new_buffer_indentexpr()
+Executed Test_insecure_flag_not_cleared_by_other_buffer_complete()
+Executed Test_isfname()
+Executed Test_isfname_with_options()
+    Skipped
+Executed Test_keymap_valid()
+Executed Test_keywordprg_empty()
+Executed Test_local_scrolloff()
+Executed Test_local_scrolloffpad()
+    Skipped
+Executed Test_opt_cdhome()
+Executed Test_opt_cmdheight()
+Executed Test_opt_control_char()
+Executed Test_opt_default()
+Executed Test_opt_default_cdpath()
+Executed Test_opt_errorbells()
+    Skipped
+Executed Test_opt_reset_scroll()
+Executed Test_opt_sandbox()
+Executed Test_opt_scrolljump()
+Executed Test_opt_set_keycode()
+Executed Test_opt_winminheight()
+    Skipped
+Executed Test_opt_winminheight_term()
+    Skipped
+Executed Test_opt_winminheight_term_tabs()
+Executed Test_opt_winminwidth()
+Executed Test_options_command()
+Executed Test_paste_depending_options()
+Executed Test_pastetoggle()
+Executed Test_path_keep_commas()
+Executed Test_path_too_long()
+Executed Test_renderoptions()
+    Skipped
+Executed Test_rightleftcmd()
+Executed Test_set_all()
+Executed Test_set_all_one_column()
+Executed Test_set_boolean_global_local_option()
+Executed Test_set_boolean_option()
+Executed Test_set_boolean_option_errors()
+Executed Test_set_completion()
+    Skipped
+Executed Test_set_completion_fuzzy()
+Executed Test_set_completion_string_values()
+Executed Test_set_encoding()
+Executed Test_set_in_sandbox()
+Executed Test_set_indentexpr()
+Executed Test_set_keyprotocol()
+Executed Test_set_min_lines_columns()
+Executed Test_set_missing_options()
+Executed Test_set_number_global_local_option()
+Executed Test_set_number_option()
+Executed Test_set_number_option_errors()
+Executed Test_set_option_errors()
+    Skipped
+Executed Test_set_option_termguicolors_side_effects()
+Executed Test_set_option_window_global_local()
+Executed Test_set_option_window_global_local_all()
+Executed Test_set_pumopt_and_pumborder_completion()
+Executed Test_set_string_comma_list_option()
+Executed Test_set_string_flags_option()
+Executed Test_set_string_global_local_option()
+Executed Test_set_string_option()
+Executed Test_set_string_option_errors()
+Executed Test_set_ttytype()
+Executed Test_set_wrap()
+Executed Test_shortmess_F()
+Executed Test_shortmess_F2()
+Executed Test_shortmess_F3()
+Executed Test_showcmd()
+Executed Test_signcolumn()
+Executed Test_split_copy_options()
+Executed Test_string_option_revert_on_failure()
+Executed Test_switchbuf_reset()
+Executed Test_syntax_valid()
+    Skipped
+Executed Test_termbackgroundwait()
+Executed Test_thesaurus()
+Executed Test_visualbell()
+Executed Test_whichwrap()
+Executed Test_wildchar()
+Executed Test_wildchar_valid()
+Executed Test_wildoptions()
+Executed Test_window_opt()
+Executed Test_write()
+Executed Test_writedelay()
+Executed 95 tests
+20 FAILED:
+Found errors in Test_VIM_POSIX():
+Caught exception in Test_VIM_POSIX(): Vim(call):E484: Can't open file X_VIM_POSIX @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_VIM_POSIX, line 9
+Found errors in Test_backupskip():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_backupskip line 12: /tmp not in option bsk: /tmp\*: Expected True but got 0
+Caught exception in Test_backupskip(): Vim(call):E484: Can't open file Xtestout @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_backupskip, line 71
+Found errors in Test_binary_depending_options():
+Caught exception in Test_binary_depending_options(): Vim(let):E484: Can't open file Xoutput_bin @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_binary_depending_options, line 24
+Found errors in Test_endoffile_default():
+Caught exception in Test_endoffile_default(): Vim(call):E484: Can't open file Xtestout @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_endoffile_default, line 6
+Found errors in Test_insecure_flag_copied_to_new_buffer_indentexpr():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_insecure_flag_copied_to_new_buffer_indentexpr[21]..SwapExists Autocommands for "*"..function HandleSwapExists line 13: Unexpected swap file: .Xindentexpr_attack.swp
+Caught exception in Test_insecure_flag_copied_to_new_buffer_indentexpr(): Vim(edit):E303: Unable to open swap file for "Xindentexpr_attack", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_insecure_flag_copied_to_new_buffer_indentexpr, line 21
+Found errors in Test_insecure_flag_not_cleared_by_other_buffer_complete():
+Caught exception in Test_insecure_flag_not_cleared_by_other_buffer_complete(): Vim(call):E482: Can't create file Xcomplete_cross_attack @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_insecure_flag_not_cleared_by_other_buffer_complete, line 16
+Found errors in Test_isfname():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_isfname line 3: Expected '~X' but got ''
+Found errors in Test_opt_default_cdpath():
+Caught exception in Test_opt_default_cdpath(): Vim(call):E484: Can't open file Xtestout @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_opt_default_cdpath, line 12
+Found errors in Test_opt_scrolljump():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_opt_scrolljump line 7: Expected {'lnum': 11, 'topline': 3} but got {'lnum': 1, 'topline': 1} - 6 equal items omitted
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_opt_scrolljump line 14: Expected {'lnum': 11, 'topline': 5} but got {'lnum': 1, 'topline': 1} - 6 equal items omitted
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_opt_scrolljump line 21: Expected {'lnum': 80, 'topline': 71} but got {'lnum': 1, 'topline': 1} - 6 equal items omitted
+Found errors in Test_opt_set_keycode():
+Caught exception in Test_opt_set_keycode(): Vim(set):E522: Not found in termcap: <t_k9>& @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_opt_set_keycode, line 5
+Found errors in Test_options_command():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_options_command line 7: Expected 'ok' but got 'command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_options_command[3]..script E:/X68_DEV/projects/vim/t/runtime/optwin.vim, line 899\nVim(call):E113: Unknown option: ac'
+Caught exception in Test_options_command(): Vim(call):E113: Unknown option: ac @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_options_command[18]..script E:/X68_DEV/projects/vim/t/runtime/optwin.vim, line 899
+Found errors in Test_paste_depending_options():
+Caught exception in Test_paste_depending_options(): Vim(let):E484: Can't open file Xoutput_paste @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_paste_depending_options, line 35
+Found errors in Test_set_boolean_global_local_option():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_set_boolean_global_local_option line 8: Expected 1 but got 0
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_set_boolean_global_local_option line 16: Expected 1 but got 0
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_set_boolean_global_local_option line 17: Expected 1 but got 0
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_set_boolean_global_local_option line 25: Expected -1 but got 0
+Found errors in Test_set_completion():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_set_completion line 24: Expected '"set tabstop tagsecure termsync thesaurus thesaurusfunc ttyscroll' but got '"set tabstop tagsecure termsync [NULL] thesaurusfunc ttyscroll'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_set_completion line 86: Expected '"set dictionary=./Xbar,Xcom_dummy' but got '"set dictionary=./Xbar,Xcomplete_cross_attack Xcom_dummy'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_set_completion line 97: Expected '"set dictionary=Xbar\\,Xcom_dummy' but got '"set dictionary=Xbar\\,Xcomma.txt'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_set_completion line 100: Expected '"set dictionary=Xbar\\\\,Xcomma.txt' but got '"set dictionary=Xbar\\,Xcomma.txt'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_set_completion line 120: Expected '"set <abcd>\t' but got '"set <<F9>>\t'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_set_completion line 128: Expected '"set abcde=\t' but got '"set <F9>e='
+Found errors in Test_set_completion_string_values():
+Caught exception in Test_set_completion_string_values(): Vim(call):E684: List index out of range: 0 @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_set_completion_string_values, line 152
+Found errors in Test_set_min_lines_columns():
+Caught exception in Test_set_min_lines_columns(): Vim(call):E484: Can't open file XResultsetminlines @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_set_min_lines_columns, line 25
+Found errors in Test_showcmd():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_showcmd line 3: Expected 1 but got 0
+Found errors in Test_split_copy_options():
+Caught exception in Test_split_copy_options(): Vim(var):E759: Format error in spell file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_split_copy_options[86]..E:/X68_DEV/projects/vim/t/runtime/spell/en.ascii.spl
+Found errors in Test_string_option_revert_on_failure():
+Caught exception in Test_string_option_revert_on_failure(): Vim(let):E817: Blowfish big/little endian use wrong @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_string_option_revert_on_failure, line 150
+Found errors in Test_writedelay():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_writedelay line 13: Expected range 0.3 - 999.0, but got 0.0
+SKIPPED Test_keymap_valid(): keymap feature missing
+SKIPPED Test_opt_cdhome(): only works on non-Unix
+SKIPPED Test_opt_reset_scroll(): cannot run Vim in a terminal window
+SKIPPED Test_opt_winminheight_term(): cannot run Vim in a terminal window
+SKIPPED Test_opt_winminheight_term_tabs(): cannot run Vim in a terminal window
+SKIPPED Test_rightleftcmd(): rightleft feature missing
+SKIPPED Test_set_completion_fuzzy(): termguicolors option not supported
+SKIPPED Test_set_option_termguicolors_side_effects(): termguicolors option not supported
+SKIPPED Test_termbackgroundwait(): termresponse feature missing

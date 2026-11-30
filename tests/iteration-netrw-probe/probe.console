@@ -1,0 +1,6998 @@
+sourcing "portinit.vim"
+line 1: set nocompatible nomore fileformat=unix fileformats=unix,dos
+
+line 2: set viminfofile=
+
+line 3: let $VIMRUNTIME='N:/runtime'
+
+line 4: let $VIM='N:/'
+
+line 5: let $HOME='N:/src/XfakeHOME'
+
+line 6: let $TEST_NO_RETRY='yes'
+
+line 7: let $PATH='N:\src'
+
+line 8: let $TEST_MAY_FAIL=''
+
+line 9: let $TEST_FILTER=''
+
+line 10: let $TEST_SKIP_PAT=''
+
+line 11: let g:x68_events='N:/src/events.jsonl'
+
+line 12: let &shell='N:/src/command.x'
+
+line 13: set shellcmdflag=/c shelltemp
+
+line 14: let $XXD='N:\src\xxd.x'
+
+line 15: set runtimepath=$VIMRUNTIME
+
+line 16: set helpfile=$VIMRUNTIME/doc/help.txt
+
+line 17: let g:x68_swap_dir='N:/swap'
+
+line 18: let &directory=g:x68_swap_dir
+
+line 19: set packpath=$VIMRUNTIME
+
+line 20: au SwapExists * let v:swapchoice="e"
+
+finished sourcing portinit.vim
+Searching for "pack/*/start/*" in "N:/runtime"
+Searching for "N:/runtime\pack/*/start/*"
+not found in 'packpath': "pack/*/start/*"
+Searching for "plugin/**/*.vim" in "N:/runtime"
+Searching for "N:/runtime\plugin/**/*.vim"
+sourcing "N:\runtime\plugin\getscriptPlugin.vim"
+line 1: " ---------------------------------------------------------------------
+
+line 2: " getscriptPlugin.vim
+
+line 3: "  Maintainer:^IThis runtime file is looking for a new maintainer.
+
+line 4: "  Original Author:^ICharles E. Campbell
+
+line 5: "  Date:^INov 29, 2013
+
+line 6: "  Installing:^I:help glvs-install
+
+line 7: "  Usage:^I:help glvs
+
+line 8: "
+
+line 9: " GetLatestVimScripts: 642 1 :AutoInstall: getscript.vim
+
+line 10: "
+
+line 11: " (Rom 15:11 WEB) Again, "Praise the Lord, all you Gentiles!  Let
+
+line 12: " all the peoples praise Him."
+
+line 13: " ---------------------------------------------------------------------
+
+line 14: " Initialization:^I{{{1
+
+line 15: " if you're sourcing this file, surely you can't be
+
+line 16: " expecting vim to be in its vi-compatible mode
+
+line 17: if exists("g:loaded_getscriptPlugin")
+
+line 18:  finish
+
+line 19: endif
+
+line 20: if &cp
+
+line 21:  if &verbose
+
+line 22:   echo "GetLatestVimScripts is not vi-compatible; not loaded (you need to set nocp)"
+
+line 23:  endif
+
+line 24:  finish
+
+line 25: endif
+
+line 26: let g:loaded_getscriptPlugin = "v37"
+
+line 27: let s:keepcpo                = &cpo
+
+line 28: set cpo&vim
+
+line 29: 
+
+line 30: " ---------------------------------------------------------------------
+
+line 31: "  Public Interface: {{{1
+
+line 32: com!        -nargs=0 GetLatestVimScripts call getscript#GetLatestVimScripts()
+
+line 33: com!        -nargs=0 GetScripts          call getscript#GetLatestVimScripts()
+
+line 34: sil! com    -nargs=0 GLVS                call getscript#GetLatestVimScripts()
+
+line 35: 
+
+line 36: " ---------------------------------------------------------------------
+
+line 37: " Restore Options: {{{1
+
+line 38: let &cpo= s:keepcpo
+
+line 39: unlet s:keepcpo
+
+line 40: 
+
+line 41: " ---------------------------------------------------------------------
+
+line 42: " vim: ts=8 sts=2 fdm=marker nowrap
+
+finished sourcing N:\runtime\plugin\getscriptPlugin.vim
+sourcing "N:\runtime\plugin\gzip.vim"
+line 1: " Vim plugin for editing compressed files.
+
+line 2: " Maintainer:^IThe Vim Project <https://github.com/vim/vim>
+
+line 3: " Last Change:^I2025 Feb 28
+
+line 4: " Former Maintainer:^IBram Moolenaar <Bram@vim.org>
+
+line 5: 
+
+line 6: " Exit quickly when:
+
+line 7: " - this plugin was already loaded
+
+line 8: " - when 'compatible' is set
+
+line 9: " - some autocommands are already taking care of compressed files
+
+line 10: if exists("loaded_gzip") || &cp || exists("#BufReadPre#*.gz")
+
+line 11:   finish
+
+line 12: endif
+
+line 13: let loaded_gzip = 1
+
+line 14: 
+
+line 15: augroup gzip
+
+line 16:   " Remove all gzip autocommands
+
+line 17:   au!
+
+line 18: 
+
+line 19:   " Enable editing of gzipped files.
+
+line 20:   " The functions are defined in autoload/gzip.vim.
+
+line 21:   "
+
+line 22:   " Set binary mode before reading the file.
+
+line 23:   autocmd BufReadPre,FileReadPre^I*.gz,*.bz2,*.bz3,*.Z,*.lzma,*.xz,*.lz,*.zst,*.br,*.lzo,*.lz4 setlocal bin
+
+line 24: 
+
+line 25:   " Use "gzip -d" and similar commands, gunzip isn't always available.
+
+line 26:   autocmd BufReadPost,FileReadPost^I*.br call gzip#read("brotli -d --rm")
+
+line 27:   autocmd BufReadPost,FileReadPost^I*.bz2 call gzip#read("bzip2 -d")
+
+line 28:   autocmd BufReadPost,FileReadPost^I*.bz3 call gzip#read("bzip3 -d")
+
+line 29:   autocmd BufReadPost,FileReadPost^I*.gz  call gzip#read("gzip -dn")
+
+line 30:   autocmd BufReadPost,FileReadPost^I*.lz  call gzip#read("lzip -d")
+
+line 31:   autocmd BufReadPost,FileReadPost^I*.lz4 call gzip#read("lz4 -d -q --rm")
+
+line 32:   autocmd BufReadPost,FileReadPost^I*.lzma call gzip#read("lzma -d")
+
+line 33:   autocmd BufReadPost,FileReadPost^I*.lzo call gzip#read("lzop -d -U")
+
+line 34:   autocmd BufReadPost,FileReadPost^I*.xz  call gzip#read("xz -d")
+
+line 35:   autocmd BufReadPost,FileReadPost^I*.Z   call gzip#read("uncompress")
+
+line 36:   autocmd BufReadPost,FileReadPost^I*.zst call gzip#read("zstd -d --rm")
+
+line 37: 
+
+line 38:   autocmd BufWritePost,FileWritePost^I*.br  call gzip#write("brotli --rm")
+
+line 39:   autocmd BufWritePost,FileWritePost^I*.bz2 call gzip#write("bzip2")
+
+line 40:   autocmd BufWritePost,FileWritePost^I*.bz3 call gzip#write("bzip3")
+
+line 41:   autocmd BufWritePost,FileWritePost^I*.gz  call gzip#write("gzip")
+
+line 42:   autocmd BufWritePost,FileWritePost^I*.lz  call gzip#write("lzip")
+
+line 43:   autocmd BufWritePost,FileWritePost^I*.lz4  call gzip#write("lz4 -q --rm")
+
+line 44:   autocmd BufWritePost,FileWritePost^I*.lzma call gzip#write("lzma -z")
+
+line 45:   autocmd BufWritePost,FileWritePost^I*.lzo  call gzip#write("lzop -U")
+
+line 46:   autocmd BufWritePost,FileWritePost^I*.xz  call gzip#write("xz -z")
+
+line 47:   autocmd BufWritePost,FileWritePost^I*.Z   call gzip#write("compress -f")
+
+line 48:   autocmd BufWritePost,FileWritePost^I*.zst  call gzip#write("zstd --rm")
+
+line 49: 
+
+line 50:   autocmd FileAppendPre^I^I^I*.br call gzip#appre("brotli -d --rm")
+
+line 51:   autocmd FileAppendPre^I^I^I*.bz2 call gzip#appre("bzip2 -d")
+
+line 52:   autocmd FileAppendPre^I^I^I*.bz3 call gzip#appre("bzip3 -d")
+
+line 53:   autocmd FileAppendPre^I^I^I*.gz  call gzip#appre("gzip -dn")
+
+line 54:   autocmd FileAppendPre^I^I^I*.lz   call gzip#appre("lzip -d")
+
+line 55:   autocmd FileAppendPre^I^I^I*.lz4 call gzip#appre("lz4 -d -q --rm")
+
+line 56:   autocmd FileAppendPre^I^I^I*.lzma call gzip#appre("lzma -d")
+
+line 57:   autocmd FileAppendPre^I^I^I*.lzo call gzip#appre("lzop -d -U")
+
+line 58:   autocmd FileAppendPre^I^I^I*.xz   call gzip#appre("xz -d")
+
+line 59:   autocmd FileAppendPre^I^I^I*.Z   call gzip#appre("uncompress")
+
+line 60:   autocmd FileAppendPre^I^I^I*.zst call gzip#appre("zstd -d --rm")
+
+line 61: 
+
+line 62:   autocmd FileAppendPost^I^I*.br call gzip#write("brotli --rm")
+
+line 63:   autocmd FileAppendPost^I^I*.bz2 call gzip#write("bzip2")
+
+line 64:   autocmd FileAppendPost^I^I*.bz3 call gzip#write("bzip3")
+
+line 65:   autocmd FileAppendPost^I^I*.gz  call gzip#write("gzip")
+
+line 66:   autocmd FileAppendPost^I^I*.lz call gzip#write("lzip")
+
+line 67:   autocmd FileAppendPost^I^I*.lz4 call gzip#write("lz4 --rm")
+
+line 68:   autocmd FileAppendPost^I^I*.lzma call gzip#write("lzma -z")
+
+line 69:   autocmd FileAppendPost^I^I*.lzo call gzip#write("lzop -U")
+
+line 70:   autocmd FileAppendPost^I^I*.xz call gzip#write("xz -z")
+
+line 71:   autocmd FileAppendPost^I^I*.Z   call gzip#write("compress -f")
+
+line 72:   autocmd FileAppendPost^I^I*.zst call gzip#write("zstd --rm")
+
+line 73: augroup END
+
+finished sourcing N:\runtime\plugin\gzip.vim
+sourcing "N:\runtime\plugin\logiPat.vim"
+line 1: " LogiPat: Boolean logical pattern matcher
+
+line 2: "   Maintainer:^IThis runtime file is looking for a new maintainer.
+
+line 3: "   Original Author:  Charles E. Campbell
+
+line 4: "   Date:    Apr 04, 2016
+
+line 5: "   Version: 4
+
+line 6: "   Purpose: to do Boolean-logic based regular expression pattern matching
+
+line 7: " Copyright:    Copyright (C) 1999-2011 Charles E. Campbell {{{1
+
+line 8: "               Permission is hereby granted to use and distribute this code,
+
+line 9: "               with or without modifications, provided that this copyright
+
+line 10: "               notice is copied with it. Like most anything else that's free,
+
+line 11: "               LogiPat.vim is provided *as is* and comes with no warranty
+
+line 12: "               of any kind, either expressed or implied. By using this
+
+line 13: "               plugin, you agree that in no event will the copyright
+
+line 14: "               holder be liable for any damages resulting from the use
+
+line 15: "               of this software.
+
+line 16: "
+
+line 17: "   Usage: {{{1
+
+line 18: "       :LogiPat ...
+
+line 19: "
+
+line 20: "         Boolean logic supported:
+
+line 21: "            () grouping operators
+
+line 22: "            !  not the following pattern
+
+line 23: "            |  logical or
+
+line 24: "            &  logical and
+
+line 25: "            "..pattern.."
+
+line 26: "^IExample: {{{1
+
+line 27: "^I^I:LogiPat !("january"|"february")
+
+line 28: "^I^I  would match all strings not containing the strings january
+
+line 29: "^I^I  or february
+
+line 30: "^IGetLatestVimScripts: 1290 1 :AutoInstall: LogiPat.vim
+
+line 31: "
+
+line 32: "  Behold, you will conceive in your womb, and bring forth a son, {{{1
+
+line 33: "  and will call his name Jesus. He will be great, and will be
+
+line 34: "  called the Son of the Most High. The Lord God will give him the
+
+line 35: "  throne of his father, David, and he will reign over the house of
+
+line 36: "  Jacob forever. There will be no end to his kingdom. (Luke 1:31-33 WEB)
+
+line 37: 
+
+line 38: " ---------------------------------------------------------------------
+
+line 39: " Load Once: {{{1
+
+line 40: if &cp || exists("loaded_logiPat")
+
+line 41:  finish
+
+line 42: endif
+
+line 43: let g:loaded_logiPat = "v4"
+
+line 44: let s:keepcpo        = &cpo
+
+line 45: set cpo&vim
+
+line 46: "DechoRemOn
+
+line 47: 
+
+line 48: " ---------------------------------------------------------------------
+
+line 49: " Public Interface: {{{1
+
+line 50: com!     -nargs=* LogiPat^I^Icall   LogiPat(<q-args>,1)
+
+line 51: sil! com -nargs=* LP^I^I^Icall   LogiPat(<q-args>,1)
+
+line 52: sil! com -nargs=* LPR^I^I^Icall   LogiPat(<q-args>,1,"r")
+
+line 53: com!     -nargs=+ LPE^I^I^Iechomsg LogiPat(<q-args>)
+
+line 54: com!     -nargs=+ LogiPatFlags^Ilet  s:LogiPatFlags="<args>"
+
+line 55: sil! com -nargs=+ LPF^I^I^Ilet  s:LogiPatFlags="<args>"
+
+line 56: 
+
+line 57: " =====================================================================
+
+line 58: " Functions: {{{1
+
+line 59: 
+
+line 60: " ---------------------------------------------------------------------
+
+line 61: " LogiPat: this function interprets the boolean-logic pattern {{{2
+
+line 62: fun! LogiPat(pat,...)
+
+line 147: 
+
+line 148: " ---------------------------------------------------------------------
+
+line 149: " s:String: Vim6.4 doesn't have string() {{{2
+
+line 150: func! s:String(str)
+
+line 153: 
+
+line 154: " ---------------------------------------------------------------------
+
+line 155: " LP_PatPush: {{{2
+
+line 156: fun! s:LP_PatPush(pat)
+
+line 163: 
+
+line 164: " ---------------------------------------------------------------------
+
+line 165: " LP_PatPop: pop a number/variable from LogiPat's pattern stack {{{2
+
+line 166: fun! s:LP_PatPop(lookup)
+
+line 179: 
+
+line 180: " ---------------------------------------------------------------------
+
+line 181: " LP_OpPush: {{{2
+
+line 182: fun! s:LP_OpPush(op)
+
+line 233: 
+
+line 234: " ---------------------------------------------------------------------
+
+line 235: " LP_Execute: execute operators from opstack using pattern stack {{{2
+
+line 236: fun! s:LP_Execute(preclvl)
+
+line 266: 
+
+line 267: " ---------------------------------------------------------------------
+
+line 268: " LP_Not: writes a logical-not for a pattern {{{2
+
+line 269: fun! s:LP_Not(pat)
+
+line 280: 
+
+line 281: " ---------------------------------------------------------------------
+
+line 282: " LP_Or: writes a logical-or branch using two patterns {{{2
+
+line 283: fun! s:LP_Or(pat1,pat2)
+
+line 289: 
+
+line 290: " ---------------------------------------------------------------------
+
+line 291: " LP_And: writes a logical-and concat using two patterns {{{2
+
+line 292: fun! s:LP_And(pat1,pat2)
+
+line 298: 
+
+line 299: " ---------------------------------------------------------------------
+
+line 300: " StackLook: {{{2
+
+line 301: fun! s:StackLook(description)
+
+line 335: 
+
+line 336: " ---------------------------------------------------------------------
+
+line 337: "  Cleanup And Modeline: {{{1
+
+line 338: let &cpo= s:keepcpo
+
+line 339: unlet s:keepcpo
+
+line 340: " vim: ts=4 fdm=marker
+
+finished sourcing N:\runtime\plugin\logiPat.vim
+sourcing "N:\runtime\plugin\manpager.vim"
+line 1: " Vim plugin for using Vim as manpager.
+
+line 2: " Maintainer: Enno Nagel <ennonagel+vim@gmail.com>
+
+line 3: " Last Change: 2024 Jul 03
+
+line 4: " 2026 Mar 22 by Vim Project: strip OSC 9 sequences (#19787)
+
+line 5: " 2026 Mar 24 by Vim Project: strip Bell char: Ctrl-G (#19807)
+
+line 6: 
+
+line 7: if exists('g:loaded_manpager_plugin')
+
+line 8:   finish
+
+line 9: endif
+
+line 10: let g:loaded_manpager_plugin = 1
+
+line 11: 
+
+line 12: " Set up the current buffer (likely read from stdin) as a manpage
+
+line 13: command MANPAGER call s:ManPager()
+
+line 14: 
+
+line 15: function s:ManPager()
+
+finished sourcing N:\runtime\plugin\manpager.vim
+sourcing "N:\runtime\plugin\matchparen.vim"
+line 1: " Vim plugin for showing matching parens
+
+line 2: " Maintainer:^IThe Vim Project <https://github.com/vim/vim>
+
+line 3: " Last Change:^I2025 Apr 08
+
+line 4: " Former Maintainer:^IBram Moolenaar <Bram@vim.org>
+
+line 5: 
+
+line 6: " Exit quickly when:
+
+line 7: " - this plugin was already loaded (or disabled)
+
+line 8: " - when 'compatible' is set
+
+line 9: " - Vim has no support for :defer
+
+line 10: if exists("g:loaded_matchparen") || &cp || exists(":defer") != 2
+
+line 11:   finish
+
+line 12: endif
+
+line 13: let g:loaded_matchparen = 1
+
+line 14: 
+
+line 15: if !exists("g:matchparen_timeout")
+
+line 16:   let g:matchparen_timeout = 300
+
+line 17: endif
+
+line 18: if !exists("g:matchparen_insert_timeout")
+
+line 19:   let g:matchparen_insert_timeout = 60
+
+line 20: endif
+
+line 21: if !exists("g:matchparen_disable_cursor_hl")
+
+line 22:   let g:matchparen_disable_cursor_hl = 0
+
+line 23: endif
+
+line 24: 
+
+line 25: augroup matchparen
+
+line 26:   " Replace all matchparen autocommands
+
+line 27:   autocmd! CursorMoved,CursorMovedI,WinEnter,WinScrolled * call s:Highlight_Matching_Pair()
+
+line 28:   autocmd! BufWinEnter * autocmd SafeState * ++once call s:Highlight_Matching_Pair()
+
+line 29:   autocmd! WinLeave,BufLeave * call s:Remove_Matches()
+
+line 30:   autocmd! TextChanged,TextChangedI * call s:Highlight_Matching_Pair()
+
+line 31:   autocmd! TextChangedP * call s:Remove_Matches()
+
+line 32: augroup END
+
+line 33: 
+
+line 34: " Skip the rest if it was already done.
+
+line 35: if exists("*s:Highlight_Matching_Pair")
+
+line 36:   finish
+
+line 37: endif
+
+line 38: 
+
+line 39: let s:cpo_save = &cpo
+
+line 40: set cpo-=C
+
+line 41: 
+
+line 42: " The function that is invoked (very often) to define a ":match" highlighting
+
+line 43: " for any matching paren.
+
+line 44: func s:Highlight_Matching_Pair()
+
+line 197: 
+
+line 198: func s:Remove_Matches()
+
+line 206: 
+
+line 207: " Define commands that will disable and enable the plugin.
+
+line 208: command DoMatchParen call s:DoMatchParen()
+
+line 209: command NoMatchParen call s:NoMatchParen()
+
+line 210: 
+
+line 211: func s:NoMatchParen()
+
+line 218: 
+
+line 219: func s:DoMatchParen()
+
+line 225: 
+
+line 226: let &cpo = s:cpo_save
+
+line 227: unlet s:cpo_save
+
+finished sourcing N:\runtime\plugin\matchparen.vim
+sourcing "N:\runtime\plugin\netrwPlugin.vim"
+line 1: " Load the netrw package.
+
+line 2: 
+
+line 3: if &cp || exists("g:loaded_netrw") || exists("g:loaded_netrwPlugin")
+
+line 4:   finish
+
+line 5: endif
+
+line 6: 
+
+line 7: packadd netrw
+
+Searching for "pack/*/start/netrw" in "N:/runtime"
+Searching for "N:/runtime\pack/*/start/netrw"
+not found in 'packpath': "pack/*/start/netrw"
+Searching for "pack/*/opt/netrw" in "N:/runtime"
+Searching for "N:/runtime\pack/*/opt/netrw"
+line 7: sourcing "N:\runtime\pack\dist\opt\netrw\plugin\netrwPlugin.vim"
+line 1: " Creator: Charles E Campbell
+
+line 2: " Previous Maintainer: Luca Saccarola <github.e41mv@aleeas.com>
+
+line 3: " Maintainer: This runtime file is looking for a new maintainer.
+
+line 4: " Copyright:    Copyright (C) 1999-2021 Charles E. Campbell {{{
+
+line 5: "               Permission is hereby granted to use and distribute this code,
+
+line 6: "               with or without modifications, provided that this copyright
+
+line 7: "               notice is copied with it. Like anything else that's free,
+
+line 8: "               netrw.vim, netrwPlugin.vim, and netrwSettings.vim are provided
+
+line 9: "               *as is* and comes with no warranty of any kind, either
+
+line 10: "               expressed or implied. By using this plugin, you agree that
+
+line 11: "               in no event will the copyright holder be liable for any damages
+
+line 12: "               resulting from the use of this software. }}}
+
+line 13: 
+
+line 14: if &cp || exists("g:loaded_netrwPlugin")
+
+line 15:     finish
+
+line 16: endif
+
+line 17: 
+
+line 18: let g:loaded_netrwPlugin = "v184"
+
+line 19: 
+
+line 20: let s:keepcpo = &cpo
+
+line 21: set cpo&vim
+
+line 22: 
+
+line 23: " Local Browsing Autocmds: {{{
+
+line 24: 
+
+line 25: augroup FileExplorer
+
+line 26:     au!
+
+line 27:     au BufLeave * if &ft != "netrw"|let w:netrw_prvfile= expand("%:p")|endif
+
+line 28:     au BufEnter * sil call s:LocalBrowse(expand("<amatch>"))
+
+line 29:     au VimEnter * sil call s:VimEnter(expand("<amatch>"))
+
+line 30:     if has("win32")
+
+line 31:         au BufEnter .* sil call s:LocalBrowse(expand("<amatch>"))
+
+line 32:     endif
+
+line 33: augroup END
+
+line 34: 
+
+line 35: " }}}
+
+line 36: " Network Browsing Reading Writing: {{{
+
+line 37: 
+
+line 38: augroup Network
+
+line 39:     au!
+
+line 40:     au BufReadCmd file://* call netrw#FileUrlEdit(expand("<amatch>"))
+
+line 41:     au BufReadCmd ftp://*,rcp://*,scp://*,http://*,https://*,dav://*,davs://*,rsync://*,sftp://* exe "sil doau BufReadPre ".fnameescape(expand("<amatch>"))|call netrw#Nread(2,expand("<amatch>"))|exe "sil doau BufReadPost ".fnameescape(expand("<amatch>"))
+
+line 42:     au FileReadCmd ftp://*,rcp://*,scp://*,http://*,file://*,https://*,dav://*,davs://*,rsync://*,sftp://* exe "sil doau FileReadPre ".fnameescape(expand("<amatch>"))|call netrw#Nread(1,expand("<amatch>"))|exe "sil doau FileReadPost ".fnameescape(expand("<amatch>"))
+
+line 43:     au BufWriteCmd ftp://*,rcp://*,scp://*,http://*,file://*,dav://*,davs://*,rsync://*,sftp://* exe "sil doau BufWritePre ".fnameescape(expand("<amatch>"))|exe 'Nwrite '.fnameescape(expand("<amatch>"))|exe "sil doau BufWritePost ".fnameescape(expand("<amatch>"))
+
+line 44:     au FileWriteCmd ftp://*,rcp://*,scp://*,http://*,file://*,dav://*,davs://*,rsync://*,sftp://* exe "sil doau FileWritePre ".fnameescape(expand("<amatch>"))|exe "'[,']".'Nwrite '.fnameescape(expand("<amatch>"))|exe "sil doau FileWritePost ".fnameescape(expand("<amatch>"))
+
+line 45:     try
+
+line 46:         au SourceCmd   ftp://*,rcp://*,scp://*,http://*,file://*,https://*,dav://*,davs://*,rsync://*,sftp://* exe 'Nsource '.fnameescape(expand("<amatch>"))
+
+line 47:     catch /^Vim\%((\a\+)\)\=:E216/
+
+line 48:         au SourcePre   ftp://*,rcp://*,scp://*,http://*,file://*,https://*,dav://*,davs://*,rsync://*,sftp://* exe 'Nsource '.fnameescape(expand("<amatch>"))
+
+line 49:     endtry
+
+line 50: augroup END
+
+line 51: 
+
+line 52: " }}}
+
+line 53: " Commands: :Nread, :Nwrite, :NetUserPass {{{
+
+line 54: 
+
+line 55: command! -count=1 -nargs=* Nread let s:svpos= winsaveview()<bar>call netrw#NetRead(<count>,<f-args>)<bar>call winrestview(s:svpos)
+
+line 56: command! -range=% -nargs=* Nwrite let s:svpos= winsaveview()<bar><line1>,<line2>call netrw#NetWrite(<f-args>)<bar>call winrestview(s:svpos)
+
+line 57: command! -nargs=* NetUserPass call netrw#NetUserPass(<f-args>)
+
+line 58: command! -nargs=* Nsource let s:svpos= winsaveview()<bar>call netrw#NetSource(<f-args>)<bar>call winrestview(s:svpos)
+
+line 59: command! -nargs=? Ntree call netrw#SetTreetop(1,<q-args>)
+
+line 60: 
+
+line 61: " }}}
+
+line 62: " Commands: :Explore, :Sexplore, Hexplore, Vexplore, Lexplore {{{
+
+line 63: 
+
+line 64: command! -nargs=* -bar -bang -count=0 -complete=dir Explore call netrw#Explore(<count>, 0, 0+<bang>0, <q-args>)
+
+line 65: command! -nargs=* -bar -bang -count=0 -complete=dir Sexplore call netrw#Explore(<count>, 1, 0+<bang>0, <q-args>)
+
+line 66: command! -nargs=* -bar -bang -count=0 -complete=dir Hexplore call netrw#Explore(<count>, 1, 2+<bang>0, <q-args>)
+
+line 67: command! -nargs=* -bar -bang -count=0 -complete=dir Vexplore call netrw#Explore(<count>, 1, 4+<bang>0, <q-args>)
+
+line 68: command! -nargs=* -bar -count=0 -complete=dir Texplore call netrw#Explore(<count>, 0, 6, <q-args>)
+
+line 69: command! -nargs=* -bar -bang -count=0 -complete=dir Lexplore call netrw#Lexplore(<count>, <bang>0, <q-args>)
+
+line 70: command! -nargs=* -bar -bang Nexplore call netrw#Explore(-1, 0, 0, <q-args>)
+
+line 71: command! -nargs=* -bar -bang Pexplore call netrw#Explore(-2, 0, 0, <q-args>)
+
+line 72: 
+
+line 73: " }}}
+
+line 74: " Maps: {{{
+
+line 75: 
+
+line 76: if exists("g:netrw_usetab") && g:netrw_usetab
+
+line 77:     if maparg('<c-tab>','n') == ""
+
+line 78:         nmap <unique> <c-tab> <Plug>NetrwShrink
+
+line 79:     endif
+
+line 80:     nno <silent> <Plug>NetrwShrink :call netrw#Shrink()<cr>
+
+line 81: endif
+
+line 82: 
+
+line 83: " }}}
+
+line 84: " LocalBrowse: invokes netrw#LocalBrowseCheck() on directory buffers {{{
+
+line 85: 
+
+line 86: function! s:LocalBrowse(dirname)
+
+line 118: 
+
+line 119: " }}}
+
+line 120: " s:VimEnter: after all vim startup stuff is done, this function is called. {{{
+
+line 121: "             Its purpose: to look over all windows and run s:LocalBrowse() on
+
+line 122: "             them, which checks if they're directories and will create a directory
+
+line 123: "             listing when appropriate.
+
+line 124: "             It also sets s:vimentered, letting s:LocalBrowse() know that s:VimEnter()
+
+line 125: "             has already been called.
+
+line 126: function! s:VimEnter(dirname)
+
+line 144: 
+
+line 145: " }}}
+
+line 146: " Deprecated: {{{
+
+line 147: 
+
+line 148: function NetUserPass(...)
+
+line 159: 
+
+line 160: " }}}
+
+line 161: 
+
+line 162: let &cpo= s:keepcpo
+
+line 163: unlet s:keepcpo
+
+line 164: 
+
+line 165: " vim:ts=8 sts=4 sw=4 et fdm=marker
+
+finished sourcing N:\runtime\pack\dist\opt\netrw\plugin\netrwPlugin.vim
+continuing in N:\runtime\plugin\netrwPlugin.vim
+line 8: 
+
+line 9: " vim:ts=8 sts=2 sw=2 et
+
+finished sourcing N:\runtime\plugin\netrwPlugin.vim
+sourcing "N:\runtime\plugin\openPlugin.vim"
+line 1: vim9script
+
+line 2: 
+
+line 3: # Vim runtime support library
+
+line 4: #
+
+line 5: # Maintainer:   The Vim Project <https://github.com/vim/vim>
+
+line 6: # Last Change:  2025 Jun 22
+
+line 7: 
+
+line 8: if exists("g:loaded_openPlugin") || &cp
+
+line 9:   finish
+
+line 10: endif
+
+line 11: g:loaded_openPlugin = 1
+
+line 13: import autoload 'dist/vim9.vim'
+
+Searching for "autoload/dist/vim9.vim" in "N:/runtime,N:\runtime\pack\dist\opt\netrw"
+Searching for "N:/runtime\autoload/dist/vim9.vim"
+line 15: command -complete=shellcmd -nargs=1 Launch vim9.Launch(trim(<f-args>))
+
+line 16: 
+
+line 17: # technically, -nargs=1 is correct, but this throws E480: No match
+
+line 18: # when the argument contains a wildchar on Windows
+
+line 19: command -complete=file -nargs=* Open vim9.Open(trim(<f-args>))
+
+line 20: # Use URLOpen when you don't want completion to happen
+
+line 21: # (or because you want to avoid cmdline-special)
+
+line 22: command -nargs=1 URLOpen vim9.Open(trim(<f-args>))
+
+line 23: 
+
+line 24: const no_gx = get(g:, "nogx", get(g:, "netrw_nogx", false))
+
+line 25: if !no_gx
+
+line 26:   def GetWordUnderCursor(): string
+
+line 35: 
+
+line 36:   if maparg('gx', 'n') == ""
+
+line 37:     nnoremap <Plug>(open-word-under-cursor) <scriptcmd>vim9.Open(GetWordUnderCursor())<CR>
+
+line 38:     nmap gx <Plug>(open-word-under-cursor)
+
+line 39:   endif
+
+line 40:   if maparg('gx', 'x') == ""
+
+line 41:     xnoremap <Plug>(open-word-under-cursor) <scriptcmd>vim9.Open(getregion(getpos('v'), getpos('.'), { type: mode() })->join())<CR>
+
+line 42:     xmap gx <Plug>(open-word-under-cursor)
+
+line 43:   endif
+
+line 44: endif
+
+line 45: 
+
+line 46: # vim: ts=8 sts=2 sw=2 et
+
+finished sourcing N:\runtime\plugin\openPlugin.vim
+sourcing "N:\runtime\plugin\rrhelper.vim"
+line 1: " Vim plugin with helper function(s) for --remote-wait
+
+line 2: " Maintainer: Flemming Madsen <fma@cci.dk>
+
+line 3: " Last Change: 2008 May 29
+
+line 4: 
+
+line 5: " Has this already been loaded?
+
+line 6: if exists("loaded_rrhelper") || !has("clientserver")
+
+line 7:   finish
+
+finished sourcing N:\runtime\plugin\rrhelper.vim
+sourcing "N:\runtime\plugin\spellfile.vim"
+line 1: " Vim plugin for downloading spell files
+
+line 2: " Maintainer:^IThe Vim Project <https://github.com/vim/vim>
+
+line 3: " Last Change:^I2023 Aug 10
+
+line 4: " Former Maintainer:^IBram Moolenaar <Bram@vim.org>
+
+line 5: 
+
+line 6: " Exit quickly when:
+
+line 7: " - this plugin was already loaded
+
+line 8: " - when 'compatible' is set
+
+line 9: " - some autocommands are already taking care of spell files
+
+line 10: if exists("loaded_spellfile_plugin") || &cp || exists("#SpellFileMissing")
+
+line 11:   finish
+
+line 12: endif
+
+line 13: let loaded_spellfile_plugin = 1
+
+line 14: 
+
+line 15: " The function is in the autoload directory.
+
+line 16: autocmd SpellFileMissing * call spellfile#LoadFile(expand('<amatch>'))
+
+finished sourcing N:\runtime\plugin\spellfile.vim
+sourcing "N:\runtime\plugin\tarPlugin.vim"
+line 1: " tarPlugin.vim -- a Vim plugin for browsing tarfiles
+
+line 2: "
+
+line 3: " Original was copyright (c) 2002, Michael C. Toren <mct@toren.net>
+
+line 4: " Modified by Charles E. Campbell
+
+line 5: " Distributed under the GNU General Public License.
+
+line 6: "
+
+line 7: " Updates are available from <http://michael.toren.net/code/>.  If you
+
+line 8: " find this script useful, or have suggestions for improvements, please
+
+line 9: " let me know.
+
+line 10: " Also look there for further comments and documentation.
+
+line 11: "
+
+line 12: " This part only sets the autocommands.  The functions are in autoload/tar.vim.
+
+line 13: " ---------------------------------------------------------------------
+
+line 14: "  Load Once: {{{1
+
+line 15: if &cp || exists("g:loaded_tarPlugin")
+
+line 16:  finish
+
+line 17: endif
+
+line 18: let g:loaded_tarPlugin = "v32"
+
+line 19: let s:keepcpo          = &cpo
+
+line 20: set cpo&vim
+
+line 21: 
+
+line 22: " ---------------------------------------------------------------------
+
+line 23: "  Public Interface: {{{1
+
+line 24: augroup tar
+
+line 25:   au!
+
+line 26:   au BufReadCmd   tarfile::*^Icall tar#Read(expand("<amatch>"))
+
+line 27:   au FileReadCmd  tarfile::*^Icall tar#Read(expand("<amatch>"))
+
+line 28:   au BufWriteCmd  tarfile::*^Icall tar#Write(expand("<amatch>"))
+
+line 29:   au FileWriteCmd tarfile::*^Icall tar#Write(expand("<amatch>"))
+
+line 30: 
+
+line 31:   if has("unix")
+
+line 32:    au BufReadCmd   tarfile::*/*^Icall tar#Read(expand("<amatch>"))
+
+line 33:    au FileReadCmd  tarfile::*/*^Icall tar#Read(expand("<amatch>"))
+
+line 34:    au BufWriteCmd  tarfile::*/*^Icall tar#Write(expand("<amatch>"))
+
+line 35:    au FileWriteCmd tarfile::*/*^Icall tar#Write(expand("<amatch>"))
+
+line 36:   endif
+
+line 37: 
+
+line 38:   au BufReadCmd   *.cbt^I^I^Icall tar#Browse(expand("<amatch>"))
+
+line 39:   au BufReadCmd   *.lrp^I^I^Icall tar#Browse(expand("<amatch>"))
+
+line 40:   au BufReadCmd   *.tar^I^I^Icall tar#Browse(expand("<amatch>"))
+
+line 41:   au BufReadCmd   *.tar.bz2^I^Icall tar#Browse(expand("<amatch>"))
+
+line 42:   au BufReadCmd   *.tar.bz3^I^Icall tar#Browse(expand("<amatch>"))
+
+line 43:   au BufReadCmd   *.tar.gz^I^Icall tar#Browse(expand("<amatch>"))
+
+line 44:   au BufReadCmd   *.tar.lz4^I^Icall tar#Browse(expand("<amatch>"))
+
+line 45:   au BufReadCmd   *.tar.lzma^I^Icall tar#Browse(expand("<amatch>"))
+
+line 46:   au BufReadCmd   *.tar.xz^I^Icall tar#Browse(expand("<amatch>"))
+
+line 47:   au BufReadCmd   *.tar.Z^I^Icall tar#Browse(expand("<amatch>"))
+
+line 48:   au BufReadCmd   *.tar.zst^I^Icall tar#Browse(expand("<amatch>"))
+
+line 49:   au BufReadCmd   *.tbz^I^I^Icall tar#Browse(expand("<amatch>"))
+
+line 50:   au BufReadCmd   *.tgz^I^I^Icall tar#Browse(expand("<amatch>"))
+
+line 51:   au BufReadCmd   *.tlz4^I^Icall tar#Browse(expand("<amatch>"))
+
+line 52:   au BufReadCmd   *.txz^I^I^Icall tar#Browse(expand("<amatch>"))
+
+line 53:   au BufReadCmd   *.tzst^I^Icall tar#Browse(expand("<amatch>"))
+
+line 54: augroup END
+
+line 55: com! -nargs=? -complete=file Vimuntar call tar#Vimuntar(<q-args>)
+
+line 56: 
+
+line 57: " ---------------------------------------------------------------------
+
+line 58: " Restoration And Modelines: {{{1
+
+line 59: " vim: fdm=marker
+
+line 60: let &cpo= s:keepcpo
+
+line 61: unlet s:keepcpo
+
+finished sourcing N:\runtime\plugin\tarPlugin.vim
+sourcing "N:\runtime\plugin\tohtml.vim"
+line 1: vim9script
+
+line 2: # Vim plugin for converting a syntax highlighted file to HTML.
+
+line 3: # Maintainer: Ben Fritz <fritzophrenic@gmail.com>
+
+line 4: # Last Change: 2026 Apr 9
+
+line 5: #
+
+line 6: # The core of the code is in $VIMRUNTIME/autoload/tohtml.vim and
+
+line 7: # $VIMRUNTIME/syntax/2html.vim
+
+line 8: #
+
+line 9: if exists('g:loaded_2html_plugin')
+
+line 10:   finish
+
+line 11: endif
+
+line 12: g:loaded_2html_plugin = 'vim9.2_v1'
+
+line 259: if !&cp && !exists(":TOhtml") && has("user_commands")
+
+line 260:   command -range=% -bar TOhtml :call tohtml#Convert2HTML(<line1>, <line2>)
+
+line 261: endif "}}}
+
+line 262: 
+
+line 263: # Make sure any patches will probably use consistent indent
+
+line 264: #   vim: ts=8 sw=2 sts=2 noet fdm=marker
+
+finished sourcing N:\runtime\plugin\tohtml.vim
+sourcing "N:\runtime\plugin\tutor.vim"
+line 1: " Tutor:^INew Style Tutor Plugin :h vim-tutor-mode
+
+line 2: " Maintainer:^IThis runtime file is looking for a new maintainer.
+
+line 3: " Contributors:^IPhạm Bình An <phambinhanctb2004@gmail.com>
+
+line 4: " Original Author: Felipe Morales <hel.sheep@gmail.com>
+
+line 5: " Date: 2025 May 12
+
+line 6: 
+
+line 7: if exists('g:loaded_tutor_mode_plugin') || &compatible
+
+line 8:     finish
+
+line 9: endif
+
+line 10: let g:loaded_tutor_mode_plugin = 1
+
+line 11: 
+
+line 12: command! -nargs=? -complete=custom,tutor#TutorCmdComplete Tutor call tutor#TutorCmd(<q-args>)
+
+finished sourcing N:\runtime\plugin\tutor.vim
+sourcing "N:\runtime\plugin\vimballPlugin.vim"
+line 1: " vimballPlugin : construct a file containing both paths and files
+
+line 2: " Maintainer:^IThis runtime file is looking for a new maintainer.
+
+line 3: " Original Author: Charles E. Campbell
+
+line 4: " Copyright: (c) 2004-2014 by Charles E. Campbell
+
+line 5: "            The VIM LICENSE applies to Vimball.vim, and Vimball.txt
+
+line 6: "            (see |copyright|) except use "Vimball" instead of "Vim".
+
+line 7: "            No warranty, express or implied.
+
+line 8: "  *** ***   Use At-Your-Own-Risk!   *** ***
+
+line 9: "
+
+line 10: " (Rom 2:1 WEB) Therefore you are without excuse, O man, whoever you are who
+
+line 11: "      judge. For in that which you judge another, you condemn yourself. For
+
+line 12: "      you who judge practice the same things.
+
+line 13: " GetLatestVimScripts: 1502 1 :AutoInstall: vimball.vim
+
+line 14: 
+
+line 15: " ---------------------------------------------------------------------
+
+line 16: "  Load Once: {{{1
+
+line 17: if &cp || exists("g:loaded_vimballPlugin")
+
+line 18:  finish
+
+line 19: endif
+
+line 20: let g:loaded_vimballPlugin = "v37"
+
+line 21: let s:keepcpo              = &cpo
+
+line 22: set cpo&vim
+
+line 23: 
+
+line 24: " ------------------------------------------------------------------------------
+
+line 25: " Public Interface: {{{1
+
+line 26: com! -range   -complete=file -nargs=+ -bang MkVimball^I^Icall vimball#MkVimball(<line1>,<line2>,<bang>0,<f-args>)
+
+line 27: com! -nargs=? -complete=dir  UseVimball^I^I^I^I^I^Icall vimball#Vimball(1,<f-args>)
+
+line 28: com! -nargs=0                VimballList^I^I^I^I^Icall vimball#Vimball(0)
+
+line 29: com! -nargs=* -complete=dir  RmVimball^I^I^I^I^I^Icall vimball#SaveSettings()|call vimball#RmVimball(<f-args>)|call vimball#RestoreSettings()
+
+line 30: augroup Vimball
+
+line 31:  au!
+
+line 32:  au BufEnter  *.vba,*.vba.gz,*.vba.bz2,*.vba.bz3,*.vba.zip,*.vba.xz if getline(1) =~ '^" Vimball Archiver' |  setlocal bt=nofile fmr=[[[,]]] fdm=marker|if &ff != 'unix'|setlocal ma ff=unix noma|endif|if line('$') > 1|call vimball#ShowMesg(0, "Source this file to extract it! (:so %)")|endif | endif
+
+line 36:  au SourceCmd *.vba.gz,*.vba.bz2,*.vba.bz3,*.vba.zip,*.vba.xz^I^I^Ilet s:origfile=expand("%")|if expand("%")!=expand("<afile>") | exe "1sp" fnameescape(expand("<afile>"))|endif|call vimball#Decompress(expand("<amatch>"))|so %|if s:origfile!=expand("<afile>")|close|endif
+
+line 37:  au SourceCmd *.vba^I^I^I^I^I^I^I^I^I^I^Iif expand("%")!=expand("<afile>") | exe "1sp" fnameescape(expand("<afile>"))|call vimball#Vimball(1)|close|else|call vimball#Vimball(1)|endif
+
+line 38:  au BufEnter  *.vmb,*.vmb.gz,*.vmb.bz2,*.vmb.bz3,*.vmb.zip,*.vmb.xz if getline(1) =~ '^" Vimball Archiver' |  setlocal bt=nofile fmr=[[[,]]] fdm=marker|if &ff != 'unix'|setlocal ma ff=unix noma|endif|if line('$') > 1|call vimball#ShowMesg(0,"Source this file to extract it! (:so %)")|endif | endif
+
+line 42:  au SourceCmd *.vmb.gz,*.vmb.bz2,*.vmb.bz3,*.vmb.zip,*.vmb.xz^I^I^Ilet s:origfile=expand("%")|if expand("%")!=expand("<afile>") | exe "1sp" fnameescape(expand("<afile>"))|endif|call vimball#Decompress(expand("<amatch>"))|so %|if s:origfile!=expand("<afile>")|close|endif
+
+line 43:  au SourceCmd *.vmb^I^I^I^I^I^I^I^I^I^I^Iif expand("%")!=expand("<afile>") | exe "1sp" fnameescape(expand("<afile>"))|call vimball#Vimball(1)|close|else|call vimball#Vimball(1)|endif
+
+line 44: augroup END
+
+line 45: 
+
+line 46: " =====================================================================
+
+line 47: " Restoration And Modelines: {{{1
+
+line 48: " vim: fdm=marker
+
+line 49: let &cpo= s:keepcpo
+
+line 50: unlet s:keepcpo
+
+line 51: 
+
+line 52: " vim: ts=4:
+
+finished sourcing N:\runtime\plugin\vimballPlugin.vim
+sourcing "N:\runtime\plugin\zipPlugin.vim"
+line 1: " zipPlugin.vim: Handles browsing zipfiles
+
+line 2: "            PLUGIN PORTION
+
+line 3: " Date:^I^I^IDec 07, 2021
+
+line 4: " Maintainer:^IThis runtime file is looking for a new maintainer.
+
+line 5: " Former Maintainer:^ICharles E Campbell
+
+line 6: " Last Change:
+
+line 7: " 2025 Apr 02 by Vim Project: add *.whl to list of zip extensions (#17038)
+
+line 8: " 2025 Oct 06 by MultisampledNight: add *.pkpass to list of zip extensions (#18501)
+
+line 9: " 2026 May 16 by Vim Project: add .cbz extension (#20206)
+
+line 10: " License:^I^IVim License  (see vim's :help license)
+
+line 11: " Copyright:    Copyright (C) 2005-2016 Charles E. Campbell {{{1
+
+line 12: "               Permission is hereby granted to use and distribute this code,
+
+line 13: "               with or without modifications, provided that this copyright
+
+line 14: "               notice is copied with it. Like anything else that's free,
+
+line 15: "               zipPlugin.vim is provided *as is* and comes with no warranty
+
+line 16: "               of any kind, either expressed or implied. By using this
+
+line 17: "               plugin, you agree that in no event will the copyright
+
+line 18: "               holder be liable for any damages resulting from the use
+
+line 19: "               of this software.
+
+line 20: "
+
+line 21: " (James 4:8 WEB) Draw near to God, and he will draw near to you.
+
+line 22: " Cleanse your hands, you sinners; and purify your hearts, you double-minded.
+
+line 23: " ---------------------------------------------------------------------
+
+line 24: " Load Once: {{{1
+
+line 25: if &cp || exists("g:loaded_zipPlugin")
+
+line 26:  finish
+
+line 27: endif
+
+line 28: let g:loaded_zipPlugin = "v33"
+
+line 29: let s:keepcpo          = &cpo
+
+line 30: set cpo&vim
+
+line 31: 
+
+line 32: " ---------------------------------------------------------------------
+
+line 33: " Options: {{{1
+
+line 34: if !exists("g:zipPlugin_ext")
+
+line 35:  let g:zipPlugin_ext='*.aar,*.apk,*.cbz,*.celzip,*.crtx,*.docm,*.docx,*.dotm,*.dotx,*.ear,*.epub,*.gcsx,*.glox,*.gqsx,*.ja,*.jar,*.kmz,*.odb,*.odc,*.odf,*.odg,*.odi,*.odm,*.odp,*.ods,*.odt,*.otc,*.otf,*.otg,*.oth,*.oti,*.otp,*.ots,*.ott,*.oxt,*.pkpass,*.potm,*.potx,*.ppam,*.ppsm,*.ppsx,*.pptm,*.pptx,*.sldx,*.thmx,*.vdw,*.war,*.whl,*.wsz,*.xap,*.xlam,*.xlsb,*.xlsm,*.xlsx,*.xltm,*.xltx,*.xpi,*.zip'
+
+line 36: endif
+
+line 37: 
+
+line 38: " ---------------------------------------------------------------------
+
+line 39: " Public Interface: {{{1
+
+line 40: augroup zip
+
+line 41:  au!
+
+line 42:  au BufReadCmd   zipfile:*^Icall zip#Read(expand("<amatch>"), 1)
+
+line 43:  au FileReadCmd  zipfile:*^Icall zip#Read(expand("<amatch>"), 0)
+
+line 44:  au BufWriteCmd  zipfile:*^Icall zip#Write(expand("<amatch>"))
+
+line 45:  au FileWriteCmd zipfile:*^Icall zip#Write(expand("<amatch>"))
+
+line 46: 
+
+line 47:  if has("unix")
+
+line 48:   au BufReadCmd   zipfile:*/*^Icall zip#Read(expand("<amatch>"), 1)
+
+line 49:   au FileReadCmd  zipfile:*/*^Icall zip#Read(expand("<amatch>"), 0)
+
+line 50:   au BufWriteCmd  zipfile:*/*^Icall zip#Write(expand("<amatch>"))
+
+line 51:   au FileWriteCmd zipfile:*/*^Icall zip#Write(expand("<amatch>"))
+
+line 52:  endif
+
+line 53: 
+
+line 54:  exe "au BufReadCmd ".g:zipPlugin_ext.' call zip#Browse(expand("<amatch>"))'
+
+line 54: au BufReadCmd *.aar,*.apk,*.cbz,*.celzip,*.crtx,*.docm,*.docx,*.dotm,*.dotx,*.ear,*.epub,*.gcsx,*.glox,*.gqsx,*.ja,*.jar,*.kmz,*.odb,*.odc,*.odf,*.odg,*.odi,*.odm,*.odp,*.ods,*.odt,*.otc,*.otf,*.otg,*.oth,*.oti,*.otp,*.ots,*.ott,*.oxt,*.pkpass,*.potm,*.potx,*.ppam,*.ppsm,*.ppsx,*.pptm,*.pptx,*.sldx,*.thmx,*.vdw,*.war,*.whl,*.wsz,*.xap,*.xlam,*.xlsb,*.xlsm,*.xlsx,*.xltm,*.xltx,*.xpi,*.zip call zip#Browse(expand("<amatch>"))
+
+line 55: augroup END
+
+line 56: 
+
+line 57: " ---------------------------------------------------------------------
+
+line 58: "  Restoration And Modelines: {{{1
+
+line 59: "  vim: fdm=marker
+
+line 60: let &cpo= s:keepcpo
+
+line 61: unlet s:keepcpo
+
+finished sourcing N:\runtime\plugin\zipPlugin.vim
+Searching for "pack/*/start/*" in "N:/runtime"
+Searching for "N:/runtime\pack/*/start/*"
+not found in 'packpath': "pack/*/start/*"
+Searching for "plugin/**/*.vim" in "N:/runtime,N:\runtime\pack\dist\opt\netrw"
+not found in 'runtimepath': "plugin/**/*.vim"
+Reading viminfo file "N:/src/XfakeHOME/.viminfo" info oldfiles 
+Executing BufWinEnter Autocommands for "*"
+autocommand autocmd SafeState * ++once call s:Highlight_Matching_Pair()
+
+Executing: autocmd SafeState * ++once call s:Highlight_Matching_Pair()
+
+Executing BufEnter Autocommands for "*"
+autocommand sil call s:LocalBrowse(expand("<amatch>"))
+
+Executing: sil call s:LocalBrowse(expand("<amatch>"))
+
+Executing: so NPROBE.EX
+
+line 0: sourcing "NPROBE.EX"
+line 1: let d={'home':$HOME,'home_exists':isdirectory($HOME),'expanded':expand('~'),'runtime':$VIMRUNTIME,'rtp':&rtp,'pp':&pp,'absolute':isabsolutepath($HOME),'full':fnamemodify($HOME,':p')}
+
+line 2: call mkdir($HOME,'p')
+
+line 3: packadd netrw
+
+Searching for "pack/*/opt/netrw" in "N:/runtime"
+Searching for "N:/runtime\pack/*/opt/netrw"
+line 3: sourcing "N:\runtime\pack\dist\opt\netrw\plugin\netrwPlugin.vim"
+line 1: " Creator: Charles E Campbell
+
+line 2: " Previous Maintainer: Luca Saccarola <github.e41mv@aleeas.com>
+
+line 3: " Maintainer: This runtime file is looking for a new maintainer.
+
+line 4: " Copyright:    Copyright (C) 1999-2021 Charles E. Campbell {{{
+
+line 5: "               Permission is hereby granted to use and distribute this code,
+
+line 6: "               with or without modifications, provided that this copyright
+
+line 7: "               notice is copied with it. Like anything else that's free,
+
+line 8: "               netrw.vim, netrwPlugin.vim, and netrwSettings.vim are provided
+
+line 9: "               *as is* and comes with no warranty of any kind, either
+
+line 10: "               expressed or implied. By using this plugin, you agree that
+
+line 11: "               in no event will the copyright holder be liable for any damages
+
+line 12: "               resulting from the use of this software. }}}
+
+line 13: 
+
+line 14: if &cp || exists("g:loaded_netrwPlugin")
+
+line 15:     finish
+
+finished sourcing N:\runtime\pack\dist\opt\netrw\plugin\netrwPlugin.vim
+continuing in N:\src\NPROBE.EX
+line 4: let d.afterpack={'loaded':exists('g:loaded_netrw'),'plugin':exists('g:loaded_netrwPlugin'),'cmd':exists(':Explore')}
+
+line 5: Explore ~
+
+line 5: call netrw#Explore(0, 0, 0+0, "~")
+
+Searching for "autoload/netrw.vim" in "N:/runtime,N:\runtime\pack\dist\opt\netrw"
+Searching for "N:/runtime\autoload/netrw.vim"
+Searching for "N:\runtime\pack\dist\opt\netrw\autoload/netrw.vim"
+line 5: sourcing "N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim"
+line 1: " Creator:    Charles E Campbell
+
+line 2: " Previous Maintainer: Luca Saccarola <github.e41mv@aleeas.com>
+
+line 3: " Maintainer: This runtime file is looking for a new maintainer.
+
+line 4: " Last Change: 2026 Oct 14
+
+line 5: " Copyright:  Copyright (C) 2016 Charles E. Campbell {{{1
+
+line 6: "             Permission is hereby granted to use and distribute this code,
+
+line 7: "             with or without modifications, provided that this copyright
+
+line 8: "             notice is copied with it. Like anything else that's free,
+
+line 9: "             netrw.vim, netrwPlugin.vim, and netrwSettings.vim are provided
+
+line 10: "             *as is* and come with no warranty of any kind, either
+
+line 11: "             expressed or implied. By using this plugin, you agree that
+
+line 12: "             in no event will the copyright holder be liable for any damages
+
+line 13: "             resulting from the use of this software.
+
+line 14: "
+
+line 15: " Note: the code here was started in 1999 under a much earlier version of vim.  The directory browsing
+
+line 16: "       code was written using vim v6, which did not have Lists (Lists were first offered with vim-v7).
+
+line 17: 
+
+line 18: " Load Once: {{{1
+
+line 19: if &cp || exists("g:loaded_netrw")
+
+line 20:     finish
+
+line 21: endif
+
+line 22: 
+
+line 23: let g:loaded_netrw = "v184"
+
+line 24: 
+
+line 25: if !has("patch-9.1.1054") && !has('nvim')
+
+line 26:     echoerr 'netrw needs Vim v9.1.1054'
+
+line 27:     finish
+
+line 28: endif
+
+line 29: 
+
+line 30: let s:keepcpo= &cpo
+
+line 31: setl cpo&vim
+
+line 32: 
+
+line 33: "  Netrw Variables: {{{1
+
+line 34: 
+
+line 35: " s:NetrwInit: initializes variables if they haven't been defined {{{2
+
+line 36: 
+
+line 37: function s:NetrwInit(name, default)
+
+line 42: 
+
+line 43: "  Netrw Constants: {{{2
+
+line 44: call s:NetrwInit("g:netrw_dirhistcnt",0)
+
+calling <SNR>19_NetrwInit('g:netrw_dirhistcnt', 0)
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 45: if !exists("s:LONGLIST")
+
+line 46:   call s:NetrwInit("s:THINLIST",0)
+
+calling <SNR>19_NetrwInit('s:THINLIST', 0)
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 47:   call s:NetrwInit("s:LONGLIST",1)
+
+calling <SNR>19_NetrwInit('s:LONGLIST', 1)
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 48:   call s:NetrwInit("s:WIDELIST",2)
+
+calling <SNR>19_NetrwInit('s:WIDELIST', 2)
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 49:   call s:NetrwInit("s:TREELIST",3)
+
+calling <SNR>19_NetrwInit('s:TREELIST', 3)
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 50:   call s:NetrwInit("s:MAXLIST" ,4)
+
+calling <SNR>19_NetrwInit('s:MAXLIST', 4)
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 51: endif
+
+line 52: 
+
+line 53: " Default option values: {{{2
+
+line 54: call s:NetrwInit("g:netrw_localcopycmdopt","")
+
+calling <SNR>19_NetrwInit('g:netrw_localcopycmdopt', '')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 55: call s:NetrwInit("g:netrw_localcopydircmdopt","")
+
+calling <SNR>19_NetrwInit('g:netrw_localcopydircmdopt', '')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 56: call s:NetrwInit("g:netrw_localmkdiropt","")
+
+calling <SNR>19_NetrwInit('g:netrw_localmkdiropt', '')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 57: call s:NetrwInit("g:netrw_localmovecmdopt","")
+
+calling <SNR>19_NetrwInit('g:netrw_localmovecmdopt', '')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 58: 
+
+line 59: " Default values for netrw's global protocol variables {{{2
+
+line 60: 
+
+line 61: if !exists("g:netrw_dav_cmd")
+
+line 62:   if executable("cadaver")
+
+line 63:     let g:netrw_dav_cmd   = "cadaver"
+
+line 64:   elseif executable("curl")
+
+line 65:     let g:netrw_dav_cmd   = "curl"
+
+line 66:   else
+
+line 67:     let g:netrw_dav_cmd   = ""
+
+line 68:   endif
+
+line 69: endif
+
+line 70: if !exists("g:netrw_fetch_cmd")
+
+line 71:   if executable("fetch")
+
+line 72:     let g:netrw_fetch_cmd = "fetch -o"
+
+line 73:   else
+
+line 74:     let g:netrw_fetch_cmd = ""
+
+line 75:   endif
+
+line 76: endif
+
+line 77: if !exists("g:netrw_file_cmd")
+
+line 78:   if executable("elinks")
+
+line 79:     call s:NetrwInit("g:netrw_file_cmd","elinks")
+
+line 80:   elseif executable("links")
+
+line 81:     call s:NetrwInit("g:netrw_file_cmd","links")
+
+line 82:   endif
+
+line 83: endif
+
+line 84: if !exists("g:netrw_ftp_cmd")
+
+line 85:   let g:netrw_ftp_cmd   = "ftp"
+
+line 86: endif
+
+line 87: let s:netrw_ftp_cmd= g:netrw_ftp_cmd
+
+line 88: if !exists("g:netrw_ftp_options")
+
+line 89:   let g:netrw_ftp_options= "-i -n"
+
+line 90: endif
+
+line 91: if !exists("g:netrw_http_cmd")
+
+line 92:   if executable("wget")
+
+line 93:     let g:netrw_http_cmd  = "wget"
+
+line 94:     call s:NetrwInit("g:netrw_http_xcmd","-q -O")
+
+line 95:   elseif executable("curl")
+
+line 96:     let g:netrw_http_cmd  = "curl"
+
+line 97:     call s:NetrwInit("g:netrw_http_xcmd","-L -o")
+
+line 98:   elseif executable("elinks")
+
+line 99:     let g:netrw_http_cmd = "elinks"
+
+line 100:     call s:NetrwInit("g:netrw_http_xcmd","-source >")
+
+line 101:   elseif executable("fetch")
+
+line 102:     let g:netrw_http_cmd  = "fetch"
+
+line 103:     call s:NetrwInit("g:netrw_http_xcmd","-o")
+
+line 104:   elseif executable("links")
+
+line 105:     let g:netrw_http_cmd = "links"
+
+line 106:     call s:NetrwInit("g:netrw_http_xcmd","-http.extra-header ".shellescape("Accept-Encoding: identity", 1)." -source >")
+
+line 107:   else
+
+line 108:     let g:netrw_http_cmd  = ""
+
+line 109:   endif
+
+line 110: endif
+
+line 111: call s:NetrwInit("g:netrw_http_put_cmd","curl -T")
+
+calling <SNR>19_NetrwInit('g:netrw_http_put_cmd', 'curl -T')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 112: call s:NetrwInit("g:netrw_keepj","keepj")
+
+calling <SNR>19_NetrwInit('g:netrw_keepj', 'keepj')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 113: call s:NetrwInit("g:netrw_rcp_cmd"  , "rcp")
+
+calling <SNR>19_NetrwInit('g:netrw_rcp_cmd', 'rcp')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 114: call s:NetrwInit("g:netrw_rsync_cmd", "rsync")
+
+calling <SNR>19_NetrwInit('g:netrw_rsync_cmd', 'rsync')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 115: call s:NetrwInit("g:netrw_rsync_sep", "/")
+
+calling <SNR>19_NetrwInit('g:netrw_rsync_sep', '/')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 116: if !exists("g:netrw_scp_cmd")
+
+line 117:   if executable("scp")
+
+line 118:     call s:NetrwInit("g:netrw_scp_cmd" , "scp -q")
+
+line 119:   elseif executable("pscp")
+
+line 120:     call s:NetrwInit("g:netrw_scp_cmd", 'pscp -q')
+
+line 121:   else
+
+line 122:     call s:NetrwInit("g:netrw_scp_cmd" , "scp -q")
+
+calling <SNR>19_NetrwInit('g:netrw_scp_cmd', 'scp -q')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 123:   endif
+
+line 124: endif
+
+line 125: call s:NetrwInit("g:netrw_sftp_cmd" , "sftp")
+
+calling <SNR>19_NetrwInit('g:netrw_sftp_cmd', 'sftp')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 126: call s:NetrwInit("g:netrw_ssh_cmd"  , "ssh")
+
+calling <SNR>19_NetrwInit('g:netrw_ssh_cmd', 'ssh')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 127: 
+
+line 128: if (has("win32") || has("human68k")) && exists("g:netrw_use_nt_rcp") && g:netrw_use_nt_rcp && executable( $SystemRoot .'/system32/rcp.exe')
+
+line 132:   let s:netrw_has_nt_rcp = 1
+
+line 133:   let s:netrw_rcpmode    = '-b'
+
+line 134: else
+
+line 135:   let s:netrw_has_nt_rcp = 0
+
+line 136:   let s:netrw_rcpmode    = ''
+
+line 137: endif
+
+line 138: 
+
+line 139: " Default values for netrw's global variables {{{2
+
+line 140: " Cygwin Detection ------- {{{3
+
+line 141: if !exists("g:netrw_cygwin")
+
+line 142:   if has("win32unix") && &shell =~ '\%(\<bash\>\|\<zsh\>\)\%(\.exe\)\=$'
+
+line 143:     let g:netrw_cygwin= 1
+
+line 144:   else
+
+line 145:     let g:netrw_cygwin= 0
+
+line 146:   endif
+
+line 147: endif
+
+line 148: " Default values - a-c ---------- {{{3
+
+line 149: call s:NetrwInit("g:netrw_alto"        , &sb)
+
+calling <SNR>19_NetrwInit('g:netrw_alto', 0)
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 150: call s:NetrwInit("g:netrw_altv"        , &spr)
+
+calling <SNR>19_NetrwInit('g:netrw_altv', 0)
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 151: call s:NetrwInit("g:netrw_banner"      , 1)
+
+calling <SNR>19_NetrwInit('g:netrw_banner', 1)
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 152: call s:NetrwInit("g:netrw_browse_split", 0)
+
+calling <SNR>19_NetrwInit('g:netrw_browse_split', 0)
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 153: call s:NetrwInit("g:netrw_bufsettings" , "noma nomod nonu nobl nowrap ro nornu")
+
+calling <SNR>19_NetrwInit('g:netrw_bufsettings', 'noma nomod nonu nobl nowrap ro nornu')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 154: call s:NetrwInit("g:netrw_chgwin"      , -1)
+
+calling <SNR>19_NetrwInit('g:netrw_chgwin', -1)
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 155: call s:NetrwInit("g:netrw_clipboard"   , 1)
+
+calling <SNR>19_NetrwInit('g:netrw_clipboard', 1)
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 156: call s:NetrwInit("g:netrw_compress"    , "gzip")
+
+calling <SNR>19_NetrwInit('g:netrw_compress', 'gzip')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 157: call s:NetrwInit("g:netrw_ctags"       , "ctags")
+
+calling <SNR>19_NetrwInit('g:netrw_ctags', 'ctags')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 158: call s:NetrwInit("g:netrw_cursor"      , 2)
+
+calling <SNR>19_NetrwInit('g:netrw_cursor', 2)
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 159: let s:netrw_usercul = &cursorline
+
+line 160: let s:netrw_usercuc = &cursorcolumn
+
+line 161: call s:NetrwInit("g:netrw_cygdrive","/cygdrive")
+
+calling <SNR>19_NetrwInit('g:netrw_cygdrive', '/cygdrive')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 162: " Default values - d-g ---------- {{{3
+
+line 163: call s:NetrwInit("s:didstarstar",0)
+
+calling <SNR>19_NetrwInit('s:didstarstar', 0)
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 164: call s:NetrwInit("g:netrw_dirhistcnt"      , 0)
+
+calling <SNR>19_NetrwInit('g:netrw_dirhistcnt', 0)
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 165: let s:xz_opt = has('unix') ? "XZ_OPT=-T0" : ((has("win32") || has("human68k")) && &shell =~? '\vcmd(\.exe)?$' ? "setx XZ_OPT=-T0 &&" : "")
+
+line 168: call s:NetrwInit("g:netrw_decompress", { '.lz4': 'lz4 -d', '.lzo': 'lzop -d', '.lz': 'lzip -dk', '.7z': '7za x', '.001': '7za x', '.zip': 'unzip', '.bz': 'bunzip2 -k', '.bz2': 'bunzip2 -k', '.gz': 'gunzip -k', '.lzma': 'unlzma -T0 -k', '.xz': 'unxz -T0 -k', '.zst': 'zstd -T0 -d', '.Z': 'uncompress -k', '.tar': 'tar -xvf', '.tar.bz': 'tar -xvjf', '.tar.bz2': 'tar -xvjf', '.tbz': 'tar -xvjf', '.tbz2': 'tar -xvjf', '.tar.gz': 'tar -xvzf', '.tgz': 'tar -xvzf', '.tar.lzma': s:xz_opt .. ' tar -xvf --lzma', '.tlz': s:xz_opt .. ' tar -xvf --lzma', '.tar.xz': s:xz_opt .. ' tar -xvfJ', '.txz': s:xz_opt .. ' tar -xvfJ', '.tar.zst': s:xz_opt .. ' tar -xvf --use-compress-program=unzstd', '.tzst': s:xz_opt .. ' tar -xvf --use-compress-program=unzstd', '.rar': (executable("unrar")?"unrar x -ad":"rar x -ad"), })
+
+calling <SNR>19_NetrwInit('g:netrw_decompress', {'.Z': 'uncompress -k', '.tar': 'tar -....zip': 'unzip', '.tar.bz': 'tar -xvjf'})
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 197: unlet s:xz_opt
+
+line 198: call s:NetrwInit("g:netrw_dirhistmax"       , 10)
+
+calling <SNR>19_NetrwInit('g:netrw_dirhistmax', 10)
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 199: call s:NetrwInit("g:netrw_fastbrowse"       , 1)
+
+calling <SNR>19_NetrwInit('g:netrw_fastbrowse', 1)
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 200: call s:NetrwInit("g:netrw_ftp_browse_reject", '^total\s\+\d\+$\|^Trying\s\+\d\+.*$\|^KERBEROS_V\d rejected\|^Security extensions not\|No such file\|: connect to address [0-9a-fA-F:]*: No route to host$')
+
+calling <SNR>19_NetrwInit('g:netrw_ftp_browse_reject', '^total\s\+\d\+$\|^Trying\s\+\d\+.*$\|...dress [0-9a-fA-F:]*: No route to host$')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 201: if !exists("g:netrw_ftp_list_cmd")
+
+line 202:   if has("unix") || g:netrw_cygwin
+
+line 203:     let g:netrw_ftp_list_cmd     = "ls -lF"
+
+line 204:     let g:netrw_ftp_timelist_cmd = "ls -tlF"
+
+line 205:     let g:netrw_ftp_sizelist_cmd = "ls -slF"
+
+line 206:   else
+
+line 207:     let g:netrw_ftp_list_cmd     = "dir"
+
+line 208:     let g:netrw_ftp_timelist_cmd = "dir"
+
+line 209:     let g:netrw_ftp_sizelist_cmd = "dir"
+
+line 210:   endif
+
+line 211: endif
+
+line 212: call s:NetrwInit("g:netrw_ftpmode",'binary')
+
+calling <SNR>19_NetrwInit('g:netrw_ftpmode', 'binary')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 213: " Default values - h-lh ---------- {{{3
+
+line 214: call s:NetrwInit("g:netrw_hide",1)
+
+calling <SNR>19_NetrwInit('g:netrw_hide', 1)
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 215: if !exists("g:netrw_ignorenetrc")
+
+line 216:   if &shell =~ '\c\<\%(cmd\|4nt\)\.exe$'
+
+line 217:     let g:netrw_ignorenetrc= 1
+
+line 218:   else
+
+line 219:     let g:netrw_ignorenetrc= 0
+
+line 220:   endif
+
+line 221: endif
+
+line 222: call s:NetrwInit("g:netrw_keepdir",1)
+
+calling <SNR>19_NetrwInit('g:netrw_keepdir', 1)
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 223: if !exists("g:netrw_list_cmd")
+
+line 224:   if g:netrw_scp_cmd =~ '^pscp' && executable("pscp")
+
+line 225:     if exists("g:netrw_list_cmd_options")
+
+line 226:       let g:netrw_list_cmd= g:netrw_scp_cmd." -ls USEPORT HOSTNAME: ".g:netrw_list_cmd_options
+
+line 227:     else
+
+line 228:       let g:netrw_list_cmd= g:netrw_scp_cmd." -ls USEPORT HOSTNAME:"
+
+line 229:     endif
+
+line 230:   elseif executable(g:netrw_ssh_cmd)
+
+line 231:     " provide a scp-based default listing command
+
+line 232:     if exists("g:netrw_list_cmd_options")
+
+line 233:       let g:netrw_list_cmd= g:netrw_ssh_cmd." USEPORT HOSTNAME ls -FLa ".g:netrw_list_cmd_options
+
+line 234:     else
+
+line 235:       let g:netrw_list_cmd= g:netrw_ssh_cmd." USEPORT HOSTNAME ls -FLa"
+
+line 236:     endif
+
+line 237:   else
+
+line 238:     let g:netrw_list_cmd= ""
+
+line 239:   endif
+
+line 240: endif
+
+line 241: call s:NetrwInit("g:netrw_list_hide","")
+
+calling <SNR>19_NetrwInit('g:netrw_list_hide', '')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 242: " Default values - lh-lz ---------- {{{3
+
+line 243: if !exists("g:netrw_localcmdshell")
+
+line 244:   let g:netrw_localcmdshell= ""
+
+line 245: endif
+
+line 246: 
+
+line 247: if !exists("g:netrw_localcopycmd")
+
+line 248:     let g:netrw_localcopycmd = 'cp'
+
+line 249:     let g:netrw_localcopycmdopt = ''
+
+line 250: 
+
+line 251:     if has("win32") && !g:netrw_cygwin
+
+line 252:         let g:netrw_localcopycmd = $COMSPEC
+
+line 253:         let g:netrw_localcopycmdopt = ' /c copy'
+
+line 254:     endif
+
+line 255: endif
+
+line 256: 
+
+line 257: if !exists("g:netrw_localcopydircmd")
+
+line 258:     let g:netrw_localcopydircmd = 'cp'
+
+line 259:     let g:netrw_localcopydircmdopt = '-R'
+
+line 260: 
+
+line 261:     if has("win32") && !g:netrw_cygwin
+
+line 262:         let g:netrw_localcopydircmd = "xcopy"
+
+line 263:         let g:netrw_localcopydircmdopt = " /E /I /H /C /Y"
+
+line 264:     endif
+
+line 265: endif
+
+line 266: 
+
+line 267: if !exists("g:netrw_localmkdir")
+
+line 268:   if has("win32")
+
+line 269:     if g:netrw_cygwin
+
+line 270:       let g:netrw_localmkdir= "mkdir"
+
+line 271:     else
+
+line 272:       let g:netrw_localmkdir = $COMSPEC
+
+line 273:       let g:netrw_localmkdiropt= " /c mkdir"
+
+line 274:     endif
+
+line 275:   else
+
+line 276:     let g:netrw_localmkdir= "mkdir"
+
+line 277:   endif
+
+line 278: endif
+
+line 279: 
+
+line 280: if !exists("g:netrw_localmovecmd")
+
+line 281:   if has("win32")
+
+line 282:     if g:netrw_cygwin
+
+line 283:       let g:netrw_localmovecmd= "mv"
+
+line 284:     else
+
+line 285:       let g:netrw_localmovecmd = $COMSPEC
+
+line 286:       let g:netrw_localmovecmdopt= " /c move"
+
+line 287:     endif
+
+line 288:   elseif has("unix") || has("macunix") || has("human68k")
+
+line 289:     let g:netrw_localmovecmd= "mv"
+
+line 290:   else
+
+line 291:     let g:netrw_localmovecmd= ""
+
+line 292:   endif
+
+line 293: endif
+
+line 294: 
+
+line 295: call s:NetrwInit("g:netrw_liststyle"  , s:THINLIST)
+
+calling <SNR>19_NetrwInit('g:netrw_liststyle', 0)
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 296: " sanity checks
+
+line 297: if g:netrw_liststyle < 0 || g:netrw_liststyle >= s:MAXLIST
+
+line 298:   let g:netrw_liststyle= s:THINLIST
+
+line 299: endif
+
+line 300: if g:netrw_liststyle == s:LONGLIST && g:netrw_scp_cmd !~ '^pscp'
+
+line 301:   let g:netrw_list_cmd= g:netrw_list_cmd." -l"
+
+line 302: endif
+
+line 303: " Default values - m-r ---------- {{{3
+
+line 304: call s:NetrwInit("g:netrw_markfileesc"   , '*./[\~')
+
+calling <SNR>19_NetrwInit('g:netrw_markfileesc', '*./[\~')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 305: call s:NetrwInit("g:netrw_maxfilenamelen", 32)
+
+calling <SNR>19_NetrwInit('g:netrw_maxfilenamelen', 32)
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 306: call s:NetrwInit("g:netrw_menu"          , 1)
+
+calling <SNR>19_NetrwInit('g:netrw_menu', 1)
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 307: call s:NetrwInit("g:netrw_mkdir_cmd"     , g:netrw_ssh_cmd." USEPORT HOSTNAME mkdir")
+
+calling <SNR>19_NetrwInit('g:netrw_mkdir_cmd', 'ssh USEPORT HOSTNAME mkdir')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 308: call s:NetrwInit("g:netrw_mousemaps"     , (exists("+mouse") && &mouse =~# '[anh]'))
+
+calling <SNR>19_NetrwInit('g:netrw_mousemaps', 0)
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 309: call s:NetrwInit("g:netrw_retmap"        , 0)
+
+calling <SNR>19_NetrwInit('g:netrw_retmap', 0)
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 310: if has("unix") || g:netrw_cygwin
+
+line 311:   call s:NetrwInit("g:netrw_chgperm"       , "chmod PERM FILENAME")
+
+line 312: elseif (has("win32") || has("human68k"))
+
+line 313:   call s:NetrwInit("g:netrw_chgperm"       , "cacls FILENAME /e /p PERM")
+
+calling <SNR>19_NetrwInit('g:netrw_chgperm', 'cacls FILENAME /e /p PERM')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 314: else
+
+line 315:   call s:NetrwInit("g:netrw_chgperm"       , "chmod PERM FILENAME")
+
+line 316: endif
+
+line 317: call s:NetrwInit("g:netrw_preview"       , 0)
+
+calling <SNR>19_NetrwInit('g:netrw_preview', 0)
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 318: call s:NetrwInit("g:netrw_scpport"       , "-P")
+
+calling <SNR>19_NetrwInit('g:netrw_scpport', '-P')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 319: call s:NetrwInit("g:netrw_servername"    , "NETRWSERVER")
+
+calling <SNR>19_NetrwInit('g:netrw_servername', 'NETRWSERVER')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 320: call s:NetrwInit("g:netrw_sshport"       , "-p")
+
+calling <SNR>19_NetrwInit('g:netrw_sshport', '-p')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 321: call s:NetrwInit("g:netrw_rename_cmd"    , g:netrw_ssh_cmd." USEPORT HOSTNAME mv")
+
+calling <SNR>19_NetrwInit('g:netrw_rename_cmd', 'ssh USEPORT HOSTNAME mv')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 322: call s:NetrwInit("g:netrw_rm_cmd"        , g:netrw_ssh_cmd." USEPORT HOSTNAME rm")
+
+calling <SNR>19_NetrwInit('g:netrw_rm_cmd', 'ssh USEPORT HOSTNAME rm')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 323: call s:NetrwInit("g:netrw_rmdir_cmd"     , g:netrw_ssh_cmd." USEPORT HOSTNAME rmdir")
+
+calling <SNR>19_NetrwInit('g:netrw_rmdir_cmd', 'ssh USEPORT HOSTNAME rmdir')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 324: call s:NetrwInit("g:netrw_rmf_cmd"       , g:netrw_ssh_cmd." USEPORT HOSTNAME rm -f ")
+
+calling <SNR>19_NetrwInit('g:netrw_rmf_cmd', 'ssh USEPORT HOSTNAME rm -f ')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 325: " Default values - q-s ---------- {{{3
+
+line 326: call s:NetrwInit("g:netrw_quickhelp",0)
+
+calling <SNR>19_NetrwInit('g:netrw_quickhelp', 0)
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 327: let s:QuickHelp= ["-:go up dir  D:delete  R:rename  s:sort-by  x:special",              "(create new)  %:file  d:directory",              "(windows split&open) o:horz  v:vert  p:preview",              "i:style  qf:file info  O:obtain  r:reverse",              "(marks)  mf:mark file  mt:set target  mm:move  mc:copy",              "(bookmarks)  mb:make  mB:delete  qb:list  gb:go to",              "(history)  qb:list  u:go up  U:go down",              "(targets)  mt:target Tb:use bookmark  Th:use history"]
+
+line 335: " g:netrw_sepchr: picking a character that doesn't appear in filenames that can be used to separate priority from filename
+
+line 336: call s:NetrwInit("g:netrw_sepchr"        , (&enc == "euc-jp")? "\<Char-0x01>" : "\<Char-0xff>")
+
+calling <SNR>19_NetrwInit('g:netrw_sepchr', '�')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 337: if !exists("g:netrw_keepj") || g:netrw_keepj == "keepj"
+
+line 338:   call s:NetrwInit("s:netrw_silentxfer"    , (exists("g:netrw_silent") && g:netrw_silent != 0)? "sil keepj " : "keepj ")
+
+calling <SNR>19_NetrwInit('s:netrw_silentxfer', 'keepj ')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 339: else
+
+line 340:   call s:NetrwInit("s:netrw_silentxfer"    , (exists("g:netrw_silent") && g:netrw_silent != 0)? "sil " : " ")
+
+line 341: endif
+
+line 342: call s:NetrwInit("g:netrw_sort_by"       , "name") " alternatives: date                                      , size
+
+calling <SNR>19_NetrwInit('g:netrw_sort_by', 'name')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 343: call s:NetrwInit("g:netrw_sort_options"  , "")
+
+calling <SNR>19_NetrwInit('g:netrw_sort_options', '')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 344: call s:NetrwInit("g:netrw_sort_direction", "normal") " alternative: reverse  (z y x ...)
+
+calling <SNR>19_NetrwInit('g:netrw_sort_direction', 'normal')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 345: if !exists("g:netrw_sort_sequence")
+
+line 346:     let g:netrw_sort_sequence = !empty(&suffixes) ? printf('[\/]$,*,\%(%s\)[*@]\=$', &suffixes->split(',')->map('escape(v:val, ".*$~")')->join('\|')) : '[\/]$,*'
+
+line 349: endif
+
+line 350: call s:NetrwInit("g:netrw_special_syntax"   , 0)
+
+calling <SNR>19_NetrwInit('g:netrw_special_syntax', 0)
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 351: call s:NetrwInit("g:netrw_ssh_browse_reject", '^total\s\+\d\+$')
+
+calling <SNR>19_NetrwInit('g:netrw_ssh_browse_reject', '^total\s\+\d\+$')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 352: call s:NetrwInit("g:netrw_use_noswf"        , 1)
+
+calling <SNR>19_NetrwInit('g:netrw_use_noswf', 1)
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 353: call s:NetrwInit("g:netrw_sizestyle"        ,"b")
+
+calling <SNR>19_NetrwInit('g:netrw_sizestyle', 'b')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 354: " Default values - t-w ---------- {{{3
+
+line 355: call s:NetrwInit("g:netrw_timefmt","%c")
+
+calling <SNR>19_NetrwInit('g:netrw_timefmt', '%c')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 356: if !exists("g:netrw_xstrlen")
+
+line 357:   if exists("g:Align_xstrlen")
+
+line 358:     let g:netrw_xstrlen= g:Align_xstrlen
+
+line 359:   elseif exists("g:drawit_xstrlen")
+
+line 360:     let g:netrw_xstrlen= g:drawit_xstrlen
+
+line 361:   elseif &enc == "latin1" || !has("multi_byte")
+
+line 362:     let g:netrw_xstrlen= 0
+
+line 363:   else
+
+line 364:     let g:netrw_xstrlen= 1
+
+line 365:   endif
+
+line 366: endif
+
+line 367: call s:NetrwInit("g:NetrwTopLvlMenu","Netrw.")
+
+calling <SNR>19_NetrwInit('g:NetrwTopLvlMenu', 'Netrw.')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 368: call s:NetrwInit("g:netrw_winsize",50)
+
+calling <SNR>19_NetrwInit('g:netrw_winsize', 50)
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 369: call s:NetrwInit("g:netrw_wiw",1)
+
+calling <SNR>19_NetrwInit('g:netrw_wiw', 1)
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 370: if g:netrw_winsize > 100|let g:netrw_winsize= 100|endif
+
+line 370: let g:netrw_winsize= 100|endif
+
+line 370: endif
+
+line 371: " Default values for netrw's script variables: {{{2
+
+line 372: call s:NetrwInit("g:netrw_fname_escape",' ?&;%')
+
+calling <SNR>19_NetrwInit('g:netrw_fname_escape', ' ?&;%')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 373: if (has("win32") || has("human68k"))
+
+line 374:   call s:NetrwInit("g:netrw_glob_escape",'*?`{[]$')
+
+calling <SNR>19_NetrwInit('g:netrw_glob_escape', '*?`{[]$')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 375: else
+
+line 376:   call s:NetrwInit("g:netrw_glob_escape",'*[]?`{~$\')
+
+line 377: endif
+
+line 378: call s:NetrwInit("g:netrw_menu_escape",'.&? \|')
+
+calling <SNR>19_NetrwInit('g:netrw_menu_escape', '.&? \|')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 379: call s:NetrwInit("s:netrw_map_escape","<|\n\r\\\<C-V>\"")
+
+calling <SNR>19_NetrwInit('s:netrw_map_escape', '<|
+\"')
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 380: if has("gui_running") && (&enc == 'utf-8' || &enc == 'utf-16' || &enc == 'ucs-4')
+
+line 381:   let s:treedepthstring= "│ "
+
+line 382: else
+
+line 383:   let s:treedepthstring= "| "
+
+line 384: endif
+
+line 385: call s:NetrwInit("s:netrw_posn", {})
+
+calling <SNR>19_NetrwInit('s:netrw_posn', {})
+
+line 1:     if !exists(a:name)
+
+line 2:         let {a:name} = a:default
+
+line 3:     endif
+
+<SNR>19_NetrwInit returning #0
+
+continuing in N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+
+line 386: 
+
+line 387: " BufEnter event ignored by decho when following variable is true
+
+line 388: "  Has a side effect that doau BufReadPost doesn't work, so
+
+line 389: "  files read by network transfer aren't appropriately highlighted.
+
+line 390: 
+
+line 391: "  Netrw Initialization: {{{1
+
+line 392: 
+
+line 393: au WinEnter * if &ft == "netrw" | call s:NetrwInsureWinVars() | endif
+
+line 394: 
+
+line 395: if g:netrw_keepj =~# "keepj"
+
+line 396:   com! -nargs=*  NetrwKeepj      keepj <args>
+
+line 397: else
+
+line 398:   let g:netrw_keepj= ""
+
+line 399:   com! -nargs=*  NetrwKeepj      <args>
+
+line 400: endif
+
+line 401: 
+
+line 402: "  Netrw Utility Functions: {{{1
+
+line 403: " netrw#Explore: launch the local browser in the directory of the current file {{{2
+
+line 404: "          indx:  == -1: Nexplore
+
+line 405: "                 == -2: Pexplore
+
+line 406: "                 ==  +: this is overloaded:
+
+line 407: "                      * If Nexplore/Pexplore is in use, then this refers to the
+
+line 408: "                        indx'th item in the w:netrw_explore_list[] of items which
+
+line 409: "                        matched the */pattern **/pattern *//pattern **//pattern
+
+line 410: "                      * If Hexplore or Vexplore, then this will override
+
+line 411: "                        g:netrw_winsize to specify the qty of rows or columns the
+
+line 412: "                        newly split window should have.
+
+line 413: "          dosplit==0: the window will be split iff the current file has been modified and hidden not set
+
+line 414: "          dosplit==1: the window will be split before running the local browser
+
+line 415: "          style == 0: Explore     style == 1: Explore!
+
+line 416: "                == 2: Hexplore    style == 3: Hexplore!
+
+line 417: "                == 4: Vexplore    style == 5: Vexplore!
+
+line 418: "                == 6: Texplore
+
+line 419: function netrw#Explore(indx,dosplit,style,...)
+
+line 824: 
+
+line 825: " netrw#Lexplore: toggle Explorer window, keeping it on the left of the current tab {{{2
+
+line 826: "   Uses  g:netrw_chgwin  : specifies the window where Lexplore files are to be opened
+
+line 827: "         t:netrw_lexposn : winsaveview() output (used on Lexplore window)
+
+line 828: "         t:netrw_lexbufnr: the buffer number of the Lexplore buffer  (internal to this function)
+
+line 829: "         s:lexplore_win  : window number of Lexplore window (serves to indicate which window is a Lexplore window)
+
+line 830: "         w:lexplore_buf  : buffer number of Lexplore window (serves to indicate which window is a Lexplore window)
+
+line 831: function netrw#Lexplore(count,rightside,...)
+
+line 921: 
+
+line 922: " netrw#MakeTgt: make a target out of the directory name provided {{{2
+
+line 923: function netrw#MakeTgt(dname)
+
+line 943: 
+
+line 944: " netrw#Obtain: {{{2
+
+line 945: "   netrw#Obtain(islocal,fname[,tgtdirectory])
+
+line 946: "     islocal=0  obtain from remote source
+
+line 947: "            =1  obtain from local source
+
+line 948: "     fname  :   a filename or a list of filenames
+
+line 949: "     tgtdir :   optional place where files are to go  (not present, uses getcwd())
+
+line 950: function netrw#Obtain(islocal,fname,...)
+
+line 1146: 
+
+line 1147: " netrw#Nread: save position, call netrw#NetRead(), and restore position {{{2
+
+line 1148: function netrw#Nread(mode,fname)
+
+line 1160: 
+
+line 1161: " s:NetrwOptionsSave: save options prior to setting to "netrw-buffer-standard" form {{{2
+
+line 1162: "             Options get restored by s:NetrwOptionsRestore()
+
+line 1163: "
+
+line 1164: "             Option handling:
+
+line 1165: "              * save user's options                                     (s:NetrwOptionsSave)
+
+line 1166: "              * set netrw-safe options                                  (s:NetrwOptionsSafe)
+
+line 1167: "                - change an option only when user option != safe option (s:netrwSetSafeSetting)
+
+line 1168: "              * restore user's options                                  (s:netrwOPtionsRestore)
+
+line 1169: "                - restore a user option when != safe option             (s:NetrwRestoreSetting)
+
+line 1170: "             vt: (variable type) normally its either "w:" or "s:"
+
+line 1171: function s:NetrwOptionsSave(vt)
+
+line 1238: 
+
+line 1239: " s:NetrwOptionsSafe: sets options to help netrw do its job {{{2
+
+line 1240: "                     Use  s:NetrwSaveOptions() to save user settings
+
+line 1241: "                     Use  s:NetrwOptionsRestore() to restore user settings
+
+line 1242: function s:NetrwOptionsSafe(islocal)
+
+line 1292: 
+
+line 1293: " s:NetrwOptionsRestore: restore options (based on prior s:NetrwOptionsSave) {{{2
+
+line 1294: function s:NetrwOptionsRestore(vt)
+
+line 1397: 
+
+line 1398: " s:NetrwSetSafeSetting: sets an option to a safe setting {{{2
+
+line 1399: "                        but only when the options' value and the safe setting differ
+
+line 1400: "                        Doing this means that netrw will not come up as having changed a
+
+line 1401: "                        setting last when it really didn't actually change it.
+
+line 1402: "
+
+line 1403: "                        Called from s:NetrwOptionsSafe
+
+line 1404: "                          ex. call s:NetrwSetSafeSetting("&l:sel","inclusive")
+
+line 1405: function s:NetrwSetSafeSetting(setting,safesetting)
+
+line 1422: 
+
+line 1423: " s:NetrwRestoreSetting: restores specified setting using associated keepvar, {{{2
+
+line 1424: "                        but only if the setting value differs from the associated keepvar.
+
+line 1425: "                        Doing this means that netrw will not come up as having changed a
+
+line 1426: "                        setting last when it really didn't actually change it.
+
+line 1427: "
+
+line 1428: "                        Used by s:NetrwOptionsRestore() to restore each netrw-sensitive setting
+
+line 1429: "                        keepvars are set up by s:NetrwOptionsSave
+
+line 1430: function s:NetrwRestoreSetting(keepvar,setting)
+
+line 1455: 
+
+line 1456: " NetrwStatusLine: {{{2
+
+line 1457: 
+
+line 1458: function NetrwStatusLine()
+
+line 1467: 
+
+line 1468: "  Netrw Transfer Functions: {{{1
+
+line 1469: 
+
+line 1470: " netrw#NetRead: responsible for reading a file over the net {{{2
+
+line 1471: "   mode: =0 read remote file and insert before current line
+
+line 1472: "         =1 read remote file and insert after current line
+
+line 1473: "         =2 replace with remote file
+
+line 1474: "         =3 obtain file, but leave in temporary format
+
+line 1475: function netrw#NetRead(mode,...)
+
+line 1835: 
+
+line 1836: " netrw#NetWrite: responsible for writing a file over the net {{{2
+
+line 1837: function netrw#NetWrite(...) range
+
+line 2168: 
+
+line 2169: " netrw#NetSource: source a remotely hosted Vim script {{{2
+
+line 2170: " uses NetRead to get a copy of the file into a temporarily file,
+
+line 2171: "              then sources that file,
+
+line 2172: "              then removes that file.
+
+line 2173: function netrw#NetSource(...)
+
+line 2203: 
+
+line 2204: " netrw#SetTreetop: resets the tree top to the current directory/specified directory {{{2
+
+line 2205: "                   (implements the :Ntree command)
+
+line 2206: function netrw#SetTreetop(iscmd,...)
+
+line 2250: 
+
+line 2251: " s:NetrwGetFile: Function to read temporary file "tfile" with command "readcmd". {{{2
+
+line 2252: "    readcmd == %r : replace buffer with newly read file
+
+line 2253: "            == 0r : read file at top of buffer
+
+line 2254: "            == r  : read file after current line
+
+line 2255: "            == t  : leave file in temporary form (ie. don't read into buffer)
+
+line 2256: function s:NetrwGetFile(readcmd, tfile, method)
+
+line 2348: 
+
+line 2349: " s:NetrwMethod:  determine method of transfer {{{2
+
+line 2350: " Input:
+
+line 2351: "   choice = url   [protocol:]//[userid@]hostname[:port]/[path-to-file]
+
+line 2352: " Output:
+
+line 2353: "  b:netrw_method= 1: rcp
+
+line 2354: "                  2: ftp + <.netrc>
+
+line 2355: "                  3: ftp + machine, id, password, and [path]filename
+
+line 2356: "                  4: scp
+
+line 2357: "                  5: http[s] (wget)
+
+line 2358: "                  6: dav
+
+line 2359: "                  7: rsync
+
+line 2360: "                  8: fetch
+
+line 2361: "                  9: sftp
+
+line 2362: "                 10: file
+
+line 2363: "  g:netrw_machine= hostname
+
+line 2364: "  b:netrw_fname  = filename
+
+line 2365: "  g:netrw_port   = optional port number (for ftp)
+
+line 2366: "  g:netrw_choice = copy of input url (choice)
+
+line 2367: function s:NetrwMethod(choice)
+
+line 2579: 
+
+line 2580: " s:NetrwValidateHostname:  Validate that the hostname is valid {{{2
+
+line 2581: " Input:
+
+line 2582: "   hostname, may include an optional username and port number, e.g.
+
+line 2583: "       user@hostname:port
+
+line 2584: "   allow a alphanumeric hostname or an IPv(4/6) address
+
+line 2585: " Output:
+
+line 2586: "  true if g:netrw_machine is valid according to RFC1123 #Section 2
+
+line 2587: function s:NetrwValidateHostname(hostname)
+
+line 2606: 
+
+line 2607: " NetUserPass: set username and password for subsequent ftp transfer {{{2
+
+line 2608: "   Usage:  :call netrw#NetUserPass()                        -- will prompt for userid and password
+
+line 2609: "           :call netrw#NetUserPass("uid")                   -- will prompt for password
+
+line 2610: "           :call netrw#NetUserPass("uid","password")        -- sets global userid and password
+
+line 2611: "           :call netrw#NetUserPass("ftp:host")              -- looks up userid and password using hup dictionary
+
+line 2612: "           :call netrw#NetUserPass("host","uid","password") -- sets hup dictionary with host, userid, password
+
+line 2613: function netrw#NetUserPass(...)
+
+line 2704: 
+
+line 2705: "  Shared Browsing Support:    {{{1
+
+line 2706: 
+
+line 2707: " s:ExplorePatHls: converts an Explore pattern into a regular expression search pattern {{{2
+
+line 2708: function s:ExplorePatHls(pattern)
+
+line 2714: 
+
+line 2715: "  s:NetrwBookHistHandler: {{{2
+
+line 2716: "    0: (user: <mb>)   bookmark current directory
+
+line 2717: "    1: (user: <gb>)   change to the bookmarked path
+
+line 2718: "    2: (user: <qb>)   list bookmarks
+
+line 2719: "    3: (browsing)     records current directory history
+
+line 2720: "    4: (user: <u>)    go up   (previous) directory, using history
+
+line 2721: "    5: (user: <U>)    go down (next)     directory, using history
+
+line 2722: "    6: (user: <mB>)   delete bookmark
+
+line 2723: function s:NetrwBookHistHandler(chg,curdir)
+
+line 2917: 
+
+line 2918: " s:NetrwBookHistRead: this function reads bookmarks and history {{{2
+
+line 2919: "  Will source the history file (.netrwhist) only if the g:netrw_disthistmax is > 0.
+
+line 2920: "                      Sister function: s:NetrwBookHistSave()
+
+line 2921: function s:NetrwBookHistRead()
+
+line 2948: 
+
+line 2949: " s:NetrwBookHistSave: this function saves bookmarks and history to files {{{2
+
+line 2950: "                      Sister function: s:NetrwBookHistRead()
+
+line 2951: "                      I used to do this via viminfo but that appears to
+
+line 2952: "                      be unreliable for long-term storage
+
+line 2953: "                      If g:netrw_dirhistmax is <= 0, no history or bookmarks
+
+line 2954: "                      will be saved.
+
+line 2955: "                      (s:NetrwBookHistHandler(3,...) used to record history)
+
+line 2956: function s:NetrwBookHistSave()
+
+line 3028: 
+
+line 3029: " s:NetrwBrowse: This function uses the command in g:netrw_list_cmd to provide a {{{2
+
+line 3030: "  list of the contents of a local or remote directory.  It is assumed that the
+
+line 3031: "  g:netrw_list_cmd has a string, USEPORT HOSTNAME, that needs to be substituted
+
+line 3032: "  with the requested remote hostname first.
+
+line 3033: "    Often called via:  Explore/e dirname/etc -> netrw#LocalBrowseCheck() -> s:NetrwBrowse()
+
+line 3034: function s:NetrwBrowse(islocal,dirname)
+
+line 3269: 
+
+line 3270: " s:NetrwFile: because of g:netrw_keepdir, isdirectory(), type(), etc may or {{{2
+
+line 3271: " may not apply correctly; ie. netrw's idea of the current directory may
+
+line 3272: " differ from vim's.  This function insures that netrw's idea of the current
+
+line 3273: " directory is used.
+
+line 3274: " Returns a path to the file specified by a:fname
+
+line 3275: function s:NetrwFile(fname)
+
+line 3313: 
+
+line 3314: " s:NetrwFileInfo: supports qf (query for file information) {{{2
+
+line 3315: function s:NetrwFileInfo(islocal,fname)
+
+line 3357: 
+
+line 3358: " s:NetrwGetBuffer: [get a new|find an old netrw] buffer for a netrw listing {{{2
+
+line 3359: "   returns 0=cleared buffer
+
+line 3360: "           1=re-used buffer (buffer not cleared)
+
+line 3361: "  Nov 09, 2020: tst952 shows that when user does :set hidden that NetrwGetBuffer will come up with a [No Name] buffer (hid fix)
+
+line 3362: function s:NetrwGetBuffer(islocal,dirname)
+
+line 3488: 
+
+line 3489: "  s:NetrwGetWord: it gets the directory/file named under the cursor {{{2
+
+line 3490: function s:NetrwGetWord()
+
+line 3594: 
+
+line 3595: " s:NetrwListSettings: make standard settings for making a netrw listing {{{2
+
+line 3596: "                      g:netrw_bufsettings will be used after the listing is produced.
+
+line 3597: "                      Called by s:NetrwGetBuffer()
+
+line 3598: function s:NetrwListSettings(islocal)
+
+line 3614: 
+
+line 3615: "  s:NetrwListStyle: change list style (thin - long - wide - tree) {{{2
+
+line 3616: "  islocal=0: remote browsing
+
+line 3617: "         =1: local browsing
+
+line 3618: function s:NetrwListStyle(islocal)
+
+line 3672: 
+
+line 3673: " s:NetrwBannerCtrl: toggles the display of the banner {{{2
+
+line 3674: function s:NetrwBannerCtrl(islocal)
+
+line 3694: 
+
+line 3695: " s:NetrwBookmark: supports :NetrwMB[!] [file]s                 {{{2
+
+line 3696: "
+
+line 3697: "  No bang: enters files/directories into Netrw's bookmark system
+
+line 3698: "   No argument and in netrw buffer:
+
+line 3699: "     if there are marked files: bookmark marked files
+
+line 3700: "     otherwise                : bookmark file/directory under cursor
+
+line 3701: "   No argument and not in netrw buffer: bookmarks current open file
+
+line 3702: "   Has arguments: globs them individually and bookmarks them
+
+line 3703: "
+
+line 3704: "  With bang: deletes files/directories from Netrw's bookmark system
+
+line 3705: function s:NetrwBookmark(del,...)
+
+line 3759: 
+
+line 3760: " s:NetrwBookmarkMenu: Uses menu priorities {{{2
+
+line 3761: "                      .2.[cnt] for bookmarks, and
+
+line 3762: "                      .3.[cnt] for history
+
+line 3763: "                      (see s:NetrwMenu())
+
+line 3764: function s:NetrwBookmarkMenu()
+
+line 3819: 
+
+line 3820: "  s:NetrwBrowseChgDir: constructs a new directory based on the current {{{2
+
+line 3821: "                       directory and a new directory name.  Also, if the
+
+line 3822: "                       "new directory name" is actually a file,
+
+line 3823: "                       NetrwBrowseChgDir() edits the file.
+
+line 3824: "    cursor=0: newdir is relative to b:netrw_curdir
+
+line 3825: "          =1: newdir is relative to the path to the word under the cursor in
+
+line 3826: "              tree view
+
+line 3827: function s:NetrwBrowseChgDir(islocal, newdir, cursor, ...)
+
+line 4138: 
+
+line 4139: " s:NetrwBrowseUpDir: implements the "-" mappings {{{2
+
+line 4140: "    for thin, long, and wide: cursor placed just after banner
+
+line 4141: "    for tree, keeps cursor on current filename
+
+line 4142: function s:NetrwBrowseUpDir(islocal)
+
+line 4202: 
+
+line 4203: " netrw#BrowseX:  (implements "x") executes a special "viewer" script or program for the {{{2
+
+line 4204: "                 given filename; typically this means given their extension.
+
+line 4205: function netrw#BrowseX(fname)
+
+line 4235: 
+
+line 4236: " s:NetrwBufRename: renames a buffer without the side effect of retaining an unlisted buffer having the old name {{{2
+
+line 4237: "                   Using the file command on a "[No Name]" buffer does not seem to cause the old "[No Name]" buffer
+
+line 4238: "                   to become an unlisted buffer, so in that case don't bwipe it.
+
+line 4239: function s:NetrwBufRename(newname)
+
+line 4252: 
+
+line 4253: " netrw#CheckIfRemote: returns 1 if current file looks like an url, 0 else {{{2
+
+line 4254: function netrw#CheckIfRemote(...)
+
+line 4266: 
+
+line 4267: " s:NetrwChgPerm: (implements "gp") change file permission {{{2
+
+line 4268: function s:NetrwChgPerm(islocal,curdir)
+
+line 4285: 
+
+line 4286: " s:NetrwClearExplore: clear explore variables (if any) {{{2
+
+line 4287: function s:NetrwClearExplore()
+
+line 4300: 
+
+line 4301: " s:NetrwEditBuf: decides whether or not to use keepalt to edit a buffer {{{2
+
+line 4302: function s:NetrwEditBuf(bufnum)
+
+line 4309: 
+
+line 4310: " s:NetrwEditFile: decides whether or not to use keepalt to edit a file {{{2
+
+line 4311: "    NetrwKeepj [keepalt] <OPT> <CMD> <FILENAME>
+
+line 4312: function s:NetrwEditFile(cmd,opt,fname)
+
+line 4322: 
+
+line 4323: " s:NetrwExploreListUniq: {{{2
+
+line 4324: function s:NetrwExploreListUniq(explist)
+
+line 4335: 
+
+line 4336: " s:NetrwForceChgDir: (gd support) Force treatment as a directory {{{2
+
+line 4337: function s:NetrwForceChgDir(islocal,newdir)
+
+line 4356: 
+
+line 4357: " s:NetrwForceFile: (gf support) Force treatment as a file {{{2
+
+line 4358: function s:NetrwForceFile(islocal,newfile)
+
+line 4370: 
+
+line 4371: " s:NetrwHide: this function is invoked by the "a" map for browsing {{{2
+
+line 4372: "          and switches the hiding mode.  The actual hiding is done by
+
+line 4373: "          s:NetrwListHide().
+
+line 4374: "             g:netrw_hide= 0: show all
+
+line 4375: "                           1: show not-hidden files
+
+line 4376: "                           2: show hidden files only
+
+line 4377: function s:NetrwHide(islocal)
+
+line 4418: 
+
+line 4419: " s:NetrwHideEdit: allows user to edit the file/directory hiding list {{{2
+
+line 4420: function s:NetrwHideEdit(islocal)
+
+line 4438: 
+
+line 4439: " s:NetrwHidden: invoked by "gh" {{{2
+
+line 4440: function s:NetrwHidden(islocal)
+
+line 4462: 
+
+line 4463: "  s:NetrwHome: this function determines a "home" for saving bookmarks and history {{{2
+
+line 4464: function s:NetrwHome()
+
+line 4503: 
+
+line 4504: " s:NetrwLeftmouse: handles the <leftmouse> when in a netrw browsing window {{{2
+
+line 4505: function s:NetrwLeftmouse(islocal)
+
+line 4548: 
+
+line 4549: " s:NetrwCLeftmouse: used to select a file/directory for a target {{{2
+
+line 4550: function s:NetrwCLeftmouse(islocal)
+
+line 4556: 
+
+line 4557: " s:NetrwServerEdit: edit file in a server gvim, usually NETRWSERVER  (implements <c-r>){{{2
+
+line 4558: "   a:islocal=0 : <c-r> not used, remote
+
+line 4559: "   a:islocal=1 : <c-r> not used, local
+
+line 4560: "   a:islocal=2 : <c-r>     used, remote
+
+line 4561: "   a:islocal=3 : <c-r>     used, local
+
+line 4562: function s:NetrwServerEdit(islocal,fname)
+
+line 4658: 
+
+line 4659: " s:NetrwSLeftmouse: marks the file under the cursor.  May be dragged to select additional files {{{2
+
+line 4660: function s:NetrwSLeftmouse(islocal)
+
+line 4669: 
+
+line 4670: " s:NetrwSLeftdrag: invoked via a shift-leftmouse and dragging {{{2
+
+line 4671: "                   Used to mark multiple files.
+
+line 4672: function s:NetrwSLeftdrag(islocal)
+
+line 4687: 
+
+line 4688: " s:NetrwSLeftrelease: terminates shift-leftmouse dragging {{{2
+
+line 4689: function s:NetrwSLeftrelease(islocal)
+
+line 4702: 
+
+line 4703: " s:NetrwListHide: uses [range]g~...~d to delete files that match       {{{2
+
+line 4704: "                  comma-separated patterns given in g:netrw_list_hide
+
+line 4705: function s:NetrwListHide()
+
+line 4751: 
+
+line 4752: " s:NetrwMakeDir: this function makes a directory (both local and remote) {{{2
+
+line 4753: "                 implements the "d" mapping.
+
+line 4754: function s:NetrwMakeDir(usrhost)
+
+line 4839: 
+
+line 4840: " s:TreeSqueezeDir: allows a shift-cr (gvim only) to squeeze the current tree-listing directory {{{2
+
+line 4841: function s:TreeSqueezeDir(islocal)
+
+line 4863: 
+
+line 4864: " s:NetrwMaps: {{{2
+
+line 4865: function s:NetrwMaps(islocal)
+
+line 5118: 
+
+line 5119: " s:NetrwCommands: set up commands                              {{{2
+
+line 5120: "  If -buffer, the command is only available from within netrw buffers
+
+line 5121: "  Otherwise, the command is available from any window, so long as netrw
+
+line 5122: "  has been used at least once in the session.
+
+line 5123: function s:NetrwCommands(islocal)
+
+line 5136: 
+
+line 5137: " s:NetrwMarkFiles: apply s:NetrwMarkFile() to named file(s) {{{2
+
+line 5138: "                   glob()ing only works with local files
+
+line 5139: function s:NetrwMarkFiles(islocal,...)
+
+line 5154: 
+
+line 5155: " s:NetrwMarkTarget: implements :MT (mark target) {{{2
+
+line 5156: function s:NetrwMarkTarget(...)
+
+line 5171: 
+
+line 5172: " s:NetrwMarkFile: (invoked by mf) This function is used to both {{{2
+
+line 5173: "                  mark and unmark files.  If a markfile list exists,
+
+line 5174: "                  then the rename and delete functions will use it instead
+
+line 5175: "                  of whatever may happen to be under the cursor at that
+
+line 5176: "                  moment.  When the mouse and gui are available,
+
+line 5177: "                  shift-leftmouse may also be used to mark files.
+
+line 5178: "
+
+line 5179: "  Creates two lists
+
+line 5180: "    s:netrwmarkfilelist    -- holds complete paths to all marked files
+
+line 5181: "    s:netrwmarkfilelist_#  -- holds list of marked files in current-buffer's directory (#==bufnr())
+
+line 5182: "
+
+line 5183: "  Creates a marked file match string
+
+line 5184: "    s:netrwmarkfilemtch_#   -- used with 2match to display marked files
+
+line 5185: "
+
+line 5186: "  Creates a buffer version of islocal
+
+line 5187: "    b:netrw_islocal
+
+line 5188: function s:NetrwMarkFile(islocal,fname)
+
+line 5276: 
+
+line 5277: " s:NetrwMarkFileArgList: ma: move the marked file list to the argument list (tomflist=0) {{{2
+
+line 5278: "                         mA: move the argument list to marked file list     (tomflist=1)
+
+line 5279: "                            Uses the global marked file list
+
+line 5280: function s:NetrwMarkFileArgList(islocal,tomflist)
+
+line 5309: 
+
+line 5310: " s:NetrwMarkFileCompress: (invoked by mz) This function is used to {{{2
+
+line 5311: "                          compress/decompress files using the programs
+
+line 5312: "                          in g:netrw_compress and g:netrw_uncompress,
+
+line 5313: "                          using g:netrw_compress_suffix to know which to
+
+line 5314: "                          do.  By default:
+
+line 5315: "                            g:netrw_compress        = "gzip"
+
+line 5316: "                            g:netrw_decompress      = { ".gz" : "gunzip" , ".bz2" : "bunzip2" , ".zip" : "unzip" , ".tar" : "tar -xf", ".xz" : "unxz"}
+
+line 5317: function s:NetrwMarkFileCompress(islocal)
+
+line 5374: 
+
+line 5375: " s:NetrwMarkFileCopy: (invoked by mc) copy marked files to target {{{2
+
+line 5376: "                      If no marked files, then set up directory as the
+
+line 5377: "                      target.  Currently does not support copying entire
+
+line 5378: "                      directories.  Uses the local-buffer marked file list.
+
+line 5379: "                      Returns 1=success  (used by NetrwMarkFileMove())
+
+line 5380: "                              0=failure
+
+line 5381: function s:NetrwMarkFileCopy(islocal,...)
+
+line 5561: 
+
+line 5562: " s:NetrwMarkFileDiff: (invoked by md) This function is used to {{{2
+
+line 5563: "                      invoke vim's diff mode on the marked files.
+
+line 5564: "                      Either two or three files can be so handled.
+
+line 5565: "                      Uses the global marked file list.
+
+line 5566: function s:NetrwMarkFileDiff(islocal)
+
+line 5595: 
+
+line 5596: " s:NetrwMarkFileEdit: (invoked by me) put marked files on arg list and start editing them {{{2
+
+line 5597: "                       Uses global markfilelist
+
+line 5598: function s:NetrwMarkFileEdit(islocal)
+
+line 5620: 
+
+line 5621: " s:NetrwMarkFileQFEL: convert a quickfix-error or location list into a marked file list {{{2
+
+line 5622: function s:NetrwMarkFileQFEL(islocal,qfel)
+
+line 5644: 
+
+line 5645: " s:NetrwMarkFileExe: (invoked by mx and mX) execute arbitrary system command on marked files {{{2
+
+line 5646: "                     mx enbloc=0: Uses the local marked-file list, applies command to each file individually
+
+line 5647: "                     mX enbloc=1: Uses the global marked-file list, applies command to entire list
+
+line 5648: function s:NetrwMarkFileExe(islocal,enbloc)
+
+line 5745: 
+
+line 5746: " s:NetrwMarkHideSfx: (invoked by mh) (un)hide files having same suffix
+
+line 5747: "                  as the marked file(s) (toggles suffix presence)
+
+line 5748: "                  Uses the local marked file list.
+
+line 5749: function s:NetrwMarkHideSfx(islocal)
+
+line 5796: 
+
+line 5797: " s:NetrwMarkFileVimCmd: (invoked by mv) execute arbitrary vim command on marked files, one at a time {{{2
+
+line 5798: "                     Uses the local marked-file list.
+
+line 5799: function s:NetrwMarkFileVimCmd(islocal)
+
+line 5842: 
+
+line 5843: " s:NetrwMarkFileGrep: (invoked by mg) This function applies vimgrep to marked files {{{2
+
+line 5844: "                     Uses the global markfilelist
+
+line 5845: function s:NetrwMarkFileGrep(islocal)
+
+line 5893: 
+
+line 5894: " s:NetrwMarkFileMove: (invoked by mm) execute arbitrary command on marked files, one at a time {{{2
+
+line 5895: "                      uses the global marked file list
+
+line 5896: "                      s:netrwmfloc= 0: target directory is remote
+
+line 5897: "                                  = 1: target directory is local
+
+line 5898: function s:NetrwMarkFileMove(islocal)
+
+line 6008: 
+
+line 6009: " s:NetrwMarkFileRegexp: (invoked by mr) This function is used to mark {{{2
+
+line 6010: "                        files when given a regexp (for which a prompt is
+
+line 6011: "                        issued) (matches to name of files).
+
+line 6012: function s:NetrwMarkFileRegexp(islocal)
+
+line 6077: 
+
+line 6078: " s:NetrwMarkFileSource: (invoked by ms) This function sources marked files {{{2
+
+line 6079: "                        Uses the local marked file list.
+
+line 6080: function s:NetrwMarkFileSource(islocal)
+
+line 6107: 
+
+line 6108: " s:NetrwMarkFileTag: (invoked by mT) This function applies g:netrw_ctags to marked files {{{2
+
+line 6109: "                     Uses the global markfilelist
+
+line 6110: function s:NetrwMarkFileTag(islocal)
+
+line 6148: 
+
+line 6149: " s:NetrwMarkFileTgt:  (invoked by mt) This function sets up a marked file target {{{2
+
+line 6150: "   Sets up two variables,
+
+line 6151: "     s:netrwmftgt         : holds the target directory
+
+line 6152: "     s:netrwmftgt_islocal : 0=target directory is remote
+
+line 6153: "                            1=target directory is local
+
+line 6154: function s:NetrwMarkFileTgt(islocal)
+
+line 6217: 
+
+line 6218: " s:NetrwGetCurdir: gets current directory and sets up b:netrw_curdir if necessary {{{2
+
+line 6219: function s:NetrwGetCurdir(islocal)
+
+line 6236: 
+
+line 6237: " s:NetrwOpenFile: query user for a filename and open it {{{2
+
+line 6238: function s:NetrwOpenFile(islocal)
+
+line 6254: 
+
+line 6255: " netrw#Shrink: shrinks/expands a netrw or Lexplorer window {{{2
+
+line 6256: "               For the mapping to this function be made via
+
+line 6257: "               netrwPlugin, you'll need to have had
+
+line 6258: "               g:netrw_usetab set to non-zero.
+
+line 6259: function netrw#Shrink()
+
+line 6297: 
+
+line 6298: " s:NetSortSequence: allows user to edit the sorting sequence {{{2
+
+line 6299: function s:NetSortSequence(islocal)
+
+line 6312: 
+
+line 6313: " s:NetrwUnmarkList: delete local marked file list and remove their contents from the global marked-file list {{{2
+
+line 6314: "   User access provided by the <mF> mapping. (see :help netrw-mF)
+
+line 6315: "   Used by many MarkFile functions.
+
+line 6316: function s:NetrwUnmarkList(curbufnr,curdir)
+
+line 6337: 
+
+line 6338: " s:NetrwUnmarkAll: remove the global marked file list and all local ones {{{2
+
+line 6339: function s:NetrwUnmarkAll()
+
+line 6346: 
+
+line 6347: " s:NetrwUnmarkAll2: unmark all files from all buffers {{{2
+
+line 6348: function s:NetrwUnmarkAll2()
+
+line 6361: 
+
+line 6362: " s:NetrwUnMarkFile: called via mu map; unmarks *all* marked files, both global and buffer-local {{{2
+
+line 6363: "
+
+line 6364: " Marked files are in two types of lists:
+
+line 6365: "    s:netrwmarkfilelist    -- holds complete paths to all marked files
+
+line 6366: "    s:netrwmarkfilelist_#  -- holds list of marked files in current-buffer's directory (#==bufnr())
+
+line 6367: "
+
+line 6368: " Marked files suitable for use with 2match are in:
+
+line 6369: "    s:netrwmarkfilemtch_#   -- used with 2match to display marked files
+
+line 6370: function s:NetrwUnMarkFile(islocal)
+
+line 6393: 
+
+line 6394: " s:NetrwMenu: generates the menu for gvim and netrw {{{2
+
+line 6395: function s:NetrwMenu(domenu)
+
+line 6491: 
+
+line 6492: " s:NetrwObtain: obtain file under cursor or from markfile list {{{2
+
+line 6493: "                Used by the O maps (as <SID>NetrwObtain())
+
+line 6494: function s:NetrwObtain(islocal)
+
+line 6507: 
+
+line 6508: " s:NetrwPrevWinOpen: open file/directory in previous window.  {{{2
+
+line 6509: "   If there's only one window, then the window will first be split.
+
+line 6510: "   Returns:
+
+line 6511: "     choice = 0 : didn't have to choose
+
+line 6512: "     choice = 1 : saved modified file in window first
+
+line 6513: "     choice = 2 : didn't save modified file, opened window
+
+line 6514: "     choice = 3 : cancel open
+
+line 6515: function s:NetrwPrevWinOpen(islocal)
+
+line 6622: 
+
+line 6623: " s:NetrwUpload: load fname to tgt (used by NetrwMarkFileCopy()) {{{2
+
+line 6624: "                Always assumed to be local -> remote
+
+line 6625: "                call s:NetrwUpload(filename, target)
+
+line 6626: "                call s:NetrwUpload(filename, target, fromdirectory)
+
+line 6627: function s:NetrwUpload(fname,tgt,...)
+
+line 6782: 
+
+line 6783: " s:NetrwPreview: supports netrw's "p" map {{{2
+
+line 6784: function s:NetrwPreview(path) range
+
+line 6829: 
+
+line 6830: " s:NetrwRefresh: {{{2
+
+line 6831: function s:NetrwRefresh(islocal,dirname)
+
+line 6871: 
+
+line 6872: " s:NetrwRefreshDir: refreshes a directory by name {{{2
+
+line 6873: "                    Called by NetrwMarkFileCopy()
+
+line 6874: "                    Interfaces to s:NetrwRefresh() and s:LocalBrowseRefresh()
+
+line 6875: function s:NetrwRefreshDir(islocal,dirname)
+
+line 6896: 
+
+line 6897: " s:NetrwSetChgwin: set g:netrw_chgwin; a <cr> will use the specified
+
+line 6898: " window number to do its editing in.
+
+line 6899: " Supports   [count]C  where the count, if present, is used to specify
+
+line 6900: " a window to use for editing via the <cr> mapping.
+
+line 6901: function s:NetrwSetChgwin(...)
+
+line 6915: 
+
+line 6916: " s:NetrwSetSort: sets up the sort based on the g:netrw_sort_sequence {{{2
+
+line 6917: "          What this function does is to compute a priority for the patterns
+
+line 6918: "          in the g:netrw_sort_sequence.  It applies a substitute to any
+
+line 6919: "          "files" that satisfy each pattern, putting the priority / in
+
+line 6920: "          front.  An "*" pattern handles the default priority.
+
+line 6921: function s:NetrwSetSort()
+
+line 6984: 
+
+line 6985: " s:NetrwSetTgt: sets the target to the specified choice index {{{2
+
+line 6986: "    Implements [count]Tb  (bookhist<b>)
+
+line 6987: "               [count]Th  (bookhist<h>)
+
+line 6988: "               See :help netrw-qb for how to make the choice.
+
+line 6989: function s:NetrwSetTgt(islocal,bookhist,choice)
+
+line 7018: 
+
+line 7019: " s:NetrwSortStyle: change sorting style (name - time - size - exten) and refresh display {{{2
+
+line 7020: function s:NetrwSortStyle(islocal)
+
+line 7029: 
+
+line 7030: " s:NetrwSplit: mode {{{2
+
+line 7031: "           =0 : net   and o
+
+line 7032: "           =1 : net   and t
+
+line 7033: "           =2 : net   and v
+
+line 7034: "           =3 : local and o
+
+line 7035: "           =4 : local and t
+
+line 7036: "           =5 : local and v
+
+line 7037: function s:NetrwSplit(mode)
+
+line 7130: 
+
+line 7131: " s:NetrwTgtMenu: {{{2
+
+line 7132: function s:NetrwTgtMenu()
+
+line 7185: 
+
+line 7186: " s:NetrwTreeDir: determine tree directory given current cursor position {{{2
+
+line 7187: " (full path directory with trailing slash returned)
+
+line 7188: function s:NetrwTreeDir(islocal)
+
+line 7244: 
+
+line 7245: " s:NetrwTreeDisplay: recursive tree display {{{2
+
+line 7246: function s:NetrwTreeDisplay(dir,depth)
+
+line 7318: 
+
+line 7319: " s:NetrwRefreshTreeDict: updates the contents information for a tree (w:netrw_treedict) {{{2
+
+line 7320: function s:NetrwRefreshTreeDict(dir)
+
+line 7347: 
+
+line 7348: " s:NetrwTreeListing: displays tree listing from treetop on down, using NetrwTreeDisplay() {{{2
+
+line 7349: "                     Called by s:PerformListing()
+
+line 7350: function s:NetrwTreeListing(dirname)
+
+line 7401: 
+
+line 7402: " s:NetrwTreePath: returns path to current file/directory in tree listing {{{2
+
+line 7403: "                  Normally, treetop is w:netrw_treetop, but a
+
+line 7404: "                  user of the function ( netrw#SetTreetop() )
+
+line 7405: "                  wipes that out prior to calling this function
+
+line 7406: function s:NetrwTreePath(treetop)
+
+line 7442: 
+
+line 7443: " s:NetrwWideListing: {{{2
+
+line 7444: function s:NetrwWideListing()
+
+line 7522: 
+
+line 7523: " s:PerformListing: {{{2
+
+line 7524: function s:PerformListing(islocal)
+
+line 7750: 
+
+line 7751: " s:SetupNetrwStatusLine: {{{2
+
+line 7752: function s:SetupNetrwStatusLine(statline)
+
+line 7789: 
+
+line 7790: "  Remote Directory Browsing Support:  {{{1
+
+line 7791: 
+
+line 7792: " s:NetrwRemoteFtpCmd: unfortunately, not all ftp servers honor options for ls {{{2
+
+line 7793: "  This function assumes that a long listing will be received.  Size, time,
+
+line 7794: "  and reverse sorts will be requested of the server but not otherwise
+
+line 7795: "  enforced here.
+
+line 7796: function s:NetrwRemoteFtpCmd(path,listcmd)
+
+line 7918: 
+
+line 7919: " s:NetrwRemoteListing: {{{2
+
+line 7920: function s:NetrwRemoteListing()
+
+line 8082: 
+
+line 8083: " s:NetrwRemoteRm: remove/delete a remote file or directory {{{2
+
+line 8084: function s:NetrwRemoteRm(usrhost,path) range
+
+line 8126: 
+
+line 8127: " s:NetrwRemoteRmFile: {{{2
+
+line 8128: function s:NetrwRemoteRmFile(path,rmfile,all)
+
+line 8224: 
+
+line 8225: " s:NetrwRemoteRename: rename a remote file or directory {{{2
+
+line 8226: function s:NetrwRemoteRename(usrhost,path) range
+
+line 8291: 
+
+line 8292: "  Local Directory Browsing Support:    {{{1
+
+line 8293: 
+
+line 8294: " netrw#FileUrlEdit: handles editing file://* files {{{2
+
+line 8295: "   Should accept:   file://localhost/etc/fstab
+
+line 8296: "                    file:///etc/fstab
+
+line 8297: "                    file:///c:/WINDOWS/clock.avi
+
+line 8298: "                    file:///c|/WINDOWS/clock.avi
+
+line 8299: "                    file://localhost/c:/WINDOWS/clock.avi
+
+line 8300: "                    file://localhost/c|/WINDOWS/clock.avi
+
+line 8301: "                    file://c:/foo.txt
+
+line 8302: "                    file:///c:/foo.txt
+
+line 8303: " and %XX (where X is [0-9a-fA-F] is converted into a character with the given hexadecimal value
+
+line 8304: function netrw#FileUrlEdit(fname)
+
+line 8329: 
+
+line 8330: " netrw#LocalBrowseCheck: {{{2
+
+line 8331: function netrw#LocalBrowseCheck(dirname)
+
+line 8377: 
+
+line 8378: " s:LocalBrowseRefresh: this function is called after a user has {{{2
+
+line 8379: " performed any shell command.  The idea is to cause all local-browsing
+
+line 8380: " buffers to be refreshed after a user has executed some shell command,
+
+line 8381: " on the chance that s/he removed/created a file/directory with it.
+
+line 8382: function s:LocalBrowseRefresh()
+
+line 8438: 
+
+line 8439: " s:LocalFastBrowser: handles setting up/taking down fast browsing for the local browser {{{2
+
+line 8440: "
+
+line 8441: "     g:netrw_    Directory Is
+
+line 8442: "     fastbrowse  Local  Remote
+
+line 8443: "  slow   0         D      D      D=Deleting a buffer implies it will not be re-used (slow)
+
+line 8444: "  med    1         D      H      H=Hiding a buffer implies it may be re-used        (fast)
+
+line 8445: "  fast   2         H      H
+
+line 8446: "
+
+line 8447: "  Deleting a buffer means that it will be re-loaded when examined, hence "slow".
+
+line 8448: "  Hiding   a buffer means that it will be re-used   when examined, hence "fast".
+
+line 8449: "                       (re-using a buffer may not be as accurate)
+
+line 8450: "
+
+line 8451: "  s:netrw_events : doesn't exist, s:LocalFastBrowser() will install autocmds with medium-speed or fast browsing
+
+line 8452: "                   =1: autocmds installed, but ignore next FocusGained event to avoid initial double-refresh of listing.
+
+line 8453: "                       BufEnter may be first event, then a FocusGained event.  Ignore the first FocusGained event.
+
+line 8454: "                       If :Explore used: it sets s:netrw_events to 2, so no FocusGained events are ignored.
+
+line 8455: "                   =2: autocmds installed (doesn't ignore any FocusGained events)
+
+line 8456: function s:LocalFastBrowser()
+
+line 8495: 
+
+line 8496: function s:NetrwLocalListingList(dirname,setmaxfilenamelen)
+
+line 8597: 
+
+line 8598: " s:NetrwLocalExecute: uses system() to execute command under cursor ("X" command support) {{{2
+
+line 8599: function s:NetrwLocalExecute(cmd)
+
+line 8619: 
+
+line 8620: " s:NetrwLocalRename: rename a local file or directory {{{2
+
+line 8621: function s:NetrwLocalRename(path) range
+
+line 8716: 
+
+line 8717: " s:NetrwLocalRm: {{{2
+
+line 8718: function s:NetrwLocalRm(path) range
+
+line 8783: 
+
+line 8784: " s:NetrwLocalRmFile: remove file fname given the path {{{2
+
+line 8785: "                     Give confirmation prompt unless all==1
+
+line 8786: function s:NetrwLocalRmFile(path, fname, all)
+
+line 8835: 
+
+line 8836: " Support Functions: {{{1
+
+line 8837: 
+
+line 8838: " netrw#Call: allows user-specified mappings to call internal netrw functions {{{2
+
+line 8839: function netrw#Call(funcname,...)
+
+line 8842: 
+
+line 8843: " netrw#Expose: allows UserMaps and pchk to look at otherwise script-local variables {{{2
+
+line 8844: "               I expect this function to be used in
+
+line 8845: "                 :PChkAssert netrw#Expose("netrwmarkfilelist")
+
+line 8846: "               for example.
+
+line 8847: function netrw#Expose(varname)
+
+line 8868: 
+
+line 8869: " netrw#Modify: allows UserMaps to set (modify) script-local variables {{{2
+
+line 8870: function netrw#Modify(varname,newvalue)
+
+line 8873: 
+
+line 8874: "  netrw#RFC2396: converts %xx into characters {{{2
+
+line 8875: function netrw#RFC2396(fname)
+
+line 8878: 
+
+line 8879: " netrw#UserMaps: supports user-specified maps {{{2
+
+line 8880: "                 see :help function()
+
+line 8881: "
+
+line 8882: "                 g:Netrw_UserMaps is a List with members such as:
+
+line 8883: "                       [[keymap sequence, function reference],...]
+
+line 8884: "
+
+line 8885: "                 The referenced function may return a string,
+
+line 8886: "                       refresh : refresh the display
+
+line 8887: "                       -other- : this string will be executed
+
+line 8888: "                 or it may return a List of strings.
+
+line 8889: "
+
+line 8890: "                 Each keymap-sequence will be set up with a nnoremap
+
+line 8891: "                 to invoke netrw#UserMaps(a:islocal).
+
+line 8892: "                 Related functions:
+
+line 8893: "                   netrw#Expose(varname)          -- see s:varname variables
+
+line 8894: "                   netrw#Modify(varname,newvalue) -- modify value of s:varname variable
+
+line 8895: "                   netrw#Call(funcname,...)       -- call internal netrw function with optional arguments
+
+line 8896: function netrw#UserMaps(islocal)
+
+line 8910: 
+
+line 8911: " s:NetrwBadd: adds marked files to buffer list or vice versa {{{2
+
+line 8912: "              cb : bl2mf=0  add marked files to buffer list
+
+line 8913: "              cB : bl2mf=1  use bufferlist to mark files
+
+line 8914: "              (mnemonic: cb = copy (marked files) to buffer list)
+
+line 8915: function s:NetrwBadd(islocal,bl2mf)
+
+line 8935: 
+
+line 8936: " s:DeleteBookmark: deletes a file/directory from Netrw's bookmark system {{{2
+
+line 8937: "   Related Functions: s:MakeBookmark() s:NetrwBookHistHandler() s:NetrwBookmark()
+
+line 8938: function s:DeleteBookmark(fname)
+
+line 8959: 
+
+line 8960: " s:FileReadable: o/s independent filereadable {{{2
+
+line 8961: function s:FileReadable(fname)
+
+line 8970: 
+
+line 8971: "  s:GetTempfile: gets a tempname that'll work for various o/s's {{{2
+
+line 8972: "                 Places correct suffix on end of temporary filename,
+
+line 8973: "                 using the suffix provided with fname
+
+line 8974: function s:GetTempfile(fname)
+
+line 9028: 
+
+line 9029: " s:MakeSshCmd: transforms input command using USEPORT HOSTNAME into {{{2
+
+line 9030: "               a correct command for use with a system() call
+
+line 9031: function s:MakeSshCmd(sshcmd)
+
+line 9046: 
+
+line 9047: " s:MakeBookmark: enters a bookmark into Netrw's bookmark system {{{2
+
+line 9048: " Note that bookmark paths should always be absolute.
+
+line 9049: function s:MakeBookmark(fname)
+
+line 9075: 
+
+line 9076: " s:MergeBookmarks: merge current bookmarks with saved bookmarks {{{2
+
+line 9077: function s:MergeBookmarks()
+
+line 9085: 
+
+line 9086: " s:NetrwBMShow: {{{2
+
+line 9087: function s:NetrwBMShow()
+
+line 9102: 
+
+line 9103: " s:NetrwCursor: responsible for setting cursorline/cursorcolumn based upon g:netrw_cursor {{{2
+
+line 9104: function s:NetrwCursor(editfile)
+
+line 9162: 
+
+line 9163: " s:RestoreCursorline: restores cursorline/cursorcolumn to original user settings {{{2
+
+line 9164: function s:RestoreCursorline()
+
+line 9172: 
+
+line 9173: " s:RestoreRegister: restores all registers given in the dict {{{2
+
+line 9174: function s:RestoreRegister(dict)
+
+line 9182: 
+
+line 9183: " s:NetrwEnew: opens a new buffer, passes netrw buffer variables through {{{2
+
+line 9184: function s:NetrwEnew(...)
+
+line 9255: 
+
+line 9256: " s:NetrwInsureWinVars: insure that a netrw buffer has its w: variables in spite of a wincmd v or s {{{2
+
+line 9257: function s:NetrwInsureWinVars()
+
+line 9279: 
+
+line 9280: " s:NetrwLcd: handles changing the (local) directory {{{2
+
+line 9281: "   Returns: 0=success
+
+line 9282: "           -1=failed
+
+line 9283: function s:NetrwLcd(newdir)
+
+line 9315: 
+
+line 9316: " s:NetrwSaveWordPosn: used to keep cursor on same word after refresh, {{{2
+
+line 9317: " changed sorting, etc.  Also see s:NetrwRestoreWordPosn().
+
+line 9318: function s:NetrwSaveWordPosn()
+
+line 9321: 
+
+line 9322: " s:NetrwHumanReadable: takes a number and makes it "human readable" {{{2
+
+line 9323: "                       1000 -> 1K, 1000000 -> 1M, 1000000000 -> 1G
+
+line 9324: function s:NetrwHumanReadable(sz)
+
+line 9362: 
+
+line 9363: " s:NetrwRestoreWordPosn: used to keep cursor on same word after refresh, {{{2
+
+line 9364: "  changed sorting, etc.  Also see s:NetrwSaveWordPosn().
+
+line 9365: function s:NetrwRestoreWordPosn()
+
+line 9368: 
+
+line 9369: " s:RestoreBufVars: {{{2
+
+line 9370: function s:RestoreBufVars()
+
+line 9380: 
+
+line 9381: " s:RemotePathAnalysis: {{{2
+
+line 9382: function s:RemotePathAnalysis(dirname)
+
+line 9400: 
+
+line 9401: " s:RemoteSystem: runs a command on a remote host using ssh {{{2
+
+line 9402: "                 Returns status
+
+line 9403: " Runs system() on
+
+line 9404: "    [cd REMOTEDIRPATH;] a:cmd
+
+line 9405: " Note that it doesn't do netrw#os#Escape(a:cmd)!
+
+line 9406: function s:RemoteSystem(cmd)
+
+line 9424: 
+
+line 9425: " s:RestoreWinVars: (used by Explore() and NetrwSplit()) {{{2
+
+line 9426: function s:RestoreWinVars()
+
+line 9446: 
+
+line 9447: " s:Rexplore: implements returning from a buffer to a netrw directory {{{2
+
+line 9448: "
+
+line 9449: "             s:SetRexDir() sets up <2-leftmouse> maps (if g:netrw_retmap
+
+line 9450: "             is true) and a command, :Rexplore, which call this function.
+
+line 9451: "
+
+line 9452: "             s:netrw_posn is set up by s:NetrwBrowseChgDir()
+
+line 9453: "
+
+line 9454: "             s:rexposn_BUFNR used to save/restore cursor position
+
+line 9455: function s:NetrwRexplore(islocal,dirname)
+
+line 9501: 
+
+line 9502: " s:SaveBufVars: save selected b: variables to s: variables {{{2
+
+line 9503: "                use s:RestoreBufVars() to restore b: variables from s: variables
+
+line 9504: function s:SaveBufVars()
+
+line 9514: 
+
+line 9515: " s:SavePosn: saves position associated with current buffer into a dictionary {{{2
+
+line 9516: function s:SavePosn(posndict)
+
+line 9525: 
+
+line 9526: " s:RestorePosn: restores position associated with current buffer using dictionary {{{2
+
+line 9527: function s:RestorePosn(posndict)
+
+line 9539: 
+
+line 9540: " s:SaveWinVars: (used by Explore() and NetrwSplit()) {{{2
+
+line 9541: function s:SaveWinVars()
+
+line 9561: 
+
+line 9562: " s:SetBufWinVars: (used by NetrwBrowse() and LocalBrowseCheck()) {{{2
+
+line 9563: "   To allow separate windows to have their own activities, such as
+
+line 9564: "   Explore **/pattern, several variables have been made window-oriented.
+
+line 9565: "   However, when the user splits a browser window (ex: ctrl-w s), these
+
+line 9566: "   variables are not inherited by the new window.  SetBufWinVars() and
+
+line 9567: "   UseBufWinVars() get around that.
+
+line 9568: function s:SetBufWinVars()
+
+line 9580: 
+
+line 9581: " s:SetRexDir: set directory for :Rexplore {{{2
+
+line 9582: function s:SetRexDir(islocal,dirname)
+
+line 9587: 
+
+line 9588: " s:ShowLink: used to modify thin and tree listings to show links {{{2
+
+line 9589: function s:ShowLink()
+
+line 9610: 
+
+line 9611: " s:ShowStyle: {{{2
+
+line 9612: function s:ShowStyle()
+
+line 9630: 
+
+line 9631: " s:TreeListMove: supports [[, ]], [], and ][ in tree mode {{{2
+
+line 9632: function s:TreeListMove(dir)
+
+line 9658: 
+
+line 9659: " s:UpdateBuffersMenu: does emenu Buffers.Refresh (but due to locale, the menu item may not be called that) {{{2
+
+line 9660: "                      The Buffers.Refresh menu calls s:BMShow(); unfortunately, that means that that function
+
+line 9661: "                      can't be called except via emenu.  But due to locale, that menu line may not be called
+
+line 9662: "                      Buffers.Refresh; hence, s:NetrwBMShow() utilizes a "cheat" to call that function anyway.
+
+line 9663: function s:UpdateBuffersMenu()
+
+line 9673: 
+
+line 9674: " s:UseBufWinVars: (used by NetrwBrowse() and LocalBrowseCheck() {{{2
+
+line 9675: "              Matching function to s:SetBufWinVars()
+
+line 9676: function s:UseBufWinVars()
+
+line 9688: 
+
+line 9689: " s:UserMaps: supports user-defined UserMaps {{{2
+
+line 9690: "               * calls a user-supplied funcref(islocal,curdir)
+
+line 9691: "               * interprets result
+
+line 9692: "             See netrw#UserMaps()
+
+line 9693: function s:UserMaps(islocal,funcname)
+
+line 9719: 
+
+line 9720: " Deprecated: {{{1
+
+line 9721: 
+
+line 9722: " }}}
+
+line 9723: " Settings Restoration: {{{1
+
+line 9724: 
+
+line 9725: let &cpo= s:keepcpo
+
+line 9726: unlet s:keepcpo
+
+line 9727: 
+
+line 9728: " }}}
+
+line 9729: " vim:ts=8 sts=4 sw=4 et fdm=marker
+
+finished sourcing N:\runtime\pack\dist\opt\netrw\autoload\netrw.vim
+continuing in N:\src\NPROBE.EX
+calling netrw#Explore(0, 0, 0, '~')
+
+line 1:   if !exists("b:netrw_curdir")
+
+line 2:     let b:netrw_curdir= netrw#fs#Cwd(0)
+
+Searching for "autoload/netrw/fs.vim" in "N:/runtime,N:\runtime\pack\dist\opt\netrw"
+Searching for "N:/runtime\autoload/netrw/fs.vim"
+Searching for "N:\runtime\pack\dist\opt\netrw\autoload/netrw/fs.vim"
+line 2: sourcing "N:\runtime\pack\dist\opt\netrw\autoload\netrw\fs.vim"
+line 1: " FUNCTIONS IN THIS FILE ARE MEANT TO BE USED BY NETRW.VIM AND NETRW.VIM ONLY.
+
+line 2: " THESE FUNCTIONS DON'T COMMIT TO ANY BACKWARDS COMPATIBILITY. SO CHANGES AND
+
+line 3: " BREAKAGES IF USED OUTSIDE OF NETRW.VIM ARE EXPECTED.
+
+line 4: 
+
+line 5: 
+
+line 6: " netrw#fs#PathJoin: Appends a new part to a path taking different systems into consideration {{{
+
+line 7: 
+
+line 8: function! netrw#fs#PathJoin(...)
+
+line 22: 
+
+line 23: " }}}
+
+line 24: " netrw#fs#ComposePath: Appends a new part to a path taking different systems into consideration {{{
+
+line 25: 
+
+line 26: function! netrw#fs#ComposePath(base, subdir)
+
+line 72: 
+
+line 73: " }}}
+
+line 74: " netrw#fs#AbsPath: returns the full path to a directory and/or file {{{
+
+line 75: 
+
+line 76: function! netrw#fs#AbsPath(path)
+
+line 86: 
+
+line 87: " }}}
+
+line 88: " netrw#fs#Cwd: get the current directory. {{{
+
+line 89: "   Change backslashes to forward slashes, if any.
+
+line 90: "   If doesc is true, escape certain troublesome characters
+
+line 91: 
+
+line 92: function! netrw#fs#Cwd(doesc)
+
+line 105: 
+
+line 106: " }}}
+
+line 107: " netrw#fs#Glob: does glob() if local, remote listing otherwise {{{
+
+line 108: "     direntry: this is the name of the directory.  Will be fnameescape'd to prevent wildcard handling by glob()
+
+line 109: "     expr    : this is the expression to follow the directory.  Will use netrw#fs#ComposePath()
+
+line 110: "     pare    =1: remove the current directory from the resulting glob() filelist
+
+line 111: "             =0: leave  the current directory   in the resulting glob() filelist
+
+line 112: 
+
+line 113: function! netrw#fs#Glob(direntry, expr, pare)
+
+line 142: 
+
+line 143: " }}}
+
+line 144: " netrw#fs#WinPath: tries to insure that the path is windows-acceptable, whether cygwin is used or not {{{
+
+line 145: 
+
+line 146: function! netrw#fs#WinPath(path)
+
+line 162: 
+
+line 163: " }}}
+
+line 164: " netrw#fs#Remove: deletes a file. {{{
+
+line 165: "           Uses Steve Hall's idea to insure that Windows paths stay
+
+line 166: "           acceptable.  No effect on Unix paths.
+
+line 167: 
+
+line 168: function! netrw#fs#Remove(path)
+
+line 186: 
+
+line 187: " }}}
+
+line 188: 
+
+line 189: " vim:ts=8 sts=4 sw=4 et fdm=marker
+
+finished sourcing N:\runtime\pack\dist\opt\netrw\autoload\netrw\fs.vim
+continuing in netrw#Explore
+calling netrw#fs#Cwd(0)
+
+line 1:     let curdir = substitute(getcwd(), '\\', '/', 'ge')
+
+line 2: 
+
+line 3:     if curdir !~ '[\/]$'
+
+line 4:         let curdir .= '/'
+
+line 5:     endif
+
+line 6: 
+
+line 7:     if a:doesc
+
+line 8:         let curdir = fnameescape(curdir)
+
+line 9:     endif
+
+line 10: 
+
+line 11:     return curdir
+
+netrw#fs#Cwd returning 'N:/src/'
+
+continuing in netrw#Explore
+
+line 3:   endif
+
+line 4: 
+
+line 5:   " record current file for Rexplore's benefit
+
+line 6:   if &ft != "netrw"
+
+line 7:     let w:netrw_rexfile= expand("%:p")
+
+line 8:   endif
+
+line 9: 
+
+line 10:   " record current directory
+
+line 11:   let curdir     = simplify(b:netrw_curdir)
+
+line 12:   if !g:netrw_cygwin && (has("win32") || has("human68k"))
+
+line 13:     let curdir= substitute(curdir,'\','/','g')
+
+line 14:   endif
+
+line 15:   let curfiledir = substitute(expand("%:p"),'^\(.*[/\\]\)[^/\\]*$','\1','e')
+
+line 16:   if &buftype == "terminal"
+
+line 17:       let curfiledir = curdir
+
+line 18:   endif
+
+line 19: 
+
+line 20:   " using completion, directories with spaces in their names (thanks, Bill Gates, for a truly dumb idea)
+
+line 21:   " will end up with backslashes here.  Solution: strip off backslashes that precede white space and
+
+line 22:   " try Explore again.
+
+line 23:   if a:0 > 0
+
+line 24:     if a:1 =~ "\\\s" && !filereadable(s:NetrwFile(a:1)) && !isdirectory(s:NetrwFile(a:1))
+
+line 25:       let a1 = substitute(a:1, '\\\(\s\)', '\1', 'g')
+
+line 26:       if a1 != a:1
+
+line 27:         call netrw#Explore(a:indx, a:dosplit, a:style, a1)
+
+line 28:         return
+
+line 29:       endif
+
+line 30:     endif
+
+line 31:   endif
+
+line 32: 
+
+line 33:   " save registers
+
+line 34:   if has("clipboard") && g:netrw_clipboard
+
+line 35:     sil! let keepregstar = @*
+
+line 36:     sil! let keepregplus = @+
+
+line 37:   endif
+
+line 38:   sil! let keepregslash= @/
+
+line 39: 
+
+line 40:   " if   dosplit
+
+line 41:   " -or- buffer is not a terminal AND file has been modified AND file not hidden when abandoned
+
+line 42:   " -or- Texplore used
+
+line 43:   if a:dosplit || (&buftype != "terminal" && &modified && &hidden == 0 && &bufhidden != "hide") || a:style == 6
+
+line 44:     call s:SaveWinVars()
+
+line 45:     let winsz= g:netrw_winsize
+
+line 46:     if a:indx > 0
+
+line 47:       let winsz= a:indx
+
+line 48:     endif
+
+line 49: 
+
+line 50:     if a:style == 0      " Explore, Sexplore
+
+line 51:       let winsz= (winsz > 0)? (winsz*winheight(0))/100 : -winsz
+
+line 52:       if winsz == 0|let winsz= ""|endif
+
+line 52: let winsz= ""|endif
+
+line 52: endif
+
+line 53:       exe "noswapfile ".(g:netrw_alto ? "below " : "above ").winsz."wincmd s"
+
+line 54: 
+
+line 55:     elseif a:style == 1  " Explore!, Sexplore!
+
+line 56:       let winsz= (winsz > 0)? (winsz*winwidth(0))/100 : -winsz
+
+line 57:       if winsz == 0|let winsz= ""|endif
+
+line 57: let winsz= ""|endif
+
+line 57: endif
+
+line 58:       exe "keepalt noswapfile ".(g:netrw_altv ? "rightbelow " : "leftabove ").winsz."wincmd v"
+
+line 59: 
+
+line 60:     elseif a:style == 2  " Hexplore
+
+line 61:       let winsz= (winsz > 0)? (winsz*winheight(0))/100 : -winsz
+
+line 62:       if winsz == 0|let winsz= ""|endif
+
+line 62: let winsz= ""|endif
+
+line 62: endif
+
+line 63:       exe "keepalt noswapfile ".(g:netrw_alto ? "below " : "above ").winsz."wincmd s"
+
+line 64: 
+
+line 65:     elseif a:style == 3  " Hexplore!
+
+line 66:       let winsz= (winsz > 0)? (winsz*winheight(0))/100 : -winsz
+
+line 67:       if winsz == 0|let winsz= ""|endif
+
+line 67: let winsz= ""|endif
+
+line 67: endif
+
+line 68:       exe "keepalt noswapfile ".(!g:netrw_alto ? "below " : "above ").winsz."wincmd s"
+
+line 69: 
+
+line 70:     elseif a:style == 4  " Vexplore
+
+line 71:       let winsz= (winsz > 0)? (winsz*winwidth(0))/100 : -winsz
+
+line 72:       if winsz == 0|let winsz= ""|endif
+
+line 72: let winsz= ""|endif
+
+line 72: endif
+
+line 73:       exe "keepalt noswapfile ".(g:netrw_altv ? "rightbelow " : "leftabove ").winsz."wincmd v"
+
+line 74: 
+
+line 75:     elseif a:style == 5  " Vexplore!
+
+line 76:       let winsz= (winsz > 0)? (winsz*winwidth(0))/100 : -winsz
+
+line 77:       if winsz == 0|let winsz= ""|endif
+
+line 77: let winsz= ""|endif
+
+line 77: endif
+
+line 78:       exe "keepalt noswapfile ".(!g:netrw_altv ? "rightbelow " : "leftabove ").winsz."wincmd v"
+
+line 79: 
+
+line 80:     elseif a:style == 6  " Texplore
+
+line 81:       call s:SaveBufVars()
+
+line 82:       exe "keepalt tabnew ".fnameescape(curdir)
+
+line 83:       call s:RestoreBufVars()
+
+line 84:     endif
+
+line 85:     call s:RestoreWinVars()
+
+line 86:   endif
+
+line 87:   NetrwKeepj norm! 0
+
+line 87: keepj norm! 0
+
+line 88: 
+
+line 89:   if a:0 > 0
+
+line 90:     if a:1 =~ '^\~' && (has("unix") || (has("win32") || has("human68k")) || g:netrw_cygwin)
+
+line 91:       let dirname= simplify(substitute(a:1,'^\~',escape(expand("$HOME"),'\&~'),''))
+
+line 92:     elseif a:1 == '.'
+
+line 93:       let dirname= simplify(exists("b:netrw_curdir")? b:netrw_curdir : getcwd())
+
+line 94:       if dirname !~ '/$'
+
+line 95:         let dirname= dirname."/"
+
+line 96:       endif
+
+line 97:     elseif a:1 =~ '\$'
+
+line 98:       let dirname= simplify(expand(a:1))
+
+line 99:     elseif a:1 !~ '^\*\{1,2}/' && a:1 !~ '^\a\{3,}://'
+
+line 100:       let dirname= simplify(a:1)
+
+line 101:     else
+
+line 102:       let dirname= a:1
+
+line 103:     endif
+
+line 104:   else
+
+line 105:     " clear explore
+
+line 106:     call s:NetrwClearExplore()
+
+line 107:     return
+
+line 108:   endif
+
+line 109:   " Win32: Use forward slashes
+
+line 110:   if !g:netrw_cygwin && (has("win32") || has("human68k"))
+
+line 111:     let dirname= substitute(dirname,'\','/','g')
+
+line 112:   endif
+
+line 113: 
+
+line 114:   if dirname =~ '\.\./\=$'
+
+line 115:     let dirname= simplify(fnamemodify(dirname,':p:h'))
+
+line 116:   elseif dirname =~ '\.\.' || dirname == '.'
+
+line 117:     let dirname= simplify(fnamemodify(dirname,':p'))
+
+line 118:   endif
+
+line 119: 
+
+line 120:   if dirname =~ '^\*//'
+
+line 121:     " starpat=1: Explore *//pattern   (current directory only search for files containing pattern)
+
+line 122:     let pattern= substitute(dirname,'^\*//\(.*\)$','\1','')
+
+line 123:     let starpat= 1
+
+line 124:     if &hls | let keepregslash= s:ExplorePatHls(pattern) | endif
+
+line 124:  let keepregslash= s:ExplorePatHls(pattern) | endif
+
+line 124:  endif
+
+line 125: 
+
+line 126:   elseif dirname =~ '^\*\*//'
+
+line 127:     " starpat=2: Explore **//pattern  (recursive descent search for files containing pattern)
+
+line 128:     let pattern= substitute(dirname,'^\*\*//','','')
+
+line 129:     let starpat= 2
+
+line 130: 
+
+line 131:   elseif dirname =~ '/\*\*/'
+
+line 132:     " handle .../**/.../filepat
+
+line 133:     let prefixdir= substitute(dirname,'^\(.\{-}\)\*\*.*$','\1','')
+
+line 134:     if prefixdir =~ '^/' || (prefixdir =~ '^\a:/' && (has("win32") || has("human68k")))
+
+line 135:       let b:netrw_curdir = prefixdir
+
+line 136:     else
+
+line 137:       let b:netrw_curdir= getcwd().'/'.prefixdir
+
+line 138:     endif
+
+line 139:     let dirname= substitute(dirname,'^.\{-}\(\*\*/.*\)$','\1','')
+
+line 140:     let starpat= 4
+
+line 141: 
+
+line 142:   elseif dirname =~ '^\*/'
+
+line 143:     " case starpat=3: Explore */filepat   (search in current directory for filenames matching filepat)
+
+line 144:     let starpat= 3
+
+line 145: 
+
+line 146:   elseif dirname=~ '^\*\*/'
+
+line 147:     " starpat=4: Explore **/filepat  (recursive descent search for filenames matching filepat)
+
+line 148:     let starpat= 4
+
+line 149: 
+
+line 150:   else
+
+line 151:     let starpat= 0
+
+line 152:   endif
+
+line 153: 
+
+line 154:   if starpat == 0 && a:indx >= 0
+
+line 155:     if dirname == ""
+
+line 156:       let dirname= curfiledir
+
+line 157:     endif
+
+line 158:     " [Explore Hexplore Vexplore Sexplore] [dirname]
+
+line 159:     if dirname =~# '^scp://' || dirname =~ '^ftp://'
+
+line 160:       call netrw#Nread(2,dirname)
+
+line 161:     else
+
+line 162:       if dirname == ""
+
+line 163:         let dirname= netrw#fs#Cwd(0)
+
+line 164:       elseif (has("win32") || has("human68k")) && !g:netrw_cygwin
+
+line 165:         " Windows : check for a drive specifier, or else for a remote share name ('\\Foo' or '//Foo',
+
+line 166:         " depending on whether backslashes have been converted to forward slashes by earlier code).
+
+line 167:         if dirname !~ '^[a-zA-Z]:' && dirname !~ '^\\\\\w\+' && dirname !~ '^//\w\+'
+
+line 168:           let dirname= b:netrw_curdir."/".dirname
+
+line 169:         endif
+
+line 170:       elseif dirname !~ '^/'
+
+line 171:         let dirname= b:netrw_curdir."/".dirname
+
+line 172:       endif
+
+line 173:       call netrw#LocalBrowseCheck(dirname)
+
+calling netrw#LocalBrowseCheck('N:/src/XfakeHOME')
+
+line 1:     " This function is called by netrwPlugin.vim's s:LocalBrowseCheck(), s:NetrwRexplore(),
+
+line 2:     " and by <cr> when atop a listed file/directory (via a buffer-local map)
+
+line 3:     "
+
+line 4:     " unfortunate interaction -- split window debugging can't be used here, must use
+
+line 5:     "                            D-echoRemOn or D-echoTabOn as the BufEnter event triggers
+
+line 6:     "                            another call to LocalBrowseCheck() when attempts to write
+
+line 7:     "                            to the DBG buffer are made.
+
+line 8:     "
+
+line 9:     " The &ft == "netrw" test was installed because the BufEnter event
+
+line 10:     " would hit when re-entering netrw windows, creating unexpected
+
+line 11:     " refreshes (and would do so in the middle of NetrwSaveOptions(), too)
+
+line 12:     " getting E930: Cannot use :redir inside execute
+
+line 13: 
+
+line 14:     let ykeep= @@
+
+line 15:     if isdirectory(s:NetrwFile(a:dirname))
+
+calling <SNR>19_NetrwFile('N:/src/XfakeHOME')
+
+line 1: 
+
+line 2:     " clean up any leading treedepthstring
+
+line 3:     if exists("w:netrw_liststyle") && w:netrw_liststyle == s:TREELIST
+
+line 4:         let fname= substitute(a:fname,'^'.s:treedepthstring.'\+','','')
+
+line 5:     else
+
+line 6:         let fname= a:fname
+
+line 7:     endif
+
+line 8: 
+
+line 9:     if g:netrw_keepdir
+
+line 10:         " vim's idea of the current directory possibly may differ from netrw's
+
+line 11:         if !exists("b:netrw_curdir")
+
+line 12:             let b:netrw_curdir= getcwd()
+
+line 13:         endif
+
+line 14: 
+
+line 15:         if !g:netrw_cygwin && (has("win32") || has("human68k"))
+
+line 16:             if isabsolutepath(fname)
+
+line 17:                 " windows, but full path given
+
+line 18:                 let ret= fname
+
+line 19:             else
+
+line 20:                 " windows, relative path given
+
+line 21:                 let ret= netrw#fs#ComposePath(b:netrw_curdir,fname)
+
+line 22:             endif
+
+line 23: 
+
+line 24:         elseif fname =~ '^/'
+
+line 25:             " not windows, full path given
+
+line 26:             let ret= fname
+
+line 27:         else
+
+line 28:             " not windows, relative path given
+
+line 29:             let ret= netrw#fs#ComposePath(b:netrw_curdir,fname)
+
+line 30:         endif
+
+line 31:     else
+
+line 32:         " vim and netrw agree on the current directory
+
+line 33:         let ret= fname
+
+line 34:     endif
+
+line 35: 
+
+line 36:     return ret
+
+<SNR>19_NetrwFile returning 'N:/src/XfakeHOME'
+
+continuing in netrw#LocalBrowseCheck
+
+line 16: 
+
+line 17:         if &ft != "netrw" || (exists("b:netrw_curdir") && b:netrw_curdir != a:dirname) || g:netrw_fastbrowse <= 1
+
+line 18:             sil! NetrwKeepj keepalt call s:NetrwBrowse(1,a:dirname)
+line 19: 
+
+line 20:         elseif &ft == "netrw" && line("$") == 1
+
+line 21:             sil! NetrwKeepj keepalt call s:NetrwBrowse(1,a:dirname)
+
+line 22: 
+
+line 23:         elseif exists("s:treeforceredraw")
+
+line 24:             unlet s:treeforceredraw
+
+line 25:             sil! NetrwKeepj keepalt call s:NetrwBrowse(1,a:dirname)
+
+line 26:         endif
+
+line 27:         return
+
+netrw#LocalBrowseCheck returning #0
+
+continuing in netrw#Explore
+
+line 174:     endif
+
+line 175:     if exists("w:netrw_bannercnt")
+
+line 176:       " done to handle P08-Ingelrest. :Explore will _Always_ go to the line just after the banner.
+
+line 177:       " If one wants to return the same place in the netrw window, use :Rex instead.
+
+line 178:       exe w:netrw_bannercnt
+
+line 178: 8
+
+../
+
+line 179:     endif
+
+line 180: 
+
+line 181: 
+
+line 182:   " starpat=1: Explore *//pattern  (current directory only search for files containing pattern)
+
+line 183:   " starpat=2: Explore **//pattern (recursive descent search for files containing pattern)
+
+line 184:   " starpat=3: Explore */filepat   (search in current directory for filenames matching filepat)
+
+line 185:   " starpat=4: Explore **/filepat  (recursive descent search for filenames matching filepat)
+
+line 186:   elseif a:indx <= 0
+
+line 187:     " Nexplore, Pexplore, Explore: handle starpat
+
+line 188:     if !mapcheck("<s-up>","n") && !mapcheck("<s-down>","n") && exists("b:netrw_curdir")
+
+line 189:       let s:didstarstar= 1
+
+line 190:       nnoremap <buffer> <silent> <s-up>   :Pexplore<cr>
+
+line 191:       nnoremap <buffer> <silent> <s-down> :Nexplore<cr>
+
+line 192:     endif
+
+line 193: 
+
+line 194:     if has("path_extra")
+
+line 195:       if !exists("w:netrw_explore_indx")
+
+line 196:         let w:netrw_explore_indx= 0
+
+line 197:       endif
+
+line 198: 
+
+line 199:       let indx = a:indx
+
+line 200: 
+
+line 201:       if indx == -1
+
+line 202:         " Nexplore
+
+line 203:         if !exists("w:netrw_explore_list") " sanity check
+
+line 204:           call netrw#msg#Notify('WARNING', 'using Nexplore or <s-down> improperly; see help for netrw-starstar')
+
+line 205:           if has("clipboard") && g:netrw_clipboard
+
+line 206:             if @* != keepregstar | sil! let @* = keepregstar | endif
+
+line 206:  sil! let @* = keepregstar | endif
+
+line 206:  endif
+
+line 207:             if @+ != keepregplus | sil! let @+ = keepregplus | endif
+
+line 207:  sil! let @+ = keepregplus | endif
+
+line 207:  endif
+
+line 208:           endif
+
+line 209:           sil! let @/ = keepregslash
+
+line 210:           return
+
+line 211:         endif
+
+line 212:         let indx= w:netrw_explore_indx
+
+line 213:         if indx < 0                        | let indx= 0                           | endif
+
+line 213:  let indx= 0                           | endif
+
+line 213:  endif
+
+line 214:         if indx >= w:netrw_explore_listlen | let indx= w:netrw_explore_listlen - 1 | endif
+
+line 214:  let indx= w:netrw_explore_listlen - 1 | endif
+
+line 214:  endif
+
+line 215:         let curfile= w:netrw_explore_list[indx]
+
+line 216:         while indx < w:netrw_explore_listlen && curfile == w:netrw_explore_list[indx]
+
+line 217:           let indx= indx + 1
+
+line 218:         endwhile
+
+line 219:         if indx >= w:netrw_explore_listlen | let indx= w:netrw_explore_listlen - 1 | endif
+
+line 219:  let indx= w:netrw_explore_listlen - 1 | endif
+
+line 219:  endif
+
+line 220: 
+
+line 221:       elseif indx == -2
+
+line 222:         " Pexplore
+
+line 223:         if !exists("w:netrw_explore_list") " sanity check
+
+line 224:           call netrw#msg#Notify('WARNING', 'using Pexplore or <s-up> improperly; see help for netrw-starstar')
+
+line 225:           if has("clipboard") && g:netrw_clipboard
+
+line 226:             if @* != keepregstar | sil! let @* = keepregstar | endif
+
+line 226:  sil! let @* = keepregstar | endif
+
+line 226:  endif
+
+line 227:             if @+ != keepregplus | sil! let @+ = keepregplus | endif
+
+line 227:  sil! let @+ = keepregplus | endif
+
+line 227:  endif
+
+line 228:           endif
+
+line 229:           sil! let @/ = keepregslash
+
+line 230:           return
+
+line 231:         endif
+
+line 232:         let indx= w:netrw_explore_indx
+
+line 233:         if indx < 0                        | let indx= 0                           | endif
+
+line 233:  let indx= 0                           | endif
+
+line 233:  endif
+
+line 234:         if indx >= w:netrw_explore_listlen | let indx= w:netrw_explore_listlen - 1 | endif
+
+line 234:  let indx= w:netrw_explore_listlen - 1 | endif
+
+line 234:  endif
+
+line 235:         let curfile= w:netrw_explore_list[indx]
+
+line 236:         while indx >= 0 && curfile == w:netrw_explore_list[indx]
+
+line 237:           let indx= indx - 1
+
+line 238:         endwhile
+
+line 239:         if indx < 0                        | let indx= 0                           | endif
+
+line 239:  let indx= 0                           | endif
+
+line 239:  endif
+
+line 240: 
+
+line 241:       else
+
+line 242:         " Explore -- initialize
+
+line 243:         " build list of files to Explore with Nexplore/Pexplore
+
+line 244:         NetrwKeepj keepalt call s:NetrwClearExplore()
+
+line 245:         let w:netrw_explore_indx= 0
+
+line 246:         if !exists("b:netrw_curdir")
+
+line 247:           let b:netrw_curdir= getcwd()
+
+line 248:         endif
+
+line 249: 
+
+line 250:         " switch on starpat to build the w:netrw_explore_list of files
+
+line 251:         if starpat == 1
+
+line 252:           " starpat=1: Explore *//pattern  (current directory only search for files containing pattern)
+
+line 253:           try
+
+line 254:             exe "NetrwKeepj noautocmd vimgrep /".pattern."/gj ".fnameescape(b:netrw_curdir)."/*"
+
+line 255:           catch /^Vim\%((\a\+)\)\=:E480/
+
+line 256:             call netrw#msg#Notify('WARNING', printf("no match with pattern<%s>", pattern))
+
+line 257:             return
+
+line 258:           endtry
+
+line 259:           let w:netrw_explore_list = s:NetrwExploreListUniq(map(getqflist(),'bufname(v:val.bufnr)'))
+
+line 260:           if &hls | let keepregslash= s:ExplorePatHls(pattern) | endif
+
+line 260:  let keepregslash= s:ExplorePatHls(pattern) | endif
+
+line 260:  endif
+
+line 261: 
+
+line 262:         elseif starpat == 2
+
+line 263:           " starpat=2: Explore **//pattern (recursive descent search for files containing pattern)
+
+line 264:           try
+
+line 265:             exe "sil NetrwKeepj noautocmd keepalt vimgrep /".pattern."/gj "."**/*"
+
+line 266:           catch /^Vim\%((\a\+)\)\=:E480/
+
+line 267:             call netrw#msg#Notify('WARNING', printf('no files matched pattern<%s>', pattern))
+
+line 268:             if &hls | let keepregslash= s:ExplorePatHls(pattern) | endif
+
+line 268:  let keepregslash= s:ExplorePatHls(pattern) | endif
+
+line 268:  endif
+
+line 269:             if has("clipboard") && g:netrw_clipboard
+
+line 270:               if @* != keepregstar | sil! let @* = keepregstar | endif
+
+line 270:  sil! let @* = keepregstar | endif
+
+line 270:  endif
+
+line 271:               if @+ != keepregplus | sil! let @+ = keepregplus | endif
+
+line 271:  sil! let @+ = keepregplus | endif
+
+line 271:  endif
+
+line 272:             endif
+
+line 273:             sil! let @/ = keepregslash
+
+line 274:             return
+
+line 275:           endtry
+
+line 276:           let s:netrw_curdir       = b:netrw_curdir
+
+line 277:           let w:netrw_explore_list = getqflist()
+
+line 278:           let w:netrw_explore_list = s:NetrwExploreListUniq(map(w:netrw_explore_list,'s:netrw_curdir."/".bufname(v:val.bufnr)'))
+
+line 279:           if &hls | let keepregslash= s:ExplorePatHls(pattern) | endif
+
+line 279:  let keepregslash= s:ExplorePatHls(pattern) | endif
+
+line 279:  endif
+
+line 280: 
+
+line 281:         elseif starpat == 3
+
+line 282:           " starpat=3: Explore */filepat   (search in current directory for filenames matching filepat)
+
+line 283:           let filepat= substitute(dirname,'^\*/','','')
+
+line 284:           let filepat= substitute(filepat,'^[%#<]','\\&','')
+
+line 285:           let w:netrw_explore_list= s:NetrwExploreListUniq(split(expand(b:netrw_curdir."/".filepat),'\n'))
+
+line 286:           if &hls | let keepregslash= s:ExplorePatHls(filepat) | endif
+
+line 286:  let keepregslash= s:ExplorePatHls(filepat) | endif
+
+line 286:  endif
+
+line 287: 
+
+line 288:         elseif starpat == 4
+
+line 289:           " starpat=4: Explore **/filepat  (recursive descent search for filenames matching filepat)
+
+line 290:           let w:netrw_explore_list= s:NetrwExploreListUniq(split(expand(b:netrw_curdir."/".dirname),'\n'))
+
+line 291:           if &hls | let keepregslash= s:ExplorePatHls(dirname) | endif
+
+line 291:  let keepregslash= s:ExplorePatHls(dirname) | endif
+
+line 291:  endif
+
+line 292:         endif " switch on starpat to build w:netrw_explore_list
+
+line 293: 
+
+line 294:         let w:netrw_explore_listlen = len(w:netrw_explore_list)
+
+line 295: 
+
+line 296:         if w:netrw_explore_listlen == 0 || (w:netrw_explore_listlen == 1 && w:netrw_explore_list[0] =~ '\*\*\/')
+
+line 297:           call netrw#msg#Notify('WARNING', 'no files matched')
+
+line 298:           if has("clipboard") && g:netrw_clipboard
+
+line 299:             if @* != keepregstar | sil! let @* = keepregstar | endif
+
+line 299:  sil! let @* = keepregstar | endif
+
+line 299:  endif
+
+line 300:             if @+ != keepregplus | sil! let @+ = keepregplus | endif
+
+line 300:  sil! let @+ = keepregplus | endif
+
+line 300:  endif
+
+line 301:           endif
+
+line 302:           sil! let @/ = keepregslash
+
+line 303:           return
+
+line 304:         endif
+
+line 305:       endif  " if indx ... endif
+
+line 306: 
+
+line 307:       " NetrwStatusLine support - for exploring support
+
+line 308:       let w:netrw_explore_indx= indx
+
+line 309: 
+
+line 310:       " wrap the indx around, but issue a note
+
+line 311:       if indx >= w:netrw_explore_listlen || indx < 0
+
+line 312:         let indx                = (indx < 0)? ( w:netrw_explore_listlen - 1 ) : 0
+
+line 313:         let w:netrw_explore_indx= indx
+
+line 314:         call netrw#msg#Notify('NOTE', 'no more files match Explore pattern')
+
+line 315:       endif
+
+line 316: 
+
+line 317:       exe "let dirfile= w:netrw_explore_list[".indx."]"
+
+line 318:       let newdir= substitute(dirfile,'/[^/]*$','','e')
+
+line 319: 
+
+line 320:       call netrw#LocalBrowseCheck(newdir)
+
+line 321:       if !exists("w:netrw_liststyle")
+
+line 322:         let w:netrw_liststyle= g:netrw_liststyle
+
+line 323:       endif
+
+line 324:       if w:netrw_liststyle == s:THINLIST || w:netrw_liststyle == s:LONGLIST
+
+line 325:         keepalt NetrwKeepj call search('^'.substitute(dirfile,"^.*/","","").'\>',"W")
+
+line 326:       else
+
+line 327:         keepalt NetrwKeepj call search('\<'.substitute(dirfile,"^.*/","","").'\>',"w")
+
+line 328:       endif
+
+line 329:       let w:netrw_explore_mtchcnt = indx + 1
+
+line 330:       let w:netrw_explore_bufnr   = bufnr("%")
+
+line 331:       let w:netrw_explore_line    = line(".")
+
+line 332:       keepalt NetrwKeepj call s:SetupNetrwStatusLine('%f %h%m%r%=%9*%{NetrwStatusLine()}')
+
+line 333: 
+
+line 334:     else
+
+line 335:       call netrw#msg#Notify('WARNING', 'your vim needs the +path_extra feature for Exploring with **!')
+
+line 336:       if has("clipboard") && g:netrw_clipboard
+
+line 337:         if @* != keepregstar | sil! let @* = keepregstar | endif
+
+line 337:  sil! let @* = keepregstar | endif
+
+line 337:  endif
+
+line 338:         if @+ != keepregplus | sil! let @+ = keepregplus | endif
+
+line 338:  sil! let @+ = keepregplus | endif
+
+line 338:  endif
+
+line 339:       endif
+
+line 340:       sil! let @/ = keepregslash
+
+line 341:       return
+
+line 342:     endif
+
+line 343: 
+
+line 344:   else
+
+line 345:     if exists("w:netrw_liststyle") && w:netrw_liststyle == s:TREELIST && dirname =~ '/'
+
+line 346:       sil! unlet w:netrw_treedict
+
+line 347:       sil! unlet w:netrw_treetop
+
+line 348:     endif
+
+line 349:     let newdir= dirname
+
+line 350:     if !exists("b:netrw_curdir")
+
+line 351:       NetrwKeepj call netrw#LocalBrowseCheck(getcwd())
+
+line 352:     else
+
+line 353:       NetrwKeepj call netrw#LocalBrowseCheck(s:NetrwBrowseChgDir(1,newdir,0))
+
+line 354:     endif
+
+line 355:   endif
+
+line 356: 
+
+line 357:   " visual display of **/ **// */ Exploration files
+
+line 358:   if exists("w:netrw_explore_indx") && exists("b:netrw_curdir")
+
+line 359:     if !exists("s:explore_prvdir") || s:explore_prvdir != b:netrw_curdir
+
+line 360:       " only update match list when current directory isn't the same as before
+
+line 361:       let s:explore_prvdir = b:netrw_curdir
+
+line 362:       let s:explore_match  = ""
+
+line 363:       let dirlen           = strlen(b:netrw_curdir)
+
+line 364:       if b:netrw_curdir !~ '/$'
+
+line 365:         let dirlen= dirlen + 1
+
+line 366:       endif
+
+line 367:       let prvfname= ""
+
+line 368:       for fname in w:netrw_explore_list
+
+line 369:         if fname =~ '^'.b:netrw_curdir
+
+line 370:           if s:explore_match == ""
+
+line 371:             let s:explore_match= '\<'.escape(strpart(fname,dirlen),g:netrw_markfileesc).'\>'
+
+line 372:           else
+
+line 373:             let s:explore_match= s:explore_match.'\|\<'.escape(strpart(fname,dirlen),g:netrw_markfileesc).'\>'
+
+line 374:           endif
+
+line 375:         elseif fname !~ '^/' && fname != prvfname
+
+line 376:           if s:explore_match == ""
+
+line 377:             let s:explore_match= '\<'.escape(fname,g:netrw_markfileesc).'\>'
+
+line 378:           else
+
+line 379:             let s:explore_match= s:explore_match.'\|\<'.escape(fname,g:netrw_markfileesc).'\>'
+
+line 380:           endif
+
+line 381:         endif
+
+line 382:         let prvfname= fname
+
+line 383:       endfor
+
+line 384:       if has("syntax") && exists("g:syntax_on") && g:syntax_on
+
+line 385:         exe "2match netrwMarkFile /".s:explore_match."/"
+
+line 386:       endif
+
+line 387:     endif
+
+line 388:     echo "<s-up>==Pexplore  <s-down>==Nexplore"
+
+line 389:   else
+
+line 390:     2match none
+
+line 391:     if exists("s:explore_match")  | unlet s:explore_match  | endif
+
+line 391:  unlet s:explore_match  | endif
+
+line 391:  endif
+
+line 392:     if exists("s:explore_prvdir") | unlet s:explore_prvdir | endif
+
+line 392:  unlet s:explore_prvdir | endif
+
+line 392:  endif
+
+line 393:   endif
+
+line 394: 
+
+line 395:   " since Explore may be used to initialize netrw's browser,
+
+line 396:   " there's no danger of a late FocusGained event on initialization.
+
+line 397:   " Consequently, set s:netrw_events to 2.
+
+line 398:   let s:netrw_events= 2
+
+line 399:   if has("clipboard") && g:netrw_clipboard
+
+line 400:     if @* != keepregstar | sil! let @* = keepregstar | endif
+
+line 400:  sil! let @* = keepregstar | endif
+
+line 400:  endif
+
+line 401:     if @+ != keepregplus | sil! let @+ = keepregplus | endif
+
+line 401:  sil! let @+ = keepregplus | endif
+
+line 401:  endif
+
+line 402:   endif
+
+line 403:   sil! let @/ = keepregslash
+
+netrw#Explore returning #0
+
+continuing in N:\src\NPROBE.EX
+
+line 6: let d.after={'file':expand('%'),'lines':getline(1,8),'error':v:errmsg,'loaded':get(g:,'loaded_netrw','MISSING'),'msgs':execute('messages'),'curdir':get(b:,'netrw_curdir','MISSING'),'home':get(g:,'netrw_home','MISSING')}
+
+line 7: call writefile([json_encode(d)],'NPROBE.TXT')
+
+line 8: qa!
+
+Writing viminfo file "N:/src/XfakeHOME/.viminfo"
+Executing VimLeave Autocommands for "*"
+autocommand call s:NetrwBookHistSave()
+
+Executing: call s:NetrwBookHistSave()
+
+calling <SNR>19_NetrwBookHistSave()
+
+line 1:     if !exists("g:netrw_dirhistmax") || g:netrw_dirhistmax <= 0
+
+line 2:         return
+
+line 3:     endif
+
+line 4: 
+
+line 5:     let savefile= s:NetrwHome()."/.netrwhist"
+
+calling <SNR>19_NetrwHome()
+
+line 1:     if exists('g:netrw_home')
+
+line 2:         let home = expand(g:netrw_home)
+
+line 3:     elseif has('nvim')
+
+line 4:         let home = netrw#fs#PathJoin(stdpath('state'), 'netrw')
+
+line 5:     elseif exists('$MYVIMDIR')
+
+line 6:         let home = expand('$MYVIMDIR')->substitute('/$', '', '')
+
+line 7:     else
+
+line 8:         " Pick the first redable directory in 'runtimepath'
+
+line 9:         for path in split(&rtp, ',')
+
+line 10:             if isdirectory(s:NetrwFile(path)) && filewritable(s:NetrwFile(path))
+
+line 11:                 let home = path
+
+line 12:                 break
+
+line 13:             endif
+
+line 14:         endfor
+
+line 15: 
+
+line 16:         if empty(path)
+
+line 17:             " just pick the first directory
+
+line 18:             let home = substitute(&rtp, ',.*$', '', '')
+
+line 19:         endif
+
+line 20:     endif
+
+line 21: 
+
+line 22:     " insure that the home directory exists
+
+line 23:     if g:netrw_dirhistmax > 0 && !isdirectory(s:NetrwFile(home))
+
+calling <SNR>19_NetrwFile('N:\runtime\')
+
+line 1: 
+
+line 2:     " clean up any leading treedepthstring
+
+line 3:     if exists("w:netrw_liststyle") && w:netrw_liststyle == s:TREELIST
+
+line 4:         let fname= substitute(a:fname,'^'.s:treedepthstring.'\+','','')
+
+line 5:     else
+
+line 6:         let fname= a:fname
+
+line 7:     endif
+
+line 8: 
+
+line 9:     if g:netrw_keepdir
+
+line 10:         " vim's idea of the current directory possibly may differ from netrw's
+
+line 11:         if !exists("b:netrw_curdir")
+
+line 12:             let b:netrw_curdir= getcwd()
+
+line 13:         endif
+
+line 14: 
+
+line 15:         if !g:netrw_cygwin && (has("win32") || has("human68k"))
+
+line 16:             if isabsolutepath(fname)
+
+line 17:                 " windows, but full path given
+
+line 18:                 let ret= fname
+
+line 19:             else
+
+line 20:                 " windows, relative path given
+
+line 21:                 let ret= netrw#fs#ComposePath(b:netrw_curdir,fname)
+
+line 22:             endif
+
+line 23: 
+
+line 24:         elseif fname =~ '^/'
+
+line 25:             " not windows, full path given
+
+line 26:             let ret= fname
+
+line 27:         else
+
+line 28:             " not windows, relative path given
+
+line 29:             let ret= netrw#fs#ComposePath(b:netrw_curdir,fname)
+
+line 30:         endif
+
+line 31:     else
+
+line 32:         " vim and netrw agree on the current directory
+
+line 33:         let ret= fname
+
+line 34:     endif
+
+line 35: 
+
+line 36:     return ret
+
+<SNR>19_NetrwFile returning 'N:\runtime\'
+
+continuing in <SNR>19_NetrwHome
+
+line 24:         if exists("g:netrw_mkdir")
+
+line 25:             call system(g:netrw_mkdir." ".s:ShellEscape(s:NetrwFile(home)))
+
+line 26:         else
+
+line 27:             call mkdir(home, 'p')
+
+line 28:         endif
+
+line 29:     endif
+
+line 30: 
+
+line 31:     " Normalize directory if on Windows
+
+line 32:     if (has("win32") || has("human68k"))
+
+line 33:         let home = substitute(home, '/', '\\', 'g')
+
+line 34:     endif
+
+line 35: 
+
+line 36:     let g:netrw_home = home
+
+line 37:     return home
+
+<SNR>19_NetrwHome returning 'N:\runtime\'
+
+continuing in <SNR>19_NetrwBookHistSave
+
+line 6:     1split
+
+line 7: 
+
+line 8:     " setting up a new buffer which will become .netrwhist
+
+line 9:     call s:NetrwEnew()
+
+calling <SNR>19_NetrwEnew()
+
+line 1: 
+
+line 2:     " Clean out the last buffer:
+
+line 3:     " Check if the last buffer has # > 1, is unlisted, is unnamed, and does not appear in a window
+
+line 4:     " If so, delete it.
+
+line 5:     let bufid = bufnr('$')
+
+line 6:     if bufid > 1 && !buflisted(bufid) && bufloaded(bufid) && bufname(bufid) == "" && bufwinid(bufid) == -1
+
+line 7:         execute printf("silent! bdelete! %s", bufid)
+
+line 8:     endif
+
+line 9: 
+
+line 10:     " grab a function-local-variable copy of buffer variables
+
+line 11:     if exists("b:netrw_bannercnt")      |let netrw_bannercnt       = b:netrw_bannercnt      |endif
+
+line 11: let netrw_bannercnt       = b:netrw_bannercnt      |endif
+
+line 11: endif
+
+line 12:     if exists("b:netrw_browser_active") |let netrw_browser_active  = b:netrw_browser_active |endif
+
+line 12: let netrw_browser_active  = b:netrw_browser_active |endif
+
+line 12: endif
+
+line 13:     if exists("b:netrw_cpf")            |let netrw_cpf             = b:netrw_cpf            |endif
+
+line 13: let netrw_cpf             = b:netrw_cpf            |endif
+
+line 13: endif
+
+line 14:     if exists("b:netrw_curdir")         |let netrw_curdir          = b:netrw_curdir         |endif
+
+line 14: let netrw_curdir          = b:netrw_curdir         |endif
+
+line 14: endif
+
+line 15:     if exists("b:netrw_explore_bufnr")  |let netrw_explore_bufnr   = b:netrw_explore_bufnr  |endif
+
+line 15: let netrw_explore_bufnr   = b:netrw_explore_bufnr  |endif
+
+line 15: endif
+
+line 16:     if exists("b:netrw_explore_indx")   |let netrw_explore_indx    = b:netrw_explore_indx   |endif
+
+line 16: let netrw_explore_indx    = b:netrw_explore_indx   |endif
+
+line 16: endif
+
+line 17:     if exists("b:netrw_explore_line")   |let netrw_explore_line    = b:netrw_explore_line   |endif
+
+line 17: let netrw_explore_line    = b:netrw_explore_line   |endif
+
+line 17: endif
+
+line 18:     if exists("b:netrw_explore_list")   |let netrw_explore_list    = b:netrw_explore_list   |endif
+
+line 18: let netrw_explore_list    = b:netrw_explore_list   |endif
+
+line 18: endif
+
+line 19:     if exists("b:netrw_explore_listlen")|let netrw_explore_listlen = b:netrw_explore_listlen|endif
+
+line 19: let netrw_explore_listlen = b:netrw_explore_listlen|endif
+
+line 19: endif
+
+line 20:     if exists("b:netrw_explore_mtchcnt")|let netrw_explore_mtchcnt = b:netrw_explore_mtchcnt|endif
+
+line 20: let netrw_explore_mtchcnt = b:netrw_explore_mtchcnt|endif
+
+line 20: endif
+
+line 21:     if exists("b:netrw_fname")          |let netrw_fname           = b:netrw_fname          |endif
+
+line 21: let netrw_fname           = b:netrw_fname          |endif
+
+line 21: endif
+
+line 22:     if exists("b:netrw_lastfile")       |let netrw_lastfile        = b:netrw_lastfile       |endif
+
+line 22: let netrw_lastfile        = b:netrw_lastfile       |endif
+
+line 22: endif
+
+line 23:     if exists("b:netrw_liststyle")      |let netrw_liststyle       = b:netrw_liststyle      |endif
+
+line 23: let netrw_liststyle       = b:netrw_liststyle      |endif
+
+line 23: endif
+
+line 24:     if exists("b:netrw_method")         |let netrw_method          = b:netrw_method         |endif
+
+line 24: let netrw_method          = b:netrw_method         |endif
+
+line 24: endif
+
+line 25:     if exists("b:netrw_option")         |let netrw_option          = b:netrw_option         |endif
+
+line 25: let netrw_option          = b:netrw_option         |endif
+
+line 25: endif
+
+line 26:     if exists("b:netrw_prvdir")         |let netrw_prvdir          = b:netrw_prvdir         |endif
+
+line 26: let netrw_prvdir          = b:netrw_prvdir         |endif
+
+line 26: endif
+
+line 27: 
+
+line 28:     NetrwKeepj call s:NetrwOptionsRestore("w:")
+
+line 28: keepj call s:NetrwOptionsRestore("w:")
+
+calling <SNR>19_NetrwOptionsRestore('w:')
+
+line 1:   if !exists("{a:vt}netrw_optionsave")
+
+line 2:     " filereadable() returns zero for remote files (e.g. scp://user@localhost//etc/fstab)
+
+line 3:     " Note: @ may not be in 'isfname', so '^\w\+://\f\+/' may not match
+
+line 4:     if filereadable(expand("%")) || expand("%") =~# '^\w\+://\f\+'
+
+line 5:       filetype detect
+
+line 6:     else
+
+line 7:       setl ft=netrw
+
+line 8:     endif
+
+line 9:     return
+
+<SNR>19_NetrwOptionsRestore returning #0
+
+continuing in <SNR>19_NetrwEnew
+
+line 29:     " when tree listing uses file TreeListing... a new buffer is made.
+
+line 30:     " Want the old buffer to be unlisted.
+
+line 31:     " COMBAK: this causes a problem, see P43
+
+line 32:     "  setl nobl
+
+line 33:     let netrw_keepdiff= &l:diff
+
+line 34:     call s:NetrwEditFile("enew!","","")
+
+calling <SNR>19_NetrwEditFile('enew!', '', '')
+
+line 1:     if exists("g:netrw_altfile") && g:netrw_altfile && &ft == "netrw"
+
+line 2:         exe "NetrwKeepj noswapfile keepalt ".a:opt." ".a:cmd." ".fnameescape(a:fname)
+
+line 3:     else
+
+line 4:         if a:cmd =~# 'e\%[new]!' && !&hidden && getbufvar(bufname('%'), '&modified', 0)
+
+line 5:             call setbufvar(bufname('%'), '&bufhidden', 'hide')
+
+line 6:         endif
+
+line 7:         exe "NetrwKeepj noswapfile ".a:opt." ".a:cmd." ".fnameescape(a:fname)
+
+line 7: NetrwKeepj noswapfile  enew! 
+
+line 7: keepj noswapfile  enew! 
+
+line 8:     endif
+
+<SNR>19_NetrwEditFile returning #0
+
+continuing in <SNR>19_NetrwEnew
+
+line 35:     let &l:diff= netrw_keepdiff
+
+line 36:     NetrwKeepj call s:NetrwOptionsSave("w:")
+
+line 36: keepj call s:NetrwOptionsSave("w:")
+
+calling <SNR>19_NetrwOptionsSave('w:')
+
+line 1: 
+
+line 2:   if !exists("{a:vt}netrw_optionsave")
+
+line 3:     let {a:vt}netrw_optionsave= 1
+
+line 4:   else
+
+line 5:     return
+
+line 6:   endif
+
+line 7: 
+
+line 8:   " Save current settings and current directory
+
+line 9:   let s:yykeep          = @@
+
+line 10:   if exists("&l:acd")|let {a:vt}netrw_acdkeep  = &l:acd|endif
+
+line 10: let {a:vt}netrw_acdkeep  = &l:acd|endif
+
+line 10: endif
+
+line 11:   let {a:vt}netrw_aikeep    = &l:ai
+
+line 12:   let {a:vt}netrw_awkeep    = &l:aw
+
+line 13:   let {a:vt}netrw_bhkeep    = &l:bh
+
+line 14:   let {a:vt}netrw_blkeep    = &l:bl
+
+line 15:   let {a:vt}netrw_btkeep    = &l:bt
+
+line 16:   let {a:vt}netrw_bombkeep  = &l:bomb
+
+line 17:   let {a:vt}netrw_cedit     = &cedit
+
+line 18:   let {a:vt}netrw_cikeep    = &l:ci
+
+line 19:   let {a:vt}netrw_cinkeep   = &l:cin
+
+line 20:   let {a:vt}netrw_cinokeep  = &l:cino
+
+line 21:   let {a:vt}netrw_comkeep   = &l:com
+
+line 22:   let {a:vt}netrw_cpokeep   = &l:cpo
+
+line 23:   let {a:vt}netrw_cuckeep   = &l:cuc
+
+line 24:   let {a:vt}netrw_culkeep   = &l:cul
+
+line 25:   let {a:vt}netrw_diffkeep  = &l:diff
+
+line 26:   let {a:vt}netrw_fenkeep   = &l:fen
+
+line 27:   if !exists("g:netrw_ffkeep") || g:netrw_ffkeep
+
+line 28:     let {a:vt}netrw_ffkeep    = &l:ff
+
+line 29:   endif
+
+line 30:   let {a:vt}netrw_fokeep    = &l:fo           " formatoptions
+
+line 31:   let {a:vt}netrw_gdkeep    = &l:gd           " gdefault
+
+line 32:   let {a:vt}netrw_gokeep    = &go             " guioptions
+
+line 33:   let {a:vt}netrw_hidkeep   = &l:hidden
+
+line 34:   let {a:vt}netrw_imkeep    = &l:im
+
+line 35:   let {a:vt}netrw_iskkeep   = &l:isk
+
+line 36:   let {a:vt}netrw_lines     = &lines
+
+line 37:   let {a:vt}netrw_lskeep    = &l:ls
+
+line 38:   let {a:vt}netrw_makeep    = &l:ma
+
+line 39:   let {a:vt}netrw_magickeep = &l:magic
+
+line 40:   let {a:vt}netrw_modkeep   = &l:mod
+
+line 41:   let {a:vt}netrw_nukeep    = &l:nu
+
+line 42:   let {a:vt}netrw_rnukeep   = &l:rnu
+
+line 43:   let {a:vt}netrw_repkeep   = &l:report
+
+line 44:   let {a:vt}netrw_rokeep    = &l:ro
+
+line 45:   let {a:vt}netrw_selkeep   = &l:sel
+
+line 46:   let {a:vt}netrw_spellkeep = &l:spell
+
+line 47:   if !g:netrw_use_noswf
+
+line 48:     let {a:vt}netrw_swfkeep  = &l:swf
+
+line 49:   endif
+
+line 50:   let {a:vt}netrw_tskeep    = &l:ts
+
+line 51:   let {a:vt}netrw_twkeep    = &l:tw           " textwidth
+
+line 52:   let {a:vt}netrw_wigkeep   = &l:wig          " wildignore
+
+line 53:   let {a:vt}netrw_wrapkeep  = &l:wrap
+
+line 54:   let {a:vt}netrw_writekeep = &l:write
+
+line 55: 
+
+line 56:   " save a few selected netrw-related variables
+
+line 57:   if g:netrw_keepdir
+
+line 58:     let {a:vt}netrw_dirkeep  = getcwd()
+
+line 59:   endif
+
+line 60:   if has("clipboard") && g:netrw_clipboard
+
+line 61:     sil! let {a:vt}netrw_starkeep = @*
+
+line 62:     sil! let {a:vt}netrw_pluskeep = @+
+
+line 63:   endif
+
+line 64:   sil! let {a:vt}netrw_slashkeep= @/
+
+line 65: 
+
+<SNR>19_NetrwOptionsSave returning #0
+
+continuing in <SNR>19_NetrwEnew
+
+line 37: 
+
+line 38:     " copy function-local-variables to buffer variable equivalents
+
+line 39:     if exists("netrw_bannercnt")      |let b:netrw_bannercnt       = netrw_bannercnt      |endif
+
+line 39: let b:netrw_bannercnt       = netrw_bannercnt      |endif
+
+line 39: endif
+
+line 40:     if exists("netrw_browser_active") |let b:netrw_browser_active  = netrw_browser_active |endif
+
+line 40: let b:netrw_browser_active  = netrw_browser_active |endif
+
+line 40: endif
+
+line 41:     if exists("netrw_cpf")            |let b:netrw_cpf             = netrw_cpf            |endif
+
+line 41: let b:netrw_cpf             = netrw_cpf            |endif
+
+line 41: endif
+
+line 42:     if exists("netrw_curdir")         |let b:netrw_curdir          = netrw_curdir         |endif
+
+line 42: let b:netrw_curdir          = netrw_curdir         |endif
+
+line 42: endif
+
+line 43:     if exists("netrw_explore_bufnr")  |let b:netrw_explore_bufnr   = netrw_explore_bufnr  |endif
+
+line 43: let b:netrw_explore_bufnr   = netrw_explore_bufnr  |endif
+
+line 43: endif
+
+line 44:     if exists("netrw_explore_indx")   |let b:netrw_explore_indx    = netrw_explore_indx   |endif
+
+line 44: let b:netrw_explore_indx    = netrw_explore_indx   |endif
+
+line 44: endif
+
+line 45:     if exists("netrw_explore_line")   |let b:netrw_explore_line    = netrw_explore_line   |endif
+
+line 45: let b:netrw_explore_line    = netrw_explore_line   |endif
+
+line 45: endif
+
+line 46:     if exists("netrw_explore_list")   |let b:netrw_explore_list    = netrw_explore_list   |endif
+
+line 46: let b:netrw_explore_list    = netrw_explore_list   |endif
+
+line 46: endif
+
+line 47:     if exists("netrw_explore_listlen")|let b:netrw_explore_listlen = netrw_explore_listlen|endif
+
+line 47: let b:netrw_explore_listlen = netrw_explore_listlen|endif
+
+line 47: endif
+
+line 48:     if exists("netrw_explore_mtchcnt")|let b:netrw_explore_mtchcnt = netrw_explore_mtchcnt|endif
+
+line 48: let b:netrw_explore_mtchcnt = netrw_explore_mtchcnt|endif
+
+line 48: endif
+
+line 49:     if exists("netrw_fname")          |let b:netrw_fname           = netrw_fname          |endif
+
+line 49: let b:netrw_fname           = netrw_fname          |endif
+
+line 49: endif
+
+line 50:     if exists("netrw_lastfile")       |let b:netrw_lastfile        = netrw_lastfile       |endif
+
+line 50: let b:netrw_lastfile        = netrw_lastfile       |endif
+
+line 50: endif
+
+line 51:     if exists("netrw_liststyle")      |let b:netrw_liststyle       = netrw_liststyle      |endif
+
+line 51: let b:netrw_liststyle       = netrw_liststyle      |endif
+
+line 51: endif
+
+line 52:     if exists("netrw_method")         |let b:netrw_method          = netrw_method         |endif
+
+line 52: let b:netrw_method          = netrw_method         |endif
+
+line 52: endif
+
+line 53:     if exists("netrw_option")         |let b:netrw_option          = netrw_option         |endif
+
+line 53: let b:netrw_option          = netrw_option         |endif
+
+line 53: endif
+
+line 54:     if exists("netrw_prvdir")         |let b:netrw_prvdir          = netrw_prvdir         |endif
+
+line 54: let b:netrw_prvdir          = netrw_prvdir         |endif
+
+line 54: endif
+
+line 55: 
+
+line 56:     if a:0 > 0
+
+line 57:         let b:netrw_curdir= a:1
+
+line 58:         if b:netrw_curdir =~ '/$'
+
+line 59:             if exists("w:netrw_liststyle") && w:netrw_liststyle == s:TREELIST
+
+line 60:                 setl nobl
+
+line 61:                 file NetrwTreeListing
+
+line 62:                 setl nobl bt=nowrite bh=hide
+
+line 63:                 nno <silent> <buffer> [    :sil call <SID>TreeListMove('[')<cr>
+
+line 64:                 nno <silent> <buffer> ]    :sil call <SID>TreeListMove(']')<cr>
+
+line 65:             else
+
+line 66:                 call s:NetrwBufRename(b:netrw_curdir)
+
+line 67:             endif
+
+line 68:         endif
+
+line 69:     endif
+
+<SNR>19_NetrwEnew returning #0
+
+continuing in <SNR>19_NetrwBookHistSave
+
+line 10:     if g:netrw_use_noswf
+
+line 11:         setl cino= com= cpo-=a cpo-=A fo=nroql2 tw=0 report=10000 noswf
+
+line 12:     else
+
+line 13:         setl cino= com= cpo-=a cpo-=A fo=nroql2 tw=0 report=10000
+
+line 14:     endif
+
+line 15:     setl nocin noai noci magic nospell nohid wig= noaw
+
+line 16:     setl ma noro write
+
+line 17:     if exists("+acd") | setl noacd | endif
+
+line 17:  setl noacd | endif
+
+line 17:  endif
+
+line 18:     sil! NetrwKeepj keepalt %d _
+
+line 19: 
+
+line 20:     " rename enew'd file: .netrwhist -- no attempt to merge
+
+line 21:     " record dirhistmax and current dirhistcnt
+
+line 22:     " save history
+
+line 23:     sil! keepalt file .netrwhist
+
+line 24:     call setline(1,"let g:netrw_dirhistmax  =".g:netrw_dirhistmax)
+
+line 25:     call setline(2,"let g:netrw_dirhistcnt =".g:netrw_dirhistcnt)
+
+line 26:     if g:netrw_dirhistmax > 0
+
+line 27:         let lastline = line("$")
+
+line 28:         let cnt      = g:netrw_dirhistcnt
+
+line 29:         let first    = 1
+
+line 30:         while ( first || cnt != g:netrw_dirhistcnt )
+
+line 31:             let lastline= lastline + 1
+
+line 32:             if exists("g:netrw_dirhist_{cnt}")
+
+line 33:                 call setline(lastline,'let g:netrw_dirhist_'.cnt.'='.string(g:netrw_dirhist_{cnt}))
+
+line 34:             endif
+
+line 35:             let first   = 0
+
+line 36:             let cnt     = ( cnt - 1 ) % g:netrw_dirhistmax
+
+line 37:             if cnt < 0
+
+line 38:                 let cnt= cnt + g:netrw_dirhistmax
+
+line 39:             endif
+
+line 40:         endwhile
+
+line 30:         while ( first || cnt != g:netrw_dirhistcnt )
+
+line 31:             let lastline= lastline + 1
+
+line 32:             if exists("g:netrw_dirhist_{cnt}")
+
+line 33:                 call setline(lastline,'let g:netrw_dirhist_'.cnt.'='.string(g:netrw_dirhist_{cnt}))
+
+line 34:             endif
+
+line 35:             let first   = 0
+
+line 36:             let cnt     = ( cnt - 1 ) % g:netrw_dirhistmax
+
+line 37:             if cnt < 0
+
+line 38:                 let cnt= cnt + g:netrw_dirhistmax
+
+line 39:             endif
+
+line 40:         endwhile
+
+line 30:         while ( first || cnt != g:netrw_dirhistcnt )
+
+line 31:             let lastline= lastline + 1
+
+line 32:             if exists("g:netrw_dirhist_{cnt}")
+
+line 33:                 call setline(lastline,'let g:netrw_dirhist_'.cnt.'='.string(g:netrw_dirhist_{cnt}))
+
+line 34:             endif
+
+line 35:             let first   = 0
+
+line 36:             let cnt     = ( cnt - 1 ) % g:netrw_dirhistmax
+
+line 37:             if cnt < 0
+
+line 38:                 let cnt= cnt + g:netrw_dirhistmax
+
+line 39:             endif
+
+line 40:         endwhile
+
+line 30:         while ( first || cnt != g:netrw_dirhistcnt )
+
+line 31:             let lastline= lastline + 1
+
+line 32:             if exists("g:netrw_dirhist_{cnt}")
+
+line 33:                 call setline(lastline,'let g:netrw_dirhist_'.cnt.'='.string(g:netrw_dirhist_{cnt}))
+
+line 34:             endif
+
+line 35:             let first   = 0
+
+line 36:             let cnt     = ( cnt - 1 ) % g:netrw_dirhistmax
+
+line 37:             if cnt < 0
+
+line 38:                 let cnt= cnt + g:netrw_dirhistmax
+
+line 39:             endif
+
+line 40:         endwhile
+
+line 30:         while ( first || cnt != g:netrw_dirhistcnt )
+
+line 31:             let lastline= lastline + 1
+
+line 32:             if exists("g:netrw_dirhist_{cnt}")
+
+line 33:                 call setline(lastline,'let g:netrw_dirhist_'.cnt.'='.string(g:netrw_dirhist_{cnt}))
+
+line 34:             endif
+
+line 35:             let first   = 0
+
+line 36:             let cnt     = ( cnt - 1 ) % g:netrw_dirhistmax
+
+line 37:             if cnt < 0
+
+line 38:                 let cnt= cnt + g:netrw_dirhistmax
+
+line 39:             endif
+
+line 40:         endwhile
+
+line 30:         while ( first || cnt != g:netrw_dirhistcnt )
+
+line 31:             let lastline= lastline + 1
+
+line 32:             if exists("g:netrw_dirhist_{cnt}")
+
+line 33:                 call setline(lastline,'let g:netrw_dirhist_'.cnt.'='.string(g:netrw_dirhist_{cnt}))
+
+line 34:             endif
+
+line 35:             let first   = 0
+
+line 36:             let cnt     = ( cnt - 1 ) % g:netrw_dirhistmax
+
+line 37:             if cnt < 0
+
+line 38:                 let cnt= cnt + g:netrw_dirhistmax
+
+line 39:             endif
+
+line 40:         endwhile
+
+line 30:         while ( first || cnt != g:netrw_dirhistcnt )
+
+line 31:             let lastline= lastline + 1
+
+line 32:             if exists("g:netrw_dirhist_{cnt}")
+
+line 33:                 call setline(lastline,'let g:netrw_dirhist_'.cnt.'='.string(g:netrw_dirhist_{cnt}))
+
+line 34:             endif
+
+line 35:             let first   = 0
+
+line 36:             let cnt     = ( cnt - 1 ) % g:netrw_dirhistmax
+
+line 37:             if cnt < 0
+
+line 38:                 let cnt= cnt + g:netrw_dirhistmax
+
+line 39:             endif
+
+line 40:         endwhile
+
+line 30:         while ( first || cnt != g:netrw_dirhistcnt )
+
+line 31:             let lastline= lastline + 1
+
+line 32:             if exists("g:netrw_dirhist_{cnt}")
+
+line 33:                 call setline(lastline,'let g:netrw_dirhist_'.cnt.'='.string(g:netrw_dirhist_{cnt}))
+
+line 34:             endif
+
+line 35:             let first   = 0
+
+line 36:             let cnt     = ( cnt - 1 ) % g:netrw_dirhistmax
+
+line 37:             if cnt < 0
+
+line 38:                 let cnt= cnt + g:netrw_dirhistmax
+
+line 39:             endif
+
+line 40:         endwhile
+
+line 30:         while ( first || cnt != g:netrw_dirhistcnt )
+
+line 31:             let lastline= lastline + 1
+
+line 32:             if exists("g:netrw_dirhist_{cnt}")
+
+line 33:                 call setline(lastline,'let g:netrw_dirhist_'.cnt.'='.string(g:netrw_dirhist_{cnt}))
+
+line 34:             endif
+
+line 35:             let first   = 0
+
+line 36:             let cnt     = ( cnt - 1 ) % g:netrw_dirhistmax
+
+line 37:             if cnt < 0
+
+line 38:                 let cnt= cnt + g:netrw_dirhistmax
+
+line 39:             endif
+
+line 40:         endwhile
+
+line 30:         while ( first || cnt != g:netrw_dirhistcnt )
+
+line 31:             let lastline= lastline + 1
+
+line 32:             if exists("g:netrw_dirhist_{cnt}")
+
+line 33:                 call setline(lastline,'let g:netrw_dirhist_'.cnt.'='.string(g:netrw_dirhist_{cnt}))
+
+line 34:             endif
+
+line 35:             let first   = 0
+
+line 36:             let cnt     = ( cnt - 1 ) % g:netrw_dirhistmax
+
+line 37:             if cnt < 0
+
+line 38:                 let cnt= cnt + g:netrw_dirhistmax
+
+line 39:             endif
+
+line 40:         endwhile
+
+line 30:         while ( first || cnt != g:netrw_dirhistcnt )
+
+line 31:             let lastline= lastline + 1
+
+line 32:             if exists("g:netrw_dirhist_{cnt}")
+
+line 33:                 call setline(lastline,'let g:netrw_dirhist_'.cnt.'='.string(g:netrw_dirhist_{cnt}))
+
+line 34:             endif
+
+line 35:             let first   = 0
+
+line 36:             let cnt     = ( cnt - 1 ) % g:netrw_dirhistmax
+
+line 37:             if cnt < 0
+
+line 38:                 let cnt= cnt + g:netrw_dirhistmax
+
+line 39:             endif
+
+line 40:         endwhile
+
+line 41:         exe "sil! w! ".savefile
+
+line 41: sil! w! N:\runtime\/.netrwhist
+
+line 42:     endif
+
+line 43: 
+
+line 44:     " save bookmarks
+
+line 45:     sil NetrwKeepj %d _
+
+line 46:     if exists("g:netrw_bookmarklist") && g:netrw_bookmarklist != []
+
+line 47:         " merge and write .netrwbook
+
+line 48:         let savefile= s:NetrwHome()."/.netrwbook"
+
+line 49: 
+
+line 50:         if filereadable(s:NetrwFile(savefile))
+
+line 51:             let booklist= deepcopy(g:netrw_bookmarklist)
+
+line 52:             exe "sil NetrwKeepj keepalt so ".savefile
+
+line 53:             for bdm in booklist
+
+line 54:                 if index(g:netrw_bookmarklist,bdm) == -1
+
+line 55:                     call add(g:netrw_bookmarklist,bdm)
+
+line 56:                 endif
+
+line 57:             endfor
+
+line 58:             call sort(g:netrw_bookmarklist)
+
+line 59:         endif
+
+line 60: 
+
+line 61:         " construct and save .netrwbook
+
+line 62:         call setline(1,"let g:netrw_bookmarklist= ".string(g:netrw_bookmarklist))
+
+line 63:         exe "sil! w! ".savefile
+
+line 64:     endif
+
+line 65: 
+
+line 66:     " cleanup -- remove buffer used to construct history
+
+line 67:     let bgone= bufnr("%")
+
+line 68:     q!
+
+line 69:     exe "keepalt ".bgone."bwipe!"
+
+line 69: keepalt 2bwipe!
+
+line 70: 
+
+<SNR>19_NetrwBookHistSave returning #0
+
+continuing in VimLeave Autocommands for "*"

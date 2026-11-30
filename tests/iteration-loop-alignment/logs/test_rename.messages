@@ -1,0 +1,19 @@
+
+
+From test_rename.vim:
+Executed Test_rename_copy()                        in   0.040000 seconds
+Executed Test_rename_dir_to_dir()                  in   0.070000 seconds
+Executed Test_rename_fails()                       in   0.080000 seconds
+Executed Test_rename_file_ignore_case()            in   0.040000 seconds
+Executed Test_rename_file_to_file()                in   0.060000 seconds
+Executed Test_rename_same_dir()                    in   0.050000 seconds
+Executed Test_rename_same_file()                   in   0.050000 seconds
+Executed 7 tests                         in   1.570000 seconds
+3 FAILED:
+Found errors in Test_rename_copy():
+Caught exception in Test_rename_copy(): Vim(call):E484: Can't open file Xrenamedir/Xrenamefile @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_rename_copy, line 12
+Found errors in Test_rename_same_dir():
+Caught exception in Test_rename_same_dir(): Vim(call):E739: Cannot create directory: Xrenamedir @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_rename_same_dir, line 1
+Found errors in Test_rename_same_file():
+command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_rename_same_file line 8: Expected 0 but got -1
+Caught exception in Test_rename_same_file(): Vim(call):E484: Can't open file Xrename @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_rename_same_file, line 9

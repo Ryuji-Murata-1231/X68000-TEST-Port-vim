@@ -1,0 +1,279 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_format_error()",
+      "Test_tag_addr_with_semicolon()",
+      "Test_emacs_tagfile_underflow()",
+      "Test_tag_complete_with_overlong_line()",
+      "Test_tagfiles()",
+      "Test_taglist_native_etags()",
+      "Test_tags_too_long()",
+      "Test_evil_emacs_tagfile()",
+      "Test_tagfile_excmd()",
+      "Test_taglist()",
+      "Test_tag_complete_wildoptions()",
+      "Test_tagsfile_without_trailing_newline()",
+      "Test_duplicate_field()",
+      "Test_tagfile_ignore_comments()",
+      "Test_taglist_ctags_etags()",
+      "Test_tagfiles_stopdir()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_duplicate_field()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_duplicate_field()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_duplicate_field line 7: Expected [{'cmd': '4', 'filename': 'Xfoo', 'static': 0, 'name': 'vFoo', 'kind': 'v', 'typename': 'int'}] but got []"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_emacs_tagfile_underflow()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_emacs_tagfile_underflow(): emacs_tags feature missing",
+    "test": "Test_emacs_tagfile_underflow()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_evil_emacs_tagfile()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_evil_emacs_tagfile(): emacs_tags feature missing",
+    "test": "Test_evil_emacs_tagfile()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_format_error()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_format_error()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_format_error line 13: Expected True but got v:false",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_format_error line 18: command did not fail: echo taglist('foo')"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_tag_addr_with_semicolon()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_tag_addr_with_semicolon()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_tag_addr_with_semicolon line 7: Expected [{'cmd': '6;/^Func1/', 'static': 0, 'name': 'Func1', 'kind': 'f', 'filename': 'Xfoo'}] but got []"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_tag_complete_wildoptions()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_tag_complete_wildoptions()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_tag_complete_wildoptions(): Vim(append):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_tag_complete_wildoptions, line 5"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_tag_complete_with_overlong_line()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_tag_complete_with_overlong_line()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_tag_complete_with_overlong_line(): Vim(append):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_tag_complete_with_overlong_line, line 14"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_tagfile_excmd()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_tagfile_excmd()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_tagfile_excmd line 7: Expected [{'cmd': 'call cursor(3, 4)', 'static': 0, 'name': 'vFoo', 'kind': 'v', 'filename': 'Xfoo'}] but got []"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_tagfile_ignore_comments()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_tagfile_ignore_comments()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_tagfile_ignore_comments line 9: Expected 1 but got 0",
+      "Caught exception in Test_tagfile_ignore_comments(): Vim(call):E684: List index out of range: 0 @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_tagfile_ignore_comments, line 10"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_tagfiles()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_tagfiles()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_tagfiles line 6: Expected ['Xtags1', 'Xtags2'] but got []",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_tagfiles line 13: Expected range 1 - 2, but got 0",
+      "Caught exception in Test_tagfiles(): Vim(call):E684: List index out of range: 0 @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_tagfiles, line 14"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_tagfiles_stopdir()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_tagfiles_stopdir()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_tagfiles_stopdir(): Vim(call):E482: Can't create file Xtagsdir1/Xtags @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_tagfiles_stopdir, line 4"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_taglist()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_taglist()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_taglist line 13: Expected ['FFoo', 'BFoo'] but got []",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_taglist line 14: Expected ['FFoo', 'BFoo'] but got []",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_taglist line 15: Expected ['FFoo', 'BFoo'] but got []",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_taglist line 16: Expected ['BFoo', 'FFoo'] but got []",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_taglist line 19: Expected 1 but got 0",
+      "Caught exception in Test_taglist(): Vim(call):E684: List index out of range: 0 @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_taglist, line 20"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_taglist_ctags_etags()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_taglist_ctags_etags(): emacs_tags feature missing",
+    "test": "Test_taglist_ctags_etags()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_taglist_native_etags()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_taglist_native_etags(): emacs_tags feature missing",
+    "test": "Test_taglist_native_etags()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_tags_too_long()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_tags_too_long()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_tagsfile_without_trailing_newline()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_tagsfile_without_trailing_newline()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_tagsfile_without_trailing_newline line 5: Expected 1 but got 0",
+      "Caught exception in Test_tagsfile_without_trailing_newline(): Vim(call):E684: List index out of range: 0 @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_tagsfile_without_trailing_newline, line 6"
+    ],
+    "event": "end"
+  },
+  {
+    "fail": 11,
+    "pending_errors": [],
+    "done": 16,
+    "skipped": [
+      "SKIPPED Test_emacs_tagfile_underflow(): emacs_tags feature missing",
+      "SKIPPED Test_evil_emacs_tagfile(): emacs_tags feature missing",
+      "SKIPPED Test_taglist_ctags_etags(): emacs_tags feature missing",
+      "SKIPPED Test_taglist_native_etags(): emacs_tags feature missing"
+    ],
+    "errors": [
+      "Found errors in Test_duplicate_field():",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_duplicate_field line 7: Expected [{'cmd': '4', 'filename': 'Xfoo', 'static': 0, 'name': 'vFoo', 'kind': 'v', 'typename': 'int'}] but got []",
+      "Found errors in Test_format_error():",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_format_error line 13: Expected True but got v:false",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_format_error line 18: command did not fail: echo taglist('foo')",
+      "Found errors in Test_tag_addr_with_semicolon():",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_tag_addr_with_semicolon line 7: Expected [{'cmd': '6;/^Func1/', 'static': 0, 'name': 'Func1', 'kind': 'f', 'filename': 'Xfoo'}] but got []",
+      "Found errors in Test_tag_complete_wildoptions():",
+      "Caught exception in Test_tag_complete_wildoptions(): Vim(append):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_tag_complete_wildoptions, line 5",
+      "Found errors in Test_tag_complete_with_overlong_line():",
+      "Caught exception in Test_tag_complete_with_overlong_line(): Vim(append):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_tag_complete_with_overlong_line, line 14",
+      "Found errors in Test_tagfile_excmd():",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_tagfile_excmd line 7: Expected [{'cmd': 'call cursor(3, 4)', 'static': 0, 'name': 'vFoo', 'kind': 'v', 'filename': 'Xfoo'}] but got []",
+      "Found errors in Test_tagfile_ignore_comments():",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_tagfile_ignore_comments line 9: Expected 1 but got 0",
+      "Caught exception in Test_tagfile_ignore_comments(): Vim(call):E684: List index out of range: 0 @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_tagfile_ignore_comments, line 10",
+      "Found errors in Test_tagfiles():",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_tagfiles line 6: Expected ['Xtags1', 'Xtags2'] but got []",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_tagfiles line 13: Expected range 1 - 2, but got 0",
+      "Caught exception in Test_tagfiles(): Vim(call):E684: List index out of range: 0 @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_tagfiles, line 14",
+      "Found errors in Test_tagfiles_stopdir():",
+      "Caught exception in Test_tagfiles_stopdir(): Vim(call):E482: Can't create file Xtagsdir1/Xtags @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_tagfiles_stopdir, line 4",
+      "Found errors in Test_taglist():",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_taglist line 13: Expected ['FFoo', 'BFoo'] but got []",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_taglist line 14: Expected ['FFoo', 'BFoo'] but got []",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_taglist line 15: Expected ['FFoo', 'BFoo'] but got []",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_taglist line 16: Expected ['BFoo', 'FFoo'] but got []",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_taglist line 19: Expected 1 but got 0",
+      "Caught exception in Test_taglist(): Vim(call):E684: List index out of range: 0 @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_taglist, line 20",
+      "Found errors in Test_tagsfile_without_trailing_newline():",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_tagsfile_without_trailing_newline line 5: Expected 1 but got 0",
+      "Caught exception in Test_tagsfile_without_trailing_newline(): Vim(call):E684: List index out of range: 0 @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_tagsfile_without_trailing_newline, line 6"
+    ],
+    "event": "finish"
+  }
+]

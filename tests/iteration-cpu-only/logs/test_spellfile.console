@@ -1,0 +1,262 @@
+[0m[H[2J[>5l[31;1H"test_spellfile.vim" [unix] 1429L, 49983BExecuting Test_NOBREAK()
+
+Reading affix file XtestNOBREAK.aff...
+Reading dictionary file XtestNOBREAK.dic...
+line      2, word      0 - oneCompressing word tree...[31;26H[K[31;1H
+Compressed case-folded: 6 of 24 nodes; 18 (75%) remaining
+Writing spell file XtestNOBREAK-utf8.spl...
+Done!
+Estimated runtime memory use: 90 bytesExecuting Test_aff_file_format_error()
+
+Reading affix file Xtest.aff...
+Reading dictionary file Xtest.dic...
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_aff_file_format_error:[0m
+line    8:
+[7mE760: No word count in Xtest.dic[0m
+Compressing word tree...
+Writing spell file Xtest.spl...
+Done!
+Estimated runtime memory use: 0 bytesReading affix file Xtest.aff...[31;33H[K[31;1H
+Reading dictionary file Xtest.dic...
+line      2, word      0 - workCompressing word tree...[31;26H[K[31;1H
+Compressed case-folded: 0 of 10 nodes; 10 (100%) remaining
+Writing spell file Xtest.spl...
+Done!
+Estimated runtime memory use: 50 bytes
+Reading back spell file...[31;9Haffix file Xtest.aff...
+line  187:
+[7mE761: Format error in affix file FOL, LOW or UPP[0m
+Reading dictionary file Xtest.dic...
+line      2, word      0 - workCompressing word tree...[31;26H[K[31;1H
+Compressed case-folded: 0 of 10 nodes; 10 (100%) remaining
+Writing spell file Xtest.spl...
+Done!
+Estimated runtime memory use: 50 bytes
+Reading affix file Xtest.aff...
+line  194:
+[7mE762: Character in FOL, LOW or UPP is out of range[0m
+Reading dictionary file Xtest.dic...
+line      2, word      0 - workCompressing word tree...[31;26H[K[31;1H
+Compressed case-folded: 0 of 10 nodes; 10 (100%) remaining
+Writing spell file Xtest.spl...
+Done!
+Estimated runtime memory use: 50 bytes
+Reading affix file Xtest.aff...
+line  201:
+[7mE762: Character in FOL, LOW or UPP is out of range[0m
+Reading dictionary file Xtest.dic...
+line      2, word      0 - workCompressing word tree...[31;26H[K[31;1H
+Compressed case-folded: 0 of 10 nodes; 10 (100%) remaining
+Writing spell file Xtest.spl...
+Done!
+Estimated runtime memory use: 50 bytes
+Reading affix file Xtest.aff...
+line  208:
+[7mE761: Format error in affix file FOL, LOW or UPP[0m
+Reading dictionary file Xtest.dic...
+line      2, word      0 - workCompressing word tree...[31;26H[K[31;1H
+Compressed case-folded: 0 of 10 nodes; 10 (100%) remaining
+Writing spell file Xtest.spl...
+Done!
+Estimated runtime memory use: 50 bytesExecuting Test_init_spellfile()
+Executing Test_mkspell()
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_mkspell:[0m
+line    1:
+[7mE751: Output file name must not have region name[0m
+line    2:
+[7mE484: Can't open file abc[0m
+line    3:
+[7mE754: Only up to 8 regions supported[0m
+Reading affix file Xtest.aff...
+line    7:
+[7mE484: Can't open file Xtest.dic[0m
+line   12:
+[7mE13: File exists (add ! to override)[0m
+line   17:
+[7mE17: "Xtest.spl" is a directory[0m
+Reading word file Xtest.dic...
+Compressing word tree...
+Writing spell file DOES_NOT_EXIT/Xtest.spl...
+line   23:
+[7mE484: Can't open file DOES_NOT_EXIT/Xtest.spl[0m
+Done!
+Estimated runtime memory use: 0 bytes
+line   27:
+[7mE755: Invalid region in abc_xyzExecuting Test_mkspell_empty_dic()
+[0m
+Reading affix file XtestEmpty.aff...
+Both SAL and SOFO lines in XtestEmpty.aff
+Reading dictionary file XtestEmpty.dic...
+Compressing word tree...
+Writing spell file XtestEmpty.spl...
+Done!
+Estimated runtime memory use: 0 bytes
+Reading back spell file...
+Performing soundfolding...Executing Test_mkspell_no_affixlist_overflow()
+
+Reading affix file Xaffbof.aff...
+Reading dictionary file Xaffbof.dic...
+line      2, word      0 - word[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_mkspell_no_affixlist_overflow:[0m
+line   10:
+[7mE1578: Too many postponed prefixes and/or compound flagsExecuting Test_mkspell_no_buffer_overflow()
+[0m
+Reading affix file Xbof.aff...
+Reading dictionary file Xbof.dic...
+line      2, word      0 - wordCompressing word tree...[31;26H[K[31;1H
+Compressed case-folded: 0 of 10 nodes; 10 (100%) remaining
+Writing spell file Xbof.spl...
+Done!
+Estimated runtime memory use: 50 bytes
+Reading affix file Xbof2.aff...
+Reading dictionary file Xbof2.dic...
+line      2, word      0 - Ã¿[31;30HÃ¿[31;32HÃ¿[31;34HÃ¿[31;36HÃ<c2>...Ã¿[31;46HÃ¿[31;48HÃ¿[31;50HÃ¿[31;52HÃ¿[31;54HÃ¿[31;56HÃ¿[31;58HÃ¿[31;60HÃ¿[31;62HÃ¿[31;64HÃ¿[31;66HÃExecuting Test_mkspell_no_compflag_overflow()
+Reading affix file Xcompbof.aff...[31;35H[K[31;1H
+Reading dictionary file Xcompbof.dic...
+line      2, word      0 - word[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_mkspell_no_compflag_overflow:[0m
+line   13:
+[7mE1578: Too many postponed prefixes and/or compound flagsExecuting Test_mkspellmem_opt()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_mkspellmem_opt:[0m
+line    1:
+[7mE474: Invalid argument: mkspellmem=1000[0m
+line    2:
+[7mE474: Invalid argument: mkspellmem=1000,[0m
+line    3:
+[7mE474: Invalid argument: mkspellmem=1000,50[0m
+line    4:
+[7mE474: Invalid argument: mkspellmem=1000,50,[0m
+line    5:
+[7mE474: Invalid argument: mkspellmem=1000,50,10,[0m
+line    6:
+[7mE474: Invalid argument: mkspellmem=1000,50,0Executing Test_soundfold_overflow()
+[0m
+Reading affix file Xtest.aff...
+Reading dictionary file Xtest.dic...
+line      2, word      0 - fooCompressing word tree...[31;26H[K[31;1H
+Compressed case-folded: 0 of 8 nodes; 8 (100%) remaining
+Writing spell file Xtest.latin1.spl...
+Done!
+Estimated runtime memory use: 40 bytes
+Reading back spell file...
+Performing soundfolding...
+Total number of words: 1
+Number of words after soundfolding: 1
+Compressing word tree...
+Writing suggestion file Xtest.latin1.sug...
+Estimated runtime memory use: 1 bytesExecuting Test_spell_add_long_word()
+Executing Test_spell_add_word()
+Executing Test_spell_normal()
+Executing Test_spell_sal_sofo_truncated()
+Executing Test_spell_sug_tree_count_words_index_overflow()
+Executing Test_spell_sug_tree_count_words_overflow()
+Executing Test_spellfile_CHECKCOMPOUNDPATTERN()
+Executing Test_spellfile_CIRCUMFIX()
+
+Reading affix file XtestCIRCUMFIX.aff...
+Trailing text in XtestCIRCUMFIX.aff line 13: is:COMPARATIVE
+Trailing text in XtestCIRCUMFIX.aff line 14: is:SUPERLATIVE
+Trailing text in XtestCIRCUMFIX.aff line 15: is:SUPERSUPERLATIVE
+Reading dictionary file XtestCIRCUMFIX.dic...
+line      2, word      0 - nagyCompressing word tree...[31;26H[K[31;1H
+Compressed case-folded: 20 of 63 nodes; 43 (68%) remaining
+Writing spell file XtestCIRCUMFIX-utf8.spl...
+Done!
+Estimated runtime memory use: 0 bytesExecuting Test_spellfile_COMMON()
+
+Reading affix file XtestCOMMON.aff...
+Reading dictionary file XtestCOMMON.dic...
+line      2, word      0 - andCompressing word tree...[31;26H[K[31;1H
+Compressed case-folded: 12 of 36 nodes; 24 (66%) remaining
+Writing spell file XtestCOMMON-utf8.spl...
+Done!
+Estimated runtime memory use: 140 bytesExecuting Test_spellfile_NOCOMPOUNDSUGS()
+Executing Test_spellfile_NOSUGGEST()
+
+Reading affix file XtestNOSUGGEST.aff...
+Reading dictionary file XtestNOSUGGEST.dic...
+line      2, word      0 - fooCompressing word tree...[31;26H[K[31;1H
+Compressed case-folded: 0 of 11 nodes; 11 (100%) remaining
+Writing spell file XtestNOSUGGEST-utf8.spl...
+Done!
+Estimated runtime memory use: 0 bytesExecuting Test_spellfile_SFX_strip()
+
+Reading affix file XtestSFX.aff...
+Reading dictionary file XtestSFX.dic...
+line      2, word      0 - cantareCompressing word tree...[31;26H[K[31;1H
+Compressed case-folded: 49 of 94 nodes; 45 (47%) remaining
+Writing spell file XtestSFX-utf8.spl...
+Done!
+Estimated runtime memory use: 225 bytesExecuting Test_spellfile_allow_at_character()
+Executing Test_spellfile_format_error()
+Executing Test_spellfile_soundfold_sal_overflow()
+
+Warning: Cannot find word list "Xtest.latin1.spl" or "Xtest.ascii.spl"
+Reading affix file Xsal.aff...
+Reading dictionary file Xsal.dic...
+line      2, word      0 - helloCompressing word tree...[31;26H[K[31;1H
+Compressed case-folded: 2 of 23 nodes; 21 (91%) remaining
+Writing spell file Xsal.latin1.spl...
+Done!
+Estimated runtime memory use: 105 bytes
+Reading back spell file...
+Performing soundfolding...
+Total number of words: 2
+Number of words after soundfolding: 2
+Compressing word tree...
+Compressed case-folded: 0 of 2 nodes; 2 (100%) remaining
+Writing suggestion file Xsal.latin1.sug...
+Estimated runtime memory use: 13 bytesExecuting Test_spellfile_truncated_prefcondnr()
+
+Reading affix file Xpfx.aff...
+Reading dictionary file Xpfx.dic...
+line      2, word      0 - appleCompressing word tree...[31;26H[K[31;1H
+Compressed case-folded: 0 of 33 nodes; 33 (100%) remaining
+Compressed prefixes: 0 of 16 nodes; 16 (100%) remaining
+Writing spell file Xpfx.spl...
+Done!
+Estimated runtime memory use: 245 bytesExecuting Test_spellfile_verbose()
+
+Reading affix file XtestVerbose.aff...
+Reading dictionary file XtestVerbose.dic...
+line      2, word      0 - oneCompressing word tree...[31;26H[K[31;1H
+Compressed case-folded: 0 of 8 nodes; 8 (100%) remaining
+Writing spell file XtestVerbose-utf8.spl...
+Done!
+Estimated runtime memory use: 40 bytesExecuting Test_sugfile_format_error()
+
+Warning: Cannot find word list "en.utf-8.spl" or "en.ascii.spl"
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_sugfile_format_error:[0m
+line   18:
+[7mE778: This does not look like a .sug file: ./Xtest/spell/Xtest.utf-8.sug[0m
+line   27:
+[7mE779: Old .sug file, needs to be updated: ./Xtest/spell/Xtest.utf-8.sug[0m
+line   36:
+[7mE780: .sug file is for newer version of Vim: ./Xtest/spell/Xtest.utf-8.sug[0m
+line   45:
+[7mE781: .sug file doesn't match .spl file: ./Xtest/spell/Xtest.utf-8.sug[0m
+line   54:
+[7mE781: .sug file doesn't match .spl file: ./Xtest/spell/Xtest.utf-8.sug[0m
+line   63:
+[7mE782: Error while reading .sug file: ./Xtest/spell/Xtest.utf-8.sug[0m
+line   72:
+[7mE782: Error while reading .sug file: ./Xtest/spell/Xtest.utf-8.sug[0m
+line   81:
+[7mE782: Error while reading .sug file: ./Xtest/spell/Xtest.utf-8.sugExecuting Test_wordlist_dic()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[699]..function FinishTesting[3]..Delete_Xtest_Files:[0m
+line   12:
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir2/v970467/6"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir2/v970467/7"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir2/v970467/8"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir2/v970467/9"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir2/v970467/10"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir2/v970467/11"[0m[31;69H[K[31;1H"test.log" [New][31;17H[K[31;12H[K[31;12H[New] 29L, 3938B written
+Executed 29 tests
+13 FAILED:"messages" [New][31;12H[K[31;12H[New] 60L, 5105B written[>5h[0m

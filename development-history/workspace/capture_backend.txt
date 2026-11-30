@@ -1,0 +1,43 @@
+/* COMMAND.X cannot merge stderr through shell syntax. system() already
+ * has explicit temporary filenames: redirect DOS handles transactionally. */
+static char_u *capture_input, *capture_output;
+int x68_call_shell_with_io(char_u *command, char_u *input, char_u *output, int flags)
+{
+    char_u *saved_input=capture_input,*saved_output=capture_output;
+    capture_input=input; capture_output=output;
+    int result=call_shell(command,flags);
+    capture_input=saved_input; capture_output=saved_output;
+    return result;
+}
+struct x68_redirect { int saved[3], input, output; };
+static void x68_restore_handles(struct x68_redirect *state)
+{
+    for (int i=0;i<3;++i) if (state->saved[i]>=0) {
+        _dos_dup2(state->saved[i],i); _dos_close(state->saved[i]);
+        state->saved[i]=-1;
+    }
+    if (state->input>=0) _dos_close(state->input);
+    if (state->output>=0) _dos_close(state->output);
+}
+static int x68_redirect_handles(struct x68_redirect *state)
+{
+    for (int i=0;i<3;++i) state->saved[i]=-1;
+    state->input=state->output=-1;
+    fflush(NULL);
+    if (capture_input) {
+        state->saved[0]=_dos_dup(0);
+        state->input=_dos_open((char *)capture_input,0);
+        if (state->saved[0]<0 || state->input<0 || _dos_dup2(state->input,0)<0) goto failed;
+    }
+    if (capture_output) {
+        state->saved[1]=_dos_dup(1); state->saved[2]=_dos_dup(2);
+        state->output=_dos_create((char *)capture_output,0);
+        if (state->saved[1]<0 || state->saved[2]<0 || state->output<0
+                || _dos_dup2(state->output,1)<0 || _dos_dup2(state->output,2)<0) goto failed;
+    }
+    return OK;
+failed:
+    x68_restore_handles(state);
+    return FAIL;
+}
+

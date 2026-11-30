@@ -1,0 +1,26 @@
+
+
+From test_options.vim:
+Found errors in Test_insecure_flag_not_cleared_by_other_buffer_complete():
+Caught exception in Test_insecure_flag_not_cleared_by_other_buffer_complete(): Vim(call):E482: Can't create file Xcomplete_cross_attack @ command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_insecure_flag_not_cleared_by_other_buffer_complete, line 16
+Found errors in Test_isfname():
+command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_isfname line 3: Expected '~X' but got ''
+Found errors in Test_opt_scrolljump():
+command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_opt_scrolljump line 7: Expected {'lnum': 11, 'topline': 3} but got {'lnum': 1, 'topline': 1} - 6 equal items omitted
+command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_opt_scrolljump line 14: Expected {'lnum': 11, 'topline': 5} but got {'lnum': 1, 'topline': 1} - 6 equal items omitted
+command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_opt_scrolljump line 21: Expected {'lnum': 80, 'topline': 71} but got {'lnum': 1, 'topline': 1} - 6 equal items omitted
+Found errors in Test_opt_set_keycode():
+Caught exception in Test_opt_set_keycode(): Vim(set):E522: Not found in termcap: <t_k9>& @ command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_opt_set_keycode, line 5
+Found errors in Test_set_completion():
+command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_set_completion line 86: Expected '"set dictionary=./Xbar,Xcom_dummy' but got '"set dictionary=./Xbar,Xcomplete_cross_attack Xcom_dummy'
+command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_set_completion line 97: Expected '"set dictionary=Xbar\\,Xcom_dummy' but got '"set dictionary=Xbar\\,Xcomma.txt'
+command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_set_completion line 100: Expected '"set dictionary=Xbar\\\\,Xcomma.txt' but got '"set dictionary=Xbar\\,Xcomma.txt'
+command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_set_completion line 120: Expected '"set <abcd>\t' but got '"set <<F9>>\t'
+command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_set_completion line 128: Expected '"set abcde=\t' but got '"set <F9>e='
+Found errors in Test_set_completion_string_values():
+Caught exception in Test_set_completion_string_values(): Vim(call):E684: List index out of range: 0 @ command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_set_completion_string_values, line 152
+Found errors in Test_string_option_revert_on_failure():
+command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_string_option_revert_on_failure line 148: command did not fail: printoptions
+command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_string_option_revert_on_failure line 149: printoptions: Expected 'paper:A4' but got ''
+Found errors in Test_writedelay():
+command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_writedelay line 13: Expected range 0.3 - 999.0, but got 0.0

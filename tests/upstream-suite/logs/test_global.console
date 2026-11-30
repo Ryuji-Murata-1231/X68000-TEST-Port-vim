@@ -1,0 +1,31 @@
+[0m[H[2J[>5l[24;1H"test_global.vim" [unix] 156L, 4079B08:09 Executing Test_global_empty_pattern()
+08:09 Executing Test_global_error()
+
+Pattern not found: hello
+[1m[37m[41mError detected while processing command line..script J:/src6/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_global_error:[0m
+[33mline    1:[0m
+[1m[37m[41mE10: \ should be followed by /, ? or &[0m
+[33mline    2:[0m
+[1m[37m[41mE148: Regular expression missing from :global[0m
+[33mline    3:[0m
+[1m[37m[41mE54: Unmatched \([0m
+[1m[37m[41mE476: Invalid command08:10 Executing Test_global_newline()
+08:10 Executing Test_global_print()
+08:10 Executing Test_global_question_delimiter()
+08:10 Executing Test_global_set_clipboard()
+08:10 Executing Test_global_wrong_delimiter()
+[0m
+Pattern found in every line: foo\|bar
+[1m[37m[41mError detected while processing command line..script J:/src6/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_global_wrong_delimiter:[0m
+[33mline    1:[0m
+[1m[37m[41mE146: Regular expressions can't be delimited by letters08:11 Executing Test_interrupt_global()
+08:11 Executing Test_nested_global()
+[0m[24;53H[K[24;1H
+[1m[37m[41mError detected while processing command line..script J:/src6/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_nested_global:[0m
+[33mline    3:[0m
+[1m[37m[41mE147: Cannot do :global recursive with a range08:11 Executing Test_yank_put_clipboard()
+[0m3 more lines[24;13H[K[24;1H6"test_global.res" [New][24;19H[K[24;19H[New] 0L, 0B written
+[34m^[[0m[1mExecuted 10 tests[24;47Hin   2.980000 seconds[34m^[[0m[0m"messages" [New][24;18H[K[24;12H[K[24;12H[New] 18L, 999B written[>5h[0m

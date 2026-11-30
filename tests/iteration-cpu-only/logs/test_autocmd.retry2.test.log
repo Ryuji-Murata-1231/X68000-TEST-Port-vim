@@ -1,0 +1,9 @@
+
+
+From test_autocmd.vim:
+Found errors in Test_v_event_nested():
+Caught exception in Test_v_event_nested(): Vim(cd):E344: Can't find directory "Xveventdir" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_v_event_nested[8]..TextYankPost Autocommands for "*"..function <SNR>8_YankWithNestedEvent, line 2
+Found errors in Test_v_event_nested_garbagecollect():
+Caught exception in Test_v_event_nested_garbagecollect(): Vim(cd):E344: Can't find directory "Xveventgcdir" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_v_event_nested_garbagecollect[7]..TextYankPost Autocommands for "*"..function <SNR>8_YankThenChangeDir, line 3
+Found errors in Test_win_tab_autocmd():
+command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_win_tab_autocmd line 45: Expected ['WinNewPre', 'WinLeave', 'WinNew', 'WinEnter', 'WinNewPre', 'WinLeave', 'WinNew', 'WinEnter', 'WinNewPre', 'WinLeave', 'WinNew', 'WinEnter'] but got ['WinNewPre', 'WinLeave', 'WinNew', 'WinEnter', 'WinNewPre', 'WinLeave', 'WinNew', 'WinEnter']

@@ -1,0 +1,72 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_fnamemodify()",
+      "Test_fnamemodify_er()",
+      "Test_fnamemodify_fail()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_fnamemodify()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_fnamemodify()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify line 9: Expected 'r' but got '2'",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify line 12: Expected 'E:/X68_DEV/projects/vim/t/' but got 'E:/X68_DEV/projects/vim/t/src/../'",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify line 14: Expected 'E:/X68_DEV/projects/vim/t/src/' but got 'E:/X68_DEV/projects/vim/t/src/testdir2/../'",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify line 17: Expected 'a' but got '../testdir/a'",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify line 18: Expected '~/testdir/test.out' but got '~/testdir2/test.out'",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify line 19: Expected '~/testdir/a' but got '~/testdir2/../testdir/a'",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify line 28: Expected 'testdir/abc.fb2' but got 'E:/X68_DEV/projects/vim/t/src/testdir2/abc.fb2'",
+      "Caught exception in Test_fnamemodify(): Vim(call):E344: Can't find directory \"E:/X68_DEV/projects/vim/t/src/XXXXXXXX/a/\" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify, line 42"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_fnamemodify_er()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_fnamemodify_er()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_fnamemodify_fail()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_fnamemodify_fail()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 1,
+    "pending_errors": [],
+    "done": 3,
+    "skipped": [],
+    "errors": [
+      "Found errors in Test_fnamemodify():",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify line 9: Expected 'r' but got '2'",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify line 12: Expected 'E:/X68_DEV/projects/vim/t/' but got 'E:/X68_DEV/projects/vim/t/src/../'",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify line 14: Expected 'E:/X68_DEV/projects/vim/t/src/' but got 'E:/X68_DEV/projects/vim/t/src/testdir2/../'",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify line 17: Expected 'a' but got '../testdir/a'",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify line 18: Expected '~/testdir/test.out' but got '~/testdir2/test.out'",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify line 19: Expected '~/testdir/a' but got '~/testdir2/../testdir/a'",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify line 28: Expected 'testdir/abc.fb2' but got 'E:/X68_DEV/projects/vim/t/src/testdir2/abc.fb2'",
+      "Caught exception in Test_fnamemodify(): Vim(call):E344: Can't find directory \"E:/X68_DEV/projects/vim/t/src/XXXXXXXX/a/\" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify, line 42"
+    ],
+    "event": "finish"
+  }
+]

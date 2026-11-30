@@ -1,0 +1,17 @@
+
+
+From test_getcwd.vim:
+Executed Test_GetCwd()
+Executed Test_GetCwd_lcd_shellslash()
+Executed Test_Tab_Local_Cwd()
+Executed 3 tests
+3 FAILED:
+Found errors in Test_GetCwd():
+Caught exception in SetUp() before Test_GetCwd(): Vim(cd):E344: Can't find directory "Xtopdir" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[43]..SetUp, line 12
+Caught exception in Test_GetCwd(): Vim(lcd):E344: Can't find directory "Xcwdir1" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_GetCwd, line 5
+Found errors in Test_GetCwd_lcd_shellslash():
+Caught exception in SetUp() before Test_GetCwd_lcd_shellslash(): Vim(cd):E344: Can't find directory "Xtopdir" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[43]..SetUp, line 12
+Caught exception in Test_GetCwd_lcd_shellslash(): Vim(lcd):E344: Can't find directory "/" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_GetCwd_lcd_shellslash, line 3
+Found errors in Test_Tab_Local_Cwd():
+Caught exception in SetUp() before Test_Tab_Local_Cwd(): Vim(cd):E344: Can't find directory "Xtopdir" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[43]..SetUp, line 12
+Caught exception in Test_Tab_Local_Cwd(): Vim(lcd):E344: Can't find directory "Xwindir1" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_Tab_Local_Cwd, line 23

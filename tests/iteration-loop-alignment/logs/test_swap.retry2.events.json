@@ -1,0 +1,120 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_swap_split_win()",
+      "Test_swap_auto_delete()",
+      "Test_swap_recover()",
+      "Test_swap_symlink()",
+      "Test_swapchoice()",
+      "Test_missing_swap_file()",
+      "Test_swap_directory()",
+      "Test_no_swap_file()",
+      "Test_swap_prompt_splitwin()",
+      "Test_preserve()",
+      "Test_missing_dir()",
+      "Test_swapfile_delete()",
+      "Test_swap_recover_ext()",
+      "Test_swap_group()",
+      "Test_swapname()",
+      "Test_swapinfo()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_swap_split_win()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_swap_split_win()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_swap_symlink()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_swap_symlink(): only works on Unix",
+    "test": "Test_swap_symlink()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_swapchoice()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_swapchoice()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_swapchoice line 17: Expected True but got 0",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_swapchoice line 20: Expected True but got 0",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_swapchoice line 31: Expected '' but got 'Xfile5'",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_swapchoice line 34: Expected True but got 0"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_swapfile_delete()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_swapfile_delete()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_swapfile_delete line 29: Expected 'Xswapfil.swp' but got ''"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_swapinfo()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_swapinfo()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_swapinfo line 5: Pattern 'Xswapinfo' does not match 'E:/X68_DEV/projects/vim/t/src0/swap/Xswapinf.swp'"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_swapname()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_swapname()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 3,
+    "pending_errors": [],
+    "done": 6,
+    "skipped": [
+      "SKIPPED Test_swap_symlink(): only works on Unix"
+    ],
+    "errors": [
+      "Found errors in Test_swapchoice():",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_swapchoice line 17: Expected True but got 0",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_swapchoice line 20: Expected True but got 0",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_swapchoice line 31: Expected '' but got 'Xfile5'",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_swapchoice line 34: Expected True but got 0",
+      "Found errors in Test_swapfile_delete():",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_swapfile_delete line 29: Expected 'Xswapfil.swp' but got ''",
+      "Found errors in Test_swapinfo():",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_swapinfo line 5: Pattern 'Xswapinfo' does not match 'E:/X68_DEV/projects/vim/t/src0/swap/Xswapinf.swp'"
+    ],
+    "event": "finish"
+  }
+]

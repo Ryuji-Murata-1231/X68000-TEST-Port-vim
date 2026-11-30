@@ -1,0 +1,34 @@
+
+
+From test_system.vim:
+Executed Test_System()
+Executed Test_system_exmode()
+Executed Test_system_list_arg()
+Executed Test_system_range_list_arg()
+    Skipped
+Executed Test_system_with_powershell()
+    Skipped
+Executed Test_system_with_shell_quote()
+    Skipped
+Executed Test_windows_direct_cmd_in_cwd()
+    Skipped
+Executed Test_windows_external_cmd_in_cwd()
+Executed 8 tests
+3 FAILED:
+Found errors in Test_System():
+Caught exception in Test_System(): Vim(call):E282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir3/v969999/0" @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_System, line 2
+Found errors in Test_system_exmode():
+Caught exception in Test_system_exmode(): Vim(let):E282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir3/v969999/1" @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_system_exmode, line 6
+Found errors in Test_system_list_arg():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_system_list_arg line 8: Pattern '^<foo>' does not match ''
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_system_list_arg line 16: Pattern '^\\$HOME' does not match ''
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_system_list_arg line 21: Pattern '^hello world' does not match ''
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_system_list_arg line 25: Pattern '^a&b|c' does not match ''
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_system_list_arg line 29: Pattern '^line1' does not match ''
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_system_list_arg line 30: Pattern '^line2' does not match ''
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_system_list_arg line 34: Expected 42 but got -11
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_system_list_arg line 36: Expected 0 but got -11
+SKIPPED Test_system_with_powershell(): requires Powershell to be installed
+SKIPPED Test_system_with_shell_quote(): only works on MS-Windows
+SKIPPED Test_windows_direct_cmd_in_cwd(): only works on MS-Windows
+SKIPPED Test_windows_external_cmd_in_cwd(): only works on MS-Windows

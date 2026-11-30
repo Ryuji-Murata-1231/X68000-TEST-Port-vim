@@ -1,0 +1,32 @@
+E:/X68_DEV/projects/vim/build/no-cache/eval.c: In function 'eval_regfree':
+E:/X68_DEV/projects/vim/build/no-cache/eval.c:3399:22: warning: unused parameter 'pat' [-Wunused-parameter]
+ 3399 | eval_regfree(char_u *pat, regprog_T *prog)
+      |              ~~~~~~~~^~~
+E:/X68_DEV/projects/vim/build/no-cache/eval.c: At top level:
+E:/X68_DEV/projects/vim/build/no-cache/eval.c:3337:1: warning: 'eval_prog_volatile' defined but not used [-Wunused-function]
+ 3337 | eval_prog_volatile(char_u *pat)
+      | ^~~~~~~~~~~~~~~~~~
+E:/X68_DEV/projects/vim/build/no-cache/eval.c:3323:21: warning: 'eval_prog_reentered' defined but not used [-Wunused-variable]
+ 3323 | static int          eval_prog_reentered = FALSE;  // eval_regcomp() ran while
+      |                     ^~~~~~~~~~~~~~~~~~~
+E:/X68_DEV/projects/vim/build/no-cache/eval.c:3321:21: warning: 'eval_prog_busy' defined but not used [-Wunused-variable]
+ 3321 | static int          eval_prog_busy = 0; // programs eval_regcomp() handed out
+      |                     ^~~~~~~~~~~~~~
+E:/X68_DEV/projects/vim/build/no-cache/eval.c:3320:22: warning: 'eval_compile_enc' defined but not used [-Wunused-variable]
+ 3320 | static char_u       *eval_compile_enc;
+      |                      ^~~~~~~~~~~~~~~~
+E:/X68_DEV/projects/vim/build/no-cache/eval.c:3319:21: warning: 'eval_compile_re' defined but not used [-Wunused-variable]
+ 3319 | static long         eval_compile_re;
+      |                     ^~~~~~~~~~~~~~~
+E:/X68_DEV/projects/vim/build/no-cache/eval.c:3313:21: warning: 'eval_prog_re' defined but not used [-Wunused-variable]
+ 3313 | static long         eval_prog_re;               // 'regexpengine' when compiled
+      |                     ^~~~~~~~~~~~
+E:/X68_DEV/projects/vim/build/no-cache/eval.c:3312:22: warning: 'eval_prog_enc' defined but not used [-Wunused-variable]
+ 3312 | static char_u       *eval_prog_enc = NULL;      // 'encoding' when compiled
+      |                      ^~~~~~~~~~~~~
+E:/X68_DEV/projects/vim/build/no-cache/eval.c:3311:22: warning: 'eval_prog_pat' defined but not used [-Wunused-variable]
+ 3311 | static char_u       *eval_prog_pat = NULL;      // pattern it was compiled for
+      |                      ^~~~~~~~~~~~~
+E:/X68_DEV/projects/vim/build/no-cache/eval.c:3310:22: warning: 'eval_prog_cache' defined but not used [-Wunused-variable]
+ 3310 | static regprog_T    *eval_prog_cache = NULL;
+      |                      ^~~~~~~~~~~~~~~

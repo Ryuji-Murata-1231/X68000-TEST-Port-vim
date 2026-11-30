@@ -1,0 +1,144 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_compiler_completion()",
+      "Test_compiler_just()",
+      "Test_compiler_error()",
+      "Test_compiler_without_arg()",
+      "Test_compiler_spotbugs_properties()",
+      "Test_compiler_cppcheck_project_path()",
+      "Test_compiler()",
+      "Test_compiler_commandline()",
+      "Test_compiler_spotbugs_makeprg()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_compiler()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_compiler(): perl program not executable",
+    "test": "Test_compiler()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_compiler_commandline()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_compiler_commandline()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_compiler_commandline(): Vim(call):Human68k command line exceeds 255 bytes @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_compiler_commandline, line 1"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_compiler_completion()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_compiler_completion()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_compiler_cppcheck_project_path()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_compiler_cppcheck_project_path()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_compiler_cppcheck_project_path(): Vim(call):E482: Can't create file X$(touch${IFS}Xcppcheck_dir)%/compile_commands.json @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_compiler_cppcheck_project_path, line 8"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_compiler_error()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_compiler_error()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_compiler_just()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_compiler_just()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_compiler_spotbugs_makeprg()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_compiler_spotbugs_makeprg()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_compiler_spotbugs_makeprg(): Vim(call):E484: Can't open file E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/Xspotbugs/src/tests/α/β/γ/δ @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_compiler_spotbugs_makeprg, line 137"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_compiler_spotbugs_properties()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_compiler_spotbugs_properties()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_compiler_spotbugs_properties(): Vim(call):E482: Can't create file Xspotbugs/src/𐌄.java @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_compiler_spotbugs_properties, line 10"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_compiler_without_arg()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_compiler_without_arg()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 4,
+    "pending_errors": [],
+    "done": 9,
+    "skipped": [
+      "SKIPPED Test_compiler(): perl program not executable"
+    ],
+    "errors": [
+      "Found errors in Test_compiler_commandline():",
+      "Caught exception in Test_compiler_commandline(): Vim(call):Human68k command line exceeds 255 bytes @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_compiler_commandline, line 1",
+      "Found errors in Test_compiler_cppcheck_project_path():",
+      "Caught exception in Test_compiler_cppcheck_project_path(): Vim(call):E482: Can't create file X$(touch${IFS}Xcppcheck_dir)%/compile_commands.json @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_compiler_cppcheck_project_path, line 8",
+      "Found errors in Test_compiler_spotbugs_makeprg():",
+      "Caught exception in Test_compiler_spotbugs_makeprg(): Vim(call):E484: Can't open file E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/Xspotbugs/src/tests/α/β/γ/δ @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_compiler_spotbugs_makeprg, line 137",
+      "Found errors in Test_compiler_spotbugs_properties():",
+      "Caught exception in Test_compiler_spotbugs_properties(): Vim(call):E482: Can't create file Xspotbugs/src/𐌄.java @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_compiler_spotbugs_properties, line 10"
+    ],
+    "event": "finish"
+  }
+]

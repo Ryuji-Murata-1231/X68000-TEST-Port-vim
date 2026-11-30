@@ -1,0 +1,85 @@
+[0m[H[2J[>5l[31;1H"test_timers.vim" [unix] 576L, 15069B34:28 Executing Test_nocatch_timer_garbage_collect()
+[>5h
+[>5l[1m[37m[41mError detected while processing command line..script W:/src3/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[56]..Test_nocatch_timer_garbage_collect[22]..CauseAnError:[0m
+[33mline    2:[0m
+[1m[37m[41mE720: Missing colon in Dictionary: , 'bar'}[0m
+[32mPress ENTER or type command to continue[>5h34:28 Executing Test_timer_catch_error()
+34:29 Executing Test_timer_changing_function_list()
+34:29 Executing Test_timer_delete_myself()
+34:29 Executing Test_timer_error_in_timer_callback()
+34:29 Executing Test_timer_errors()
+[0m
+[>5l[1m[37m[41mError detected while processing command line..script W:/src3/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_timer_errors[4]..WaitForAssert[2]..<SNR>4_WaitForCommon[27]..FuncWithError[0m
+[30;96H[1m[37m[41m:[0m[31;1H
+[33mline    5:[0m
+[1m[37m[41mE492: Not an editor command:   doesnotexist[>5h[0m
+[>5l[1m[37m[41mE492: Not an editor command:   doesnotexist[>5h[0m
+[>5l[1m[37m[41mE492: Not an editor command:   doesnotexist[>5h[0m
+[>5l[1m[37m[41mError detected while processing command line..script W:/src3/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_timer_errors:[0m
+[33mline    8:[0m
+[1m[37m[41mE1206: Dictionary required for argument 3[0m
+[33mline    9:[0m
+[1m[37m[41mE921: Invalid callback argument[0m
+[33mline   10:[0m
+[1m[37m[41mE1210: Number required for argument 134:29 Executing Test_timer_errors_are_independent()
+[>5h[0m
+[>5l[1m[37m[41mError detected while processing command line..script W:/src3/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_timer_errors_are_independent[9]..WaitForAssert[2]..<SNR>4_WaitForCommon[27[0m
+[30;96H[1m[37m[41m][31;1H..FuncWithErrorPattern:[0m
+[33mline    3:[0m
+[1m[37m[41mE492: Not an editor command:     doesnotexist[>5h[0m
+[>5l[1m[37m[41mE492: Not an editor command:     doesnotexist[>5h[0m
+[>5l[1m[37m[41mE492: Not an editor command:     doesnotexist[>5h34:30 Executing Test_timer_ex_mode()
+[>5l[0mEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:sleep 100m
+:vi
+34:30 Executing Test_timer_garbage_collect()
+34:30 Executing Test_timer_getchar_zero()
+34:30 Executing Test_timer_info()
+
+[>5l[1m[37m[41mError detected while processing command line..script W:/src3/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_timer_info:[0m
+[33mline   21:[0m
+[1m[37m[41mE1210: Number required for argument 1[>5h[1;1H34:30 Executing Test_timer_input_in_timer()
+[31;1H[0m
+[>5l?[>5h[>5l[>5hhello34:31 Executing Test_timer_invalid_callback()
+[>5l?hello[1m[37m[41mError detected while processing command line..script W:/src3/testdir/runtest.vim[646]..fu[0m
+[30;96H[1m[37m[41mn[31;1Hction RunTheTest[64]..Test_timer_invalid_callback:[0m
+[33mline    1:[0m
+[1m[37m[41mE921: Invalid callback argument34:31 Executing Test_timer_nonconsecutive_errors()
+[>5h[0m
+[>5l[1m[37m[41mError detected while processing command line..script W:/src3/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_timer_nonconsecutive_errors[6]..WaitForAssert[2]..<SNR>4_WaitForCommon[27][0m
+[30;96H[1m[37m[41m.[31;1H.FuncWithErrorPattern:[0m
+[33mline    3:[0m
+[1m[37m[41mE492: Not an editor command:     doesnotexist[>5h[0m
+[>5l[1m[37m[41mE492: Not an editor command:     doesnotexist[>5h[0m
+[>5l[1m[37m[41mE492: Not an editor command:     doesnotexist[>5h[0m
+[>5l[1m[37m[41mE492: Not an editor command:     doesnotexist[>5h[0m
+[>5l[1m[37m[41mE492: Not an editor command:     doesnotexist[>5h[0m
+[>5l[1m[37m[41mE492: Not an editor command:     doesnotexist[>5h[0m
+[>5l[1m[37m[41mE492: Not an editor command:     doesnotexist[>5h[0m
+[>5l[1m[37m[41mE492: Not an editor command:     doesnotexist[>5h34:31 Executing Test_timer_oneshot()
+34:31 Executing Test_timer_outputting_message()
+34:32 Executing Test_timer_paused()
+[0m
+[>5l[1m[37m[41mError detected while processing command line..script W:/src3/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_timer_paused:[0m
+[33mline   30:[0m
+[1m[37m[41mE39: Number expected34:32 Executing Test_timer_peek_and_get_char()
+34:32 Executing Test_timer_repeat_many()
+[>5h34:32 Executing Test_timer_repeat_three()
+[1;1H34:33 Executing Test_timer_restore_count()
+34:33 Executing Test_timer_retain_partial()
+34:33 Executing Test_timer_stop_all_in_callback()
+34:33 Executing Test_timer_stop_in_callback()
+34:33 Executing Test_timer_stopall()
+34:33 Executing Test_timer_stopall_with_popup()
+34:34 Executing Test_timer_using_win_execute_undo_sync()
+[>5l[0m[31;1H2 fewer lines; before #2  0 seconds ago34:34 Executing Test_timer_with_partial_callback()
+
+2 buffers wiped out[>5h[>5l"test_timers.res" [New][31;19H[K[31;19H[New] 0L, 0B written
+[34m^[[0m[1mExecuted 28 tests[31;47Hin   6.870000 seconds[34m^[[0m[0m"messages" [New][31;18H[K[31;12H[K[31;12H[New] 42L, 2613B written[>5h[0m

@@ -1,0 +1,31 @@
+Temporary Human68k test drive: M: -> E:/X68_DEV/projects/vim/t
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/shutil.py", line 754, in _rmtree_safe_fd_step
+    os.rmdir(name, dir_fd=dirfd)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 16] Device or resource busy: PosixPath('/m/src23/testdir')
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/c/Users/gunda/Documents/ChatGPT/X68000_TEST_vim/rerun_feature_fixes.py", line 16, in <module>
+    records+=u.worker(int(os.getenv('X68_WORKER','13')),[name],600,True)
+             ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/e/X68_DEV/projects/vim/tests/upstream_tests.py", line 303, in worker
+    shutil.rmtree(target,onexc=writable_delete)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/shutil.py", line 859, in rmtree
+    _rmtree_impl(path, dir_fd, onexc)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/shutil.py", line 721, in _rmtree_safe_fd
+    _rmtree_safe_fd_step(stack, onexc)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/shutil.py", line 803, in _rmtree_safe_fd_step
+    onexc(func, path, err, direntry=orig_entry, dir_fd=parent_fd)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/shutil.py", line 857, in onexc
+    return _onexc(func, path, err)
+  File "/e/X68_DEV/projects/vim/tests/upstream_tests.py", line 302, in writable_delete
+    fn(path)
+    ~~^^^^^^
+OSError: [Errno 16] Device or resource busy: '/m/src23/testdir'

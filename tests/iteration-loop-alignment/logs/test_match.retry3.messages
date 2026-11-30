@@ -1,0 +1,31 @@
+
+
+From test_match.vim:
+Test_match() matches $TEST_SKIP_PAT
+Test_match_error() matches $TEST_SKIP_PAT
+Test_match_in_linebreak() matches $TEST_SKIP_PAT
+Test_match_tab_with_linebreak() matches $TEST_SKIP_PAT
+Test_match_with_incsearch() matches $TEST_SKIP_PAT
+Test_matchadd_error() matches $TEST_SKIP_PAT
+Test_matchadd_other_window() matches $TEST_SKIP_PAT
+Test_matchaddpos() matches $TEST_SKIP_PAT
+Test_matchaddpos_dump() matches $TEST_SKIP_PAT
+Test_matchaddpos_error() matches $TEST_SKIP_PAT
+Test_matchaddpos_otherwin() matches $TEST_SKIP_PAT
+Executed Test_matchaddpos_out_of_range()           in   0.200000 seconds
+Executed Test_matchaddpos_range_position()         in   0.070000 seconds
+Executed Test_matchaddpos_using_negative_priority() in   0.070000 seconds
+    Skipped
+Executed Test_matchclear_other_window()            in   0.060000 seconds
+Executed Test_matchdelete_error()                  in   0.110000 seconds
+    Skipped
+Executed Test_matchdelete_other_window()           in   0.060000 seconds
+Executed Test_matchdelete_redraw()                 in   0.300000 seconds
+Executed Test_setmatches_pos_refcount()            in   0.040000 seconds
+Filtered 11 tests with $TEST_FILTER and $TEST_SKIP_PAT
+Executed 8 tests                         in   2.340000 seconds
+1 FAILED:
+Found errors in Test_matchaddpos_using_negative_priority():
+Caught exception in Test_matchaddpos_using_negative_priority(): Vim(call):E28: No such highlight group name: Error @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_matchaddpos_using_negative_priority, line 11
+SKIPPED Test_matchclear_other_window(): cannot make screendumps
+SKIPPED Test_matchdelete_other_window(): cannot make screendumps

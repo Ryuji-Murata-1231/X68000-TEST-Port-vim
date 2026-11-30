@@ -1,0 +1,12 @@
+
+
+From test_utf8_comparisons.vim:
+Found errors in Test_comparisons():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_comparisons[20]..EQ[1]..Check[2]..Chk[2]..Ch line 1: "\xef\xbd\x9a" ==? "\xef\xbc\xba" should return 1: Expected 0 but got 1
+command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_comparisons[20]..EQ[1]..Check[2]..Chk[3]..Ch line 1: "\xef\xbd\x9a" !=? "\xef\xbc\xba" should return 0: Expected 1 but got 0
+command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_comparisons[20]..EQ[1]..Check[2]..Chk[4]..Ch line 1: "\xef\xbd\x9a" <=? "\xef\xbc\xba" should return 1: Expected 0 but got 1
+command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_comparisons[20]..EQ[1]..Check[2]..Chk[7]..Ch line 1: "\xef\xbd\x9a" >? "\xef\xbc\xba" should return 0: Expected 1 but got 0
+command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_comparisons[21]..GT[1]..Check[2]..Chk[18]..Ch line 1: "\xef\xbc\xff" <=? "\xef\xbc\xba" should return 1: Expected 0 but got 1
+command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_comparisons[21]..GT[1]..Check[2]..Chk[19]..Ch line 1: "\xef\xbc\xff" >=? "\xef\xbc\xba" should return 0: Expected 1 but got 0
+command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_comparisons[21]..GT[1]..Check[2]..Chk[20]..Ch line 1: "\xef\xbc\xff" <? "\xef\xbc\xba" should return 1: Expected 0 but got 1
+command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_comparisons[21]..GT[1]..Check[2]..Chk[21]..Ch line 1: "\xef\xbc\xff" >? "\xef\xbc\xba" should return 0: Expected 1 but got 0

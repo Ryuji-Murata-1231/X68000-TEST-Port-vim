@@ -1,0 +1,74 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_read_stdin_utf8()",
+      "Test_detect_fifo()",
+      "Test_detect_ambiwidth()",
+      "Test_read_fifo_utf8()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_detect_ambiwidth()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_detect_ambiwidth(): cannot run Vim in a terminal window",
+    "test": "Test_detect_ambiwidth()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_detect_fifo()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_detect_fifo(): bash or zsh is required",
+    "test": "Test_detect_fifo()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_read_fifo_utf8()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_read_fifo_utf8(): bash or zsh is required",
+    "test": "Test_read_fifo_utf8()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_read_stdin_utf8()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_read_stdin_utf8()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_read_stdin_utf8(): Vim(let):E484: Can't open file Xtestout @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_read_stdin_utf8, line 17"
+    ],
+    "event": "end"
+  },
+  {
+    "fail": 1,
+    "pending_errors": [],
+    "done": 4,
+    "skipped": [
+      "SKIPPED Test_detect_ambiwidth(): cannot run Vim in a terminal window",
+      "SKIPPED Test_detect_fifo(): bash or zsh is required",
+      "SKIPPED Test_read_fifo_utf8(): bash or zsh is required"
+    ],
+    "errors": [
+      "Found errors in Test_read_stdin_utf8():",
+      "Caught exception in Test_read_stdin_utf8(): Vim(let):E484: Can't open file Xtestout @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_read_stdin_utf8, line 17"
+    ],
+    "event": "finish"
+  }
+]

@@ -1,0 +1,73 @@
+
+
+From test_registers.vim:
+Executed Test_aaa_empty_reg_test()
+    Skipped
+Executed Test_clipboard_nul()
+Executed Test_clipboard_provider_cmdline_ctrl_r()
+Executed Test_clipboard_provider_paste_null_value()
+    Skipped
+Executed Test_clipboard_regs()
+    Skipped
+Executed Test_clipboard_regs_both_unnamed()
+Executed Test_clipboard_regs_not_working()
+    Skipped
+Executed Test_clipboard_regs_not_working2()
+    Skipped
+Executed Test_clipboard_regs_separate()
+Executed Test_display_registers()
+Executed Test_end_record_using_mapping()
+Executed Test_end_reg_executing()
+Executed Test_exec_reg_restart_mode()
+Executed Test_execute_reg_as_ex_cmd()
+Executed Test_execute_register()
+Executed Test_get_reginfo()
+Executed Test_get_register()
+Executed Test_insert_small_delete()
+Executed Test_insert_small_delete_linewise()
+Executed Test_insert_small_delete_replace_mode()
+Executed Test_last_used_exec_reg()
+Executed Test_mark_from_yank()
+Executed Test_record_in_insert_mode()
+Executed Test_record_in_select_mode()
+Executed Test_recording_append_utf8()
+Executed Test_recording_esc_sequence()
+Executed Test_recording_status_in_ex_line()
+Executed Test_recording_with_select_mode()
+Executed Test_recording_with_select_mode_utf8()
+    Skipped
+Executed Test_recording_with_super_mod()
+Executed Test_reg_executing_in_range_normal()
+    Skipped
+Executed Test_register_cursor_column_negative()
+Executed Test_register_one()
+    Skipped
+Executed Test_register_redir_display()
+Executed Test_register_y_append_reset()
+    Skipped
+Executed Test_replay_charsearch_omap()
+Executed Test_set_register()
+Executed Test_set_register_blockwise_width()
+Executed Test_set_register_blockwise_width_unprintable()
+Executed Test_set_register_dict()
+Executed Test_v_register()
+Executed Test_ve_blockpaste()
+Executed Test_writing_readonly_regs()
+Executed Test_yank_shows_register()
+Executed Test_zero_y_append()
+    Skipped
+Executed Test_zz_recording_with_select_mode_utf8_gui()
+Executed 46 tests
+1 FAILED:
+Found errors in Test_zero_y_append():
+Caught exception in Test_zero_y_append(): Vim(call):E482: Can't create file XTest_zero_y_append @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_zero_y_append, line 12
+SKIPPED Test_clipboard_nul(): clipboard_working feature missing
+SKIPPED Test_clipboard_regs(): clipboard_working feature missing
+SKIPPED Test_clipboard_regs_both_unnamed(): clipboard_working feature missing
+SKIPPED Test_clipboard_regs_not_working2(): cannot run Vim in a terminal window
+SKIPPED Test_clipboard_regs_separate(): clipboard_working feature missing
+SKIPPED Test_recording_with_super_mod(): <D- modifier not supported
+SKIPPED Test_register_cursor_column_negative(): cannot run Vim in a terminal window
+SKIPPED Test_register_redir_display(): clipboard feature missing
+SKIPPED Test_replay_charsearch_omap(): timers feature missing
+SKIPPED Test_zz_recording_with_select_mode_utf8_gui(): cannot start the GUI

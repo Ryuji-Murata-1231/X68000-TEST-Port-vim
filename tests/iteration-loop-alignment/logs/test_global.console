@@ -1,0 +1,31 @@
+[0m[H[2J[>5l[31;1H"test_global.vim" [unix] 156L, 4079B05:52 Executing Test_global_empty_pattern()
+05:52 Executing Test_global_error()
+
+Pattern not found: hello
+[1m[37m[41mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src0/testdir/run[0m
+[30;96H[1m[37m[41mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_global_error:[0m
+[33mline    1:[0m
+[1m[37m[41mE10: \ should be followed by /, ? or &[0m
+[33mline    2:[0m
+[1m[37m[41mE148: Regular expression missing from :global[0m
+[33mline    3:[0m
+[1m[37m[41mE54: Unmatched \([0m
+[1m[37m[41mE476: Invalid command05:52 Executing Test_global_newline()
+05:52 Executing Test_global_print()
+05:53 Executing Test_global_question_delimiter()
+05:53 Executing Test_global_set_clipboard()
+05:53 Executing Test_global_wrong_delimiter()
+[0m
+Pattern found in every line: foo\|bar
+[1m[37m[41mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src0/testdir/run[0m
+[30;96H[1m[37m[41mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_global_wrong_delimiter:[0m
+[33mline    1:[0m
+[1m[37m[41mE146: Regular expressions can't be delimited by letters05:53 Executing Test_interrupt_global()
+05:53 Executing Test_nested_global()
+[0m
+[1m[37m[41mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src0/testdir/run[0m
+[30;96H[1m[37m[41mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_nested_global:[0m
+[33mline    3:[0m
+[1m[37m[41mE147: Cannot do :global recursive with a range05:53 Executing Test_yank_put_clipboard()
+[0m3 more lines[31;13H[K[31;1H6"test_global.res" [New][31;19H[K[31;19H[New] 0L, 0B written
+[34m^[[0m[1mExecuted 10 tests[31;47Hin   1.880000 seconds[34m^[[0m[0m"messages" [New][31;18H[K[31;12H[K[31;12H[New] 18L, 999B written[>5h[0m

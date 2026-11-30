@@ -1,0 +1,76 @@
+
+
+From test_writefile.vim:
+Test_backupcopy() matches $TEST_SKIP_PAT
+Test_backupcopy_auto_restrictive_umask() matches $TEST_SKIP_PAT
+Test_nowrite_quit_split() matches $TEST_SKIP_PAT
+Executed Test_patchmode()
+Executed Test_read_write_bin()
+Executed Test_readwrite_file_with_bom()
+Executed Test_saveas()
+Executed Test_wq_quitpre_autocommand()
+Executed Test_write_BufWritePre_cd_away()
+Executed Test_write_acwrite_error()
+Found swap files: ['./.Xwaefile.swp']
+Executed Test_write_autocmd_add_remove_lines()
+Executed Test_write_autocmd_unloadbuf_lockmark()
+    Skipped
+Executed Test_write_backup_symlink()
+Executed Test_write_binary_file()
+Executed Test_write_defer_delete_chdir()
+Executed Test_write_errors()
+    Skipped
+Executed Test_write_file_encoding()
+    Skipped
+Executed Test_write_file_mtime()
+Executed Test_write_invalid_encoding()
+Found swap files: ['./.Xiefile.swp']
+    Skipped
+Executed Test_write_pipe_to_cmd()
+Executed Test_write_quit_split()
+Executed Test_write_readonly()
+Found swap files: ['./.4913.swp', './.5036.swp']
+    Skipped
+Executed Test_write_readonly_dir()
+Executed Test_write_utf16()
+Found swap files: ['./.4913.swp', './.5036.swp']
+Executed Test_write_with_deferred_delete()
+Found swap files: ['./.4913.swp', './.5036.swp']
+    Skipped
+Executed Test_write_with_xattr_support()
+Executed Test_writefile()
+Found swap files: ['./.4913.swp', './.5036.swp']
+Executed Test_writefile_autowrite()
+Found swap files: ['./.4913.swp', './.5036.swp']
+Executed Test_writefile_autowrite_nowrite()
+Found swap files: ['./.4913.swp', './.5036.swp']
+    Skipped
+Executed Test_writefile_fails_conversion()
+    Skipped
+Executed Test_writefile_fails_conversion2()
+Executed Test_writefile_fails_gently()
+Found swap files: ['./.4913.swp', './.5036.swp']
+Executed Test_writefile_ignore_regexp_error()
+Found swap files: ['./.4913.swp', './.5036.swp']
+Executed Test_writefile_sync_arg()
+Found swap files: ['./.4913.swp', './.5036.swp']
+    Skipped
+Executed Test_writefile_sync_dev_stdout()
+Filtered 3 tests with $TEST_FILTER and $TEST_SKIP_PAT
+Executed 32 tests
+3 FAILED:
+Found errors in Test_write_BufWritePre_cd_away():
+Caught exception in Test_write_BufWritePre_cd_away(): Vim(cd):E344: Can't find directory "Xcdaway" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_write_BufWritePre_cd_away, line 4
+Found errors in Test_write_binary_file():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_write_binary_file line 10: Expected 0z6161610A but got 0z6161610D.0A
+Found errors in Test_write_readonly():
+Caught exception in Test_write_readonly(): Vim(write):E207: Can't delete backup file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_write_readonly, line 11
+SKIPPED Test_write_backup_symlink(): only works on Unix
+SKIPPED Test_write_file_encoding(): only works on MS-Windows
+SKIPPED Test_write_file_mtime(): cannot run Vim in a terminal window
+SKIPPED Test_write_pipe_to_cmd(): only works on Unix
+SKIPPED Test_write_readonly_dir(): only works on Unix
+SKIPPED Test_write_with_xattr_support(): only works on Linux
+SKIPPED Test_writefile_fails_conversion(): iconv feature missing
+SKIPPED Test_writefile_fails_conversion2(): iconv feature missing
+SKIPPED Test_writefile_sync_dev_stdout(): only works on Unix

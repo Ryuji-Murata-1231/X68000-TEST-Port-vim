@@ -1,0 +1,48 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_helptoc_markdown_with_comments()",
+      "Test_helptoc_fuzzy_multibyte()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_helptoc_fuzzy_multibyte()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_helptoc_fuzzy_multibyte()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_helptoc_fuzzy_multibyte(): Vim:E492: Not an editor command:   HelpToc @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_helptoc_fuzzy_multibyte, line 6"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_helptoc_markdown_with_comments()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_helptoc_markdown_with_comments(): cannot make screendumps",
+    "test": "Test_helptoc_markdown_with_comments()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 1,
+    "pending_errors": [],
+    "done": 2,
+    "skipped": [
+      "SKIPPED Test_helptoc_markdown_with_comments(): cannot make screendumps"
+    ],
+    "errors": [
+      "Found errors in Test_helptoc_fuzzy_multibyte():",
+      "Caught exception in Test_helptoc_fuzzy_multibyte(): Vim:E492: Not an editor command:   HelpToc @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_helptoc_fuzzy_multibyte, line 6"
+    ],
+    "event": "finish"
+  }
+]

@@ -1,0 +1,14 @@
+
+
+From test_backup.vim:
+Executed Test_backup()
+Executed Test_backup2()
+Executed Test_backup2_backupcopy()
+Executed Test_backup_backupskip()
+Executed Test_non_existing_backupdir()
+Executed 5 tests
+2 FAILED:
+Found errors in Test_backup2():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_backup2 line 12: Pattern '%testdir%Xbackup.txt\\~' does not match 'Xbackup.txt'
+Found errors in Test_backup2_backupcopy():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_backup2_backupcopy line 12: Pattern '%testdir%Xbackup.txt\\~' does not match 'Xbackup.txt'

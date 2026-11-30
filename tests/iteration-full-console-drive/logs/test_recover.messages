@@ -1,0 +1,38 @@
+
+
+From test_recover.vim:
+    Skipped
+Executed Test_nocatch_process_still_running()      in   0.110000 seconds
+Executed Test_noname_buffer()                      in   0.150000 seconds
+    Skipped
+Executed Test_recover_corrupted_swap_file()        in   0.110000 seconds
+    Skipped
+Executed Test_recover_corrupted_swap_file1()       in   0.090000 seconds
+    Skipped
+Executed Test_recover_empty_swap_file()            in   0.110000 seconds
+    Skipped
+Executed Test_recover_encrypted_swap_file()        in   0.110000 seconds
+Executed Test_recover_invalid_cursor_pos()         in   0.160000 seconds
+    Skipped
+Executed Test_recover_multiple_swap_files()        in   0.110000 seconds
+Executed Test_recover_root_dir()                   in   0.190000 seconds
+    Skipped
+Executed Test_recover_symbolic_link()              in   0.110000 seconds
+    Skipped
+Executed Test_recover_unmodified_file()            in   0.110000 seconds
+    Skipped
+Executed Test_recover_unreadable_swap_file()       in   0.110000 seconds
+Executed Test_swap_file()                          in 105.000000 seconds
+Executed 13 tests                        in 108.390000 seconds
+1 FAILED:
+Found errors in Test_recover_invalid_cursor_pos():
+Caught exception in Test_recover_invalid_cursor_pos(): Vim(let):E484: Can't open file .Xfile1.swp @ command line..script L:/src5/testdir/runtest.vim[666]..function RunTheTest[65]..Test_recover_invalid_cursor_pos, line 4
+SKIPPED Test_nocatch_process_still_running(): only works on Linux
+SKIPPED Test_recover_corrupted_swap_file(): only works on Unix
+SKIPPED Test_recover_corrupted_swap_file1(): only works on Unix
+SKIPPED Test_recover_empty_swap_file(): only works on Unix
+SKIPPED Test_recover_encrypted_swap_file(): only works on Unix
+SKIPPED Test_recover_multiple_swap_files(): only works on Unix
+SKIPPED Test_recover_symbolic_link(): only works on Unix
+SKIPPED Test_recover_unmodified_file(): only works on Unix
+SKIPPED Test_recover_unreadable_swap_file(): only works on Unix

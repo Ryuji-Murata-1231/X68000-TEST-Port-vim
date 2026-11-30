@@ -1,0 +1,791 @@
+[0m[H[2J[>5l[31;1H"test_edit.vim" [unix] 2584L, 76428BExecuting Test_autoindent_no_strip_after_cmd_setline()
+Executing Test_autoindent_no_strip_after_cursorholdi()
+Executing Test_autoindent_no_strip_cross_line()
+Executing Test_autoindent_remove_indent()
+Executing Test_autoindent_remove_indent_with_autocomplete()
+Executing Test_edit_00a_CTRL_A()
+Executing Test_edit_00b()
+:set im[31;1H[K[31;1H:set noimExecuting Test_edit_01()
+Executing Test_edit_02()
+Executing Test_edit_03()
+[31;1H[K[31;1H:s/$/efg/Executing Test_edit_04()
+[31;1H[K[31;1H:stopinsert[31;1H[KExecuting Test_edit_05()
+Executing Test_edit_06()
+Executing Test_edit_07()
+[31;1H=ListMonths()[7mmatch 1 of 12[1;8H[0m[H[2J[1;1HJanuary[2;16H[1m                                                                                 [3;16H                                                                                 [4;16H                                                                                 [5;16H                                                                                 [6;16H                                                                                 [7;16H                                                                                 [8;16H                                                                                 [9;16H                                                                                 [10;16H                                                                                 [11;16H                                                                                 [12;16H                                                                                 [13;16H                                                                                 [14;1H~[0m
+[1m[7m[No Name] [+]                                                                 1,8            All[0m[17;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7m[No Name]                                                                     0,1            All[>5h[0m[2;1HJanuary        
+[7mFebruary       
+March          
+April          
+May            
+June           
+July           
+August         
+September      
+October        
+November       
+December       [1;8H[>5l[0m[31;1H[7mBack at original[1;2H[0m[1;2H[K[15;81H[1m[7m2[>5h[0m[2;1H[7mJanuary        [1;2H[>5l[0m[31;1H[7mmatch 1 of 12[0m[31;14H[K[1;2H[>5h
+January        [1;2H[>5l[31;7H[7m2[1;2H[>5h[0m
+[7mJanuary        [0m
+February       [1;2H[>5l[31;7H[7m3[1;2H[>5h[0m
+
+[7mFebruary       [0m
+March          [1;2H[>5l[31;7H[7m4[1;2H[>5h[0m
+
+
+[7mMarch          [0m
+April          [1;2H[>5l[31;7H[7m5[1;2H[>5h[0m[5;1H[7mApril          [0m
+May            [1;2H[>5l[31;7H[7m6[1;2H[>5h[0m[6;1H[7mMay            [0m
+June           [1;2H [>5lu[4;2H[K[4;1H[1m~[0m[5;2H[K[5;1H[1m~[0m[6;2H[K[6;1H[1m~[0m[7;2H[K[7;1H[1m~[0m[8;2H[K[8;1H[1m~[0m[9;2H[K[9;1H[1m~[0m[10;2H[K[10;1H[1m~[0m[11;2H[K[11;1H[1m~[0m[12;2H[K[12;1H[1m~[0m[13;2H[K[13;1H[1m~[0m[15;81H[1m[7m3[>5h[0m[2;1HJune           
+[7mJuly    [1;3H[>5l[0m[31;7H[7m7[1;3H[>5h[0m
+[7mJune           [0m
+July           [1;3H [>5ll[3;2H[K[3;1H[1m~[0m[15;81H[1m[7m4[>5h[0m[2;1HJuly           [1;4H[31;1H[K[31;1H
+[>5l=ListMonths()[7mmatch 1 of 12[1;8H[0m[1;1HJanuary[1;8H[K[2;16H[1m                                                                                 [3;16H                                                                                 [4;16H                                                                                 [5;16H                                                                                 [6;16H                                                                                 [7;16H                                                                                 [8;16H                                                                                 [9;16H                                                                                 [10;16H                                                                                 [11;16H                                                                                 [12;16H                                                                                 [13;16H                                                                                 [0m[14;2H[K[14;1H[1m~[0m
+[1m[7m[No Name] [+]                                                                 1,8            All[0m[16;1H[K[17;2H[K[17;1H[1m~[0m[18;2H[K[18;1H[1m~[0m[19;2H[K[19;1H[1m~[0m[20;2H[K[20;1H[1m~[0m[21;2H[K[21;1H[1m~[0m[22;2H[K[22;1H[1m~[0m[23;2H[K[23;1H[1m~[0m[24;2H[K[24;1H[1m~[0m[25;2H[K[25;1H[1m~[0m[26;2H[K[26;1H[1m~[0m[27;2H[K[27;1H[1m~[0m[28;2H[K[28;1H[1m~[0m[29;2H[K[29;1H[1m~[0m
+[7m[No Name]                                                                     0,1            All[0m[31;1H[K[>5h[2;1HJanuary        
+[7mFebruary       
+March          
+April          
+May            
+June           
+July           
+August         
+September      
+October        
+November       
+December       [1;8H[>5l[0m[31;1H[7mBack at original[1;2H[0m[1;2H[K[15;81H[1m[7m2[>5h[0m[2;1H[7mJanuary        [1;2H[0m [>5la[3;2H[K[3;1H[1m~[0m[4;2H[K[4;1H[1m~[0m[5;2H[K[5;1H[1m~[0m[6;2H[K[6;1H[1m~[0m[7;2H[K[7;1H[1m~[0m[8;2H[K[8;1H[1m~[0m[9;2H[K[9;1H[1m~[0m[10;2H[K[10;1H[1m~[0m[11;2H[K[11;1H[1m~[0m[12;2H[K[12;1H[1m~[0m[13;2H[K[13;1H[1m~[0m[15;81H[1m[7m3[>5h[1;3H[0m [>5ln[15;81H[1m[7m4[>5h[1;4H[0m[31;1H[K[>5l[31;1H=ListMonths()[7mmatch 1 of 12[1;8H[0muary[3;16H[1m                                                                                 [4;16H                                                                                 [5;16H                                                                                 [6;16H                                                                                 [7;16H                                                                                 [8;16H                                                                                 [9;16H                                                                                 [10;16H                                                                                 [11;16H                                                                                 [12;16H                                                                                 [13;16H                                                                                 [0m[15;81H[1m[7m8[>5h[0m[2;1HJanuary        
+[7mFebruary       
+March          
+April          
+May            
+June           
+July           
+August         
+September      
+October        
+November       
+December       [1;8H[>5l[0m[31;1H[7mBack at original[1;2H[0m[1;2H[K[15;81H[1m[7m2[>5h[0m[2;1H[7mJanuary        [1;2H[0m [>5la[3;2H[K[3;1H[1m~[0m[4;2H[K[4;1H[1m~[0m[5;2H[K[5;1H[1m~[0m[6;2H[K[6;1H[1m~[0m[7;2H[K[7;1H[1m~[0m[8;2H[K[8;1H[1m~[0m[9;2H[K[9;1H[1m~[0m[10;2H[K[10;1H[1m~[0m[11;2H[K[11;1H[1m~[0m[12;2H[K[12;1H[1m~[0m[13;2H[K[13;1H[1m~[0m[15;81H[1m[7m3[>5h[1;3H[0m [>5ln[15;81H[1m[7m4[>5h[1;4H[>5l[0m[31;1H[7mmatch 1 of 12[0m[31;14H[K[1;4H[>5h
+January        [1;4H [>5lu[15;81H[1m[7m5[>5h[1;5H[0m[31;1H[KExecuting Test_edit_08()
+[>5l[31;1H:set im[31;1H[K[31;1H=setbufvar(g:bufnr,'&im', 0)Executing Test_edit_09()
+[31;1H[K[31;1H:set imExecuting Test_edit_11()
+
+Executing Test_edit_11_indentexpr()
+Executing Test_edit_12()
+Executing Test_edit_13()
+Executing Test_edit_CAR_with_completion()
+[7mBack at original[2;2H[0m[1;1Hhello hero[1;11H[K[2;1Hh[2;2H[K[3;16H[1m                                                                                 [4;16H                                                                                 [0m[5;2H[K[5;1H[1m~[0m[6;2H[K[6;1H[1m~[0m[7;2H[K[7;1H[1m~[0m[8;2H[K[8;1H[1m~[0m[9;2H[K[9;1H[1m~[0m[10;2H[K[10;1H[1m~[0m[11;2H[K[11;1H[1m~[0m[12;2H[K[12;1H[1m~[0m[13;2H[K[13;1H[1m~[0m[14;2H[K[14;1H[1m~[0m
+[1m[7m[No Name] [+]                                                                 2,2            All[0m[16;1H[K[17;2H[K[17;1H[1m~[0m[18;2H[K[18;1H[1m~[0m[19;2H[K[19;1H[1m~[0m[20;2H[K[20;1H[1m~[0m[21;2H[K[21;1H[1m~[0m[22;2H[K[22;1H[1m~[0m[23;2H[K[23;1H[1m~[0m[24;2H[K[24;1H[1m~[0m[25;2H[K[25;1H[1m~[0m[26;2H[K[26;1H[1m~[0m[27;2H[K[27;1H[1m~[0m[28;2H[K[28;1H[1m~[0m[29;2H[K[29;1H[1m~[0m
+[7m[No Name]                                                                     0,1            All[0m[31;1H[K[>5h[3;1H[7mhello          
+hero           [2;2H[0m [>5le[15;81H[1m[7m3[>5h[2;3H[>5l[0m[31;1H[7mBack at original[2;2H[0m[2;2H[K[15;81H[1m[7m2[>5h[2;2H[0m[31;1H[K[>5l[31;1H[7mBack at original[2;2H[>5h[>5l[31;1Hmatch 1 of 2[0m[31;13H[K[2;6Hhello[15;81H[1m[7m6[>5h[0m[3;1Hhello          [2;6H[31;1H[K[>5l[31;1H[7mBack at original[2;2H[0m[2;2H[K[15;81H[1m[7m2[>5h[0m[3;1H[7mhello          [2;2H[>5l[0m[31;1H[7mmatch 1 of 2[0m[31;13H[K[2;6Hhello[15;81H[1m[7m6[>5h[0m[3;1Hhello          [2;6H[>5l[31;7H[7m2[2;5H[0mro[2;5H[K[15;81H[1m[7m5[>5h[0m[3;1H[7mhello          [0m
+hero           [2;5H[31;1H[K[>5l[31;1H[7mBack at original[2;2H[0m[2;2H[K[15;81H[1m[7m2[>5h[0m[4;1H[7mhero           [2;2H[>5l[0m[31;1H[7mmatch 1 of 2[0m[31;13H[K[2;6Hhello[15;81H[1m[7m6[>5h[0m[3;1Hhello          [2;6H[>5l[31;1H[7mBack at original[2;2H[0m[2;2H[K[15;81H[1m[7m2[>5h[0m[3;1H[7mhello          [2;2H[0m[31;1H[K[>5l[31;1H[7mBack at original[2;2H[>5h[>5l[31;1Hmatch 1 of 2[0m[31;13H[K[2;2H[>5h
+hello          [2;2H[31;1H[K[>5l[31;1H[7mBack at original[2;2H[>5h[0m
+[7mhello          [2;2H[>5l[0m[31;1H[7mmatch 1 of 2[0m[31;13H[K[2;2H[>5h
+hello          [2;2H[>5l[31;7H[7m2[2;2H[>5h[0m
+[7mhello          [0m
+hero           [2;2H[31;1H[K[>5l[31;1H[7mBack at original[2;2H[>5h[0m
+
+[7mhero           [2;2H[>5l[0m[31;1H[7mmatch 1 of 2[0m[31;13H[K[2;2H[>5h
+hello          [2;2H[>5l[31;1H[7mBack at original[2;2H[>5h[0m
+[7mhello          [2;2H[0m[31;1H[K[>5l[31;1H[7mBack at original[2;2H[>5h[0m [>5le[15;81H[1m[7m3[>5h[2;3H[0m[31;1H[K[>5l[31;1H[7mBack at original[2;2H[0m[2;2H[K[15;81H[1m[7m2[>5h[2;2H[0m[31;1H[K[>5l[31;1H[7mBack at original[2;2H[>5h[>5l[31;1Hmatch 1 of 2[0m[31;13H[K[2;6Hhello[15;81H[1m[7m6[>5h[0m[3;1Hhello          [2;6H[31;1H[K[>5l[31;1H[7mBack at original[2;2H[0m[2;2H[K[15;81H[1m[7m2[>5h[0m[3;1H[7mhello          [2;2H[>5l[0m[31;1H[7mmatch 1 of 2[0m[31;13H[K[2;6Hhello[15;81H[1m[7m6[>5h[0m[3;1Hhello          [2;6H[>5l[31;7H[7m2[2;5H[0mro[2;5H[K[15;81H[1m[7m5[>5h[0m[3;1H[7mhello          [0m
+hero           [2;5H[31;1H[K[>5l[31;1H[7mBack at original[2;2H[0m[2;2H[K[15;81H[1m[7m2[>5h[0m[4;1H[7mhero           [2;2H[>5l[0m[31;1H[7mmatch 1 of 2[0m[31;13H[K[2;6Hhello[15;81H[1m[7m6[>5h[0m[3;1Hhello          [2;6H[>5l[31;1H[7mBack at original[2;2H[0m[2;2H[K[15;81H[1m[7m2[>5h[0m[3;1H[7mhello          [2;2H[0m[31;1H[K[>5l[31;1H[7mBack at original[2;2H[>5h[>5l[31;1Hmatch 1 of 2[0m[31;13H[K[2;2H[>5h
+hello          [2;2H[31;1H[K[>5l[31;1H[7mBack at original[2;2H[>5h[0m
+[7mhello          [2;2H[>5l[0m[31;1H[7mmatch 1 of 2[0m[31;13H[K[2;2H[>5h
+hello          [2;2H[>5l[31;7H[7m2[2;2H[>5h[0m
+[7mhello          [0m
+hero           [2;2H[31;1H[K[>5l[31;1H[7mBack at original[2;2H[>5h[0m
+
+[7mhero           [2;2H[>5l[0m[31;1H[7mmatch 1 of 2[0m[31;13H[K[2;2H[>5h
+hello          [2;2H[>5l[31;1H[7mBack at original[2;2H[>5h[0m
+[7mhello          [2;2H[0m[31;1H[K[>5l[31;1H[7mmatch 1 of 2[2;2H[>5h[0m
+hello          [2;2H [>5le[15;81H[1m[7m3[>5h[2;3H[0m[31;1H[K[>5l[31;1H[7mmatch 1 of 2[2;2H[0m[2;2H[K[15;81H[1m[7m2[>5h[2;2H[0m[31;1H[K[>5l[31;1H[7mmatch 1 of 2[2;2H[>5h[>5l[31;7H2[2;2H[>5h[0m
+[7mhello          [0m
+hero           [2;2H[31;1H[K[>5l[31;1H[7mmatch 1 of 2[2;2H[>5h[0m
+hello          
+[7mhero           [2;2H[>5l[0m[31;1H[7mBack at original[2;2H[>5h[0m
+[7mhello          [2;2H[0m[31;1H[K[>5l[31;1H[7mmatch 1 of 2[2;2H[>5h[0m
+hello          [2;2H[>5l[31;7H[7m2[2;5H[0mhero[15;81H[1m[7m5[>5h[0m[3;1H[7mhello          [0m
+hero           [2;5H[31;1H[K[>5l[31;1H[7mmatch 1 of 2[2;2H[0m[2;2H[K[15;81H[1m[7m2[>5h[0m[3;1Hhello          
+[7mhero           [2;2H[>5l[0m[31;1H[7mBack at original[2;2H[>5h[0m
+[7mhello          [2;2H[0m[31;1H[KExecuting Test_edit_CR()
+[>5l[31;1H"Xqflist.txt" [unix] 10L, 21B[31;15H10 lines --10%--Executing Test_edit_CTRL_()
+4 buffers wiped out[31;20H[KExecuting Test_edit_CTRL_EY()
+Executing Test_edit_CTRL_G()
+Executing Test_edit_CTRL_I()
+[31;1HThe only match[31;15H[K[1;69H[31;1H[K[31;1H[7mPattern not found[2;1H[0m[31;1H[K[31;1H[7mPattern not found[2;1H[0m[31;1H[K[31;1H[7mPattern not found[2;1H[0m[31;1H[K[31;1H[7mPattern not found[2;1H[0m[31;1H[KExecuting Test_edit_CTRL_K()
+[31;1H[7mScanning dictionary: Xdictionary.txt[0mmatch in file Xdictionary.txt[31;30H[K[31;1H[7mmatch 1 of 3[0m[31;13H[K[1;3HAA[1;3H[K[2;22H[1m                                                                           [0m[15;79H[1m[7m1,3[>5h[0m[2;1HAA   Xdictionary.txt 
+[7mAAA  Xdictionary.txt 
+AAAA Xdictionary.txt [1;3H[0m[31;1H[K[>5l[31;1H[7mScanning dictionary: Xdictionary.txt[0mmatch in file Xdictionary.txt[31;30H[K[31;1H[7mmatch 1 of 3[0m[31;13H[K[1;3H[>5h[>5l[31;1Hmatch in file Xdictionary.txt[7mmatch 2 of 3[0m[31;13H[K[1;3H[>5h
+[7mAA   Xdictionary.txt [0m
+AAA  Xdictionary.txt [1;3H[31;1H[K[>5l[31;1H[7mScanning dictionary: Xdictionary.txt[0mmatch in file Xdictionary.txt[31;30H[K[31;1H[7mmatch 1 of 3[0m[31;13H[K[1;3H[>5h
+AA   Xdictionary.txt 
+[7mAAA  Xdictionary.txt [1;3H[>5l[0m[31;1Hmatch in file Xdictionary.txt[7mmatch 2 of 3[0m[31;13H[K[1;3H[>5h
+[7mAA   Xdictionary.txt [0m
+AAA  Xdictionary.txt [1;3H[>5l[31;1Hmatch in file Xdictionary.txt[7mmatch 3 of 3[0m[31;13H[K[1;3H[>5h
+
+[7mAAA  Xdictionary.txt [0m
+AAAA Xdictionary.txt [1;3H[31;1H[K[>5l[31;1H[7mScanning dictionary: Xdictionary.txt[0mmatch in file Xdictionary.txt[31;30H[K[31;1H[7mmatch 1 of 3[0m[31;13H[K[1;3H[>5h
+AA   Xdictionary.txt 
+
+[7mAAAA Xdictionary.txt [1;3H[>5l[0m[31;1Hmatch in file Xdictionary.txt[7mmatch 2 of 3[0m[31;13H[K[1;3H[>5h
+[7mAA   Xdictionary.txt [0m
+AAA  Xdictionary.txt [1;3H[>5l[31;1Hmatch in file Xdictionary.txt[7mmatch 3 of 3[0m[31;13H[K[1;3H[>5h
+
+[7mAAA  Xdictionary.txt [0m
+AAAA Xdictionary.txt [1;3H[>5l[31;1H[7mBack at original[1;3H[>5h[0m
+
+
+[7mAAAA Xdictionary.txt [1;3H[0m[31;1H[K[>5l[31;1H[7mScanning dictionary: Xdictionary.txt[0mmatch in file Xdictionary.txt[31;30H[K[31;1H[7mmatch 1 of 3[0m[31;13H[K[1;3H[>5h
+AA   Xdictionary.txt [1;3H[>5l[31;1Hmatch in file Xdictionary.txt[7mmatch 2 of 3[0m[31;13H[K[1;3H[>5h
+[7mAA   Xdictionary.txt [0m
+AAA  Xdictionary.txt [1;3H[>5l[31;1Hmatch in file Xdictionary.txt[7mmatch 3 of 3[0m[31;13H[K[1;3H[>5h
+
+[7mAAA  Xdictionary.txt [0m
+AAAA Xdictionary.txt [1;3H[>5l[31;1H[7mBack at original[1;3H[>5h[0m
+
+
+[7mAAAA Xdictionary.txt [1;3H[>5l[0m[31;1Hmatch in file Xdictionary.txt[7mmatch 1 of 3[0m[31;13H[K[1;3H[>5h
+AA   Xdictionary.txt [1;3H[31;1H[K[>5l[31;1H[7mScanning dictionary: Xdictionary.txt[0mmatch in file Xdictionary.txt[31;30H[K[31;1H[7mmatch 1 of 3[0m[31;13H[K[1;3H[>5h[31;1H[K[>5l[31;1H[7mScanning dictionary: Xdictionary.txt[0mmatch in file Xdictionary.txt[31;30H[K[31;1H[7mmatch 1 of 3[0m[31;13H[K[1;3H[>5h[31;1H[K[>5l[31;1H[7mScanning dictionary: Xdictionary.txt[0mmatch in file Xdictionary.txt[31;30H[K[31;1H[7mmatch 1 of 3[0m[31;13H[K[1;3H[>5h[31;1H[K[>5l[31;1H[7m'dictionary' option is empty[0m[31;86HA Executing Test_edit_CTRL_L()
+[7mmatch 1 of 3[0m[31;13H[K[4;6H[1;1Hone
+two[2;4H[K[3;1Hthree[3;6H[K[4;1Hthree[4;6H[K[15;79H[1m[7m4,6[>5h[0m[5;1H[7mone            
+two            [0m
+three          [4;6H[31;1H[K[>5l[31;1H[7mmatch 1 of 2[4;6H[0m[7;1H[K[>5h[5;1H[7mtwo[0m
+three          [4;6H[>5l[31;1H[7mBack at original[4;2H[0m[4;2H[K[15;81H[1m[7m2[>5h[0m[6;1H[7mthree          [4;2H[0m[31;1H[K[>5l[31;1H[7mmatch 1 of 2[4;6H[0mthree[15;81H[1m[7m6[>5h[0m[6;1Hthree          [4;6H[>5l[31;1H[7mBack at original[4;2H[0m[4;2H[K[15;81H[1m[7m2[>5h[0m[6;1H[7mthree          [4;2H[>5l[0m[31;1H[7mmatch 2 of 2[0m[31;13H[K[4;4Hwo[15;81H[1m[7m4[>5h[0m[5;1Htwo            [4;4H[31;1H[K[>5l[31;1H[7mmatch 1 of 2[4;6H[0mthree[15;81H[1m[7m6[>5h[0m[5;1H[7mtwo            [0m
+three          [4;6H[>5l[31;1H[7mBack at original[4;2H[0m[4;2H[K[15;81H[1m[7m2[>5h[0m[6;1H[7mthree          [4;2H[>5l[0m[31;1H[7mmatch 2 of 2[0m[31;13H[K[4;4Hwo[15;81H[1m[7m4[>5h[0m[5;1Htwo            [4;4H[>5l[31;7H[7m1[4;6H[0mthree[15;81H[1m[7m6[>5h[0m[5;1H[7mtwo            [0m
+three          [4;6H[31;1H[K[>5l[31;1H[7mmatch 1 of 2[4;6H[>5h[>5l[31;1HBack at original[4;2H[0m[4;2H[K[15;81H[1m[7m2[>5h[0m[6;1H[7mthree          [4;2H[>5l[0m[31;1H[7mmatch 2 of 2[0m[31;13H[K[4;4Hwo[15;81H[1m[7m4[>5h[0m[5;1Htwo            [4;4H[>5l[31;7H[7m1[4;6H[0mthree[15;81H[1m[7m6[>5h[0m[5;1H[7mtwo            [0m
+three          [4;6H[>5l[31;1H[7mBack at original[4;2H[0m[4;2H[K[15;81H[1m[7m2[>5h[0m[6;1H[7mthree          [4;2H[0m[31;1H[K[>5l[31;1H[7mmatch 1 of 2[4;6H[0mthree[15;81H[1m[7m6[>5h[0m[6;1Hthree          [4;6H[>5l[31;7H[7m2[4;4H[0mwo[4;4H[K[15;81H[1m[7m4[>5h[0m[5;1Htwo            
+[7mthree          [4;4H[0m[31;1H[K[>5l[31;1H[7mmatch 1 of 2[4;6H[0mthree[15;81H[1m[7m6[>5h[0m[5;1H[7mtwo            [0m
+three          [4;6H[>5l[31;7H[7m2[4;4H[0mwo[4;4H[K[15;81H[1m[7m4[>5h[0m[5;1Htwo            
+[7mthree          [4;4H[>5l[0m[31;1H[7mBack at original[4;2H[0m[4;2H[K[15;81H[1m[7m2[>5h[0m[5;1H[7mtwo            [4;2H[0m[31;1H[K[>5l[31;1H[7mmatch 1 of 2[4;6H[0mthree[15;81H[1m[7m6[>5h[0m[6;1Hthree          [4;6H[>5l[31;7H[7m2[4;4H[0mwo[4;4H[K[15;81H[1m[7m4[>5h[0m[5;1Htwo            
+[7mthree          [4;4H[>5l[0m[31;1H[7mBack at original[4;2H[0m[4;2H[K[15;81H[1m[7m2[>5h[0m[5;1H[7mtwo            [4;2H[>5l[0m[31;1H[7mmatch 1 of 2[0m[31;13H[K[4;6Hthree[15;81H[1m[7m6[>5h[0m[6;1Hthree          [4;6H[31;1H[K[31;1H
+Executing Test_edit_CTRL_N()
+[>5l[7mPattern not found[3;2H[0m[31;1H[K[31;1H[7mPattern not found[4;3H[0m[31;1H[K[31;1HThe only match[3;6H[31;1H[K[31;1HThe only match[4;6H[31;1H[K[31;1HThe only match[3;4H[31;1H[K[31;1HThe only match[3;9H[31;1H[K[31;1H[7mPattern not found[3;2H[0m[31;1H[K[31;1H[7mPattern not found[4;3H[0m[31;1H[K[31;1HThe only match[3;6H[31;1H[K[31;1HThe only match[4;6H[31;1H[K[31;1HThe only match[3;4H[31;1H[KExecuting Test_edit_CTRL_O()
+[31;1HThe only match[3;9H[31;1H[K[31;1H:set nu[31;1H[K[31;1H:let g:a=getpos('.')[31;1H[K[31;1H:let g:a=getpos('.')Executing Test_edit_CTRL_R()
+[31;1H[K[31;1H=10*500[31;1H[K[31;1H=getreg('=', 1)Executing Test_edit_CTRL_S()
+Executing Test_edit_CTRL_T()
+[7mPattern not found[1;4H[0m[31;1H[K[31;1H[7mScanning dictionary: Xthesaurus[0mmatch in file Xthesaurus[31;25H[K[31;1H[7mmatch 1 of 4[0m[31;13H[K[1;4H[0m[H[2J[1;1Hmad[2;20H[1m                                                                             [3;20H                                                                             [4;20H                                                                             [5;20H                                                                             [6;1H~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[1m[7m[No Name] [+]                                                                 1,4            All[0m[17;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7m[No Name]                                                                     0,1            All[>5h[0m[2;1Hmad     Xthesaurus 
+[7mangry   Xthesaurus 
+furious Xthesaurus 
+enraged Xthesaurus [1;4H[>5l[0m[31;1H[7mScanning dictionary: Xthesaurus[0mmatch in file Xthesaurus[31;25H[K[31;1H[7mmatch 1 of 4[0m[31;13H[K[1;4H[>5h[>5l[31;1Hmatch in file Xthesaurus[7mmatch 2 of 4[0m[31;13H[K[1;6Hangry[15;81H[1m[7m6[>5h[0m[2;1H[7mmad     Xthesaurus [0m
+angry   Xthesaurus [1;6H[31;1H[K[>5l[31;1H[7mScanning dictionary: Xthesaurus[0mmatch in file Xthesaurus[31;25H[K[31;1H[7mmatch 1 of 4[0m[31;13H[K[1;4Hmad[1;4H[K[15;81H[1m[7m4[>5h[0m[2;1Hmad     Xthesaurus 
+[7mangry   Xthesaurus [1;4H[>5l[0m[31;1Hmatch in file Xthesaurus[7mmatch 2 of 4[0m[31;13H[K[1;6Hangry[15;81H[1m[7m6[>5h[0m[2;1H[7mmad     Xthesaurus [0m
+angry   Xthesaurus [1;6H[>5l[31;1Hmatch in file Xthesaurus[7mmatch 3 of 4[0m[31;13H[K[1;8Hfurious[15;81H[1m[7m8[>5h[0m[3;1H[7mangry   Xthesaurus [0m
+furious Xthesaurus [1;8H[31;1H[K[>5l[31;1H[7mScanning dictionary: Xthesaurus[0mmatch in file Xthesaurus[31;25H[K[31;1H[7mmatch 1 of 4[0m[31;13H[K[1;4Hmad[1;4H[K[15;81H[1m[7m4[>5h[0m[2;1Hmad     Xthesaurus 
+
+[7mfurious Xthesaurus [1;4H[>5l[0m[31;1Hmatch in file Xthesaurus[7mmatch 2 of 4[0m[31;13H[K[1;6Hangry[15;81H[1m[7m6[>5h[0m[2;1H[7mmad     Xthesaurus [0m
+angry   Xthesaurus [1;6H[>5l[31;1Hmatch in file Xthesaurus[7mmatch 3 of 4[0m[31;13H[K[1;8Hfurious[15;81H[1m[7m8[>5h[0m[3;1H[7mangry   Xthesaurus [0m
+furious Xthesaurus [1;8H[>5l[31;1Hmatch in file Xthesaurus[7mmatch 4 of 4[0m[31;13H[K[1;8Henraged[>5h
+
+
+[7mfurious Xthesaurus [0m
+enraged Xthesaurus [1;8H[31;1H[K[>5l[31;1H[7mScanning dictionary: Xthesaurus[0mmatch in file Xthesaurus[31;25H[K[31;1H[7mmatch 1 of 4[0m[31;13H[K[1;4Hmad[1;4H[K[15;81H[1m[7m4[>5h[0m[2;1Hmad     Xthesaurus 
+
+
+[7menraged Xthesaurus [1;4H[>5l[0m[31;1Hmatch in file Xthesaurus[7mmatch 2 of 4[0m[31;13H[K[1;6Hangry[15;81H[1m[7m6[>5h[0m[2;1H[7mmad     Xthesaurus [0m
+angry   Xthesaurus [1;6H[>5l[31;1Hmatch in file Xthesaurus[7mmatch 3 of 4[0m[31;13H[K[1;8Hfurious[15;81H[1m[7m8[>5h[0m[3;1H[7mangry   Xthesaurus [0m
+furious Xthesaurus [1;8H[>5l[31;1Hmatch in file Xthesaurus[7mmatch 4 of 4[0m[31;13H[K[1;8Henraged[>5h
+
+
+[7mfurious Xthesaurus [0m
+enraged Xthesaurus [1;8H[>5l[31;1H[7mBack at original[1;4H[0mmad[1;4H[K[15;81H[1m[7m4[>5h[0m[5;1H[7menraged Xthesaurus [1;4H[0m[31;1H[K[>5l[31;1H[7mScanning dictionary: Xthesaurus[0mmatch in file Xthesaurus[31;25H[K[31;1H[7mmatch 1 of 4[0m[31;13H[K[1;4H[>5h
+mad     Xthesaurus [1;4H[>5l[31;1Hmatch in file Xthesaurus[7mmatch 2 of 4[0m[31;13H[K[1;6Hangry[15;81H[1m[7m6[>5h[0m[2;1H[7mmad     Xthesaurus [0m
+angry   Xthesaurus [1;6H[>5l[31;1Hmatch in file Xthesaurus[7mmatch 3 of 4[0m[31;13H[K[1;8Hfurious[15;81H[1m[7m8[>5h[0m[3;1H[7mangry   Xthesaurus [0m
+furious Xthesaurus [1;8H[>5l[31;1Hmatch in file Xthesaurus[7mmatch 4 of 4[0m[31;13H[K[1;8Henraged[>5h
+
+
+[7mfurious Xthesaurus [0m
+enraged Xthesaurus [1;8H[>5l[31;1H[7mBack at original[1;4H[0mmad[1;4H[K[15;81H[1m[7m4[>5h[0m[5;1H[7menraged Xthesaurus [1;4H[>5l[0m[31;1Hmatch in file Xthesaurus[7mmatch 1 of 4[0m[31;13H[K[1;4H[>5h
+mad     Xthesaurus [1;4H[31;1H[K[>5l[31;1H[7mScanning dictionary: Xthesaurus[0mmatch in file Xthesaurus[31;25H[K[31;1H[7mmatch 1 of 4[0m[31;13H[K[1;4H[>5h[>5l[31;1Hmatch in file Xthesaurus[7mmatch 2 of 4[0m[31;13H[K[1;6Hangry[15;81H[1m[7m6[>5h[0m[2;1H[7mmad     Xthesaurus [0m
+angry   Xthesaurus [1;6H[31;1H[K[>5l[31;1H[7mScanning dictionary: Xthesaurus[0mmatch in file Xthesaurus[31;25H[K[31;1H[7mmatch 1 of 4[0m[31;13H[K[1;4Hmad[1;4H[K[15;81H[1m[7m4[>5h[0m[2;1Hmad     Xthesaurus 
+[7mangry   Xthesaurus [1;4H[>5l[0m[31;1H[7mBack at original[1;4H[>5h[0m
+[7mmad     Xthesaurus [1;4H[0m[31;1H[K[>5l[31;1H[7m'thesaurus' option is emptyScanning dictionary: Xthesaurus[0mmatch in file Xthesaurus[31;25H[K[31;1H[7mmatch 1 of 4[0m[31;13H[K[1;4H[>5h
+mad     Xthesaurus [1;4H[31;1H[K[>5l[31;1H[7mScanning dictionary: Xthesaurus[0mmatch in file Xthesaurus[31;25H[K[31;1H[7mmatch 1 of 4[0m[31;13H[K[1;4H[>5h[>5l[31;1Hmatch in file Xthesaurus[7mmatch 2 of 4[0m[31;13H[K[1;6Hangry[15;81H[1m[7m6[>5h[0m[2;1H[7mmad     Xthesaurus [0m
+angry   Xthesaurus [1;6H[31;1H[K[>5l[31;1H[7mScanning dictionary: Xthesaurus[0mmatch in file Xthesaurus[31;25H[K[31;1H[7mmatch 1 of 4[0m[31;13H[K[1;4Hmad[1;4H[K[15;81H[1m[7m4[>5h[0m[2;1Hmad     Xthesaurus 
+[7mangry   Xthesaurus [1;4H[>5l[0m[31;1Hmatch in file Xthesaurus[7mmatch 2 of 4[0m[31;13H[K[1;6Hangry[15;81H[1m[7m6[>5h[0m[2;1H[7mmad     Xthesaurus [0m
+angry   Xthesaurus [1;6H[>5l[31;1Hmatch in file Xthesaurus[7mmatch 3 of 4[0m[31;13H[K[1;8Hfurious[15;81H[1m[7m8[>5h[0m[3;1H[7mangry   Xthesaurus [0m
+furious Xthesaurus [1;8H[31;1H[K[>5l[31;1H[7mScanning dictionary: Xthesaurus[0mmatch in file Xthesaurus[31;25H[K[31;1H[7mmatch 1 of 4[0m[31;13H[K[1;4Hmad[1;4H[K[15;81H[1m[7m4[>5h[0m[2;1Hmad     Xthesaurus 
+
+[7mfurious Xthesaurus [1;4H[>5l[0m[31;1Hmatch in file Xthesaurus[7mmatch 2 of 4[0m[31;13H[K[1;6Hangry[15;81H[1m[7m6[>5h[0m[2;1H[7mmad     Xthesaurus [0m
+angry   Xthesaurus [1;6H[>5l[31;1Hmatch in file Xthesaurus[7mmatch 3 of 4[0m[31;13H[K[1;8Hfurious[15;81H[1m[7m8[>5h[0m[3;1H[7mangry   Xthesaurus [0m
+furious Xthesaurus [1;8H[>5l[31;1Hmatch in file Xthesaurus[7mmatch 4 of 4[0m[31;13H[K[1;8Henraged[>5h
+
+
+[7mfurious Xthesaurus [0m
+enraged Xthesaurus [1;8H[31;1H[K[>5l[31;1H[7mScanning dictionary: Xthesaurus[0mmatch in file Xthesaurus[31;25H[K[31;1H[7mmatch 1 of 4[0m[31;13H[K[1;4Hmad[1;4H[K[15;81H[1m[7m4[>5h[0m[2;1Hmad     Xthesaurus 
+
+
+[7menraged Xthesaurus [1;4H[>5l[0m[31;1Hmatch in file Xthesaurus[7mmatch 2 of 4[0m[31;13H[K[1;6Hangry[15;81H[1m[7m6[>5h[0m[2;1H[7mmad     Xthesaurus [0m
+angry   Xthesaurus [1;6H[>5l[31;1Hmatch in file Xthesaurus[7mmatch 3 of 4[0m[31;13H[K[1;8Hfurious[15;81H[1m[7m8[>5h[0m[3;1H[7mangry   Xthesaurus [0m
+furious Xthesaurus [1;8H[>5l[31;1Hmatch in file Xthesaurus[7mmatch 4 of 4[0m[31;13H[K[1;8Henraged[>5h
+
+
+[7mfurious Xthesaurus [0m
+enraged Xthesaurus [1;8H[>5l[31;1H[7mBack at original[1;4H[0mmad[1;4H[K[15;81H[1m[7m4[>5h[0m[5;1H[7menraged Xthesaurus [1;4H[0m[31;1H[K[>5l[31;1H[7mScanning dictionary: Xthesaurus[0mmatch in file Xthesaurus[31;25H[K[31;1H[7mmatch 1 of 4[0m[31;13H[K[1;4H[>5h
+mad     Xthesaurus [1;4H[>5l[31;1Hmatch in file Xthesaurus[7mmatch 2 of 4[0m[31;13H[K[1;6Hangry[15;81H[1m[7m6[>5h[0m[2;1H[7mmad     Xthesaurus [0m
+angry   Xthesaurus [1;6H[>5l[31;1Hmatch in file Xthesaurus[7mmatch 3 of 4[0m[31;13H[K[1;8Hfurious[15;81H[1m[7m8[>5h[0m[3;1H[7mangry   Xthesaurus [0m
+furious Xthesaurus [1;8H[>5l[31;1Hmatch in file Xthesaurus[7mmatch 4 of 4[0m[31;13H[K[1;8Henraged[>5h
+
+
+[7mfurious Xthesaurus [0m
+enraged Xthesaurus [1;8H[>5l[31;1H[7mBack at original[1;4H[0mmad[1;4H[K[15;81H[1m[7m4[>5h[0m[5;1H[7menraged Xthesaurus [1;4H[>5l[0m[31;1Hmatch in file Xthesaurus[7mmatch 1 of 4[0m[31;13H[K[1;4H[>5h
+mad     Xthesaurus [1;4H[31;1H[K[>5l[31;1H[7mScanning dictionary: Xthesaurus[0mmatch in file Xthesaurus[31;25H[K[31;1H[7mmatch 1 of 4[0m[31;13H[K[1;4H[>5h[>5l[31;1Hmatch in file Xthesaurus[7mmatch 2 of 4[0m[31;13H[K[1;6Hangry[15;81H[1m[7m6[>5h[0m[2;1H[7mmad     Xthesaurus [0m
+angry   Xthesaurus [1;6H[31;1H[K[>5l[31;1H[7mScanning dictionary: Xthesaurus[0mmatch in file Xthesaurus[31;25H[K[31;1H[7mmatch 1 of 4[0m[31;13H[K[1;4Hmad[1;4H[K[15;81H[1m[7m4[>5h[0m[2;1Hmad     Xthesaurus 
+[7mangry   Xthesaurus [1;4H[>5l[0m[31;1H[7mBack at original[1;4H[>5h[0m
+[7mmad     Xthesaurus [1;4H[0m[31;1H[K[>5l[31;1H[7m'thesaurus' option is emptyExecuting Test_edit_CTRL_T_longest()
+Scanning dictionary: XthesaurusBack at original[0m[31;17H[K[1;4H[6;20H[1m                                                                             [>5h[0m[5;1H[7mmadder 
+maddest Xthesaurus [1;4H[0m[31;1H[KExecuting Test_edit_CTRL_U()
+[>5l[31;1H[7mPattern not found[1;2H[0m[31;1H[K[31;1H[7mmatch 1 of 12[1;5H[0mXJan[2;17H[1m   [3;17H   [4;17H   [5;17H   [6;17H   [7;17H                                                                                [8;17H                                                                                [9;17H                                                                                [10;17H                                                                                [11;17H                                                                                [12;17H                                                                                [13;17H                                                                                [0m[15;81H[1m[7m5[>5h[0m[2;1H Jan Month      
+[7m Feb Month      
+ Mar Month      
+ Apr Month      
+ May Month      
+ Jun Month      
+ Jul Month      
+ Aug Month      
+ Sep Month      
+ Oct Month      
+ Nov Month      
+ Dec Month      [1;5H[0m[31;1H[K[>5l[31;1H[7mmatch 1 of 2[1;4H[0mMar[1;4H[K[2;16H[1m [3;16H [0m[4;2H[K[4;1H[1m~[0m[5;2H[K[5;1H[1m~[0m[6;2H[K[6;1H[1m~[0m[7;2H[K[7;1H[1m~[0m[8;2H[K[8;1H[1m~[0m[9;2H[K[9;1H[1m~[0m[10;2H[K[10;1H[1m~[0m[11;2H[K[11;1H[1m~[0m[12;2H[K[12;1H[1m~[0m[13;2H[K[13;1H[1m~[0m[15;81H[1m[7m4[>5h[0m[2;1HMar Month 
+[7mMay Month [1;4H[0m[31;1H[K[>5l[31;1H[7mmatch 1 of 2[1;4H[>5h[>5l[31;7H2[1;4H[0my[>5h
+[7mMar Month      [0m
+May Month      [1;4H[31;1H[K[>5l[31;1H[7mmatch 1 of 2[1;4H[0mr[>5h
+Mar Month      
+[7mMay Month      [1;4H[>5l[0m[31;7H[7m2[1;4H[0my[>5h
+[7mMar Month      [0m
+May Month      [1;4H[>5l[31;1H[7mBack at original[1;2H[0m[1;2H[K[15;81H[1m[7m2[>5h[0m[3;1H[7mMay Month      [1;2H[0m[31;1H[KExecuting Test_edit_CTRL_V()
+[>5l[31;86HA ^V^N    ^V^L    ^V^B    :append
+^Lc^L<C-F2>^π[31;11Hj^π[31;13H<M-F3>
+.Executing Test_edit_CTRL_Z()
+Executing Test_edit_CTRL_hat()
+Executing Test_edit_Ctrl_RSB()
+Executing Test_edit_DROP()
+Executing Test_edit_F1()
+[31;1H[K[31;1H:set imExecuting Test_edit_F21()
+Executing Test_edit_HOME_END()
+Executing Test_edit_INS()
+Executing Test_edit_InsertLeave()
+Executing Test_edit_InsertLeave_undo()
+Sorry, help file "$VIMRUNTIME/doc/help.txt" not found[31;1H[K[31;1H"XtestUndo" [New][31;13H[KExecuting Test_edit_LEFT_RIGHT()
+Executing Test_edit_MOUSE()
+Executing Test_edit_PAGEUP_PAGEDOWN()
+Executing Test_edit_allowrevins()
+Executing Test_edit_alt()
+[31;13H[New] 2L, 7B written2 fewer lines; before #1  0 seconds ago"XAltFile" [31;12H[K[31;12H[New] 3L, 19B written"Xother" [New][31;15H[K[31;3HAltFile" [31;12H[KExecuting Test_edit_backspace_smarttab_breakindent()
+[31;12H3L, 19B
+2 buffers wiped out[0m[H[2J[1;18H[7m|[2;18H|[3;18H|[0m[4;18H[1m[7m [0m[2;1H[1m~                
+~                [0m
+[1m[7m<o Name] 0,0-1   [0m[2;19H[1m~[3;19H~[0m[4;19H[7m[No Name]                                                   0,0-1          All[0m[6;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7m[No Name]                                                                     0,0-1          All[>5h[1;1H[0m[>5l[0m[H[2J[2;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m[31;79H0,0-1[31;93HAll[>5h[1;1HExecuting Test_edit_backspace_smarttab_list()
+[31;79H[K[>5l[0m[H[2J[1;31H[7m|[0m[2;31H[1m[7m [No Name]      0,0-1       All[0m[2;32H[7m[No Name]                                      0,0-1          All[0m[4;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7m[No Name]                                                                     0,0-1          All[>5h[1;1H[0m[>5l[0m[H[2J[2;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m[31;79H0,0-1[31;93HAll[>5h[1;1HExecuting Test_edit_backspace_smarttab_mixed()
+[31;79H[K[>5l[0m[H[2J[1;31H[7m|[0m[2;31H[1m[7m [No Name]      0,0-1       All[0m[2;32H[7m[No Name]                                      0,0-1          All[0m[4;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7m[No Name]                                                                     0,0-1          All[>5h[1;1H[0m[>5l[0m[H[2J[2;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m[31;79H0,0-1[31;93HAll[>5h[1;1HExecuting Test_edit_backspace_smarttab_varsofttabstop()
+Executing Test_edit_backspace_smarttab_virtual_text()
+[31;79H[K[>5l[0m[H[2J[1;51H[7m|[0m[2;51H[1m[7m [No Name]                       0,0-1          All[0m[2;52H[7m[No Name]                  0,0-1          All[0m[4;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7m[No Name]                                                                     0,0-1          All[>5h[1;1H[0m[>5l[0m[H[2J[2;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m[31;79H0,0-1[31;93HAll[>5h[1;1HExecuting Test_edit_backtick()
+[>5l[31;1H"a`b" [New][31;79H[K[31;2Hc" [New][31;10H[K[31;2Ha`b" [New]Executing Test_edit_browse()
+Executing Test_edit_charconvert()
+"Xccfile" [31;11H[K[31;1HConversion with 'charconvert' failed"Xccfile" [NOT converted][unix] 2L, 8B[31;11H[K[31;1Hcan't read output of 'charconvert'"Xccfile" [NOT converted][unix] 2L, 8B[31;11H[K[31;11H[unix] 2L, 8B[31;9H1" [31;12H[K[31;12H[converted][New][unix] 2L, 8B written[31;9H" [31;12H[K[31;1Hcan't read output of 'charconvert'
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_edit_charconvert:[0m
+line   57:
+[7mE202: Conversion made file unreadable![0m
+"Xccfile" [converted] 0L, 0BExecuting Test_edit_complete_very_long_name()
+Executing Test_edit_completefunc_delete()
+
+5 buffers wiped out[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_edit_completefunc_delete[12]..Com[0m
+[30;96H[7mp[31;1HleteFunc:[0m
+line    4:
+[7mE565: Not allowed to change text or change windowmatch 1 of 2[0m[31;13H[K[2;2H[0m[H[2J[2;1Ha[3;16H[1m                                                                                 [4;16H                                                                                 [5;1H~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[1m[7m[No Name] [+]                                                                 2,2            All[0m[17;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7m[No Name]                                                                     0,1            All[>5h[0m[3;1Ha              
+[7mb              [2;2HExecuting Test_edit_ctrl_o_invalid_cmd()
+[>5l[31;1H[0m:invalid[>5hExecuting Test_edit_ctrl_r_failed()
+Executing Test_edit_esc_after_CR_autoindent()
+Executing Test_edit_file_no_read_perm()
+Executing Test_edit_forbidden()
+
+[>5l[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_edit_forbidden:[0m
+line    5:
+[7mE48: Not allowed in sandbox[0mline    7:[31;11H[K[31;1H
+[7mE48: Not allowed in sandbox[0m
+Executing Test_edit_hkmap()
+Executing Test_edit_illegal_filename()
+[7mPattern not found[1;1H[0m[31;1H[K[31;1H<ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffIllegal file nameExecuting Test_edit_insert_reg()
+
+2 buffers wiped out[31;86Ha[1;1H[31;86H [1;1H[0m[1;1H[K[2;2H[K[2;1H[1m~[0m[3;2H[K[3;1H[1m~[0m[4;2H[K[4;1H[1m~[0m[5;2H[K[5;1H[1m~[0m[6;2H[K[6;1H[1m~[0m[7;2H[K[7;1H[1m~[0m[8;2H[K[8;1H[1m~[0m[9;2H[K[9;1H[1m~[0m[10;2H[K[10;1H[1m~[0m[11;2H[K[11;1H[1m~[0m[12;2H[K[12;1H[1m~[0m[13;2H[K[13;1H[1m~[0m[14;2H[K[14;1H[1m~[0m
+[1m[7m[No Name]                                                                     0,1            All[0m[16;1H[K[17;2H[K[17;1H[1m~[0m[18;2H[K[18;1H[1m~[0m[19;2H[K[19;1H[1m~[0m[20;2H[K[20;1H[1m~[0m[21;2H[K[21;1H[1m~[0m[22;2H[K[22;1H[1m~[0m[23;2H[K[23;1H[1m~[0m[24;2H[K[24;1H[1m~[0m[25;2H[K[25;1H[1m~[0m[26;2H[K[26;1H[1m~[0m[27;2H[K[27;1H[1m~[0m[28;2H[K[28;1H[1m~[0m[29;2H[K[29;1H[1m~[0m
+[7m[No Name]                                                                     0,1            All[0m[31;1H[K[>5h[1;1H"[>5l[31;86H^R[1;1H[31;86H[K[31;1H=SaveFirstLine()[1;1Hr[15;11H[1m[7m[+][15;79H1,2[>5h[1;2H[>5l[0m[31;86Ha[1;1H[31;86H [1;2H"[31;86H^R[1;2H[31;1H[K[31;1H=test_null_list()[1;2H [31;86Ha[1;1H[31;86H [1;2H"[31;86H^R[1;2H[31;1H[K[31;1H=[][1;2H Executing Test_edit_insertmode_ex_edit()
+Executing Test_edit_invalid_encoding()
+[31;1H"Xinvfile" [NOT converted] 0L, 0BExecuting Test_edit_is_a_directory()
+
+2 buffers wiped out"E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/Xeditdir" is a directory[31;69H[K[31;67H/" is a directoryExecuting Test_edit_lastline_scroll()
+[31;70H[K[0m[H[2J[1;1Htwo
+three
+vim
+vim
+vim
+vim
+vim
+vim
+vim
+vim
+vim
+vim
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx[14;1H[1m~[0m
+[1m[7m[No Name] [+]                                                                 14,96          Bot[0m[17;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7m[No Name]                                                                     0,0-1          All[>5h[13;96H[0m[>5l[0m[H[2J[1;1Hthree
+vim
+vim
+vim
+vim
+vim
+vim
+vim
+vim
+vim
+vim
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx[13;1Hxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx[14;1H[1m~[0m
+[1m[7m[No Name] [+]                                                                 15,96          Bot[0m[17;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7m[No Name]                                                                     0,0-1          All[>5h[13;96H[0mExecuting Test_edit_noesckeys()
+Executing Test_edit_overlong_file_name()
+Executing Test_edit_put_CTRL_E()
+Executing Test_edit_quit()
+[31;1H
+Found a swap file by the name ".0000000000000000000000000000.swp"
+[31;11Howned by: human68k   dated: Sun Nov 29 16:04:50 2026
+[31;10H[cannot be read]
+While opening file "0000000000000000000000000000"
+      CANNOT BE FOUND
+(1) Another program may be editing the same file.  If this is the case,
+    be careful not to end up with two different instances of the same
+    file when making changes.  Quit, or continue with caution.
+(2) An edit session for this file crashed.
+    If this is the case, use ":recover" or "vim -r 0000000000000000000000000000"
+    to recover the changes (see ":help recovery").
+    If you did this already, delete the swap file ".0000000000000000000000000000.swp"
+    to avoid this message.
+
+[>5l"0000000000000000000000000000" [Not edited] --No lines in buffer-- ((2) of 2)[31;69H[K[31;1H"foo.txt" [New][0m[H[2J[1;1Hhello
+[1m~
+~
+~
+~
+~
+~
+~
+~[0m
+[7m[No Name] [+]                                                                 1,1            All[0m[12;1H[1m~
+~
+~
+~
+~
+~
+~
+~[0m
+[7mfoo.txt                                                                       0,0-1          All[0m[22;1H[1m~
+~
+~
+~
+~
+~
+~
+~[0m
+[1m[7mfoo.txt                                                                       0,0-1          All[>5h[21;1H[0mExecuting Test_edit_revins()
+Executing Test_edit_rightleft()
+Executing Test_edit_shift_bs()
+Executing Test_edit_special_chars()
+Executing Test_edit_startinsert()
+[>5l[31;1H[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_edit_quit:[0m
+line    7:
+[7mE37: No write since last change (add ! to override)[0m
+Already only one window[31;1H[K[31;1H:startinsert!
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_edit_startinsert:[0m
+line   13:
+[7mE21: Cannot make changes, 'modifiable' is off[0m
+line   16:
+[7mE21: Cannot make changes, 'modifiable' is offExecuting Test_edit_startinsert_in_terminal()
+Executing Test_edit_startreplace()
+[0m[31;1H[K[31;1H:startreplace[31;1H[K[31;1H:startreplace![31;1H[K[31;1H:startgreplace[31;1H[K[31;1H=execute('startreplace')
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_edit_startreplace:[0m
+line   15:
+[7mE21: Cannot make changes, 'modifiable' is off[0m
+line   16:
+[7mE21: Cannot make changes, 'modifiable' is off[0m
+line   19:
+[7mE21: Cannot make changes, 'modifiable' is off[0m
+line   22:
+[7mE21: Cannot make changes, 'modifiable' is offExecuting Test_edit_vreplace_bs_multibyte()
+Executing Test_open_square_mark_after_ctrl_r_ctrl_p_paste()
+[0m4 lines yanked[31;15H[K[31;3Hmore lines[31;13H[KExecuting Test_read_invalid()
+[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_read_invalid:[0m
+line    3:
+[7mE484: Can't open file `=Executing Test_thesaurus_complete_with_encoding()
+[0m
+2 buffers wiped out[7mScanning dictionary: Xthesaurus[0mmatch in file Xthesaurus[31;25H[K[31;1H[7mmatch 1 of 4[0m[31;13H[K[1;4H[0m[H[2J[1;1Hmad[2;20H[1m                                                                             [3;20H                                                                             [4;20H                                                                             [5;20H                                                                             [6;1H~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[1m[7m[No Name] [+]                                                                 1,4            All[0m[17;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7m[No Name]                                                                     0,1            All[>5h[0m[2;1Hmad     Xthesaurus 
+[7mangry   Xthesaurus 
+furious Xthesaurus 
+enraged Xthesaurus [1;4H[>5l[0m[31;1H[7mScanning dictionary: Xthesaurus[0mmatch in file Xthesaurus[31;25H[K[31;1H[7mmatch 1 of 4[0m[31;13H[K[1;4H[0m[H[2J[1;1Hmad[2;20H[1m                                                                             [3;20H                                                                             [4;20H                                                                             [5;20H                                                                             [6;1H~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[1m[7m[No Name] [+]                                                                 1,4            All[0m[17;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7m[No Name]                                                                     0,1            All[>5h[0m[2;1Hmad     Xthesaurus 
+[7mangry   Xthesaurus 
+furious Xthesaurus 
+enraged Xthesaurus [1;4HExecuting Test_thesaurus_func()
+[>5l[0m[31;1H[7mmatch 1 of 4[1;8H[0man kind
+[1m~ 
+~ 
+~ 
+~ [0m[15;81H[1m[7m8[>5h[0m[2;3H kind                 [3;3H[7m amiable              [4;3H bleeding-heart       [5;3H heart in right place [1;8H[>5l[0m[31;7H[7m2[1;11H[0man amiable[15;81H[1m[7m11[>5h[0m[2;3H[7m kind                 [0m[3;3H amiable              [1;11H[31;1H[K[>5l[31;1H[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_thesaurus_func:[0m
+line   11:
+[7mE117: Unknown function: NonExistingFunc[0m[31;1H[K[31;1Hline   15:Executing Test_z_edit_insertmode_esc_beeps()
+
+[7mE117: Unknown function: NonExistingFunc[0m[31;1H[K[31;1H
+2 buffers wiped out[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[699]..function FinishTesting[3]..Delete_Xtest_Files:[0m
+line   12:
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/v968286/5"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/v968286/6"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/v968286/7"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/v968286/8"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/v968286/9"[0m[31;69H[K[31;1H"test.log" [New][31;17H[K[31;12H[K[31;12H[New] 16L, 2252B written
+Executed 90 tests
+5 FAILED:"messages" [New][31;12H[K[31;12H[New] 142L, 6706B written[>5h[0m

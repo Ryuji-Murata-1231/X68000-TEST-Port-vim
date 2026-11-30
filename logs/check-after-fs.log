@@ -1,0 +1,19 @@
+python3 tests/check.py
+Traceback (most recent call last):
+  File "/e/X68_DEV/projects/vim/tests/check.py", line 70, in <module>
+    ex('backup',r'''set backup writebackup backupcopy=yes backupext=.bak
+    ~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    call setline(1,['old'])
+    ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    call assert_equal(['new'],readfile('back.txt.bak'))
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    call assert_equal(['newest'],readfile('back.txt'))''')
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/e/X68_DEV/projects/vim/tests/check.py", line 24, in ex
+    invoke(name,args)
+    ~~~~~~^^^^^^^^^^^
+  File "/e/X68_DEV/projects/vim/tests/check.py", line 14, in invoke
+    raise AssertionError(f'{name}: exit {r.returncode}: '+r.stdout.decode('cp932',errors='replace')[-1800:])
+AssertionError: backup: exit 17: 
+make: *** [Makefile:39: check] Error 1

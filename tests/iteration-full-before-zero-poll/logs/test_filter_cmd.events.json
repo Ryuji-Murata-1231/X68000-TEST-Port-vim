@@ -1,0 +1,120 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_filter_cmd_with_filter()",
+      "Test_filter_display()",
+      "Test_filter_fails()",
+      "Test_filter()",
+      "Test_filter_commands()",
+      "Test_filter_scriptnames()",
+      "Test_filter_cmd_completion()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_filter()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_filter()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_filter_cmd_completion()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_filter_cmd_completion()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_filter_cmd_with_filter()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_filter_cmd_with_filter()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_filter_commands()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_filter_commands()",
+    "skipped": false,
+    "errors": [
+      "command line..script L:/src2/testdir/runtest.vim[666]..function RunTheTest[65]..Test_filter_commands line 22: Expected ['helplang=en', 'helpfile=L:/runtime/doc/help.txt'] but got ['helplang=en']"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_filter_display()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_filter_display()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_filter_fails()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_filter_fails()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_filter_scriptnames()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_filter_scriptnames()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 1,
+    "pending_errors": [],
+    "done": 7,
+    "skipped": [],
+    "errors": [
+      "Found errors in Test_filter_commands():",
+      "command line..script L:/src2/testdir/runtest.vim[666]..function RunTheTest[65]..Test_filter_commands line 22: Expected ['helplang=en', 'helpfile=L:/runtime/doc/help.txt'] but got ['helplang=en']"
+    ],
+    "event": "finish"
+  }
+]

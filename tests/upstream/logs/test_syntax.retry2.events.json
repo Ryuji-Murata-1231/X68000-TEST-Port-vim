@@ -1,0 +1,113 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_syntax_idlist_cache_unchanged()",
+      "Test_syntax_after_reload()",
+      "Test_ownsyntax_completion()",
+      "Test_ownsyntax()",
+      "Test_syn_sync()",
+      "Test_syntax_c()",
+      "Test_bg_detection()",
+      "Test_syntax_hangs()",
+      "Test_syn_include_contains_TOP_excluding()",
+      "Test_WinEnter_synstack_synID()",
+      "Test_syn_clear()",
+      "Test_synstack_synIDtrans()",
+      "Test_syntime()",
+      "Test_search_syntax_skip()",
+      "Test_highlight_invalid_arg()",
+      "Test_echohl_completion()",
+      "Test_invalid_name()",
+      "Test_syntax_filetype_syntax()",
+      "Test_syntax_arg_skipped()",
+      "Test_conceal()",
+      "Test_ownsyntax_edit_hidden()",
+      "Test_syn_sync_grouphere_shorter_next_line()",
+      "Test_syn_iskeyword()",
+      "Test_syn_wrong_z_one()",
+      "Test_syntax_after_bufdo()",
+      "Test_syntax_invalid_arg()",
+      "Test_syn_include_contains_TOP()",
+      "Test_syn_contained_transparent()",
+      "Test_syntax_completion()",
+      "Test_syntax_list()",
+      "Test_syntime_completion()",
+      "Test_syntax_foldlevel()",
+      "Test_syn_zsub()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_syntax_idlist_cache_unchanged()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_syntax_idlist_cache_unchanged()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_syntax_invalid_arg()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_syntax_invalid_arg()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_syntax_list()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_syntax_list()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_syntax_list(): Vim(syntax):E475: Invalid argument: cInitBlock\ttransparent matchgroup=cInitBlock start='\\%([)=]\\_s*\\)\\@<=\\%({\\|<%\\)' end='}\\|%>' contained containedin=cParen,cBracket,cBadBlock contains=ALLBUT,cBlock,cCurlyError,@cParenGroup,cErrInParen,cCppParen,cErrInBracket,cCppBracket,@cStringGroup,@Spell,cInitBlock fold @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_syntax_list[5]..BufNewFile Autocommands for \"*.c\"..FileType Autocommands for \"*\"..Syntax Autocommands for \"*\"..function <SNR>11_SynSet[25]..script E:/X68_DEV/projects/vim/tests/upstream/work/runtime/syntax/c.vim, line 215"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_syntime()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_syntime(): profile feature missing",
+    "test": "Test_syntime()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_syntime_completion()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_syntime_completion(): profile feature missing",
+    "test": "Test_syntime_completion()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 1,
+    "pending_errors": [],
+    "done": 5,
+    "skipped": [
+      "SKIPPED Test_syntime(): profile feature missing",
+      "SKIPPED Test_syntime_completion(): profile feature missing"
+    ],
+    "errors": [
+      "Found errors in Test_syntax_list():",
+      "Caught exception in Test_syntax_list(): Vim(syntax):E475: Invalid argument: cInitBlock\ttransparent matchgroup=cInitBlock start='\\%([)=]\\_s*\\)\\@<=\\%({\\|<%\\)' end='}\\|%>' contained containedin=cParen,cBracket,cBadBlock contains=ALLBUT,cBlock,cCurlyError,@cParenGroup,cErrInParen,cCppParen,cErrInBracket,cCppBracket,@cStringGroup,@Spell,cInitBlock fold @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_syntax_list[5]..BufNewFile Autocommands for \"*.c\"..FileType Autocommands for \"*\"..Syntax Autocommands for \"*\"..function <SNR>11_SynSet[25]..script E:/X68_DEV/projects/vim/tests/upstream/work/runtime/syntax/c.vim, line 215"
+    ],
+    "event": "finish"
+  }
+]

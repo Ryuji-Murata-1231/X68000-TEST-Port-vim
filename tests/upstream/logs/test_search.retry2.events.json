@@ -1,0 +1,358 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_search_cmdline2()",
+      "Test_search_cmdline3()",
+      "Test_search_cmdline4()",
+      "Test_search_cmdline5()",
+      "Test_search_cmdline7()",
+      "Test_search_cmdline8()",
+      "Test_incsearch_vimgrep_dump()",
+      "Test_invalid_regexp()",
+      "Test_hlsearch_block_visual_match()",
+      "Test_one_error_msg()",
+      "Test_searchpairpos_errors()",
+      "Test_incsearch_add_char_under_cursor()",
+      "Test_search_errors()",
+      "Test_hlsearch_and_visual()",
+      "Test_searchpair_errors()",
+      "Test_use_sub_pat()",
+      "Test_no_last_search_pattern()",
+      "Test_searchpair_skip()",
+      "Test_searchdecl()",
+      "Test_no_last_substitute_pat()",
+      "Test_search_tilde_pat()",
+      "Test_search_Ctrl_L_combining()",
+      "Test_search_with_no_last_pat()",
+      "Test_search_offset()",
+      "Test_incsearch_uniq_dump()",
+      "Test_incsearch_substitute_long_line()",
+      "Test_searchpair_timeout_with_skip()",
+      "Test_searchforward_var()",
+      "Test_incsearch_scrolling()",
+      "Test_hlsearch_cursearch()",
+      "Test_incsearch_substitute_dump2()",
+      "Test_searchc()",
+      "Test_search_undefined_behaviour2()",
+      "Test_search_multibyte()",
+      "Test_search_regexp()",
+      "Test_search_skip_all_matches()",
+      "Test_search_match_paren()",
+      "Test_search_with_last_substitute_pat()",
+      "Test_incsearch_highlighting()",
+      "Test_search_undefined_behaviour()",
+      "Test_hlsearch_dump()",
+      "Test_large_dec_chars()",
+      "Test_searchcount_maxcount_cached()",
+      "Test_incsearch_delimiter_ctrlg()",
+      "Test_search_stopline()",
+      "Test_incsearch_substitute_dump()",
+      "Test_search_timeout()",
+      "Test_searchpair_leak()",
+      "Test_search_smartcase()",
+      "Test_search_visual_area_linewise()",
+      "Test_searchpairpos()",
+      "Test_search_cmdline_incsearch_highlight_attr()",
+      "Test_search_smartcase_utf8()",
+      "Test_search_in_visual_area()",
+      "Test_search_cmdline()",
+      "Test_search_with_invalid_range()",
+      "Test_word_under_cursor_after_match()",
+      "Test_search_special()",
+      "Test_look_behind()",
+      "Test_incsearch_substitute()",
+      "Test_incsearch_cmdline_modifier()",
+      "Test_incsearch_sort_dump()",
+      "Test_search_cmdline6()",
+      "Test_incsearch_highlighting_newline()",
+      "Test_search_match_at_curpos()",
+      "Test_search_pat_not_found()",
+      "Test_keep_last_search_pattern()",
+      "Test_searchpair()",
+      "Test_search_past_eof()",
+      "Test_search_cmdline_incsearch_highlight()",
+      "Test_incsearch_with_change()",
+      "Test_searchpair_timeout()",
+      "Test_incsearch_restore_view()",
+      "Test_pattern_is_uppercase_smartcase()",
+      "Test_subst_word_under_cursor()",
+      "Test_large_hex_chars1()",
+      "Test_large_hex_chars2()",
+      "Test_large_hex_chars3()",
+      "Test_regexp_switch_engine()",
+      "Test_search_set_start_same_line()",
+      "Test_search_cmdline3g()",
+      "Test_search_sentence()",
+      "Test_search_cmdline3s()",
+      "Test_search_cmdline3v()",
+      "Test_incsearch_search_dump()",
+      "Test_search_display_pattern()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_search_undefined_behaviour()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_search_undefined_behaviour(): terminal feature missing",
+    "test": "Test_search_undefined_behaviour()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_search_undefined_behaviour2()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_search_undefined_behaviour2()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_search_visual_area_linewise()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_search_visual_area_linewise()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_search_with_invalid_range()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_search_with_invalid_range()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_search_with_last_substitute_pat()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_search_with_last_substitute_pat()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_search_with_last_substitute_pat(): Vim(call):E484: Can't open file Xresult @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_search_with_last_substitute_pat, line 37"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_search_with_no_last_pat()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_search_with_no_last_pat()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_search_with_no_last_pat(): Vim(call):E484: Can't open file Xresult @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_search_with_no_last_pat, line 29"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_searchc()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_searchc()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_searchcount_maxcount_cached()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_searchcount_maxcount_cached()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_searchdecl()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_searchdecl()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_searchforward_var()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_searchforward_var()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_searchpair()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_searchpair()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_searchpair_errors()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_searchpair_errors()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_searchpair_errors line 6: command did not fail: call searchpair('start', 'middle', 'end', 'bW', 'func', 99, -100)"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_searchpair_leak()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_searchpair_leak()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_searchpair_skip()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_searchpair_skip()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_searchpair_timeout()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_searchpair_timeout(): reltime feature missing",
+    "test": "Test_searchpair_timeout()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_searchpair_timeout_with_skip()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_searchpair_timeout_with_skip()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_searchpair_timeout_with_skip line 24: Expected range 0.001 - 0.015, but got 0.0"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_searchpairpos()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_searchpairpos()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_searchpairpos_errors()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_searchpairpos_errors()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_searchpairpos_errors line 6: command did not fail: call searchpairpos('start', 'middle', 'end', 'bW', 'func', 99, -100)"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_subst_word_under_cursor()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_subst_word_under_cursor()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_use_sub_pat()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_use_sub_pat()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_word_under_cursor_after_match()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_word_under_cursor_after_match()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 5,
+    "pending_errors": [],
+    "done": 21,
+    "skipped": [
+      "SKIPPED Test_search_undefined_behaviour(): terminal feature missing",
+      "SKIPPED Test_searchpair_timeout(): reltime feature missing"
+    ],
+    "errors": [
+      "Found errors in Test_search_with_last_substitute_pat():",
+      "Caught exception in Test_search_with_last_substitute_pat(): Vim(call):E484: Can't open file Xresult @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_search_with_last_substitute_pat, line 37",
+      "Found errors in Test_search_with_no_last_pat():",
+      "Caught exception in Test_search_with_no_last_pat(): Vim(call):E484: Can't open file Xresult @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_search_with_no_last_pat, line 29",
+      "Found errors in Test_searchpair_errors():",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_searchpair_errors line 6: command did not fail: call searchpair('start', 'middle', 'end', 'bW', 'func', 99, -100)",
+      "Found errors in Test_searchpair_timeout_with_skip():",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_searchpair_timeout_with_skip line 24: Expected range 0.001 - 0.015, but got 0.0",
+      "Found errors in Test_searchpairpos_errors():",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_searchpairpos_errors line 6: command did not fail: call searchpairpos('start', 'middle', 'end', 'bW', 'func', 99, -100)"
+    ],
+    "event": "finish"
+  }
+]

@@ -1,0 +1,121 @@
+[0m[H[2J[>5l[31;1H[7mE303: Unable to open swap file for "test_vim9_script.vim", recovery impossible[0m"test_vim9_script.vim" [31;24H[KExecuting Test_abort_after_error()
+[31;24H[unix] 7158L, 162435B
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir1/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_abort_after_error[9]..<SNR>9_CheckScriptFailure[6].[0m
+[30;96H[7m.[31;1Hscript E:/X68_DEV/projects/vim/t/src/testdir1/XScriptFailure1:[0m
+line    3:
+[7mE121: Undefined variable: notfoundExecuting Test_ambiguous_command_error()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir1/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_ambiguous_command_error[7]..<SNR>9_CheckScriptFailu[0m
+[30;96H[7mr[31;1He[6]..script E:/X68_DEV/projects/vim/t/src/testdir1/XScriptFailure2:[0m
+line    4:
+[7mE464: Ambiguous use of user-defined command: Cmd[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_ambiguous_command_error[16]..<SNR>9_CheckScriptFailu[0m
+[30;96H[7mr[31;1He[6]..script E:/X68_DEV/projects/vim/t/src/testdir1/XScriptFailure3[5]..function <SNR>13_Func:[0m
+line    1:
+[7mE464: Ambiguous use of user-defined command: CmdExecuting Test_autocmd_trailing_curly_no_block_in_def()
+Executing Test_autocommand_block()
+[0m"other.xml" [New][31;18H[KExecuting Test_automatic_line_continuation()
+Executing Test_block()
+Executing Test_block_command_with_comment()
+Executing Test_block_failure()
+[31;1H
+yes
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_block_failure[1]..<SNR>9_CheckDefFailure[6]..script [0m
+[30;96H[7mE[31;1H:/X68_DEV/projects/vim/t/src/testdir1/XdefFailure6[9]..function Func:[0m
+line    5:
+[7mE1001: Variable not found: inner[0m
+line    2:
+[7mE1025: Using } outside of a block scope[0m
+line    4:
+[7mE1026: Missing }Executing Test_block_in_a_string()
+Executing Test_block_local_vars()
+[0m[>5h[31;1HExecuting Test_block_local_vars_with_func()
+Executing Test_block_var_override_with_script_var()
+Executing Test_break_in_try_in_for()
+Executing Test_builtin_fullcommand()
+Executing Test_call_stack_string()
+Executing Test_catch_exception_in_callback()
+Executing Test_cexpr_vimscript()
+[31;1H
+[>5l"someFile" [New]
+(1 of 1):
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir1/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_cexpr_vimscript[24]..<SNR>9_CheckScriptFailure[6]..[0m
+[30;96H[7ms[31;1Hcript E:/X68_DEV/projects/vim/t/src/testdir1/XScriptFailure14[7]..function <SNR>27_CexprFail[1][0m
+[30;96H[7m.[31;1H.QuickFixCmdPre Autocommands for "*"..command line..script E:/X68_DEV/projects/vim/t/src/testdi[0m
+[30;96H[7mr[31;1H1/runtest.vim[646]..function RunTheTest[64]..Test_cexpr_vimscript[24]..<SNR>9_CheckScriptFailur[0m
+[30;96H[7me[31;1H[6]..script E:/X68_DEV/projects/vim/t/src/testdir1/XScriptFailure14[7]..function <SNR>27_CexprF[0m
+[30;96H[7ma[31;1Hil[1]..QuickFixCmdPre Autocommands for "*":[0m
+[7mE121: Undefined variable: g:doesnotexist[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir1/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_cexpr_vimscript[39]..<SNR>9_CheckScriptFailure[6]..[0m
+[30;96H[7ms[31;1Hcript E:/X68_DEV/projects/vim/t/src/testdir1/XScriptFailure15[6]..function <SNR>28_CexprFail:[0m
+line    1:
+[7mE777: String or List expectedExecuting Test_cnext_works_in_catch()
+[0m
+2 buffers wiped out[>5h[31;20HExecuting Test_command_block()
+Executing Test_command_block_heredoc()
+Executing Test_const()
+[31;1H
+[>5l[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_const[1]..<SNR>9_CheckDefFailure[6]..script E:/X68_D[0m
+[30;96H[7mE[31;1HV/projects/vim/t/src/testdir1/XdefFailure16[7]..function Func:[0m
+line    3:
+[7mE1018: Cannot assign to a constant: name[0m
+[7mE1017: Variable already declared: one[0m
+[7mE1017: Variable already declared: list[0m
+line    2:
+[7mE1125: Final requires a value[0m
+[7mE996: Cannot lock an optionExecuting Test_const_bang()
+[0m
+line    3:
+[7mE1018: Cannot assign to a constant: var[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir1/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_const_bang[6]..<SNR>9_CheckScriptFailure[6]..script[0m
+[30;96H[7m [31;1HE:/X68_DEV/projects/vim/t/src/testdir1/XScriptFailure27:[0m
+line    3:
+[7mE46: Cannot change read-only variable "var"[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir1/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_const_bang[12]..<SNR>9_CheckDefExecFailure[7]..Func[0m
+[30;96H[7m:[0m[31;1H
+line    3:
+[7mE1119: Cannot change locked list item[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir1/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_const_bang[13]..<SNR>9_CheckScriptFailure[6]..scrip[0m
+[30;96H[7mt[31;1H E:/X68_DEV/projects/vim/t/src/testdir1/XScriptFailure29:[0m
+line    3:
+[7mE741: Value is locked: ll[0] = 99[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir1/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_const_bang[19]..<SNR>9_CheckDefExecFailure[7]..Func[0m
+[30;96H[7m:[0m[31;1H
+line    3:
+[7mE1118: Cannot change locked list[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir1/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_const_bang[20]..<SNR>9_CheckScriptFailure[6]..scrip[0m
+[30;96H[7mt[31;1H E:/X68_DEV/projects/vim/t/src/testdir1/XScriptFailure31:[0m
+line    3:
+[7mE1118: Cannot change locked list[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir1/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_const_bang[26]..<SNR>9_CheckDefExecFailure[7]..Func[0m
+[30;96H[7m:[0m[31;1H
+line    3:
+[7mE1121: Cannot change dict item[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir1/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_const_bang[27]..<SNR>9_CheckScriptFailure[6]..scrip[0m
+[30;96H[7mt[31;1H E:/X68_DEV/projects/vim/t/src/testdir1/XScriptFailure33:[0m
+line    3:
+[7mE741: Value is locked: dd["one"] = 99[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir1/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_const_bang[33]..<SNR>9_CheckDefExecFailure[7]..Func[0m
+[30;96H[7m:[0m[31;1H
+line    3:
+[7mE1120: Cannot change dict[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir1/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_const_bang[34]..<SNR>9_CheckScriptFailure[6]..scrip[0m
+[30;96H[7mt[31;1H E:/X68_DEV/projects/vim/t/src/testdir1/XScriptFailure35:[0m
+line    3:
+[7mE741: Value is locked: dd["three"] = 99Executing Test_continue_in_try_in_while()

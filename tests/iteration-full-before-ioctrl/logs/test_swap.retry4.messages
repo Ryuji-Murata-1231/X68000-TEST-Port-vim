@@ -1,0 +1,24 @@
+
+
+From test_swap.vim:
+Test_missing_dir() matches $TEST_SKIP_PAT
+Test_missing_swap_file() matches $TEST_SKIP_PAT
+Test_no_swap_file() matches $TEST_SKIP_PAT
+Test_preserve() matches $TEST_SKIP_PAT
+Test_swap_auto_delete() matches $TEST_SKIP_PAT
+Test_swap_directory() matches $TEST_SKIP_PAT
+Test_swap_group() matches $TEST_SKIP_PAT
+Test_swap_prompt_splitwin() matches $TEST_SKIP_PAT
+Test_swap_recover() matches $TEST_SKIP_PAT
+Test_swap_recover_ext() matches $TEST_SKIP_PAT
+Test_swap_split_win() matches $TEST_SKIP_PAT
+Test_swap_symlink() matches $TEST_SKIP_PAT
+Test_swapchoice() matches $TEST_SKIP_PAT
+Test_swapfile_delete() matches $TEST_SKIP_PAT
+Executed Test_swapinfo()                           in   0.140000 seconds
+Executed Test_swapname()                           in   0.100000 seconds
+Filtered 14 tests with $TEST_FILTER and $TEST_SKIP_PAT
+Executed 2 tests                         in   0.920000 seconds
+1 FAILED:
+Found errors in Test_swapinfo():
+command line..script W:/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_swapinfo line 5: Pattern 'Xswapinfo' does not match 'W:/src0/swap/Xswapinf.swp'

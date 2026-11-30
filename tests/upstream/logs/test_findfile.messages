@@ -1,0 +1,34 @@
+
+
+From test_findfile.vim:
+Executed Test_find_cmd()
+Executed Test_find_non_existing_path()
+Executed Test_finddir()
+Executed Test_finddir_error()
+Executed Test_findfile()
+Executed Test_findfile_error()
+Executed Test_findfile_with_suffixesadd()
+Executed Test_findfunc()
+Executed Test_findfunc_callback()
+    Skipped
+Executed Test_findfunc_completeslash()
+Executed Test_findfunc_expand_arg()
+Executed Test_findfunc_scriptlocal_func()
+Executed Test_path_env_variable_with_whitespaces()
+Executed 13 tests
+7 FAILED:
+Found errors in Test_find_cmd():
+Caught exception in Test_find_cmd(): Vim(call):E482: Can't create file Xfinddir1/foo @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_find_cmd[5]..CreateFiles, line 3
+Found errors in Test_find_non_existing_path():
+Caught exception in Test_find_non_existing_path(): Vim(call):E482: Can't create file dir1/dir2/base.txt @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_find_non_existing_path, line 6
+Found errors in Test_finddir():
+Caught exception in Test_finddir(): Vim(call):E482: Can't create file Xfinddir1/bar @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_finddir[6]..CreateFiles, line 3
+Found errors in Test_findfile():
+Caught exception in Test_findfile(): Vim(call):E482: Can't create file Xfinddir1/Xdir2/foo @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_findfile[5]..CreateFiles, line 3
+Found errors in Test_findfile_with_suffixesadd():
+Caught exception in Test_findfile_with_suffixesadd(): Vim(cd):E344: Can't find directory "Xfinddir1" in cdpath @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_findfile_with_suffixesadd, line 5
+Found errors in Test_findfunc_callback():
+Caught exception in Test_findfunc_callback(): Vim(call):E484: Can't open file Xtest.out @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_findfunc_callback, line 225
+Found errors in Test_path_env_variable_with_whitespaces():
+Caught exception in Test_path_env_variable_with_whitespaces(): Vim(call):E482: Can't create file Xpath with some whites/test.txt @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_path_env_variable_with_whitespaces, line 16
+SKIPPED Test_findfunc_completeslash(): only works on MS-Windows

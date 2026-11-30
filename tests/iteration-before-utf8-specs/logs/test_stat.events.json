@@ -1,0 +1,177 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_getfsize_symlink()",
+      "Test_checktime()",
+      "Test_getftype()",
+      "Test_checktime_fast()",
+      "Test_nonexistent_file()",
+      "Test_win32_symlink_dir()",
+      "Test_autoread_file_deleted()",
+      "Test_nonexistent_file_win32()",
+      "Test_existent_directory()",
+      "Test_existent_file()",
+      "Test_autoread_fast()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_autoread_fast()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_autoread_fast(): nanotime feature missing",
+    "test": "Test_autoread_fast()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_autoread_file_deleted()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_autoread_file_deleted()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_checktime()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_checktime()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_checktime_fast()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_checktime_fast(): nanotime feature missing",
+    "test": "Test_checktime_fast()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_existent_directory()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_existent_directory()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_existent_file()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_existent_file()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_getfsize_symlink()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_getfsize_symlink(): requires Unix or Windows",
+    "test": "Test_getfsize_symlink()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_getftype()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_getftype()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_nonexistent_file()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_nonexistent_file()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_nonexistent_file_win32()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_nonexistent_file_win32(): only works on MS-Windows",
+    "test": "Test_nonexistent_file_win32()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_win32_symlink_dir()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_win32_symlink_dir(): only works on MS-Windows",
+    "test": "Test_win32_symlink_dir()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 0,
+    "pending_errors": [],
+    "done": 11,
+    "skipped": [
+      "SKIPPED Test_autoread_fast(): nanotime feature missing",
+      "SKIPPED Test_checktime_fast(): nanotime feature missing",
+      "SKIPPED Test_getfsize_symlink(): requires Unix or Windows",
+      "SKIPPED Test_nonexistent_file_win32(): only works on MS-Windows",
+      "SKIPPED Test_win32_symlink_dir(): only works on MS-Windows"
+    ],
+    "errors": [],
+    "event": "finish"
+  }
+]

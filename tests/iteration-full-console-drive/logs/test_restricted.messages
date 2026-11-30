@@ -1,0 +1,17 @@
+
+
+From test_restricted.vim:
+    Skipped
+Executed Test_restricted_cscope()                  in   0.040000 seconds
+Executed Test_restricted_diff()                    in   3.340000 seconds
+Executed Test_restricted_env()                     in   2.620000 seconds
+    Skipped
+Executed Test_restricted_grep()                    in   0.030000 seconds
+Executed Test_restricted_mode()                    in   1.510000 seconds
+Executed Test_vim9_storeenv_sandbox()              in   0.050000 seconds
+Executed 6 tests                         in   8.610000 seconds
+1 FAILED:
+Found errors in Test_vim9_storeenv_sandbox():
+Caught exception in Test_vim9_storeenv_sandbox(): Vim(call):E482: Can't create file Xtest_storeenv_sandbox.vim @ command line..script L:/src5/testdir/runtest.vim[666]..function RunTheTest[65]..Test_vim9_storeenv_sandbox, line 37
+SKIPPED Test_restricted_cscope(): cscope feature missing
+SKIPPED Test_restricted_grep(): cannot make screendumps

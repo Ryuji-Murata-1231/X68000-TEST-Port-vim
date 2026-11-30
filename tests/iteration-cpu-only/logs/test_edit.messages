@@ -1,0 +1,142 @@
+
+
+From test_edit.vim:
+Executed Test_autoindent_no_strip_after_cmd_setline()
+    Skipped
+Executed Test_autoindent_no_strip_after_cursorholdi()
+Executed Test_autoindent_no_strip_cross_line()
+    Skipped
+Executed Test_autoindent_remove_indent()
+    Skipped
+Executed Test_autoindent_remove_indent_with_autocomplete()
+Executed Test_edit_00a_CTRL_A()
+Executed Test_edit_00b()
+Executed Test_edit_01()
+Executed Test_edit_02()
+Executed Test_edit_03()
+Executed Test_edit_04()
+Executed Test_edit_05()
+    Skipped
+Executed Test_edit_06()
+Executed Test_edit_07()
+Executed Test_edit_08()
+Executed Test_edit_09()
+Executed Test_edit_11()
+Executed Test_edit_11_indentexpr()
+Executed Test_edit_12()
+Executed Test_edit_13()
+Executed Test_edit_CAR_with_completion()
+Executed Test_edit_CR()
+    Skipped
+Executed Test_edit_CTRL_()
+Executed Test_edit_CTRL_EY()
+Executed Test_edit_CTRL_G()
+Executed Test_edit_CTRL_I()
+Executed Test_edit_CTRL_K()
+Executed Test_edit_CTRL_L()
+Executed Test_edit_CTRL_N()
+Executed Test_edit_CTRL_O()
+Executed Test_edit_CTRL_R()
+Executed Test_edit_CTRL_S()
+Executed Test_edit_CTRL_T()
+Executed Test_edit_CTRL_T_longest()
+Executed Test_edit_CTRL_U()
+Executed Test_edit_CTRL_V()
+Executed Test_edit_CTRL_Z()
+    Skipped
+Executed Test_edit_CTRL_hat()
+Executed Test_edit_Ctrl_RSB()
+    Skipped
+Executed Test_edit_DROP()
+Executed Test_edit_F1()
+    Skipped
+Executed Test_edit_F21()
+Executed Test_edit_HOME_END()
+Executed Test_edit_INS()
+Executed Test_edit_InsertLeave()
+Executed Test_edit_InsertLeave_undo()
+Executed Test_edit_LEFT_RIGHT()
+Executed Test_edit_MOUSE()
+Executed Test_edit_PAGEUP_PAGEDOWN()
+    Skipped
+Executed Test_edit_allowrevins()
+Executed Test_edit_alt()
+Executed Test_edit_backspace_smarttab_breakindent()
+Executed Test_edit_backspace_smarttab_list()
+Executed Test_edit_backspace_smarttab_mixed()
+    Skipped
+Executed Test_edit_backspace_smarttab_varsofttabstop()
+Executed Test_edit_backspace_smarttab_virtual_text()
+Executed Test_edit_backtick()
+Executed Test_edit_browse()
+Executed Test_edit_charconvert()
+Executed Test_edit_complete_very_long_name()
+Executed Test_edit_completefunc_delete()
+Executed Test_edit_ctrl_o_invalid_cmd()
+    Skipped
+Executed Test_edit_ctrl_r_failed()
+Executed Test_edit_esc_after_CR_autoindent()
+Executed Test_edit_file_no_read_perm()
+Executed Test_edit_forbidden()
+    Skipped
+Executed Test_edit_hkmap()
+Executed Test_edit_illegal_filename()
+Executed Test_edit_insert_reg()
+    Skipped
+Executed Test_edit_insertmode_ex_edit()
+Executed Test_edit_invalid_encoding()
+Executed Test_edit_is_a_directory()
+Executed Test_edit_lastline_scroll()
+Executed Test_edit_noesckeys()
+Executed Test_edit_overlong_file_name()
+Executed Test_edit_put_CTRL_E()
+Executed Test_edit_quit()
+    Skipped
+Executed Test_edit_revins()
+    Skipped
+Executed Test_edit_rightleft()
+    Skipped
+Executed Test_edit_shift_bs()
+Executed Test_edit_special_chars()
+Executed Test_edit_startinsert()
+    Skipped
+Executed Test_edit_startinsert_in_terminal()
+Executed Test_edit_startreplace()
+Executed Test_edit_vreplace_bs_multibyte()
+Executed Test_open_square_mark_after_ctrl_r_ctrl_p_paste()
+Executed Test_read_invalid()
+Executed Test_thesaurus_complete_with_encoding()
+Executed Test_thesaurus_func()
+Executed Test_z_edit_insertmode_esc_beeps()
+Executed 90 tests
+5 FAILED:
+Found errors in Test_edit_CTRL_I():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_edit_CTRL_I line 13: Expected ['#include Xinclude.txt', 'one', ''] but got ['#include Xinclude.txt', '', '']
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_edit_CTRL_I line 15: Expected ['#include Xinclude.txt', 'two', ''] but got ['#include Xinclude.txt', '', '', '']
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_edit_CTRL_I line 17: Expected ['#include Xinclude.txt', 'three', ''] but got ['#include Xinclude.txt', '', '', '', '']
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_edit_CTRL_I line 19: Expected ['#include Xinclude.txt', '', ''] but got ['#include Xinclude.txt', '', '', '', '', '']
+Found errors in Test_edit_CTRL_S():
+Caught exception in Test_edit_CTRL_S(): Vim(setlocal):E759: Format error in spell file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_edit_CTRL_S[20]..E:/X68_DEV/projects/vim/t/runtime/spell/en.utf-8.spl
+Found errors in Test_edit_F1():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_edit_F1 line 7: Expected 'help' but got ''
+Found errors in Test_edit_file_no_read_perm():
+Caught exception in Test_edit_file_no_read_perm(): Vim(elseif):E282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir3/v969252/4" @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_edit_file_no_read_perm[2]..CheckNotRoot[1]..IsRoot, line 3
+Found errors in Test_edit_overlong_file_name():
+Caught exception in Test_edit_overlong_file_name(): Vim(file):E325: ATTENTION @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_edit_overlong_file_name, line 3
+SKIPPED Test_autoindent_no_strip_after_cursorholdi(): timers feature missing
+SKIPPED Test_autoindent_remove_indent(): cannot run Vim in a terminal window
+SKIPPED Test_autoindent_remove_indent_with_autocomplete(): cannot run Vim in a terminal window
+SKIPPED Test_edit_06(): diff program not executable
+SKIPPED Test_edit_CTRL_(): rightleft feature missing
+SKIPPED Test_edit_CTRL_hat(): xim feature missing
+SKIPPED Test_edit_DROP(): dnd feature missing
+SKIPPED Test_edit_F21(): netbeans_intg feature missing
+SKIPPED Test_edit_allowrevins(): rightleft feature missing
+SKIPPED Test_edit_backspace_smarttab_varsofttabstop(): vartabs feature missing
+SKIPPED Test_edit_ctrl_r_failed(): cannot make screendumps
+SKIPPED Test_edit_hkmap(): rightleft feature missing
+SKIPPED Test_edit_insertmode_ex_edit(): cannot run Vim in a terminal window
+SKIPPED Test_edit_revins(): rightleft feature missing
+SKIPPED Test_edit_rightleft(): rightleft feature missing
+SKIPPED Test_edit_shift_bs(): only works on MS-Windows
+SKIPPED Test_edit_startinsert_in_terminal(): terminal feature missing

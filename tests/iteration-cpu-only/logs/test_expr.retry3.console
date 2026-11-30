@@ -1,0 +1,640 @@
+[0m[H[2J[>5l[31;1H"test_expr.vim" [unix] 1278L, 49532BExecuting Test_compare_with_null()
+Executing Test_dict()
+
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_dict[19]..<SNR>9_CheckLegacyAndVim9Failure[24]..<SN[0m
+[30;96H[7mR[31;1H>9_CheckLegacyFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XlegacyFails4[4]..funct[0m
+[30;96H[7mi[31;1Hon Func:[0m
+line    1:
+[7mE1206: Dictionary required for argument 1[0m
+line    2:
+[7mE1013: Argument 1: type mismatch, expected dict<any> but got list<any>[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_dict[19]..<SNR>9_CheckLegacyAndVim9Failure[35]..<SN[0m
+[30;96H[7mR[31;1H>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScriptFailure6:[0m
+line    2:
+[7mE1206: Dictionary required for argument 1Executing Test_divide_by_zero()
+Executing Test_empty_concatenate()
+Executing Test_equal()
+[0m
+-9223372036854775808
+9223372036854775807
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_equal:[0m
+line   19:
+[7mE694: Invalid operation for Funcrefs[0m
+line   22:
+[7mE340: Internal error; if you can reproduce please report a bug[0m
+[7mE685: Internal error: tv_get_number(UNKNOWN)Executing Test_eval_after_if()
+Executing Test_expr_completion()
+[0m[31;1H[K[31;1H:let a =  getl...ine([30;1H[1m[7mgetline(  getloclist(  [0mgetline([30;24H[1m[7m                                                                         [31;19H[0m:"let a =  getline(:"[31;1H[K[31;1H:const a =  getl...ine([30;1H[1m[7mgetline([0mgetline([30;24H[1m[7m                                                                         [31;21H[0m:"const a =  getline(:"[31;1H[K[31;1H:if getl...ine([30;1H[1m[7mgetline([0mgetline([30;24H[1m[7m                                                                         [31;13H[0m:"if getline(:"[31;1H[K[31;1H:elseif getl...ine([30;1H[1m[7mgetline([0mgetline([30;24H[1m[7m                                                                         [31;17H[0m:"elseif getline(:"[31;1H[K[31;1H:while getl...ine([30;1H[1m[7mgetline([0mgetline([30;24H[1m[7m                                                                         [31;16H[0m:"while getline(:"[31;1H[K[31;1H:for getl...ine([30;1H[1m[7mgetline([0mgetline([30;24H[1m[7m                                                                         [31;14H[0m:"for getline(:"[31;1H[K[31;1H:echo getl...ine([30;1H[1m[7mgetline([0mgetline([30;24H[1m[7m                                                                         [31;15H[0m:"echo getline(:"[31;1H[K[31;1H:echon getl...ine([30;1H[1m[7mgetline([0mgetline([30;24H[1m[7m                                                                         [31;16H[0m:"echon getline(:"[31;1H[K[31;1H:execute getl...ine([30;1H[1m[7mgetline([0mgetline([30;24H[1m[7m                                                                         [31;18H[0m:"execute getline(:"[31;1H[K[31;1H:echomsg getl...ine([30;1H[1m[7mgetline([0mgetline([30;24H[1m[7m                                                                         [31;18H[0m:"echomsg getline(:"[31;1H[K[31;1H:echoerr getl...ine([30;1H[1m[7mgetline([0mgetline([30;24H[1m[7m                                                                         [31;18H[0m:"echoerr getline(:"[31;1H[K[31;1H:call getl...ine([30;1H[1m[7mgetline([0mgetline([30;24H[1m[7m                                                                         [31;15H[0m:"call getline(:"[31;1H[K[31;1H:return getl...ine([30;1H[1m[7mgetline([0mgetline([30;24H[1m[7m                                                                         [31;17H[0m:"return getline(:"[31;1H[K[31;1H:cexpr getl...ine([30;1H[1m[7mgetline([0mgetline([30;24H[1m[7m                                                                         [31;16H[0m:"cexpr getline(:"[31;1H[K[31;1H:caddexpr getl...ine([30;1H[1m[7mgetline([0mgetline([30;24H[1m[7m                                                                         [31;19H[0m:"caddexpr getline(:"[31;1H[K[31;1H:cgetexpr getl...ine([30;1H[1m[7mgetline([0mgetline([30;24H[1m[7m                                                                         [31;19H[0m:"cgetexpr getline(:"[31;1H[K[31;1H:lexpr getl...ine([30;1H[1m[7mgetline([0mgetline([30;24H[1m[7m                                                                         [31;16H[0m:"lexpr getline(:"[31;1H[K[31;1H:laddexpr getl...ine([30;1H[1m[7mgetline([0mgetline([30;24H[1m[7m                                                                         [31;19H[0m:"laddexpr getline(:"[31;1H[K[31;1H:lgetexpr getl...ine([30;1H[1m[7mgetline([0mgetline([30;24H[1m[7m                                                                         [31;19H[0m:"lgetexpr getline(:"[31;1H[K[31;1H:""[31;1H[K[31;1H=float2...nr("="float2nr("=":[31;3H[K[31;3Hfloat2nr([31;1H[K[31;1H:echo w:wvar...1 w:wvar2:"echo w:wvar1 w:wvar2:"[31;1H[K[31;1H:echo t:tvar...1 t:tvar2:"echo t:tvar1 t:tvar2:"[31;1H[K[31;1H:let g:tv...ar1 g:tvar2:"let g:tvar1 g:tvar2:"[31;1H[K[31;1H:echo 1 || g:tv...ar1 g:tvar2:"echo 1 || g:tvar1 g:tvar2:"[31;1H[K[31;1H:echo &compat...ible:"echo &compatible:"[31;1H[K[31;1H:echo 1 && &compat...ible:"echo 1 && &compatible:"[31;1H[K[31;1H:echo &g:equala...lways:"echo &g:equalalways:"[31;1H[K[31;1H:echo "Hello\ World"^A:"echo "Hello\ World"^A:"[31;1H[K[31;1H:echo 'Hello World'^A:"echo 'Hello World'^A:"[31;1H[K[31;1H:echo 'Hello' | cwin...dow:"echo 'Hello' | cwindow:"[31;1H[K[31;1H:let $X_VIM_TEST_COMPLETE_E...NV[31;30H[K[31;30H:"let $X_VIM_TEST_COMPLETE_ENV:"Executing Test_expr_eval_error()
+
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_expr_eval_error[1]..<SNR>9_CheckLegacyAndVim9Failur[0m
+[30;96H[7me[31;1H[24]..<SNR>9_CheckLegacyFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XlegacyFails1[0m
+[30;96H[7m0[31;1H[4]..function Func:[0m
+line    1:
+[7mE730: Using a List as a String[0m
+line    2:
+[7mE1105: Cannot convert list to string[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_expr_eval_error[1]..<SNR>9_CheckLegacyAndVim9Failur[0m
+[30;96H[7me[31;1H[35]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScriptFailur[0m
+[30;96H[7me[31;1H12:[0m
+line    2:
+[7mE730: Using a List as a String[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_expr_eval_error[2]..<SNR>9_CheckLegacyAndVim9Failur[0m
+[30;96H[7me[31;1H[24]..<SNR>9_CheckLegacyFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XlegacyFails1[0m
+[30;96H[7m3[31;1H[4]..function Func:[0m
+line    1:
+[7mE745: Using a List as a Number[0m
+line    2:
+[7mE1051: Wrong argument type for +[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_expr_eval_error[2]..<SNR>9_CheckLegacyAndVim9Failur[0m
+[30;96H[7me[31;1H[35]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScriptFailur[0m
+[30;96H[7me[31;1H15:[0m
+line    2:
+[7mE745: Using a List as a Number[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_expr_eval_error[3]..<SNR>9_CheckLegacyAndVim9Failur[0m
+[30;96H[7me[31;1H[24]..<SNR>9_CheckLegacyFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XlegacyFails1[0m
+[30;96H[7m6[31;1H[4]..function Func:[0m
+line    1:
+[7mE745: Using a List as a Number[0m
+line    2:
+[7mE1051: Wrong argument type for +[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_expr_eval_error[3]..<SNR>9_CheckLegacyAndVim9Failur[0m
+[30;96H[7me[31;1H[35]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScriptFailur[0m
+[30;96H[7me[31;1H18:[0m
+line    2:
+[7mE745: Using a List as a Number[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_expr_eval_error[4]..<SNR>9_CheckLegacyAndVim9Failur[0m
+[30;96H[7me[31;1H[24]..<SNR>9_CheckLegacyFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XlegacyFails1[0m
+[30;96H[7m9[31;1H[4]..function Func:[0m
+line    1:
+[7mE745: Using a List as a Number[0m
+line    2:
+[7mE1036: / requires number or float arguments[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_expr_eval_error[4]..<SNR>9_CheckLegacyAndVim9Failur[0m
+[30;96H[7me[31;1H[35]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScriptFailur[0m
+[30;96H[7me[31;1H21:[0m
+line    2:
+[7mE745: Using a List as a Number[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_expr_eval_error[5]..<SNR>9_CheckLegacyAndVim9Failur[0m
+[30;96H[7me[31;1H[24]..<SNR>9_CheckLegacyFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XlegacyFails2[0m
+[30;96H[7m2[31;1H[4]..function Func:[0m
+line    1:
+[7mE728: Using a Dictionary as a Number[0m
+line    2:
+[7mE1012: Type mismatch; expected number but got dict<any>[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_expr_eval_error[5]..<SNR>9_CheckLegacyAndVim9Failur[0m
+[30;96H[7me[31;1H[35]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScriptFailur[0m
+[30;96H[7me[31;1H24:[0m
+line    2:
+[7mE728: Using a Dictionary as a NumberExecuting Test_float_compare()
+Executing Test_funcref()
+[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_funcref:[0m
+line   13:
+[7mE475: Invalid argument: {[0m
+0
+line   15:
+[7mE118: Too many arguments for function: One[0m[31;1H[K[31;1H
+line   16:
+[7mE694: Invalid operation for Funcrefs[0m[31;1H[K[31;1H
+line   17:
+[7mE475: Invalid argument: NULL[0m
+0Executing Test_function_outside_script()
+[>5h[31;1HExecuting Test_function_with_funcref()
+[31;1H
+[>5l[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_function_with_funcref[18]..<SNR>9_CheckScriptSucces[0m
+[30;96H[7ms[31;1H[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScriptSuccess28:[0m
+line    4:
+[7mE700: Unknown function: s:F[0m
+line    6:
+[7mE475: Invalid argument: foo()[0m
+line    7:
+[7mE475: Invalid argument: foo()[0m
+line    8:
+[7mE129: Function name required[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_function_with_funcref[38]..<SNR>9_CheckScriptSucces[0m
+[30;96H[7ms[31;1H[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScriptSuccess29:[0m
+line    5:
+[7mE700: Unknown function: F[0m
+line    7:
+[7mE475: Invalid argument: foo()[0m
+line    8:
+[7mE475: Invalid argument: foo()[0m
+line    9:
+[7mE129: Function name required[0m
+[7mE475: Invalid argument: Executing Test_getreg_empty_list()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_getreg_empty_list[11]..<SNR>9_CheckLegacyAndVim9Fai[0m
+[30;96H[7ml[31;1Hure[24]..<SNR>9_CheckLegacyFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XlegacyFai[0m
+[30;96H[7ml[31;1Hs33[4]..function Func:[0m
+line    1:
+[7mE730: Using a List as a String[0m
+line    2:
+[7mE1013: Argument 1: type mismatch, expected string but got list<any>[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_getreg_empty_list[11]..<SNR>9_CheckLegacyAndVim9Fai[0m
+[30;96H[7ml[31;1Hure[35]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScriptFai[0m
+[30;96H[7ml[31;1Hure35:[0m
+line    2:
+[7mE1174: String required for argument 1Executing Test_loop_over_null_list()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_loop_over_null_list[23]..<SNR>9_CheckScriptFailure[[0m
+[30;96H[7m6[31;1H]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScriptFailure41:[0m
+line    1:
+[7mE121: Undefined variable: null_list[0m
+line    2:
+[7mE121: Undefined variable: nulllistExecuting Test_max_min_errors()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_max_min_errors[1]..<SNR>9_CheckLegacyAndVim9Failure[0m
+[30;96H[7m[[31;1H24]..<SNR>9_CheckLegacyFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XlegacyFails42[0m
+[30;96H[7m[[31;1H4]..function Func:[0m
+line    1:
+[7mE712: Argument of max() must be a List or Dictionary[0m
+line    2:
+[7mE1013: Argument 1: type mismatch, expected list<any> but got bool[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_max_min_errors[1]..<SNR>9_CheckLegacyAndVim9Failure[0m
+[30;96H[7m[[31;1H35]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScriptFailure[0m
+[30;96H[7m4[31;1H4:[0m
+line    2:
+[7mE1530: List or Tuple or Dictionary required for argument 1[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_max_min_errors[2]..<SNR>9_CheckLegacyAndVim9Failure[0m
+[30;96H[7m[[31;1H24]..<SNR>9_CheckLegacyFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XlegacyFails45[0m
+[30;96H[7m[[31;1H4]..function Func:[0m
+line    1:
+[7mE712: Argument of max() must be a List or Dictionary[0m
+line    2:
+[7mE1013: Argument 1: type mismatch, expected list<any> but got bool[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_max_min_errors[2]..<SNR>9_CheckLegacyAndVim9Failure[0m
+[30;96H[7m[[31;1H35]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScriptFailure[0m
+[30;96H[7m4[31;1H7:[0m
+line    2:
+[7mE1530: List or Tuple or Dictionary required for argument 1[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_max_min_errors[3]..<SNR>9_CheckLegacyAndVim9Failure[0m
+[30;96H[7m[[31;1H24]..<SNR>9_CheckLegacyFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XlegacyFails48[0m
+[30;96H[7m[[31;1H4]..function Func:[0m
+line    1:
+[7mE712: Argument of min() must be a List or Dictionary[0m
+line    2:
+[7mE1013: Argument 1: type mismatch, expected list<any> but got bool[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_max_min_errors[3]..<SNR>9_CheckLegacyAndVim9Failure[0m
+[30;96H[7m[[31;1H35]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScriptFailure[0m
+[30;96H[7m5[31;1H0:[0m
+line    2:
+[7mE1530: List or Tuple or Dictionary required for argument 1[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_max_min_errors[4]..<SNR>9_CheckLegacyAndVim9Failure[0m
+[30;96H[7m[[31;1H24]..<SNR>9_CheckLegacyFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XlegacyFails51[0m
+[30;96H[7m[[31;1H4]..function Func:[0m
+line    1:
+[7mE712: Argument of min() must be a List or Dictionary[0m
+line    2:
+[7mE1013: Argument 1: type mismatch, expected list<any> but got bool[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_max_min_errors[4]..<SNR>9_CheckLegacyAndVim9Failure[0m
+[30;96H[7m[[31;1H35]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScriptFailure[0m
+[30;96H[7m5[31;1H3:[0m
+line    2:
+[7mE1530: List or Tuple or Dictionary required for argument 1Executing Test_method_with_prefix()
+[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_method_with_prefix[8]..<SNR>9_CheckDefAndScriptFailu[0m
+[30;96H[7mr[31;1He[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XdefFailure57[6[0m
+[30;96H[7m][31;1H..function Func:[0m
+line    2:
+[7mE15: Invalid expression: "--3->range()"[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_method_with_prefix[8]..<SNR>9_CheckDefAndScriptFail[0m
+[30;96H[7mu[31;1Hre[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScriptFail[0m
+[30;96H[7mu[31;1Hre58:[0m
+line    2:
+[7mE15: Invalid expression: "--3->range()"[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_method_with_prefix[11]..<SNR>9_CheckDefAndScriptFail[0m
+[30;96H[7mu[31;1Hre[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XdefFailure59[[0m
+[30;96H[7m6[31;1H]..function Func:[0m
+line    2:
+[7mE15: Invalid expression: "!+-+0"[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_method_with_prefix[11]..<SNR>9_CheckDefAndScriptFai[0m
+[30;96H[7ml[31;1Hure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScriptFai[0m
+[30;96H[7ml[31;1Hure60:[0m
+line    2:
+[7mE15: Invalid expression: "!+-+0"Executing Test_missing_closing_paren()
+[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_missing_closing_paren[1]..<SNR>9_CheckLegacyAndVim9[0m
+[30;96H[7mF[31;1Hailure[24]..<SNR>9_CheckLegacyFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/Xlegacy[0m
+[30;96H[7mF[31;1Hails61[4]..function Func:[0m
+line    1:
+[7mE110: Missing ')': !)[0m
+line    2:
+[7mE110: Missing ')': !)[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_missing_closing_paren[1]..<SNR>9_CheckLegacyAndVim9[0m
+[30;96H[7mF[31;1Hailure[35]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScript[0m
+[30;96H[7mF[31;1Hailure63:[0m
+line    2:
+[7mE110: Missing ')': !)[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_missing_closing_paren[2]..<SNR>9_CheckLegacyAndVim9[0m
+[30;96H[7mF[31;1Hailure[24]..<SNR>9_CheckLegacyFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/Xlegacy[0m
+[30;96H[7mF[31;1Hails64[4]..function Func:[0m
+line    1:
+[7mE110: Missing ')': 2)[0m
+line    2:
+[7mE110: Missing ')': 2)[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_missing_closing_paren[2]..<SNR>9_CheckLegacyAndVim9[0m
+[30;96H[7mF[31;1Hailure[35]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScript[0m
+[30;96H[7mF[31;1Hailure66:[0m
+line    2:
+[7mE110: Missing ')': 2)[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_missing_closing_paren[3]..<SNR>9_CheckLegacyAndVim9[0m
+[30;96H[7mF[31;1Hailure[24]..<SNR>9_CheckLegacyFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/Xlegacy[0m
+[30;96H[7mF[31;1Hails67[4]..function Func:[0m
+line    1:
+[7mE110: Missing ')': ][0m
+line    2:
+[7mE110: Missing ')': ][0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_missing_closing_paren[3]..<SNR>9_CheckLegacyAndVim9[0m
+[30;96H[7mF[31;1Hailure[35]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScript[0m
+[30;96H[7mF[31;1Hailure69:[0m
+line    2:
+[7mE110: Missing ')': ][0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_missing_closing_paren[4]..<SNR>9_CheckLegacyAndVim9[0m
+[30;96H[7mF[31;1Hailure[24]..<SNR>9_CheckLegacyFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/Xlegacy[0m
+[30;96H[7mF[31;1Hails70[4]..function Func:[0m
+line    1:
+[7mE110: Missing ')': "b")[0m
+line    2:
+[7mE110: Missing ')': "b")[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_missing_closing_paren[4]..<SNR>9_CheckLegacyAndVim9[0m
+[30;96H[7mF[31;1Hailure[35]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScript[0m
+[30;96H[7mF[31;1Hailure72:[0m
+line    2:
+[7mE110: Missing ')': "b")[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_missing_closing_paren[6]..<SNR>9_CheckLegacyAndVim9[0m
+[30;96H[7mF[31;1Hailure[24]..<SNR>9_CheckLegacyFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/Xlegacy[0m
+[30;96H[7mF[31;1Hails73[4]..function Func:[0m
+line    1:
+[7mE110: Missing ')'[0m
+line    4:
+[7mE1097: Line incomplete[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_missing_closing_paren[6]..<SNR>9_CheckLegacyAndVim9[0m
+[30;96H[7mF[31;1Hailure[35]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScript[0m
+[30;96H[7mF[31;1Hailure75:[0m
+line    2:
+[7mE110: Missing ')'[0m[31;1H[KExecuting Test_op_falsy()
+Executing Test_op_ternary()
+[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_op_ternary[8]..<SNR>9_CheckLegacyAndVim9Success[1].[0m
+[30;96H[7m.[31;1H<SNR>9_CheckTransLegacySuccess[1]..<SNR>9_CheckLegacySuccess[7]..Func:[0m
+line    4:
+[7mE745: Using a List as a Number[0m[31;1H[K[31;1H
+line    5:
+[7mE728: Using a Dictionary as a Number[0m[31;1H[K[31;1H
+line    4:
+[7mE745: Using a List as a Number[0m[31;1H[K[31;1H
+line    5:
+[7mE728: Using a Dictionary as a Number[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_op_ternary[8]..<SNR>9_CheckLegacyAndVim9Success[3].[0m
+[30;96H[7m.[31;1H<SNR>9_CheckTransVim9Success[1]..<SNR>9_CheckScriptSuccess[6]..script E:/X68_DEV/projects/vim/t[0m
+[30;96H[7m/[31;1Hsrc/testdir2/XScriptSuccess81:[0m
+line    5:
+[7mE745: Using a List as a Number[0m[31;1H[K[31;1H
+line    6:
+[7mE728: Using a Dictionary as a Number[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_op_ternary[11]..<SNR>9_CheckDefAndScriptFailure[13].[0m
+[30;96H[7m.[31;1H<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XdefFailure82[6]..func[0m
+[30;96H[7mt[31;1Hion Func:[0m
+line    2:
+[7mE1135: Using a String as a Bool: "x"[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_op_ternary[11]..<SNR>9_CheckDefAndScriptFailure[14][0m
+[30;96H[7m.[31;1H.<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScriptFailure83:[0m
+line    2:
+[7mE1135: Using a String as a Bool: "x"[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_op_ternary[13]..<SNR>9_CheckDefAndScriptFailure[13].[0m
+[30;96H[7m.[31;1H<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XdefFailure84[6]..func[0m
+[30;96H[7mt[31;1Hion Func:[0m
+line    2:
+[7mE1135: Using a String as a Bool: "1x"[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_op_ternary[13]..<SNR>9_CheckDefAndScriptFailure[14][0m
+[30;96H[7m.[31;1H.<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScriptFailure85:[0m
+line    2:
+[7mE1135: Using a String as a Bool: "1x"Executing Test_option_value()
+Executing Test_printf_64bit()
+Executing Test_printf_errors()
+[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_printf_errors[1]..<SNR>9_CheckLegacyAndVim9Failure[[0m
+[30;96H[7m2[31;1H4]..<SNR>9_CheckLegacyFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XlegacyFails92[[0m
+[30;96H[7m4[31;1H]..function Func:[0m
+line    1:
+[7mE728: Using a Dictionary as a Number[0m
+line    2:
+[7mE728: Using a Dictionary as a Number[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_printf_errors[1]..<SNR>9_CheckLegacyAndVim9Failure[[0m
+[30;96H[7m3[31;1H5]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScriptFailure9[0m
+[30;96H[7m4[31;1H:[0m
+line    2:
+[7mE728: Using a Dictionary as a Number[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_printf_errors[2]..<SNR>9_CheckLegacyAndVim9Failure[[0m
+[30;96H[7m2[31;1H4]..<SNR>9_CheckLegacyFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XlegacyFails95[[0m
+[30;96H[7m4[31;1H]..function Func:[0m
+line    1:
+[7mE745: Using a List as a Number[0m
+line    2:
+[7mE745: Using a List as a Number[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_printf_errors[2]..<SNR>9_CheckLegacyAndVim9Failure[[0m
+[30;96H[7m3[31;1H5]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScriptFailure9[0m
+[30;96H[7m7[31;1H:[0m
+line    2:
+[7mE745: Using a List as a Number[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_printf_errors[3]..<SNR>9_CheckLegacyAndVim9Failure[[0m
+[30;96H[7m2[31;1H4]..<SNR>9_CheckLegacyFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XlegacyFails98[[0m
+[30;96H[7m4[31;1H]..function Func:[0m
+line    1:
+[7mE767: Too many arguments for printf()[0m
+line    2:
+[7mE767: Too many arguments for printf()[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_printf_errors[3]..<SNR>9_CheckLegacyAndVim9Failure[[0m
+[30;96H[7m3[31;1H5]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScriptFailure1[0m
+[30;96H[7m0[31;1H0:[0m
+line    2:
+[7mE767: Too many arguments for printf()[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_printf_errors[4]..<SNR>9_CheckLegacyAndVim9Failure[[0m
+[30;96H[7m2[31;1H4]..<SNR>9_CheckLegacyFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XlegacyFails101[0m
+[30;96H[7m[[31;1H4]..function Func:[0m
+line    1:
+[7mE766: Insufficient arguments for printf()[0m
+line    2:
+[7mE766: Insufficient arguments for printf()[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_printf_errors[4]..<SNR>9_CheckLegacyAndVim9Failure[[0m
+[30;96H[7m3[31;1H5]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScriptFailure1[0m
+[30;96H[7m0[31;1H3:[0m
+line    2:
+[7mE766: Insufficient arguments for printf()[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_printf_errors[5]..<SNR>9_CheckLegacyAndVim9Failure[[0m
+[30;96H[7m2[31;1H4]..<SNR>9_CheckLegacyFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XlegacyFails104[0m
+[30;96H[7m[[31;1H4]..function Func:[0m
+line    1:
+[7mE766: Insufficient arguments for printf()[0m
+line    2:
+[7mE766: Insufficient arguments for printf()[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_printf_errors[5]..<SNR>9_CheckLegacyAndVim9Failure[[0m
+[30;96H[7m3[31;1H5]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScriptFailure1[0m
+[30;96H[7m0[31;1H6:[0m
+line    2:
+[7mE766: Insufficient arguments for printf()[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_printf_errors[6]..<SNR>9_CheckLegacyAndVim9Failure[[0m
+[30;96H[7m2[31;1H4]..<SNR>9_CheckLegacyFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XlegacyFails107[0m
+[30;96H[7m[[31;1H4]..function Func:[0m
+line    1:
+[7mE805: Using a Float as a Number[0m
+line    2:
+[7mE805: Using a Float as a Number[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_printf_errors[6]..<SNR>9_CheckLegacyAndVim9Failure[[0m
+[30;96H[7m3[31;1H5]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScriptFailure1[0m
+[30;96H[7m0[31;1H9:[0m
+line    2:
+[7mE805: Using a Float as a Number[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_printf_errors[7]..<SNR>9_CheckLegacyAndVim9Failure[[0m
+[30;96H[7m2[31;1H4]..<SNR>9_CheckLegacyFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XlegacyFails110[0m
+[30;96H[7m[[31;1H4]..function Func:[0m
+line    1:
+[7mE766: Insufficient arguments for printf()[0m
+line    2:
+[7mE766: Insufficient arguments for printf()[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_printf_errors[7]..<SNR>9_CheckLegacyAndVim9Failure[[0m
+[30;96H[7m3[31;1H5]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScriptFailure1[0m
+[30;96H[7m1[31;1H2:[0m
+line    2:
+[7mE766: Insufficient arguments for printf()Executing Test_printf_float()
+[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_printf_float[108]..<SNR>9_CheckLegacyAndVim9Failure[0m
+[30;96H[7m[[31;1H24]..<SNR>9_CheckLegacyFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XlegacyFails11[0m
+[30;96H[7m6[31;1H[4]..function Func:[0m
+line    1:
+[7mE807: Expected Float argument for printf()[0m
+line    2:
+[7mE807: Expected Float argument for printf()[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_printf_float[108]..<SNR>9_CheckLegacyAndVim9Failure[0m
+[30;96H[7m[[31;1H35]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScriptFailure[0m
+[30;96H[7m1[31;1H18:[0m
+line    2:
+[7mE807: Expected Float argument for printf()Executing Test_printf_misc()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_printf_misc[190]..<SNR>9_CheckLegacyAndVim9Failure[[0m
+[30;96H[7m2[31;1H4]..<SNR>9_CheckLegacyFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XlegacyFails122[0m
+[30;96H[7m[[31;1H4]..function Func:[0m
+line    1:
+[7mE767: Too many arguments for printf()[0m
+line    2:
+[7mE767: Too many arguments for printf()[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_printf_misc[190]..<SNR>9_CheckLegacyAndVim9Failure[[0m
+[30;96H[7m3[31;1H5]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScriptFailure1[0m
+[30;96H[7m2[31;1H4:[0m
+line    2:
+[7mE767: Too many arguments for printf()[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_printf_misc[193]..<SNR>9_CheckLegacyAndVim9Failure[[0m
+[30;96H[7m2[31;1H4]..<SNR>9_CheckLegacyFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XlegacyFails125[0m
+[30;96H[7m[[31;1H4]..function Func:[0m
+line    1:
+[7mE119: Not enough arguments for function: printf[0m
+line    2:
+[7mE119: Not enough arguments for function: printf[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_printf_misc[193]..<SNR>9_CheckLegacyAndVim9Failure[[0m
+[30;96H[7m3[31;1H5]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScriptFailure1[0m
+[30;96H[7m2[31;1H7:[0m
+line    2:
+[7mE119: Not enough arguments for function: printfExecuting Test_printf_spec_b()
+Executing Test_printf_spec_s()
+Executing Test_setmatches()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_setmatches[15]..<SNR>9_CheckLegacyAndVim9Failure[24[0m
+[30;96H[7m][31;1H..<SNR>9_CheckLegacyFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XlegacyFails137[4[0m
+[30;96H[7m][31;1H..function Func:[0m
+line    1:
+[7mE745: Using a List as a Number[0m
+[7mE745: Using a List as a Number[0m
+[7mE957: Invalid window number[0m
+line    2:
+[7mE1013: Argument 2: type mismatch, expected number but got list<any>[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_setmatches[15]..<SNR>9_CheckLegacyAndVim9Failure[35[0m
+[30;96H[7m][31;1H..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScriptFailure139[0m
+[30;96H[7m:[0m[31;1H
+line    2:
+[7mE1210: Number required for argument 2Executing Test_setreg_null_list()
+Executing Test_special_char()
+[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_special_char[2]..<SNR>9_CheckLegacyAndVim9Failure[2[0m
+[30;96H[7m4[31;1H]..<SNR>9_CheckLegacyFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XlegacyFails143[[0m
+[30;96H[7m4[31;1H]..function Func:[0m
+line    1:
+[7mE15: Invalid expression: ""\<C-">"[0m
+line    2:
+[7mE1004: White space required before and after '>' at ">"[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_special_char[2]..<SNR>9_CheckLegacyAndVim9Failure[3[0m
+[30;96H[7m5[31;1H]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScriptFailure14[0m
+[30;96H[7m5[31;1H:[0m
+line    2:
+[7mE1004: White space required before and after '>' at ">"Executing Test_strcharpart()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_strcharpart:[0m
+line   18:
+[7mE728: Using a Dictionary as a Number[0m
+line   19:
+[7mE1023: Using a Number as a Bool: -4294966838Executing Test_strgetchar()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_strgetchar[12]..<SNR>9_CheckLegacyAndVim9Failure[24[0m
+[30;96H[7m][31;1H..<SNR>9_CheckLegacyFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XlegacyFails152[4[0m
+[30;96H[7m][31;1H..function Func:[0m
+line    1:
+[7mE730: Using a List as a String[0m
+line    2:
+[7mE1013: Argument 1: type mismatch, expected string but got list<any>[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_strgetchar[12]..<SNR>9_CheckLegacyAndVim9Failure[35[0m
+[30;96H[7m][31;1H..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScriptFailure154[0m
+[30;96H[7m:[0m[31;1H
+line    2:
+[7mE1174: String required for argument 1[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_strgetchar[13]..<SNR>9_CheckLegacyAndVim9Failure[24[0m
+[30;96H[7m][31;1H..<SNR>9_CheckLegacyFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XlegacyFails155[4[0m
+[30;96H[7m][31;1H..function Func:[0m
+line    1:
+[7mE745: Using a List as a Number[0m
+line    2:
+[7mE1013: Argument 2: type mismatch, expected number but got list<any>[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_strgetchar[13]..<SNR>9_CheckLegacyAndVim9Failure[35[0m
+[30;96H[7m][31;1H..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScriptFailure157[0m
+[30;96H[7m:[0m[31;1H
+line    2:
+[7mE1210: Number required for argument 2Executing Test_string_interp()
+[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_string_interp[58]..<SNR>9_CheckLegacyAndVim9Success[0m
+[30;96H[7m[[31;1H1]..<SNR>9_CheckTransLegacySuccess[1]..<SNR>9_CheckLegacySuccess[7]..Func:[0m
+line   50:
+[7mE1278: Stray '}' without a matching '{': moo}"[0m[31;1H[K[31;1H
+line   52:
+[7mE121: Undefined variable: moo[0m[31;1H[K[31;1H
+line   54:
+[7mE15: Invalid expression: "}""[0m[31;1H[K[31;1H
+line   55:
+[7mE15: Invalid expression: "}""[0m[31;1H[K[31;1H
+line   50:
+[7mE1278: Stray '}' without a matching '{': moo}"[0m[31;1H[K[31;1H
+line   52:
+[7mE121: Undefined variable: moo[0m[31;1H[K[31;1H
+line   54:
+[7mE15: Invalid expression: "}""[0m[31;1H[K[31;1H
+line   55:
+[7mE15: Invalid expression: "}""[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_string_interp[58]..<SNR>9_CheckLegacyAndVim9Success[0m
+[30;96H[7m[[31;1H3]..<SNR>9_CheckTransVim9Success[1]..<SNR>9_CheckScriptSuccess[6]..script E:/X68_DEV/projects/v[0m
+[30;96H[7mi[31;1Hm/t/src/testdir2/XScriptSuccess160:[0m
+line   51:
+[7mE1278: Stray '}' without a matching '{': moo}"[0m[31;1H[K[31;1H
+line   53:
+[7mE121: Undefined variable: moo[0m[31;1H[K[31;1H
+line   55:
+[7mE15: Invalid expression: "}""[0m[31;1H[K[31;1H
+line   56:
+[7mE15: Invalid expression: "}""[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_string_interp[69]..<SNR>9_CheckDefAndScriptSuccess[[0m
+[30;96H[7m1[31;1H]..<SNR>9_CheckDefSuccess[7]..Func:[0m
+line    2:
+[7mE1279: Missing '}': { # foo }"[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_string_interp[69]..<SNR>9_CheckDefAndScriptSuccess[[0m
+[30;96H[7m2[31;1H]..<SNR>9_CheckScriptSuccess[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScriptSuccess16[0m
+[30;96H[7m3[31;1H:[0m
+line    3:
+[7mE1279: Missing '}': { # foo }"Executing Test_version()
+Executing Test_white_in_function_call()
+[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_white_in_function_call[11]..<SNR>9_CheckDefAndScript[0m
+[30;96H[7mF[31;1Hailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XdefFailur[0m
+[30;96H[7me[31;1H165[7]..function Func:[0m
+line    2:
+[7mE1001: Variable not found: substitute[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_white_in_function_call[11]..<SNR>9_CheckDefAndScrip[0m
+[30;96H[7mt[31;1HFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScrip[0m
+[30;96H[7mt[31;1HFailure166:[0m
+line    2:
+[7mE121: Undefined variable: substitute[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir2/run[0m
+[30;96H[7mt[31;1Hest.vim[699]..function FinishTesting[3]..Delete_Xtest_Files:[0m
+line   12:
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir2/v969336/0"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir2/v969336/1"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir2/v969336/2"[0m[31;69H[K[31;1H"test.log" [New][31;17H[K[31;12H[K[31;12H[New] 15L, 2998B written
+Executed 34 tests
+2 FAILED:"messages" [New][31;12H[K[31;12H[New] 56L, 4347B written[>5h[0m

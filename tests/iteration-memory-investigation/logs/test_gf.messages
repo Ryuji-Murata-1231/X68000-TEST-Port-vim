@@ -1,0 +1,21 @@
+
+
+From test_gf.vim:
+Executed Test_gF()                                 in   0.220000 seconds
+Executed Test_gf()                                 in   0.090000 seconds
+Executed Test_gf_error()                           in   0.330000 seconds
+Executed Test_gf_includeexpr()                     in   0.080000 seconds
+Executed Test_gf_subdirs_wildcard()                in   2.970000 seconds
+Executed Test_gf_switchbuf()                       in   3.450000 seconds
+Executed Test_gf_url()                             in   0.100000 seconds
+Executed Test_gf_visual()                          in   2.110000 seconds
+Executed Test_gf_with_suffixesadd()                in   2.070000 seconds
+Executed Test_includeexpr_scriptlocal_func()       in   9.070000 seconds
+Executed 10 tests                        in  21.990000 seconds
+3 FAILED:
+Found errors in Test_gf_subdirs_wildcard():
+Caught exception in Test_gf_subdirs_wildcard(): Vim(call):E303: Unable to open swap file for "[No Name]", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_gf_subdirs_wildcard, line 12
+Found errors in Test_gf_url():
+Caught exception in Test_gf_url(): Vim(wincmd):E303: Unable to open swap file for "demo://remote_file", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_gf_url, line 35
+Found errors in Test_gf_with_suffixesadd():
+Caught exception in Test_gf_with_suffixesadd(): Vim(call):E303: Unable to open swap file for "[No Name]", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_gf_with_suffixesadd, line 15

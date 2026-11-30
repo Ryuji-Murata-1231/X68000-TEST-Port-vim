@@ -1,0 +1,309 @@
+[0m[H[2J[>5l[31;1H"test_vim9_interface.vim" [unix] 1592L, 35173B31:18 Executing Test_call_interface_method()
+31:18 Executing Test_change_interface_member_access()
+
+Function IWithEE.Enter does not need compiling
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_change_interface_member_access[10]..<SNR>9_CheckSourceFailure[1]..<SNR>9_C[0m
+[30;96H[1m[37m[41mh[31;1HeckSourceScriptFailure[6]..script :source buffer=8:[0m
+[33mline    7:[0m
+[1m[37m[41mE1367: Access level of variable "val" of interface "A" is different[0m
+[1m[37m[41mE1348: Variable "val" of interface "A" is not implemented[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_change_interface_member_access[21]..<SNR>9_CheckSourceFailure[1]..<SNR>9_C[0m
+[30;96H[1m[37m[41mh[31;1HeckSourceScriptFailure[6]..script :source buffer=9:[0m
+[33mline    7:[0m
+[1m[37m[41mE1367: Access level of variable "val" of interface "A" is different[0m
+[1m[37m[41mE1348: Variable "val" of interface "A" is not implemented31:18 Executing Test_child_class_implements_interface()
+[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_child_class_implements_interface[92]..<SNR>9_CheckSourceFailure[1]..<SNR>9[0m
+[30;96H[1m[37m[41m_[31;1HCheckSourceScriptFailure[6]..script :source buffer=11:[0m
+[33mline   26:[0m
+[1m[37m[41mE1349: Method "F3" of interface "Intf" is not implemented[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_child_class_implements_interface[126]..<SNR>9_CheckSourceFailure[1]..<SNR>[0m
+[30;96H[1m[37m[41m9[31;1H_CheckSourceScriptFailure[6]..script :source buffer=12:[0m
+[33mline   29:[0m
+[1m[37m[41mE1383: Method "F3": type mismatch, expected func() but got func(): number[0m
+[1m[37m[41mE1349: Method "F3" of interface "Intf" is not implemented[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_child_class_implements_interface[152]..<SNR>9_CheckSourceFailure[1]..<SNR>[0m
+[30;96H[1m[37m[41m9[31;1H_CheckSourceScriptFailure[6]..script :source buffer=13:[0m
+[33mline   21:[0m
+[1m[37m[41mE1348: Variable "var3" of interface "Intf" is not implemented[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_child_class_implements_interface[179]..<SNR>9_CheckSourceFailure[1]..<SNR>[0m
+[30;96H[1m[37m[41m9[31;1H_CheckSourceScriptFailure[6]..script :source buffer=14:[0m
+[33mline   22:[0m
+[1m[37m[41mE1382: Variable "var3": type mismatch, expected list<dict<number>> but got list<dict<string>>[0m
+[1m[37m[41mE1348: Variable "var3" of interface "Intf" is not implemented31:19 Executing Test_class_implements_interface()
+[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_class_implements_interface[41]..<SNR>9_CheckSourceFailure[1]..<SNR>9_Check[0m
+[30;96H[1m[37m[41mS[31;1HourceScriptFailure[6]..script :source buffer=16:[0m
+[33mline    7:[0m
+[1m[37m[41mE1350: Duplicate "implements"[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_class_implements_interface[54]..<SNR>9_CheckSourceFailure[1]..<SNR>9_Check[0m
+[30;96H[1m[37m[41mS[31;1HourceScriptFailure[6]..script :source buffer=17:[0m
+[33mline    7:[0m
+[1m[37m[41mE1351: Duplicate interface after "implements": Some[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_class_implements_interface[71]..<SNR>9_CheckSourceFailure[1]..<SNR>9_Check[0m
+[30;96H[1m[37m[41mS[31;1HourceScriptFailure[6]..script :source buffer=18:[0m
+[33mline   13:[0m
+[1m[37m[41mE1348: Variable "counter" of interface "Some" is not implemented[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_class_implements_interface[88]..<SNR>9_CheckSourceFailure[1]..<SNR>9_Check[0m
+[30;96H[1m[37m[41mS[31;1HourceScriptFailure[6]..script :source buffer=19:[0m
+[33mline   13:[0m
+[1m[37m[41mE1349: Method "Methods" of interface "Some" is not implemented[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_class_implements_interface[125]..<SNR>9_CheckSourceFailure[1]..<SNR>9_Chec[0m
+[30;96H[1m[37m[41mk[31;1HSourceScriptFailure[6]..script :source buffer=21:[0m
+[33mline    4:[0m
+[1m[37m[41mE1315: White space required after name: A"[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_class_implements_interface[133]..<SNR>9_CheckSourceFailure[1]..<SNR>9_Chec[0m
+[30;96H[1m[37m[41mk[31;1HSourceScriptFailure[6]..script :source buffer=22:[0m
+[33mline    2:[0m
+[1m[37m[41mE488: Trailing characters: nah[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_class_implements_interface[141]..<SNR>9_CheckSourceFailure[1]..<SNR>9_Chec[0m
+[30;96H[1m[37m[41mk[31;1HSourceScriptFailure[6]..script :source buffer=23:[0m
+[33mline    3:[0m
+[1m[37m[41mE488: Trailing characters: nah[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_class_implements_interface[149]..<SNR>9_CheckSourceFailure[1]..<SNR>9_Chec[0m
+[30;96H[1m[37m[41mk[31;1HSourceScriptFailure[6]..script :source buffer=24:[0m
+[33mline    3:[0m
+[1m[37m[41mE1346: Interface name not found: B[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_class_implements_interface[159]..<SNR>9_CheckSourceFailure[1]..<SNR>9_Chec[0m
+[30;96H[1m[37m[41mk[31;1HSourceScriptFailure[6]..script :source buffer=25:[0m
+[33mline    5:[0m
+[1m[37m[41mE1347: Not a valid interface: A[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_class_implements_interface[168]..<SNR>9_CheckSourceFailure[1]..<SNR>9_Chec[0m
+[30;96H[1m[37m[41mk[31;1HSourceScriptFailure[6]..script :source buffer=26:[0m
+[33mline    4:[0m
+[1m[37m[41mE1347: Not a valid interface: T[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_class_implements_interface[178]..<SNR>9_CheckSourceFailure[1]..<SNR>9_Chec[0m
+[30;96H[1m[37m[41mk[31;1HSourceScriptFailure[6]..script :source buffer=27:[0m
+[33mline    4:[0m
+[1m[37m[41mE1315: White space required after name: A;[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_class_implements_interface[191]..<SNR>9_CheckSourceFailure[1]..<SNR>9_Chec[0m
+[30;96H[1m[37m[41mk[31;1HSourceScriptFailure[6]..script :source buffer=28:[0m
+[33mline    9:[0m
+[1m[37m[41mE1383: Method "IsEven": type mismatch, expected func(number): bool but got func(number): string[0m
+[1m[37m[41mE1349: Method "IsEven" of interface "One" is not implemented[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_class_implements_interface[204]..<SNR>9_CheckSourceFailure[1]..<SNR>9_Chec[0m
+[30;96H[1m[37m[41mk[31;1HSourceScriptFailure[6]..script :source buffer=29:[0m
+[33mline    9:[0m
+[1m[37m[41mE1383: Method "IsEven": type mismatch, expected func(number): bool but got func(bool): bool[0m
+[1m[37m[41mE1349: Method "IsEven" of interface "One" is not implemented[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_class_implements_interface[217]..<SNR>9_CheckSourceFailure[1]..<SNR>9_Chec[0m
+[30;96H[1m[37m[41mk[31;1HSourceScriptFailure[6]..script :source buffer=30:[0m
+[33mline    9:[0m
+[1m[37m[41mE1383: Method "IsEven": type mismatch, expected func(number): bool but got func(number, ...list[0m
+[30;96H[1m[37m[41m<[31;1Hnumber>): bool[0m
+[1m[37m[41mE1349: Method "IsEven" of interface "One" is not implemented[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_class_implements_interface[352]..<SNR>9_CheckSourceFailure[1]..<SNR>9_Chec[0m
+[30;96H[1m[37m[41mk[31;1HSourceScriptFailure[6]..script :source buffer=33:[0m
+[33mline    6:[0m
+[1m[37m[41mE1315: White space required after name: A,B[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_class_implements_interface[362]..<SNR>9_CheckSourceFailure[1]..<SNR>9_Chec[0m
+[30;96H[1m[37m[41mk[31;1HSourceScriptFailure[6]..script :source buffer=34:[0m
+[33mline    4:[0m
+[1m[37m[41mE1389: Missing name after implements[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_class_implements_interface[370]..<SNR>9_CheckSourceFailure[1]..<SNR>9_Chec[0m
+[30;96H[1m[37m[41mk[31;1HSourceScriptFailure[6]..script :source buffer=35:[0m
+[33mline    2:[0m
+[1m[37m[41mE1389: Missing name after implements31:19 Executing Test_class_interface_wrong_end()
+[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_class_interface_wrong_end[7]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSo[0m
+[30;96H[1m[37m[41mu[31;1HrceScriptFailure[6]..script :source buffer=36:[0m
+[33mline    4:[0m
+[1m[37m[41mE476: Invalid command: endinterface, expected endclass[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_class_interface_wrong_end[15]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckS[0m
+[30;96H[1m[37m[41mo[31;1HurceScriptFailure[6]..script :source buffer=37:[0m
+[33mline    4:[0m
+[1m[37m[41mE476: Invalid command: endclass, expected endinterface31:20 Executing Test_extend_interface()
+[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_extend_interface[46]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScri[0m
+[30;96H[1m[37m[41mp[31;1HtFailure[6]..script :source buffer=40:[0m
+[33mline   10:[0m
+[1m[37m[41mE1349: Method "Foo" of interface "A" is not implemented[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_extend_interface[61]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScri[0m
+[30;96H[1m[37m[41mp[31;1HtFailure[6]..script :source buffer=41:[0m
+[33mline   11:[0m
+[1m[37m[41mE1348: Variable "var2" of interface "B" is not implemented[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_extend_interface[71]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScri[0m
+[30;96H[1m[37m[41mp[31;1HtFailure[6]..script :source buffer=42:[0m
+[33mline    5:[0m
+[1m[37m[41mE1354: Cannot extend A[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_extend_interface[81]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScri[0m
+[30;96H[1m[37m[41mp[31;1HtFailure[6]..script :source buffer=43:[0m
+[33mline    5:[0m
+[1m[37m[41mE1354: Cannot extend A[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_extend_interface[91]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScri[0m
+[30;96H[1m[37m[41mp[31;1HtFailure[6]..script :source buffer=44:[0m
+[33mline    4:[0m
+[1m[37m[41mE1381: Interface cannot use "implements"[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_extend_interface[103]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScr[0m
+[30;96H[1m[37m[41mi[31;1HptFailure[6]..script :source buffer=45:[0m
+[33mline    6:[0m
+[1m[37m[41mE1315: White space required after name: A, B[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_extend_interface[119]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScr[0m
+[30;96H[1m[37m[41mi[31;1HptFailure[6]..script :source buffer=46:[0m
+[33mline   11:[0m
+[1m[37m[41mE1382: Variable "val1": type mismatch, expected number but got string31:20 Executing Test_implement_imported_interface()
+31:20 Executing Test_implement_interface_with_different_variable_order()
+[0m[31;69H[K31:20 Executing Test_implements_many_with_error()
+[31;1H
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_implements_many_with_error[8]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckS[0m
+[30;96H[1m[37m[41mo[31;1HurceScriptFailure[6]..script :source buffer=48:[0m
+[33mline    5:[0m
+[1m[37m[41mE1346: Interface name not found: Nope31:20 Executing Test_implements_using_var_type_any()
+[0m
+[1m[37m[41mError detected while compiling command line..script L:/src7/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_implements_using_var_type_any[25]..<SNR>9_CheckSourceFailure[1]..<SNR>9_Che[0m
+[30;96H[1m[37m[41mc[31;1HkSourceScriptFailure[6]..script :source buffer=50[8]..function <SNR>59_B.new:[0m
+[33mline    1:[0m
+[1m[37m[41mE1382: Variable "val": type mismatch, expected list<dict<string>> but got dict<number>31:20 Executing Test_implements_with_parent_interface()
+[0m[31;69H[K31:21 Executing Test_interface_basics()
+[31;1H
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_interface_basics[23]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScri[0m
+[30;96H[1m[37m[41mp[31;1HtFailure[6]..script :source buffer=54:[0m
+[33mline    1:[0m
+[1m[37m[41mE1342: Interface can only be defined in Vim9 script[0m
+[33mline    2:[0m
+[1m[37m[41mE476: Invalid command: static var count = 7:   static var count = 7[0m
+[33mline    3:[0m
+[1m[37m[41mE476: Invalid command: endinterface: endinterface[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_interface_basics[43]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScri[0m
+[30;96H[1m[37m[41mp[31;1HtFailure[6]..script :source buffer=56:[0m
+[33mline    2:[0m
+[1m[37m[41mE1343: Interface name must start with an uppercase letter: somethingWrong[0m[31;69H[K[31;1H
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_interface_basics[53]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScri[0m
+[30;96H[1m[37m[41mp[31;1HtFailure[6]..script :source buffer=57:[0m
+[33mline    4:[0m
+[1m[37m[41mE1344: Cannot initialize a variable in an interface[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_interface_basics[65]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScri[0m
+[30;96H[1m[37m[41mp[31;1HtFailure[6]..script :source buffer=58:[0m
+[33mline    6:[0m
+[1m[37m[41mE1345: Not a valid command in an interface: return 5[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_interface_basics[73]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScri[0m
+[30;96H[1m[37m[41mp[31;1HtFailure[6]..script :source buffer=59:[0m
+[33mline    2:[0m
+[1m[37m[41mE1065: Command cannot be shortened: inte Something[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_interface_basics[81]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScri[0m
+[30;96H[1m[37m[41mp[31;1HtFailure[6]..script :source buffer=60:[0m
+[33mline    3:[0m
+[1m[37m[41mE1065: Command cannot be shortened: endin[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_interface_basics[89]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScri[0m
+[30;96H[1m[37m[41mp[31;1HtFailure[6]..script :source buffer=61:[0m
+[33mline    3:[0m
+[1m[37m[41mE1065: Command cannot be shortened: endint[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_interface_basics[97]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScri[0m
+[30;96H[1m[37m[41mp[31;1HtFailure[6]..script :source buffer=62:[0m
+[33mline    2:[0m
+[1m[37m[41mE488: Trailing characters: | var x = 10 | var y = 20[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_interface_basics[105]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScr[0m
+[30;96H[1m[37m[41mi[31;1HptFailure[6]..script :source buffer=63:[0m
+[33mline    3:[0m
+[1m[37m[41mE488: Trailing characters: | echo 'no'31:21 Executing Test_interface_defined_in_function()
+[0m
+[1m[37m[41mError detected while compiling command line..script L:/src7/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_interface_defined_in_function[10]..<SNR>9_CheckScriptFailure[6]..script L:/[0m
+[30;96H[1m[37m[41ms[31;1Hrc7/testdir/XScriptFailure4[7]..function <SNR>77_Fn:[0m
+[33mline    2:[0m
+[1m[37m[41mE1436: Interface can only be used in a script31:21 Executing Test_interface_extends_with_dup_members()
+31:21 Executing Test_interface_garbagecollect()
+31:22 Executing Test_interface_inheritance()
+31:22 Executing Test_interface_inheritance_with_imported_super()
+31:22 Executing Test_interface_method_from_child()
+31:22 Executing Test_interface_method_returns_own_class()
+[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_interface_method_returns_own_class[51]..<SNR>9_CheckSourceFailure[1]..<SNR[0m
+[30;96H[1m[37m[41m>[31;1H9_CheckSourceScriptFailure[6]..script :source buffer=70:[0m
+[33mline   11:[0m
+[1m[37m[41mE1383: Method "Copy": type mismatch, expected func(): object<I> but got func(): object<Other>[0m
+[1m[37m[41mE1349: Method "Copy" of interface "I" is not implemented31:22 Executing Test_interface_overridden_method_from_child()
+31:22 Executing Test_interface_to_string()
+31:22 Executing Test_interface_with_unsupported_members()
+[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_interface_with_unsupported_members[7]..<SNR>9_CheckSourceFailure[1]..<SNR>[0m
+[30;96H[1m[37m[41m9[31;1H_CheckSourceScriptFailure[6]..script :source buffer=73:[0m
+[33mline    3:[0m
+[1m[37m[41mE1378: Static member not supported in an interface[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_interface_with_unsupported_members[15]..<SNR>9_CheckSourceFailure[1]..<SNR[0m
+[30;96H[1m[37m[41m>[31;1H9_CheckSourceScriptFailure[6]..script :source buffer=74:[0m
+[33mline    3:[0m
+[1m[37m[41mE1378: Static member not supported in an interface[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_interface_with_unsupported_members[23]..<SNR>9_CheckSourceFailure[1]..<SNR[0m
+[30;96H[1m[37m[41m>[31;1H9_CheckSourceScriptFailure[6]..script :source buffer=75:[0m
+[33mline    3:[0m
+[1m[37m[41mE1387: public variable not supported in an interface[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_interface_with_unsupported_members[31]..<SNR>9_CheckSourceFailure[1]..<SNR[0m
+[30;96H[1m[37m[41m>[31;1H9_CheckSourceScriptFailure[6]..script :source buffer=76:[0m
+[33mline    3:[0m
+[1m[37m[41mE1387: public variable not supported in an interface[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_interface_with_unsupported_members[39]..<SNR>9_CheckSourceFailure[1]..<SNR[0m
+[30;96H[1m[37m[41m>[31;1H9_CheckSourceScriptFailure[6]..script :source buffer=77:[0m
+[33mline    3:[0m
+[1m[37m[41mE1378: Static member not supported in an interface[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_interface_with_unsupported_members[47]..<SNR>9_CheckSourceFailure[1]..<SNR[0m
+[30;96H[1m[37m[41m>[31;1H9_CheckSourceScriptFailure[6]..script :source buffer=78:[0m
+[33mline    3:[0m
+[1m[37m[41mE1378: Static member not supported in an interface[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_interface_with_unsupported_members[55]..<SNR>9_CheckSourceFailure[1]..<SNR[0m
+[30;96H[1m[37m[41m>[31;1H9_CheckSourceScriptFailure[6]..script :source buffer=79:[0m
+[33mline    3:[0m
+[1m[37m[41mE1378: Static member not supported in an interface[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_interface_with_unsupported_members[63]..<SNR>9_CheckSourceFailure[1]..<SNR[0m
+[30;96H[1m[37m[41m>[31;1H9_CheckSourceScriptFailure[6]..script :source buffer=80:[0m
+[33mline    3:[0m
+[1m[37m[41mE1379: Protected variable not supported in an interface[0m
+[1m[37m[41mError detected while processing command line..script L:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_interface_with_unsupported_members[71]..<SNR>9_CheckSourceFailure[1]..<SNR[0m
+[30;96H[1m[37m[41m>[31;1H9_CheckSourceScriptFailure[6]..script :source buffer=81:[0m
+[33mline    3:[0m
+[1m[37m[41mE1380: Protected method not supported in an interface[0m"test.log" [New][31;17H[K[31;12H[K[31;12H[New] 5L, 373B written
+[34m^[[0m[1mExecuted 22 tests[31;47Hin   5.310000 seconds[34m^[[0m[0m
+1 FAILED:"messages" [New][31;12H[K[31;12H[New] 29L, 2102B written[>5h[0m

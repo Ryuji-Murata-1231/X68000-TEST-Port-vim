@@ -1,0 +1,188 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_recover_encrypted_swap_file()",
+      "Test_recover_empty_swap_file()",
+      "Test_recover_corrupted_swap_file1()",
+      "Test_recover_multiple_swap_files()",
+      "Test_recover_invalid_cursor_pos()",
+      "Test_noname_buffer()",
+      "Test_nocatch_process_still_running()",
+      "Test_swap_file()",
+      "Test_recover_corrupted_swap_file()",
+      "Test_recover_unmodified_file()",
+      "Test_recover_unreadable_swap_file()",
+      "Test_recover_symbolic_link()",
+      "Test_recover_root_dir()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_nocatch_process_still_running()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_nocatch_process_still_running(): only works on Linux",
+    "test": "Test_nocatch_process_still_running()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_noname_buffer()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_noname_buffer()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_recover_corrupted_swap_file()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_recover_corrupted_swap_file(): only works on Unix",
+    "test": "Test_recover_corrupted_swap_file()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_recover_corrupted_swap_file1()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_recover_corrupted_swap_file1(): only works on Unix",
+    "test": "Test_recover_corrupted_swap_file1()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_recover_empty_swap_file()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_recover_empty_swap_file(): only works on Unix",
+    "test": "Test_recover_empty_swap_file()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_recover_encrypted_swap_file()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_recover_encrypted_swap_file(): only works on Unix",
+    "test": "Test_recover_encrypted_swap_file()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_recover_invalid_cursor_pos()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_recover_invalid_cursor_pos()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_recover_invalid_cursor_pos(): Vim(let):E484: Can't open file .Xfile1.swp @ command line..script L:/src5/testdir/runtest.vim[666]..function RunTheTest[65]..Test_recover_invalid_cursor_pos, line 4"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_recover_multiple_swap_files()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_recover_multiple_swap_files(): only works on Unix",
+    "test": "Test_recover_multiple_swap_files()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_recover_root_dir()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_recover_root_dir()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_recover_symbolic_link()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_recover_symbolic_link(): only works on Unix",
+    "test": "Test_recover_symbolic_link()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_recover_unmodified_file()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_recover_unmodified_file(): only works on Unix",
+    "test": "Test_recover_unmodified_file()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_recover_unreadable_swap_file()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_recover_unreadable_swap_file(): only works on Unix",
+    "test": "Test_recover_unreadable_swap_file()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_swap_file()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_swap_file()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 1,
+    "pending_errors": [],
+    "done": 13,
+    "skipped": [
+      "SKIPPED Test_nocatch_process_still_running(): only works on Linux",
+      "SKIPPED Test_recover_corrupted_swap_file(): only works on Unix",
+      "SKIPPED Test_recover_corrupted_swap_file1(): only works on Unix",
+      "SKIPPED Test_recover_empty_swap_file(): only works on Unix",
+      "SKIPPED Test_recover_encrypted_swap_file(): only works on Unix",
+      "SKIPPED Test_recover_multiple_swap_files(): only works on Unix",
+      "SKIPPED Test_recover_symbolic_link(): only works on Unix",
+      "SKIPPED Test_recover_unmodified_file(): only works on Unix",
+      "SKIPPED Test_recover_unreadable_swap_file(): only works on Unix"
+    ],
+    "errors": [
+      "Found errors in Test_recover_invalid_cursor_pos():",
+      "Caught exception in Test_recover_invalid_cursor_pos(): Vim(let):E484: Can't open file .Xfile1.swp @ command line..script L:/src5/testdir/runtest.vim[666]..function RunTheTest[65]..Test_recover_invalid_cursor_pos, line 4"
+    ],
+    "event": "finish"
+  }
+]

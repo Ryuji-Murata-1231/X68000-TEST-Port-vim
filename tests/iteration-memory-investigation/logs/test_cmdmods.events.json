@@ -1,0 +1,62 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_cmdmods_array()",
+      "Test_cmdmod_completion()",
+      "Test_keep_cmdmods_names()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_cmdmod_completion()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_cmdmod_completion()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_cmdmod_completion(): Vim(edit):E303: Unable to open swap file for \"../ex_docmd.c\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cmdmod_completion[1]..<lambda>1, line 2"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_cmdmods_array()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_cmdmods_array()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_cmdmods_array(): Vim(edit):E303: Unable to open swap file for \"../ex_docmd.c\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cmdmods_array[7]..<lambda>1, line 2"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_keep_cmdmods_names()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_keep_cmdmods_names()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 2,
+    "pending_errors": [],
+    "done": 3,
+    "skipped": [],
+    "errors": [
+      "Found errors in Test_cmdmod_completion():",
+      "Caught exception in Test_cmdmod_completion(): Vim(edit):E303: Unable to open swap file for \"../ex_docmd.c\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cmdmod_completion[1]..<lambda>1, line 2",
+      "Found errors in Test_cmdmods_array():",
+      "Caught exception in Test_cmdmods_array(): Vim(edit):E303: Unable to open swap file for \"../ex_docmd.c\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cmdmods_array[7]..<lambda>1, line 2"
+    ],
+    "event": "finish"
+  }
+]

@@ -1,0 +1,43 @@
+
+
+From test_cd.vim:
+Executed Test_cd_completion()                      in   0.810000 seconds
+Executed Test_cd_from_non_existing_dir()           in   0.060000 seconds
+Executed Test_cd_large_path()                      in   0.110000 seconds
+Executed Test_cd_minus()                           in   1.130000 seconds
+Executed Test_cd_no_arg()                          in   0.050000 seconds
+    Skipped
+Executed Test_cd_preserve_symlinks()               in   0.070000 seconds
+    Skipped
+Executed Test_cd_preserve_symlinks_other_dir()     in   0.060000 seconds
+Executed Test_cd_preserve_symlinks_relative_bufname() in   0.060000 seconds
+Executed Test_cd_shorten_bufname_with_duplicate_slashes() in   0.060000 seconds
+    Skipped
+Executed Test_cd_symlinks()                        in   0.050000 seconds
+Executed Test_cd_unknown_dir()                     in   0.070000 seconds
+Executed Test_cd_up_and_down()                     in   0.050000 seconds
+Executed Test_chdir_func()                         in   0.160000 seconds
+Executed Test_getcwd_actual_dir()                  in   0.060000 seconds
+Executed Test_lcd_split()                          in   0.040000 seconds
+Executed Test_lcd_win_execute()                    in   0.060000 seconds
+Executed Test_prev_dir()                           in   0.140000 seconds
+Executed 17 tests                        in   5.000000 seconds
+7 FAILED:
+Found errors in Test_cd_from_non_existing_dir():
+command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cd_from_non_existing_dir line 12: command did not fail: pwd
+command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cd_from_non_existing_dir line 13: Expected '' but got 'E:/X68_DEV/projects/vim/t/src0/testdir/Xdeleted_dir'
+Found errors in Test_cd_no_arg():
+command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cd_no_arg line 11: Pattern 'E:/X68_DEV/projects/vim/t/src0/testdir' does not match ''
+Found errors in Test_cd_preserve_symlinks_relative_bufname():
+Caught exception in Test_cd_preserve_symlinks_relative_bufname(): Vim(edit):E303: Unable to open swap file for "E:/X68_DEV/projects/vim/t/src0/testdir/Xcdrel/a/foo.txt", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cd_preserve_symlinks_relative_bufname, line 9
+Found errors in Test_cd_shorten_bufname_with_duplicate_slashes():
+Caught exception in Test_cd_shorten_bufname_with_duplicate_slashes(): Vim(new):E303: Unable to open swap file for "Xexistingdir//foo/bar", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cd_shorten_bufname_with_duplicate_slashes, line 3
+Found errors in Test_cd_unknown_dir():
+Caught exception in Test_cd_unknown_dir(): Vim(edit):E303: Unable to open swap file for "Xa/Xb.txt", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cd_unknown_dir, line 4
+Found errors in Test_getcwd_actual_dir():
+Caught exception in Test_getcwd_actual_dir(): Vim(edit):E303: Unable to open swap file for "file.txt", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_getcwd_actual_dir, line 7
+Found errors in Test_lcd_win_execute():
+Caught exception in Test_lcd_win_execute(): Vim(edit):E303: Unable to open swap file for "file", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_lcd_win_execute, line 7
+SKIPPED Test_cd_preserve_symlinks(): cannot create symlinks
+SKIPPED Test_cd_preserve_symlinks_other_dir(): cannot create symlinks
+SKIPPED Test_cd_symlinks(): cannot create symlinks

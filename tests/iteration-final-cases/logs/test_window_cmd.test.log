@@ -1,0 +1,25 @@
+
+
+From test_window_cmd.vim:
+Found errors in Test_abort_in_wincmd_f():
+command line..script M:/src29/testdir/runtest.vim[666]..function RunTheTest[65]..Test_abort_in_wincmd_f line 21: Expected 1 but got 2
+Found errors in Test_splitkeep_options():
+Caught exception in Test_splitkeep_options(): Vim(call):E303: Unable to open swap file for "[No Name]", recovery impossible @ command line..script M:/src29/testdir/runtest.vim[666]..function RunTheTest[65]..Test_splitkeep_options, line 19
+Found errors in Test_window_cmd_wincmd_gf():
+command line..script M:/src29/testdir/runtest.vim[666]..function RunTheTest[65]..Test_window_cmd_wincmd_gf line 27: Expected 1 but got 2
+command line..script M:/src29/testdir/runtest.vim[666]..function RunTheTest[65]..Test_window_cmd_wincmd_gf line 28: Expected not equal to 'test_gf.txt'
+Found errors in Test_window_contents():
+command line..script M:/src29/testdir/runtest.vim[666]..function RunTheTest[65]..Test_window_contents line 15: Expected 50 but got 46
+command line..script M:/src29/testdir/runtest.vim[666]..function RunTheTest[65]..Test_window_contents line 22: Expected 59 but got 55
+command line..script M:/src29/testdir/runtest.vim[666]..function RunTheTest[65]..Test_window_contents line 23: Expected '59 ' but got '55 '
+Found errors in Test_window_height():
+Caught exception in Test_window_height(): Vim(split):E36: Not enough room @ command line..script M:/src29/testdir/runtest.vim[666]..function RunTheTest[65]..Test_window_height, line 27
+Found errors in Test_window_split_no_room():
+Caught exception in Test_window_split_no_room(): Vim(split):E36: Not enough room @ command line..script M:/src29/testdir/runtest.vim[666]..function RunTheTest[65]..Test_window_split_no_room, line 11
+Found errors in Test_window_width():
+Caught exception in Test_window_width(): Vim(vsplit):E36: Not enough room @ command line..script M:/src29/testdir/runtest.vim[666]..function RunTheTest[65]..Test_window_width, line 27
+Found errors in Test_winfixsize_positions():
+command line..script M:/src29/testdir/runtest.vim[666]..function RunTheTest[65]..Test_winfixsize_positions line 49: command did not fail: wincmd J
+command line..script M:/src29/testdir/runtest.vim[666]..function RunTheTest[65]..Test_winfixsize_positions line 50: Expected {'layout': ['col', [['leaf', 1503], ['row', [['leaf', 1507], ['leaf', 1506], ['leaf', 1505], ['leaf', 1504], ['leaf', 1502]]], ['leaf', 1501], ['leaf', 1498]]], 'pos_sizes': [{'id': 1498, 'col': 1, 'row': 13, 'width': 80, 'height': 10}, {'id': 1501, 'col': 1, 'row': 7, 'width': 80, 'height': 5}, {'id': 1502, 'col': 80, 'row': 4, 'width': 1, 'height': 2}, {'id': 1503, 'col': 1, 'row': 1, 'width': 80, 'height': 2}, {'id': 1504, 'col': 49, 'row': 4, 'width': 30, 'height': 2}, {'id': 1505, 'col': 28, 'row': 4, 'width': 20, 'height': 2}, {'id': 1506, 'col': 7, 'row': 4, 'width': 20, 'height': 2}, {'id': 1507, 'col': 1, 'row': 4, 'width': 5, 'height': 2}]} but got {'layout': ['col', [['leaf', 1503], ['row', [['leaf', 1507], ['leaf', 1505], ['leaf', 1504], ['leaf', 1502]]], ['leaf', 1501], ['leaf', 1498], ['leaf', 1506]]], 'pos_sizes': [{'id': 1498, 'col': 1, 'row': 15, 'width': 80, 'height': 5}, {'id': 1501, 'col': 1, 'row': 10, 'width': 80, 'height': 4}, {'id': 1502, 'col': 59, 'row': 6, 'width': 22, 'height': 3}, {'id': 1503, 'col': 1, 'row': 1, 'width': 80, 'height': 4}, {'id': 1504, 'col': 28, 'row': 6, 'width': 30, 'height': 3}, {'id': 1505, 'col': 7, 'row': 6, 'width': 20, 'height': 3}, {'id': 1506, 'col': 1, 'row': 21, 'width': 80, 'height': 2}, {'id': 1507, 'col': 1, 'row': 6, 'width': 5, 'height': 3}]}
+Found errors in Test_winnr():
+Caught exception in Test_winnr(): Vim(new):E36: Not enough room @ command line..script M:/src29/testdir/runtest.vim[666]..function RunTheTest[65]..Test_winnr, line 11

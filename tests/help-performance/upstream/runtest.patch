@@ -1,0 +1,112 @@
+--- upstream/runtest.vim
++++ x68k/runtest.vim
+@@ -101,7 +101,9 @@
+ endif
+ 
+ " Always use forward slashes.
+-set shellslash
++if exists('+shellslash')
++  set shellslash
++endif
+ 
+ " Common with all tests on all systems.
+ source util/setup.vim
+@@ -250,6 +252,8 @@
+ let g:timeout_start = 0
+ 
+ func RunTheTest(test)
++  let &directory=g:x68_swap_dir
++  call writefile([json_encode({'event': 'begin', 'test': a:test, 'encoding': &encoding, 'regexpengine': &regexpengine, 'lines': &lines, 'columns': &columns, 'winminheight': &winminheight, 'winheight': &winheight, 'scrolloff': &scrolloff})], g:x68_events, 'a')
+   let prefix = ''
+   if has('reltime')
+     let prefix = strftime('%M:%S', localtime() - s:test_start_time) .. ' '
+@@ -261,7 +265,7 @@
+     " No test should take longer than 45 seconds.  If it takes longer we
+     " assume we are stuck and need to break out.
+     let test_timeout_timer =
+-          \ timer_start(RunningWithValgrind() ? 90000 : 45000, 'TestTimeout')
++          \ timer_start(g:testname ==# "test_filetype.vim" ? 3600000 : 600000, 'TestTimeout')
+     let g:timeout_start = localtime()
+   endif
+ 
+@@ -435,6 +439,7 @@
+       endfor
+     endif
+   endif
++  call writefile([json_encode({'event': 'end', 'test': a:test, 'errors': copy(v:errors), 'skipped': skipped, 'reason': skipped ? get(s:skipped, -1, '') : ''})], g:x68_events, 'a')
+ endfunc
+ 
+ function Delete_Xtest_Files()
+@@ -482,6 +487,7 @@
+ 
+ " This function can be called by a test if it wants to abort testing.
+ func FinishTesting()
++  call writefile([json_encode({'event': 'finish', 'done': s:done, 'fail': s:fail, 'errors': copy(s:errors), 'pending_errors': copy(v:errors), 'skipped': copy(s:skipped)})], g:x68_events, 'a')
+   call AfterTheTest('')
+   call Delete_Xtest_Files()
+ 
+@@ -586,6 +592,10 @@
+ redir END
+ let s:tests = split(substitute(@q, '\(function\|def\) \(\k*()\)', '\2', 'g'))
+ 
++call writefile([json_encode({'event': 'discovered', 'tests': s:tests, 'source_errors': copy(s:errors), 'source_skipped': copy(s:skipped)})], g:x68_events, 'a')
++
++let g:x68_alltests=copy(s:tests)
++
+ " If there is an extra argument filter the function names against it.
+ if argc() > 1
+   let s:tests = filter(s:tests, 'v:val =~ argv(1)')
+@@ -604,6 +614,53 @@
+ if $TEST_MAY_FAIL != ''
+   " Split the list at commas and add () to make it match g:testfunc.
+   let s:may_fail_list = split($TEST_MAY_FAIL, ',')->map({i, v -> v .. '()'})
++endif
++
++" Each selected function gets a fresh target process; unrelated test
++" definitions do not need to remain resident beside a child Vim.
++if index(['test_quickfix.vim', 'test_listdict.vim', 'test_autocmd.vim', 'test_window_cmd.vim'], g:testname) >= 0
++  let s:x68_candidates=filter(copy(s:tests), '$TEST_SKIP_PAT == "" || v:val !~ $TEST_SKIP_PAT')
++  if !empty(s:x68_candidates)
++    let s:x68_one=sort(s:x68_candidates)[0]
++    for s:x68_other in g:x68_alltests
++      if s:x68_other != s:x68_one
++        execute 'delfunction ' .. substitute(s:x68_other, '()$', '', '')
++      endif
++    endfor
++    let s:tests=[s:x68_one]
++  else
++    let s:tests=[]
++  endif
++endif
++
++if g:testname ==# 'test_ins_complete.vim'
++  let s:x68_remaining=filter(copy(s:tests), '$TEST_SKIP_PAT == "" || v:val !~ $TEST_SKIP_PAT')
++  let s:x68_light=filter(copy(s:x68_remaining), 'v:val != "Test_x68_completion_timeout_bounded()"')
++  if !empty(s:x68_light)
++    let s:tests=s:x68_light
++  else
++    let s:tests=s:x68_remaining
++    for s:x68_other in g:x68_alltests
++      if index(s:tests,s:x68_other) < 0
++        execute 'delfunction ' .. substitute(s:x68_other, '()$', '', '')
++      endif
++    endfor
++  endif
++endif
++
++if g:testname ==# 'test_vim9_import.vim'
++  let s:x68_remaining=filter(copy(s:tests), '$TEST_SKIP_PAT == "" || v:val !~ $TEST_SKIP_PAT')
++  let s:x68_light=filter(copy(s:x68_remaining), 'v:val != "Test_vim9_autoload_error()"')
++  if !empty(s:x68_light)
++    let s:tests=s:x68_light
++  else
++    let s:tests=s:x68_remaining
++    for s:x68_other in g:x68_alltests
++      if index(s:tests,s:x68_other) < 0
++        execute 'delfunction ' .. substitute(s:x68_other, '()$', '', '')
++      endif
++    endfor
++  endif
+ endif
+ 
+ " Execute the tests in alphabetical order.

@@ -1,0 +1,73 @@
+[0m[H[2J[>5l[31;1H"test_regexp_utf8.vim" [unix] 879L, 33330BExecuting Test_large_class()
+
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_large_class:[0m
+line    2:
+[7mE945: Range too large in character classExecuting Test_lookbehind_submatch_on_second_line()
+Executing Test_match_char_class_upper()
+[0m
+12 substitutions on 2 lines
+7 substitutions on 2 lines
+12 substitutions on 2 lines
+7 substitutions on 2 lines
+12 substitutions on 2 lines
+7 substitutions on 2 lines[31;1H[K[31;1H/\<[[:upper:]]\{2,\}\>[31;1H[K[31;1H/\<[[:upper:]]\{2,\}\>[31;1H[K[31;1H/\<[[:upper:]]\{2,\}\>[31;1H[K[31;1H/\<[[:upper:]].\+\>[7msearch hit BOTTOM, continuing at TOP[0m[31;1H[K[31;1H/\<[[:upper:]].\+\>[31;1H[K[31;1H/\<[[:upper:]].\+\>[7msearch hit BOTTOM, continuing at TOP[0m[31;1H[K[31;1H/\<[[:lower:]]\+\>[31;1H[K[31;1H/\<[[:lower:]]\+\>[31;1H[K[31;1H/\<[[:lower:]]\+\>Executing Test_match_illegal_byte()
+Executing Test_match_invalid_byte()
+Executing Test_match_start_of_line_combining()
+
+Pattern found in every line: 0ª[31;1H[K[31;1H/^Executing Test_match_too_complicated()
+"<eb>ۙ" [New][31;13H[KExecuting Test_matchstr_multibyte()
+Executing Test_multibyte_chars()
+Executing Test_optmatch_toolong()
+[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_optmatch_toolong:[0m
+line    4:
+[7mE339: Pattern too longExecuting Test_recognize_char_class_multibyte_old_engine()
+Executing Test_regex_collection_range_with_composing_crash()
+[0m
+[7msearch hit BOTTOM, continuing at TOPError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_regex_collection_range_with_composing_crash:[0m
+line   11:
+[7mE486: Pattern not found: \%#=00[0-0ֻ]\@<!^M[0m
+[7msearch hit BOTTOM, continuing at TOPE486: Pattern not found: \%#=10[0-0ֻ]\@<!^M[0m
+[7msearch hit BOTTOM, continuing at TOPE486: Pattern not found: \%#=20[0-0ֻ]\@<!^M[0m
+[7msearch hit BOTTOM, continuing at TOPE486: Pattern not found: \%#=00[0ֻ]\@<!^M[0m
+[7msearch hit BOTTOM, continuing at TOPE486: Pattern not found: \%#=10[0ֻ]\@<!^M[0m
+[7msearch hit BOTTOM, continuing at TOPE486: Pattern not found: \%#=20[0ֻ]\@<!^MExecuting Test_regexp_ambiwidth()
+Executing Test_regexp_casefold_match_length()
+Executing Test_regexp_ignore_case()
+Executing Test_regexp_literal_byte_search()
+Executing Test_regexp_multibyte_magic()
+[0m[31;1H[K[31;1H/a*b\{2}c\+/e[31;1H[K[31;1H/\Md\*e\{2}f\+/e[31;1H[K[31;1H/g\*h\{2}i\+/e[31;1H[K[31;1H/\mj*k\{2}l\+/e[31;1H[K[31;1H/\vm*n{2}o+/e[31;1H[K[31;1H/\V^aa$/[31;8H [31;1H[K[31;1H/\v(a)(b)\2\1\1/e[31;1H[K[31;1H/\V[ab]\(\[xy]\)\1[31;1H[K[31;1H/ม[31;1H[K[31;1H/มม่[31;1H[K[31;1H/ち\<カヨ\>は[31;1H[K[31;1H/\%u20ac[31;1H[K[31;1H/[\u4f7f\u5929]\+[31;1H[K[31;1H/\%U12345678[31;1H[K[31;1H/[\U1234abcd\u1234\uabcd][31;1H[K[31;1H/\%d21879b[31;1H[K[31;1H/x[31;1H[K[31;1H?.[31;1H[K[31;1H/a*b\{2}c\+/e[31;1H[K[31;1H/\Md\*e\{2}f\+/e[31;1H[K[31;1H/g\*h\{2}i\+/e[31;1H[K[31;1H/\mj*k\{2}l\+/e[31;1H[K[31;1H/\vm*n{2}o+/e[31;1H[K[31;1H/\V^aa$/[31;8H [31;1H[K[31;1H/\v(a)(b)\2\1\1/e[31;1H[K[31;1H/\V[ab]\(\[xy]\)\1[31;1H[K[31;1H/ม[31;1H[K[31;1H/มม่[31;1H[K[31;1H/ち\<カヨ\>は[31;1H[K[31;1H/\%u20ac[31;1H[K[31;1H/[\u4f7f\u5929]\+[31;1H[K[31;1H/\%U12345678[31;1H[K[31;1H/[\U1234abcd\u1234\uabcd][31;1H[K[31;1H/\%d21879b[31;1H[K[31;1H/x[31;1H[K[31;1H?.Executing Test_replace_multibyte_match_in_multi_lines()
+Executing Test_reversed_range()
+
+4 substitutions on 4 lines
+4 substitutions on 4 lines
+4 substitutions on 4 lines
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_reversed_range:[0m
+line    3:
+[7mE944: Reverse range in character class[0m
+[7mE944: Reverse range in character class[0m
+[7mE944: Reverse range in character classExecuting Test_search_literal_casefold_width()
+Executing Test_search_multibyte_match_ascii()
+Executing Test_search_with_end_offset()
+[0m[31;1H[K[31;1H/(/e+/(/e+1[7msearch hit BOTTOM, continuing at TOPExecuting Test_split_multibyte_to_bytes()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[699]..function FinishTesting[3]..Delete_Xtest_Files:[0m
+line   12:
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir0/v969720/1"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir0/v969720/2"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir0/v969720/3"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir0/v969720/4"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir0/v969720/5"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir0/v969720/6"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir0/v969720/7"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir0/v969720/8"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir0/v969720/9"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir0/v969720/10"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir0/v969720/11"[0m[31;69H[K[31;1H"test.log" [New][31;17H[K[31;12H[K[31;12H[New] 5L, 345B written
+Executed 23 tests
+1 FAILED:"messages" [New][31;12H[K[31;12H[New] 38L, 1767B written[>5h[0m

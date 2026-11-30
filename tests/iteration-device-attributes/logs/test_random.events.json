@@ -1,0 +1,58 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_srand()",
+      "Test_issue_5587()",
+      "Test_Rand()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_Rand()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_Rand()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_issue_5587()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_issue_5587()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_srand()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_srand()",
+    "skipped": false,
+    "errors": [
+      "command line..script J:/src17/testdir/runtest.vim[666]..function RunTheTest[65]..Test_srand line 13: Expected range 0 - 4, but got 10"
+    ],
+    "event": "end"
+  },
+  {
+    "fail": 1,
+    "pending_errors": [],
+    "done": 3,
+    "skipped": [],
+    "errors": [
+      "Found errors in Test_srand():",
+      "command line..script J:/src17/testdir/runtest.vim[666]..function RunTheTest[65]..Test_srand line 13: Expected range 0 - 4, but got 10"
+    ],
+    "event": "finish"
+  }
+]

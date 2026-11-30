@@ -1,0 +1,27 @@
+
+
+From test_cmdline.vim:
+Found errors in Test_cmdline_complete_languages():
+command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cmdline_complete_languages line 16: Pattern '^"language .*\\<C\\>' does not match '"language collate ctype messages time'
+command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cmdline_complete_languages line 19: Pattern '^"language .*\\<C\\>' does not match '"language messages '
+command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cmdline_complete_languages line 22: Pattern '^"language .*\\<C\\>' does not match '"language ctype '
+command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cmdline_complete_languages line 25: Pattern '^"language .*\\<C\\>' does not match '"language time '
+command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cmdline_complete_languages line 28: Pattern '^"language .*\\<C\\>' does not match '"language collate '
+Found errors in Test_cmdline_complete_various():
+command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cmdline_complete_various line 157: Expected '"buf {someFile}' but got '"buf \\{someFile}'
+command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cmdline_complete_various line 222: Expected '"set tags=Xcomma\\,foo' but got '"set tags=Xcomma\\,foobar.txt'
+command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cmdline_complete_various line 225: Expected '"set tags=Xcomma\\\\,foobar.txt' but got '"set tags=Xcomma\\,foobar.txt'
+command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cmdline_complete_various line 228: Expected '"set dictionary=Xcomma\\\\,foobar.txt' but got '"set dictionary=Xcomma\\\\\\,foo'
+command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cmdline_complete_various line 233: Expected '"set dictionary=Xcomma\\\\,foobar.txt' but got '"set dictionary=Xcomma\\,foobar.txt'
+Caught exception in Test_cmdline_complete_various(): Vim(call):E482: Can't create file Xcomma\,fooslash.txt @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cmdline_complete_various, line 246
+Found errors in Test_cmdline_expand_cur_alt_file():
+Caught exception in Test_cmdline_expand_cur_alt_file(): Vim(file):E303: Unable to open swap file for "http://some.com/file.txt", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cmdline_expand_cur_alt_file, line 2
+Found errors in Test_cmdline_expand_special():
+command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cmdline_expand_special line 11: Expected '"e Xfile.cpp Xfile.java' but got '"e Xfile.cpp Xfile.java Xfile_cp.swp'
+Found errors in Test_complete_wildmenu():
+command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_complete_wildmenu line 17: Expected 'testfile2' but got ''
+command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_complete_wildmenu line 19: Expected 'testfile1' but got 'testfile2'
+Found errors in Test_getcompletion():
+command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_getcompletion line 269: Expected 'E866:' but got 'E64: \\@ follows nothing': call getcompletion('\\@!\\@=', 'buffer')
+Found errors in Test_shellcmd_completion():
+command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_shellcmd_completion line 17: Expected ['Xfile.exe', 'XfakeHOME/', 'Xpathdir/'] but got ['XfakeHOME/', 'Xpathdir/']

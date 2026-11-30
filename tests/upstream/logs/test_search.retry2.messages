@@ -1,0 +1,106 @@
+
+
+From test_search.vim:
+Test_hlsearch_and_visual() matches $TEST_SKIP_PAT
+Test_hlsearch_block_visual_match() matches $TEST_SKIP_PAT
+Test_hlsearch_cursearch() matches $TEST_SKIP_PAT
+Test_hlsearch_dump() matches $TEST_SKIP_PAT
+Test_incsearch_add_char_under_cursor() matches $TEST_SKIP_PAT
+Test_incsearch_cmdline_modifier() matches $TEST_SKIP_PAT
+Test_incsearch_delimiter_ctrlg() matches $TEST_SKIP_PAT
+Test_incsearch_highlighting() matches $TEST_SKIP_PAT
+Test_incsearch_highlighting_newline() matches $TEST_SKIP_PAT
+Test_incsearch_restore_view() matches $TEST_SKIP_PAT
+Test_incsearch_scrolling() matches $TEST_SKIP_PAT
+Test_incsearch_search_dump() matches $TEST_SKIP_PAT
+Test_incsearch_sort_dump() matches $TEST_SKIP_PAT
+Test_incsearch_substitute() matches $TEST_SKIP_PAT
+Test_incsearch_substitute_dump() matches $TEST_SKIP_PAT
+Test_incsearch_substitute_dump2() matches $TEST_SKIP_PAT
+Test_incsearch_substitute_long_line() matches $TEST_SKIP_PAT
+Test_incsearch_uniq_dump() matches $TEST_SKIP_PAT
+Test_incsearch_vimgrep_dump() matches $TEST_SKIP_PAT
+Test_incsearch_with_change() matches $TEST_SKIP_PAT
+Test_invalid_regexp() matches $TEST_SKIP_PAT
+Test_keep_last_search_pattern() matches $TEST_SKIP_PAT
+Test_large_dec_chars() matches $TEST_SKIP_PAT
+Test_large_hex_chars1() matches $TEST_SKIP_PAT
+Test_large_hex_chars2() matches $TEST_SKIP_PAT
+Test_large_hex_chars3() matches $TEST_SKIP_PAT
+Test_look_behind() matches $TEST_SKIP_PAT
+Test_no_last_search_pattern() matches $TEST_SKIP_PAT
+Test_no_last_substitute_pat() matches $TEST_SKIP_PAT
+Test_one_error_msg() matches $TEST_SKIP_PAT
+Test_pattern_is_uppercase_smartcase() matches $TEST_SKIP_PAT
+Test_regexp_switch_engine() matches $TEST_SKIP_PAT
+Test_search_Ctrl_L_combining() matches $TEST_SKIP_PAT
+Test_search_cmdline() matches $TEST_SKIP_PAT
+Test_search_cmdline2() matches $TEST_SKIP_PAT
+Test_search_cmdline3() matches $TEST_SKIP_PAT
+Test_search_cmdline3g() matches $TEST_SKIP_PAT
+Test_search_cmdline3s() matches $TEST_SKIP_PAT
+Test_search_cmdline3v() matches $TEST_SKIP_PAT
+Test_search_cmdline4() matches $TEST_SKIP_PAT
+Test_search_cmdline5() matches $TEST_SKIP_PAT
+Test_search_cmdline6() matches $TEST_SKIP_PAT
+Test_search_cmdline7() matches $TEST_SKIP_PAT
+Test_search_cmdline8() matches $TEST_SKIP_PAT
+Test_search_cmdline_incsearch_highlight() matches $TEST_SKIP_PAT
+Test_search_cmdline_incsearch_highlight_attr() matches $TEST_SKIP_PAT
+Test_search_display_pattern() matches $TEST_SKIP_PAT
+Test_search_errors() matches $TEST_SKIP_PAT
+Test_search_in_visual_area() matches $TEST_SKIP_PAT
+Test_search_match_at_curpos() matches $TEST_SKIP_PAT
+Test_search_match_paren() matches $TEST_SKIP_PAT
+Test_search_multibyte() matches $TEST_SKIP_PAT
+Test_search_offset() matches $TEST_SKIP_PAT
+Test_search_past_eof() matches $TEST_SKIP_PAT
+Test_search_pat_not_found() matches $TEST_SKIP_PAT
+Test_search_regexp() matches $TEST_SKIP_PAT
+Test_search_sentence() matches $TEST_SKIP_PAT
+Test_search_set_start_same_line() matches $TEST_SKIP_PAT
+Test_search_skip_all_matches() matches $TEST_SKIP_PAT
+Test_search_smartcase() matches $TEST_SKIP_PAT
+Test_search_smartcase_utf8() matches $TEST_SKIP_PAT
+Test_search_special() matches $TEST_SKIP_PAT
+Test_search_stopline() matches $TEST_SKIP_PAT
+Test_search_tilde_pat() matches $TEST_SKIP_PAT
+Test_search_timeout() matches $TEST_SKIP_PAT
+    Skipped
+Executed Test_search_undefined_behaviour()
+Executed Test_search_undefined_behaviour2()
+Executed Test_search_visual_area_linewise()
+Executed Test_search_with_invalid_range()
+Executed Test_search_with_last_substitute_pat()
+Executed Test_search_with_no_last_pat()
+Executed Test_searchc()
+Executed Test_searchcount_maxcount_cached()
+Executed Test_searchdecl()
+Executed Test_searchforward_var()
+Executed Test_searchpair()
+Executed Test_searchpair_errors()
+Executed Test_searchpair_leak()
+Executed Test_searchpair_skip()
+    Skipped
+Executed Test_searchpair_timeout()
+Executed Test_searchpair_timeout_with_skip()
+Executed Test_searchpairpos()
+Executed Test_searchpairpos_errors()
+Executed Test_subst_word_under_cursor()
+Executed Test_use_sub_pat()
+Executed Test_word_under_cursor_after_match()
+Filtered 65 tests with $TEST_FILTER and $TEST_SKIP_PAT
+Executed 21 tests
+5 FAILED:
+Found errors in Test_search_with_last_substitute_pat():
+Caught exception in Test_search_with_last_substitute_pat(): Vim(call):E484: Can't open file Xresult @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_search_with_last_substitute_pat, line 37
+Found errors in Test_search_with_no_last_pat():
+Caught exception in Test_search_with_no_last_pat(): Vim(call):E484: Can't open file Xresult @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_search_with_no_last_pat, line 29
+Found errors in Test_searchpair_errors():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_searchpair_errors line 6: command did not fail: call searchpair('start', 'middle', 'end', 'bW', 'func', 99, -100)
+Found errors in Test_searchpair_timeout_with_skip():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_searchpair_timeout_with_skip line 24: Expected range 0.001 - 0.015, but got 0.0
+Found errors in Test_searchpairpos_errors():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_searchpairpos_errors line 6: command did not fail: call searchpairpos('start', 'middle', 'end', 'bW', 'func', 99, -100)
+SKIPPED Test_search_undefined_behaviour(): terminal feature missing
+SKIPPED Test_searchpair_timeout(): reltime feature missing

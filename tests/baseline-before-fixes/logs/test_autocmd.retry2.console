@@ -1,0 +1,23 @@
+[0m[H[2J[>5l[31;1H"test_autocmd.vim" [unix] 6718L, 201815BExecuting Test_throw_in_BufWritePre()
+Executing Test_v_event_nested()
+Executing Test_v_event_nested_garbagecollect()
+run68 exec error: ÉÅÉCÉìÉÅÉÇÉä(ÉXÅ[ÉpÅ[ÉoÉCÉUóÃàÊ)($00000000)Ç©ÇÁÇÃì«Ç›çûÇ›Ç≈ÉoÉXÉGÉâÅ[Ç™î≠ê∂ÇµÇ‹ÇµÇΩÅB PC=291E50
+** EXECUTED INSTRUCTION HISTORY **
+ADDRESS OPCODE                    MNEMONIC
+-------------------------------------------------------
+$001ae8d0 2f0c                    move.l  a4,-(a7)
+$001ae8d2 4eb9 0029 1e38          jsr     $291e38
+$00291e38 246f 0004               movea.l 4(a7),a2
+$00291e3c 226f 0008               movea.l 8(a7),a1
+$00291e40 202f 000c               move.l  12(a7),d0
+$00291e44 672c                    beq.b   $291E72
+$00291e46 2040                    movea.l d0,a0
+$00291e48 5388                    subq.l  #1,a0
+$00291e4a 7200                    moveq.l #0,d1
+$00291e4c 1032 1800               move.b  0(a2,d1.l),d0
+ÉAÉhÉåÉXÅF$00291e50
+D0-D7=00000004,00000000,00000067,00000001,000CA63E,00000000,0032FFC0,0037E080
+A0-A7=00000003,002A05FA,00000000,00000001,00000000,0032BDD8,003266D0,00326638
+  PC=00291E50    SR=0014
+$00291e50 1431 1800               move.b  0(a1,d1.l),d2
+(run68)quit

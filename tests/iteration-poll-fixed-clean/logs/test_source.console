@@ -1,0 +1,51 @@
+[0m[H[2J[>5l[31;1H"test_source.vim" [unix] 764L, 18287B00:01 Executing Test_different_script()
+
+[1m[37m[41mError detected while processing command line..script M:/src24/testdir/runtest.vim[666]..functio[0m
+[30;96H[1m[37m[41mn[31;1H RunTheTest[65]..Test_different_script[4]..script M:/src24/testdir/XtwoScript:[0m
+[33mline    1:[0m
+[1m[37m[41mE121: Undefined variable: s:var00:01 Executing Test_nested_script()
+00:01 Executing Test_source_autocmd()
+00:01 Executing Test_source_autocmd_sfile()
+00:02 Executing Test_source_buffer()
+00:02 Executing Test_source_buffer_line_after_long_line()
+00:06 Executing Test_source_buffer_long_line()
+00:07 Executing Test_source_buffer_vim9()
+[0m
+[31mW19: Deleting augroup that is still in use[0m[1m[37m[41mError detected while processing command line..script M:/src24/testdir/runtest.vim[666]..functio[0m
+[30;96H[1m[37m[41mn[31;1H RunTheTest[65]..Test_source_buffer[80]..script :source buffer=3:[0m
+[33mline    1:[0m
+[1m[37m[41mE697: Missing end of List ']': [0m
+2 buffers wiped out"Xsubfile" [New][31;17H[K[31;1H[K[31;1H:'<,'>vim9cmd source00:07 Executing Test_source_buffer_with_NUL_char()
+
+[1m[37m[41mError detected while processing command line..script M:/src24/testdir/runtest.vim[666]..functio[0m
+[30;96H[1m[37m[41mn[31;1H RunTheTest[65]..Test_source_buffer_vim9:[0m
+[33mline  242:[0m
+[1m[37m[41mE475: Invalid argument: ++clearx[0m
+[33mline  243:[0m
+[1m[37m[41mE484: Can't open file ++abcde[0m
+2 buffers wiped out"XsourceNul" [31;14H[K00:07 Executing Test_source_cmd()
+00:08 Executing Test_source_cmd_full_path()
+00:08 Executing Test_source_cmd_patterns()
+00:08 Executing Test_source_error()
+[31;14H[unix] 5L, 93B
+[1m[37m[41mError detected while processing command line..script M:/src24/testdir/runtest.vim[666]..functio[0m
+[30;96H[1m[37m[41mn[31;1H RunTheTest[65]..Test_source_error:[0m
+[33mline    1:[0m
+[1m[37m[41mE167: :scriptencoding used outside of a sourced file[0m
+[33mline    2:[0m
+[1m[37m[41mE168: :finish used outside of a sourced file[0m
+[33mline    3:[0m
+[1m[37m[41mE984: :scriptversion used outside of a sourced file[0m
+[33mline    4:[0m
+[1m[37m[41mE471: Argument required[0m
+[33mline    7:[0m
+[1m[37m[41mE481: No range allowed[0m
+[33mline    8:[0m
+[1m[37m[41mE481: No range allowed00:09 Executing Test_source_file_ignores_modifiers()
+00:09 Executing Test_source_ignore_shebang()
+00:09 Executing Test_source_sandbox()
+[>5h[>5l[0m[31;86H^@  [31;1H[K[31;1H[1m[37m[41mError detected while processing command line..script M:/src24/testdir/runtest.vim[666]..functio[0m
+[30;96H[1m[37m[41mn[31;1H RunTheTest[65]..Test_source_sandbox:[0m
+[33mline    5:[0m
+[1m[37m[41mE48: Not allowed in sandbox[0m"test_source.res" [New][31;24H[K[31;19H[K[31;19H[New] 0L, 0B written
+[34m^[[0m[1mExecuted 16 tests[31;47Hin  10.110000 seconds[34m^[[0m[0m"messages" [New][31;18H[K[31;12H[K[31;12H[New] 22L, 1355B written[>5h[0m

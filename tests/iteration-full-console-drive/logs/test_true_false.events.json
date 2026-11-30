@@ -1,0 +1,74 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_non_zero_arg()",
+      "Test_true_false_arg()",
+      "Test_if()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_if()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_if()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_non_zero_arg()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_non_zero_arg()",
+    "skipped": false,
+    "errors": [
+      "command line..script L:/src0/testdir/runtest.vim[666]..function RunTheTest[65]..Test_non_zero_arg[5]..Try_arg_non_zero line 3: result for v:false is not 'foo%' but \"foo%\": Expected '''foo%''' but got '\"foo%\"'",
+      "command line..script L:/src0/testdir/runtest.vim[666]..function RunTheTest[65]..Test_non_zero_arg[5]..Try_arg_non_zero line 3: result for 0 is not 'foo%' but \"foo%\": Expected '''foo%''' but got '\"foo%\"'",
+      "command line..script L:/src0/testdir/runtest.vim[666]..function RunTheTest[65]..Test_non_zero_arg[5]..Try_arg_non_zero line 3: result for [1] is not 'foo%' but \"foo%\": Expected '''foo%''' but got '\"foo%\"'",
+      "command line..script L:/src0/testdir/runtest.vim[666]..function RunTheTest[65]..Test_non_zero_arg[5]..Try_arg_non_zero line 3: result for {2:3} is not 'foo%' but \"foo%\": Expected '''foo%''' but got '\"foo%\"'",
+      "command line..script L:/src0/testdir/runtest.vim[666]..function RunTheTest[65]..Test_non_zero_arg[5]..Try_arg_non_zero line 3: result for 3.4 is not 'foo%' but \"foo%\": Expected '''foo%''' but got '\"foo%\"'",
+      "command line..script L:/src0/testdir/runtest.vim[666]..function RunTheTest[65]..Test_non_zero_arg[5]..Try_arg_non_zero line 7: result for v:true is not 'foo\\%' but \"foo\\%\": Expected '''foo\\\\%''' but got '\"foo\\\\%\"'",
+      "command line..script L:/src0/testdir/runtest.vim[666]..function RunTheTest[65]..Test_non_zero_arg[5]..Try_arg_non_zero line 7: result for 1 is not 'foo\\%' but \"foo\\%\": Expected '''foo\\\\%''' but got '\"foo\\\\%\"'",
+      "command line..script L:/src0/testdir/runtest.vim[666]..function RunTheTest[65]..Test_non_zero_arg[5]..Try_arg_non_zero line 7: result for \" \" is not 'foo\\%' but \"foo\\%\": Expected '''foo\\\\%''' but got '\"foo\\\\%\"'",
+      "command line..script L:/src0/testdir/runtest.vim[666]..function RunTheTest[65]..Test_non_zero_arg[5]..Try_arg_non_zero line 7: result for \"0\" is not 'foo\\%' but \"foo\\%\": Expected '''foo\\\\%''' but got '\"foo\\\\%\"'"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_true_false_arg()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_true_false_arg()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 1,
+    "pending_errors": [],
+    "done": 3,
+    "skipped": [],
+    "errors": [
+      "Found errors in Test_non_zero_arg():",
+      "command line..script L:/src0/testdir/runtest.vim[666]..function RunTheTest[65]..Test_non_zero_arg[5]..Try_arg_non_zero line 3: result for v:false is not 'foo%' but \"foo%\": Expected '''foo%''' but got '\"foo%\"'",
+      "command line..script L:/src0/testdir/runtest.vim[666]..function RunTheTest[65]..Test_non_zero_arg[5]..Try_arg_non_zero line 3: result for 0 is not 'foo%' but \"foo%\": Expected '''foo%''' but got '\"foo%\"'",
+      "command line..script L:/src0/testdir/runtest.vim[666]..function RunTheTest[65]..Test_non_zero_arg[5]..Try_arg_non_zero line 3: result for [1] is not 'foo%' but \"foo%\": Expected '''foo%''' but got '\"foo%\"'",
+      "command line..script L:/src0/testdir/runtest.vim[666]..function RunTheTest[65]..Test_non_zero_arg[5]..Try_arg_non_zero line 3: result for {2:3} is not 'foo%' but \"foo%\": Expected '''foo%''' but got '\"foo%\"'",
+      "command line..script L:/src0/testdir/runtest.vim[666]..function RunTheTest[65]..Test_non_zero_arg[5]..Try_arg_non_zero line 3: result for 3.4 is not 'foo%' but \"foo%\": Expected '''foo%''' but got '\"foo%\"'",
+      "command line..script L:/src0/testdir/runtest.vim[666]..function RunTheTest[65]..Test_non_zero_arg[5]..Try_arg_non_zero line 7: result for v:true is not 'foo\\%' but \"foo\\%\": Expected '''foo\\\\%''' but got '\"foo\\\\%\"'",
+      "command line..script L:/src0/testdir/runtest.vim[666]..function RunTheTest[65]..Test_non_zero_arg[5]..Try_arg_non_zero line 7: result for 1 is not 'foo\\%' but \"foo\\%\": Expected '''foo\\\\%''' but got '\"foo\\\\%\"'",
+      "command line..script L:/src0/testdir/runtest.vim[666]..function RunTheTest[65]..Test_non_zero_arg[5]..Try_arg_non_zero line 7: result for \" \" is not 'foo\\%' but \"foo\\%\": Expected '''foo\\\\%''' but got '\"foo\\\\%\"'",
+      "command line..script L:/src0/testdir/runtest.vim[666]..function RunTheTest[65]..Test_non_zero_arg[5]..Try_arg_non_zero line 7: result for \"0\" is not 'foo\\%' but \"foo\\%\": Expected '''foo\\\\%''' but got '\"foo\\\\%\"'"
+    ],
+    "event": "finish"
+  }
+]

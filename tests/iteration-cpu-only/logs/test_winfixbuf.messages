@@ -1,0 +1,200 @@
+
+
+From test_winfixbuf.vim:
+Executed Test_Next()
+Executed Test_argdo_choose_available_window()
+Executed Test_argdo_make_new_window()
+Executed Test_argedit()
+Executed Test_argglobal()
+Executed Test_arglocal()
+Executed Test_args()
+Executed Test_bNext()
+Executed Test_badd()
+Executed Test_balt()
+Executed Test_bfirst()
+Executed Test_blast()
+Executed Test_bmodified()
+Executed Test_bnext()
+Executed Test_bprevious()
+Executed Test_brewind()
+Executed Test_browse_edit_fail()
+Executed Test_browse_edit_pass()
+Executed Test_bufdo_choose_available_window()
+Executed Test_bufdo_cnext_splitwin_fails()
+Executed Test_bufdo_make_new_window()
+Executed Test_buffer()
+Executed Test_buffer_same_buffer()
+Executed Test_cNext()
+Found swap files: ['./.last.swp']
+Executed Test_cNfile()
+Found swap files: ['./.last.swp']
+Executed Test_caddexpr()
+Executed Test_cbuffer()
+Executed Test_cc()
+Found swap files: ['./.last.swp']
+Executed Test_cdo_choose_available_window()
+Executed Test_cdo_make_new_window()
+Executed Test_cexpr()
+Executed Test_cfdo_choose_available_window()
+Executed Test_cfdo_make_new_window()
+Executed Test_cfile()
+Executed Test_cfirst()
+Found swap files: ['./.last.swp']
+Executed Test_clast()
+Executed Test_cnext()
+Executed Test_cnext_make_new_window()
+Executed Test_cnext_no_previous_window()
+Executed Test_cnfile()
+Executed Test_cpfile()
+Found swap files: ['./.last.swp']
+Executed Test_cprevious()
+Found swap files: ['./.last.swp']
+Executed Test_crewind()
+Found swap files: ['./.last.swp']
+Executed Test_ctrl_w_f()
+Executed Test_djump()
+Executed Test_drop()
+Executed Test_edit()
+Executed Test_edit_different_buffer_on_disk_and_relative_path_to_disk()
+Executed Test_edit_different_buffer_on_disk_and_relative_path_to_memory()
+Executed Test_edit_first_buffer()
+Executed Test_edit_no_arguments()
+Executed Test_edit_same_buffer_in_memory()
+Executed Test_edit_same_buffer_on_disk_absolute_path()
+Executed Test_enew()
+Executed Test_ex()
+Executed Test_exitfree_no_error()
+Executed Test_find()
+Executed Test_first()
+Executed Test_grep()
+Executed Test_ijump()
+Executed Test_lNext()
+Executed Test_lNfile()
+Executed Test_laddexpr()
+Executed Test_last()
+Executed Test_lbuffer()
+Executed Test_ldo()
+Executed Test_lexpr()
+Executed Test_lfdo()
+Executed Test_lfile()
+Executed Test_listdo_goto_prevwin()
+Executed Test_ll()
+Executed Test_llast()
+Executed Test_lnext()
+Executed Test_lnfile()
+Executed Test_lpfile()
+Executed Test_lprevious()
+Executed Test_lrewind()
+Executed Test_ltag()
+    Skipped
+Executed Test_lua_command()
+Executed Test_lvimgrep()
+Executed Test_lvimgrepadd()
+Executed Test_marks_mappings_fail()
+Executed Test_marks_mappings_pass_intra_move()
+Executed Test_mksession()
+Executed Test_next()
+Executed Test_next_same_buffer()
+Executed Test_normal_ctrl_hat()
+Executed Test_normal_ctrl_i_pass()
+Executed Test_normal_ctrl_o_fail()
+Executed Test_normal_ctrl_o_pass()
+Executed Test_normal_ctrl_rightmouse()
+Executed Test_normal_ctrl_square_bracket_right()
+Executed Test_normal_ctrl_t()
+Executed Test_normal_ctrl_w_ctrl_square_bracket_right()
+Executed Test_normal_ctrl_w_g_ctrl_square_bracket_right()
+Executed Test_normal_gF()
+Executed Test_normal_g_ctrl_square_bracket_right()
+Executed Test_normal_g_rightmouse()
+Executed Test_normal_g_square_bracket_right()
+Executed Test_normal_gf()
+Executed Test_normal_gt()
+Executed Test_normal_square_bracket_left_ctrl_d()
+Executed Test_normal_square_bracket_left_ctrl_i()
+Executed Test_normal_square_bracket_left_f()
+Executed Test_normal_square_bracket_right_ctrl_d()
+Executed Test_normal_square_bracket_right_ctrl_i()
+Executed Test_normal_square_bracket_right_f()
+Executed Test_normal_v_ctrl_square_bracket_right()
+Executed Test_normal_v_g_ctrl_square_bracket_right()
+Executed Test_pbuffer()
+Executed Test_pedit()
+Executed Test_pop()
+Executed Test_previous()
+    Skipped
+Executed Test_pythonx_pyxdo()
+    Skipped
+Executed Test_pythonx_pyxfile()
+    Skipped
+Executed Test_pythonx_vim_current_buffer()
+Executed Test_quickfix_changed_split_failed()
+Executed Test_quickfix_switchbuf_invalid_prevwin()
+Executed Test_remap_key_fail()
+Executed Test_remap_key_pass()
+Executed Test_rewind()
+Executed Test_sblast()
+Executed Test_sbprevious()
+Executed Test_short_option()
+Executed Test_snext()
+Executed Test_split_window()
+Executed Test_tNext()
+Executed Test_tabdo_no_new_window()
+Executed Test_tabdo_stay_in_winfixbuf_window()
+Executed Test_tag()
+Executed Test_tfirst()
+Executed Test_tjump()
+Executed Test_tlast()
+Executed Test_tnext()
+Executed Test_tprevious()
+Executed Test_view()
+Executed Test_vimgrep()
+Executed Test_vimgrepadd()
+Executed Test_visual()
+Executed Test_wNext()
+Executed Test_windo()
+Executed Test_windo_no_new_window()
+Executed Test_wnext()
+Executed Test_wprevious()
+Executed 144 tests
+18 FAILED:
+Found errors in Test_exitfree_no_error():
+Caught exception in Test_exitfree_no_error(): Vim(call):E282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir1/v971291/9" @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_exitfree_no_error, line 6
+Found errors in Test_find():
+Caught exception in Test_find(): Vim(find):E345: Can't find file "10" in path @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_find, line 18
+Found errors in Test_grep():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_grep line 23: Expected 'E1513:' but got 'E40: Can''t open errorfile E:/X68_DEV/projects/vim/t/src/testdir1/v971291/11': silent! grep some-search-term *.unittest
+Found errors in Test_ltag():
+Caught exception in Test_ltag(): Vim(tag):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_ltag, line 12
+Found errors in Test_mksession():
+Caught exception in Test_mksession(): Vim(mksession):E190: Cannot open "test_winfixbuf_Test_mksession.vim" for writing @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_mksession, line 7
+Found errors in Test_normal_ctrl_rightmouse():
+Caught exception in Test_normal_ctrl_rightmouse(): Vim(tag):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_normal_ctrl_rightmouse, line 13
+Found errors in Test_normal_ctrl_t():
+Caught exception in Test_normal_ctrl_t(): Vim(tag):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_normal_ctrl_t, line 12
+Found errors in Test_normal_ctrl_w_ctrl_square_bracket_right():
+Caught exception in Test_normal_ctrl_w_ctrl_square_bracket_right(): Vim(tag):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_normal_ctrl_w_ctrl_square_bracket_right, line 16
+Found errors in Test_normal_ctrl_w_g_ctrl_square_bracket_right():
+Caught exception in Test_normal_ctrl_w_g_ctrl_square_bracket_right(): Vim(tjump):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_normal_ctrl_w_g_ctrl_square_bracket_right, line 16
+Found errors in Test_normal_g_rightmouse():
+Caught exception in Test_normal_g_rightmouse(): Vim(tag):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_normal_g_rightmouse, line 13
+Found errors in Test_pop():
+Caught exception in Test_pop(): Vim(tag):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_pop, line 14
+Found errors in Test_tNext():
+Caught exception in Test_tNext(): Vim(tag):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_tNext, line 14
+Found errors in Test_tag():
+Caught exception in Test_tag(): Vim(tag):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_tag, line 20
+Found errors in Test_tfirst():
+Caught exception in Test_tfirst(): Vim(tag):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_tfirst, line 11
+Found errors in Test_tjump():
+Caught exception in Test_tjump(): Vim(tjump):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_tjump, line 20
+Found errors in Test_tlast():
+Caught exception in Test_tlast(): Vim(tjump):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_tlast, line 11
+Found errors in Test_tnext():
+Caught exception in Test_tnext(): Vim(tag):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_tnext, line 14
+Found errors in Test_tprevious():
+Caught exception in Test_tprevious(): Vim(tag):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_tprevious, line 14
+SKIPPED Test_lua_command(): lua feature missing
+SKIPPED Test_pythonx_pyxdo(): pythonx feature missing
+SKIPPED Test_pythonx_pyxfile(): pythonx feature missing
+SKIPPED Test_pythonx_vim_current_buffer(): pythonx feature missing

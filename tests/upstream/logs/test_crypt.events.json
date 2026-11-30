@@ -1,0 +1,426 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_uncrypt_zip()",
+      "Test_uncrypt_xchacha20v2()",
+      "Test_uncrypt_unknown_method()",
+      "Test_uncrypt_blowfish2a()",
+      "Test_head_only_4()",
+      "Test_crypt_blowfish2()",
+      "Test_uncrypt_empty()",
+      "Test_crypt_sodium()",
+      "Test_uncrypt_xchacha20_3_persistent_undo()",
+      "Test_crypt_key_mismatch()",
+      "Test_crypt_sodium_v2()",
+      "Test_uncrypt_blowfish()",
+      "Test_uncrypt_xchacha20v2_custom()",
+      "Test_crypt_sodium_v2_startup()",
+      "Test_crypt_off_by_one()",
+      "Test_head_only_2()",
+      "Test_crypt_set_key_changes_buffer()",
+      "Test_crypt_set_key_segfault()",
+      "Test_crypt_blowfish()",
+      "Test_encrypt_xchacha20_missing()",
+      "Test_uncrypt_blowfish2()",
+      "Test_uncrypt_xchacha20_2()",
+      "Test_crypt_set_key_disallow_append_subtract()",
+      "Test_uncrypt_xchacha20_invalid()",
+      "Test_uncrypt_xchacha20v2_2()",
+      "Test_head_only_3()",
+      "Test_uncrypt_xchacha20()",
+      "Test_crypt_sodium_short_body()",
+      "Test_crypt_zip()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_crypt_blowfish()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_crypt_blowfish()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_crypt_blowfish(): Vim(set):E817: Blowfish big/little endian use wrong @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_crypt_blowfish[1]..Crypt_uncrypt, line 1"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_crypt_blowfish2()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_crypt_blowfish2()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_crypt_blowfish2(): Vim(set):E817: Blowfish big/little endian use wrong @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_crypt_blowfish2[1]..Crypt_uncrypt, line 1"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_crypt_key_mismatch()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_crypt_key_mismatch()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_crypt_key_mismatch(): Vim(set):E817: Blowfish big/little endian use wrong @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_crypt_key_mismatch, line 1"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_crypt_off_by_one()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_crypt_off_by_one(): sodium feature missing",
+    "test": "Test_crypt_off_by_one()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_crypt_set_key_changes_buffer()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_crypt_set_key_changes_buffer()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_crypt_set_key_changes_buffer(): Vim(set):E817: Blowfish big/little endian use wrong @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_crypt_set_key_changes_buffer, line 4"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_crypt_set_key_disallow_append_subtract()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_crypt_set_key_disallow_append_subtract()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_crypt_set_key_disallow_append_subtract(): Vim(set):E817: Blowfish big/little endian use wrong @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_crypt_set_key_disallow_append_subtract, line 19"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_crypt_set_key_segfault()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_crypt_set_key_segfault(): sodium feature missing",
+    "test": "Test_crypt_set_key_segfault()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_crypt_sodium()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_crypt_sodium(): sodium feature missing",
+    "test": "Test_crypt_sodium()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_crypt_sodium_short_body()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_crypt_sodium_short_body(): sodium feature missing",
+    "test": "Test_crypt_sodium_short_body()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_crypt_sodium_v2()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_crypt_sodium_v2(): sodium feature missing",
+    "test": "Test_crypt_sodium_v2()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_crypt_sodium_v2_startup()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_crypt_sodium_v2_startup(): sodium feature missing",
+    "test": "Test_crypt_sodium_v2_startup()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_crypt_zip()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_crypt_zip()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_encrypt_xchacha20_missing()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_encrypt_xchacha20_missing()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_encrypt_xchacha20_missing[4]..SwapExists Autocommands for \"*\"..function HandleSwapExists line 13: Unexpected swap file: .Xcrypt_sodium_undo.txt.swp",
+      "Caught exception in Test_encrypt_xchacha20_missing(): Vim(split):E303: Unable to open swap file for \"Xcrypt_sodium_undo.txt\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_encrypt_xchacha20_missing, line 4"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_head_only_2()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_head_only_2()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_head_only_3()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_head_only_3()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_head_only_4()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_head_only_4(): sodium feature missing",
+    "test": "Test_head_only_4()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_uncrypt_blowfish()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_uncrypt_blowfish()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_uncrypt_blowfish(): Vim(set):E817: Blowfish big/little endian use wrong @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_uncrypt_blowfish[1]..Uncrypt_stable, line 3"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_uncrypt_blowfish2()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_uncrypt_blowfish2()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_uncrypt_blowfish2(): Vim(set):E817: Blowfish big/little endian use wrong @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_uncrypt_blowfish2[1]..Uncrypt_stable, line 3"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_uncrypt_blowfish2a()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_uncrypt_blowfish2a()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_uncrypt_blowfish2a(): Vim(set):E817: Blowfish big/little endian use wrong @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_uncrypt_blowfish2a[1]..Uncrypt_stable, line 3"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_uncrypt_empty()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_uncrypt_empty(): sodium feature missing",
+    "test": "Test_uncrypt_empty()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_uncrypt_unknown_method()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_uncrypt_unknown_method()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_uncrypt_unknown_method[1]..SwapExists Autocommands for \"*\"..function HandleSwapExists line 13: Unexpected swap file: .Xuncrypt_unknown.txt.swp",
+      "Caught exception in Test_uncrypt_unknown_method(): Vim(split):E303: Unable to open swap file for \"Xuncrypt_unknown.txt\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_uncrypt_unknown_method, line 1"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_uncrypt_xchacha20()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_uncrypt_xchacha20(): sodium feature missing",
+    "test": "Test_uncrypt_xchacha20()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_uncrypt_xchacha20_2()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_uncrypt_xchacha20_2(): sodium feature missing",
+    "test": "Test_uncrypt_xchacha20_2()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_uncrypt_xchacha20_3_persistent_undo()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_uncrypt_xchacha20_3_persistent_undo(): sodium feature missing",
+    "test": "Test_uncrypt_xchacha20_3_persistent_undo()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_uncrypt_xchacha20_invalid()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_uncrypt_xchacha20_invalid(): sodium feature missing",
+    "test": "Test_uncrypt_xchacha20_invalid()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_uncrypt_xchacha20v2()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_uncrypt_xchacha20v2(): sodium feature missing",
+    "test": "Test_uncrypt_xchacha20v2()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_uncrypt_xchacha20v2_2()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_uncrypt_xchacha20v2_2(): sodium feature missing",
+    "test": "Test_uncrypt_xchacha20v2_2()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_uncrypt_xchacha20v2_custom()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_uncrypt_xchacha20v2_custom(): sodium feature missing",
+    "test": "Test_uncrypt_xchacha20v2_custom()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_uncrypt_zip()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_uncrypt_zip()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 10,
+    "pending_errors": [],
+    "done": 29,
+    "skipped": [
+      "SKIPPED Test_crypt_off_by_one(): sodium feature missing",
+      "SKIPPED Test_crypt_set_key_segfault(): sodium feature missing",
+      "SKIPPED Test_crypt_sodium(): sodium feature missing",
+      "SKIPPED Test_crypt_sodium_short_body(): sodium feature missing",
+      "SKIPPED Test_crypt_sodium_v2(): sodium feature missing",
+      "SKIPPED Test_crypt_sodium_v2_startup(): sodium feature missing",
+      "SKIPPED Test_head_only_4(): sodium feature missing",
+      "SKIPPED Test_uncrypt_empty(): sodium feature missing",
+      "SKIPPED Test_uncrypt_xchacha20(): sodium feature missing",
+      "SKIPPED Test_uncrypt_xchacha20_2(): sodium feature missing",
+      "SKIPPED Test_uncrypt_xchacha20_3_persistent_undo(): sodium feature missing",
+      "SKIPPED Test_uncrypt_xchacha20_invalid(): sodium feature missing",
+      "SKIPPED Test_uncrypt_xchacha20v2(): sodium feature missing",
+      "SKIPPED Test_uncrypt_xchacha20v2_2(): sodium feature missing",
+      "SKIPPED Test_uncrypt_xchacha20v2_custom(): sodium feature missing"
+    ],
+    "errors": [
+      "Found errors in Test_crypt_blowfish():",
+      "Caught exception in Test_crypt_blowfish(): Vim(set):E817: Blowfish big/little endian use wrong @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_crypt_blowfish[1]..Crypt_uncrypt, line 1",
+      "Found errors in Test_crypt_blowfish2():",
+      "Caught exception in Test_crypt_blowfish2(): Vim(set):E817: Blowfish big/little endian use wrong @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_crypt_blowfish2[1]..Crypt_uncrypt, line 1",
+      "Found errors in Test_crypt_key_mismatch():",
+      "Caught exception in Test_crypt_key_mismatch(): Vim(set):E817: Blowfish big/little endian use wrong @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_crypt_key_mismatch, line 1",
+      "Found errors in Test_crypt_set_key_changes_buffer():",
+      "Caught exception in Test_crypt_set_key_changes_buffer(): Vim(set):E817: Blowfish big/little endian use wrong @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_crypt_set_key_changes_buffer, line 4",
+      "Found errors in Test_crypt_set_key_disallow_append_subtract():",
+      "Caught exception in Test_crypt_set_key_disallow_append_subtract(): Vim(set):E817: Blowfish big/little endian use wrong @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_crypt_set_key_disallow_append_subtract, line 19",
+      "Found errors in Test_encrypt_xchacha20_missing():",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_encrypt_xchacha20_missing[4]..SwapExists Autocommands for \"*\"..function HandleSwapExists line 13: Unexpected swap file: .Xcrypt_sodium_undo.txt.swp",
+      "Caught exception in Test_encrypt_xchacha20_missing(): Vim(split):E303: Unable to open swap file for \"Xcrypt_sodium_undo.txt\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_encrypt_xchacha20_missing, line 4",
+      "Found errors in Test_uncrypt_blowfish():",
+      "Caught exception in Test_uncrypt_blowfish(): Vim(set):E817: Blowfish big/little endian use wrong @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_uncrypt_blowfish[1]..Uncrypt_stable, line 3",
+      "Found errors in Test_uncrypt_blowfish2():",
+      "Caught exception in Test_uncrypt_blowfish2(): Vim(set):E817: Blowfish big/little endian use wrong @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_uncrypt_blowfish2[1]..Uncrypt_stable, line 3",
+      "Found errors in Test_uncrypt_blowfish2a():",
+      "Caught exception in Test_uncrypt_blowfish2a(): Vim(set):E817: Blowfish big/little endian use wrong @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_uncrypt_blowfish2a[1]..Uncrypt_stable, line 3",
+      "Found errors in Test_uncrypt_unknown_method():",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_uncrypt_unknown_method[1]..SwapExists Autocommands for \"*\"..function HandleSwapExists line 13: Unexpected swap file: .Xuncrypt_unknown.txt.swp",
+      "Caught exception in Test_uncrypt_unknown_method(): Vim(split):E303: Unable to open swap file for \"Xuncrypt_unknown.txt\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_uncrypt_unknown_method, line 1"
+    ],
+    "event": "finish"
+  }
+]

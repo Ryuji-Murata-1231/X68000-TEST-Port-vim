@@ -1,0 +1,28 @@
+[0m[H[2J[>5l[31;1H"test24.in" 23L, 387B[1;1HTest for sourcing a file with CTRL-V's at the end of the line
+
+STARTTEST
+:/firstline/+1,/lastline/-1w! Xtestfile
+:so Xtestfile
+Gmm__1[34m^[^[[0m__2[34m^[[0m__3[34m^[^[[0m__4[34m^[[0m__5[34m^[[0m:'m,$s/[34m^@[0m/0/g
+:'m,$w! test.out
+:qa!
+ENDTEST
+
+firstline
+map __1 afirst
+map __2 asecond
+map __3 athird
+map __4 afourth
+map __5 afifth
+map __1 asd[34m^V[0m
+map __2 asd[34m^V^V[0m
+map __3 asd[34m^V^V[0m
+map __4 asd[34m^V^V^V[0m
+map __5 asd[34m^V^V^V[0m
+lastline
+
+[1m[34m~                                                                                               [25;1H~                                                                                               [26;1H~                                                                                               [27;1H~                                                                                               [28;1H~                                                                                               [29;1H~                                                                                               [30;1H~                                                                                               [0m[31;79H1,1[31;93HAll[>5h[1;1H[>5l[31;1H[K[31;1H:s[>5het cp[>5l[>5h[1;1H[>5l[31;1H[K[31;1H:[>5hmap dotest /^STARTTEST^[34m^M[0mj:set ff=unix cpo-=A^[34m^M[0m:.,/ENDTEST/-1w! Xdotest^[34m^M[0m:set ff& cpo+=A^[34m^M[0mnj0:s
+[30;96Ho[31;1H! Xdotest^[34m^M[0mdotest[>5l[0m[1;1HTest for sourcing a file with CTRL-V's at the end of the line[1;62H[K[2;1H[K[3;1HSTARTTEST[3;10H[K[4;1H:/firstline/+1,/lastline/-1w! Xtestfile[4;40H[K[5;1H:so Xtestfile[5;14H[K[6;1HGmm__1[34m^[^[[0m__2[34m^[[0m__3[34m^[^[[0m__4[34m^[[0m__5[34m^[[0m:'m,$s/[34m^@[0m/0/g[6;46H[K[7;1H:'m,$w! test.out[7;17H[K[8;1H:qa![8;5H[K[9;1HENDTEST[9;8H[K[10;1H[K[11;1Hfirstline[11;10H[K[12;1Hmap __1 afirst[12;15H[K[13;1Hmap __2 asecond[13;16H[K[14;1Hmap __3 athird[14;15H[K[15;1Hmap __4 afourth[15;16H[K[16;1Hmap __5 afifth[16;15H[K[17;1Hmap __1 asd[34m^V[0m[17;14H[K[18;1Hmap __2 asd[34m^V^V[0m[18;16H[K[19;1Hmap __3 asd[34m^V^V[0m[19;16H[K[20;1Hmap __4 asd[34m^V^V^V[0m[20;18H[K[21;1Hmap __5 asd[34m^V^V^V[0m[21;18H[K[22;1Hlastline[22;9H[K[23;1H[K[24;1H[1m[34m~                                                                                               [25;1H~                                                                                               [26;1H~                                                                                               [27;1H~                                                                                               [28;1H~                                                                                               [29;1H~                                                                                               [30;1H~                                                                                               [0m[31;1H[K[>5h[1;1H[>5l[31;1H/^STARTTEST[>5h[3;1H
+[>5l[31;1H[K[31;1H:set ff=unix cpo-=A[>5h[4;1H[>5l[31;1H[K[31;1H:.,/ENDTEST/-1w! Xdotest"Xdotest" [31;11H[K[31;11H[New File][unix format] 5 lines, 114 bytes written[4;1H[>5h[>5l[31;1H[K[31;1H:set ff& cpo+=A[>5h[4;1H[>5l[31;1H/ENDTEST[31;10H[K[31;1H[9;1H[>5h
+[>5l[31;1H[K[31;1H:so! Xdotest[10;1H[>5h[>5l[31;1H[K[31;1H:[>5h/firstline/+1,/lastline/-1w! Xtestfile[>5l"Xtestfile" [31;13H[K[31;13H[New File] 10 lines, 158 bytes written[10;1H[>5h[>5l[31;1H[K[31;1H:[>5hso Xtestfile[>5l[10;1H[>5h[23;1H[24;12H[>5l[23;1Hsd
+map __2 asd[34m^[[0m[24;14H[K[>5h[24;12H[>5l[24;14Hsecond[>5hd  [>5lsd[34m^[[>5h^[[0m  [24;39H[>5l[24;24Hsd[34m^@[0mmap __5 asd[34m^@[>5h[>5l[0m[24;41Hfifth[>5h[>5l[31;1H[K[31;1H:[>5h'm,$s/[34m^@[0m/0/g[>5l[24;26H0map __5 asd0fifth[24;44H[K[>5h[24;1H[>5l[31;1H[K[31;1H:[>5h'm,$w! test.out[>5l"test.out" [31;12H[K[31;12H[New File] 2 lines, 47 bytes written[24;1H[>5h[>5l[31;1H[K[31;1H:[>5hqa![>5l[>5h[0m

@@ -1,0 +1,136 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_system_with_shell_quote()",
+      "Test_system_list_arg()",
+      "Test_windows_external_cmd_in_cwd()",
+      "Test_system_range_list_arg()",
+      "Test_system_with_powershell()",
+      "Test_system_exmode()",
+      "Test_windows_direct_cmd_in_cwd()",
+      "Test_System()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_System()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_System()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_system_exmode()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_system_exmode()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_system_list_arg()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_system_list_arg(): python3 program not executable",
+    "test": "Test_system_list_arg()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_system_range_list_arg()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_system_range_list_arg(): only works on Unix",
+    "test": "Test_system_range_list_arg()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_system_with_powershell()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_system_with_powershell(): requires Powershell to be installed",
+    "test": "Test_system_with_powershell()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_system_with_shell_quote()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_system_with_shell_quote(): only works on MS-Windows",
+    "test": "Test_system_with_shell_quote()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_windows_direct_cmd_in_cwd()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_windows_direct_cmd_in_cwd(): only works on MS-Windows",
+    "test": "Test_windows_direct_cmd_in_cwd()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_windows_external_cmd_in_cwd()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_windows_external_cmd_in_cwd(): only works on MS-Windows",
+    "test": "Test_windows_external_cmd_in_cwd()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 0,
+    "pending_errors": [],
+    "done": 8,
+    "skipped": [
+      "SKIPPED Test_system_list_arg(): python3 program not executable",
+      "SKIPPED Test_system_range_list_arg(): only works on Unix",
+      "SKIPPED Test_system_with_powershell(): requires Powershell to be installed",
+      "SKIPPED Test_system_with_shell_quote(): only works on MS-Windows",
+      "SKIPPED Test_windows_direct_cmd_in_cwd(): only works on MS-Windows",
+      "SKIPPED Test_windows_external_cmd_in_cwd(): only works on MS-Windows"
+    ],
+    "errors": [],
+    "event": "finish"
+  }
+]

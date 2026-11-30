@@ -1,0 +1,464 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_home_key_works()",
+      "Test_xterm_direct_enables_termguicolors()",
+      "Test_mapping_works_with_unknown_modifiers()",
+      "Test_modifyOtherKeys_after_partial_mapping()",
+      "Test_term_mouse_shift_middle_click()",
+      "Test_mapping_works_with_shift()",
+      "Test_term_mouse_drag_statusline()",
+      "Test_mapping_kitty_function_keys2()",
+      "Test_xx01_term_style_response()",
+      "Test_terminal_builtin_without_gui()",
+      "Test_special_term_keycodes()",
+      "Test_term_mouse_middle_click()",
+      "Test_mouse_termcodes()",
+      "Test_mapping_works_with_shift_ctrl()",
+      "Test_mouse_cmdwin_resize()",
+      "Test_modifyOtherKeys_shift_tab()",
+      "Test_term_response_osc_startup_timer()",
+      "Test_modifyOtherKeys_mapped()",
+      "Test_1xterm_mouse_wheel()",
+      "Test_ignore_dec_mouse()",
+      "Test_mapping_works_with_shift_alt()",
+      "Test_xterm_direct_no_termguicolors()",
+      "Test_term_mouse_click_in_cmdline_to_set_pos()",
+      "Test_home_is_not_khome()",
+      "Test_term_mouse_quickfix_window()",
+      "Test_term_mouse_left_click()",
+      "Test_terminalprops_rgb()",
+      "Test_mapping_kitty_function_keys()",
+      "Test_term_mouse_visual_mode()",
+      "Test_mapping_works_with_ctrl_alt()",
+      "Test_term_mouse_drag_window_separator()",
+      "Test_da1_handling()",
+      "Test_term_win_resize()",
+      "Test_term_mouse_side_buttons()",
+      "Test_term_mouse_drag_to_move_tab()",
+      "Test_xx07_xterm_response()",
+      "Test_list_builtin_terminals()",
+      "Test_xterm_mouse_click_in_fold_columns()",
+      "Test_xterm_mouse_right_click_extends_visual()",
+      "Test_mapping_works_with_shift_plain()",
+      "Test_xterm_mouse_tagjump()",
+      "Test_xx06_screen_response()",
+      "Test_mapping_kitty_shift_enter()",
+      "Test_Keycode_Translation()",
+      "Test_modifyOtherKeys_basic()",
+      "Test_term_mouse_switch_win_insert_mode()",
+      "Test_term_mouse_popup_menu_setpos()",
+      "Test_cell_size_response_keeps_intro()",
+      "Test_term_mouse_help_window()",
+      "Test_term_mouse_search()",
+      "Test_modifyOtherKeys_no_mapping()",
+      "Test_term_mouse_click_tab()",
+      "Test_mouse_alt_leftclick()",
+      "Test_xx03_libvterm_konsole_response()",
+      "Test_mapping_works_with_alt_and_shift()",
+      "Test_mapping_works_with_alt()",
+      "Test_xx04_Mac_Terminal_response()",
+      "Test_xx05_mintty_response()",
+      "Test_CSIu_keys_without_modifiers()",
+      "Test_focus_events()",
+      "Test_term_mouse_popup_menu()",
+      "Test_insert_literal()",
+      "Test_mapping_esc()",
+      "Test_term_response_osc()",
+      "Test_xx08_kitty_response()",
+      "Test_mapping_works_with_shift_ctrl_alt()",
+      "Test_term_mouse_middle_click_insert_mode()",
+      "Test_mapping_works_with_ctrl()",
+      "Test_term_mouse_middle_click_in_cmdline_to_paste()",
+      "Test_term_rgb_response()",
+      "Test_xx02_iTerm2_response()",
+      "Test_term_mouse_drag_beyond_window()",
+      "Test_get_termcode()",
+      "Test_xx09_undercurl_response()",
+      "Test_cmdline_literal()",
+      "Test_modifyOtherKeys_ambiguous_mapping()",
+      "Test_avoid_keypad_if_ambiguous()",
+      "Test_term_mouse_middle_click_no_clipboard()",
+      "Test_term_mouse_double_click_to_create_tab()",
+      "Test_raw_codes_in_mappings()",
+      "Test_term_mouse_multiple_clicks_to_visually_select()",
+      "Test_term_mouse_click_X_to_close_tab()",
+      "Test_term_response_xosc_key()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_CSIu_keys_without_modifiers()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_CSIu_keys_without_modifiers()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_Keycode_Translation()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_Keycode_Translation()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_avoid_keypad_if_ambiguous()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_avoid_keypad_if_ambiguous()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_avoid_keypad_if_ambiguous line 37: Expected ['\\eOH', '\\e[1;*~', '\\eOF', '\\e[4;*~', '\\e[5;*~', '\\eOy', '\\e[6;*~', '\\eOs'] but got ['\\e[@;*H', '\\e[1;*~', '\\e[@;*F', '\\e[4;*~', '\\e[5;*~', '\\eOy', '\\e[6;*~', '\\eOs']"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_cell_size_response_keeps_intro()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_cell_size_response_keeps_intro(): cannot run Vim in a terminal window",
+    "test": "Test_cell_size_response_keeps_intro()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_cmdline_literal()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_cmdline_literal()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_da1_handling()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_da1_handling()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_focus_events()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_focus_events()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_focus_events line 12: Expected 1 but got 0",
+      "Caught exception in Test_focus_events(): Vim(call):E349: No identifier under cursor @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_focus_events, line 13"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_get_termcode()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_get_termcode()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_home_is_not_khome()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_home_is_not_khome()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_home_key_works()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_home_key_works()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_ignore_dec_mouse()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_ignore_dec_mouse(): gnome entry missing in the terminfo db",
+    "test": "Test_ignore_dec_mouse()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_insert_literal()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_insert_literal()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_list_builtin_terminals()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_list_builtin_terminals(): cannot run Vim in a terminal window",
+    "test": "Test_list_builtin_terminals()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_mapping_esc()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_mapping_esc()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_mapping_kitty_function_keys()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_mapping_kitty_function_keys()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_mapping_kitty_function_keys2()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_mapping_kitty_function_keys2()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_mapping_kitty_shift_enter()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_mapping_kitty_shift_enter()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_mapping_works_with_alt()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_mapping_works_with_alt()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_mapping_works_with_alt_and_shift()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_mapping_works_with_alt_and_shift()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_mapping_works_with_ctrl()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_mapping_works_with_ctrl()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_mapping_works_with_ctrl_alt()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_mapping_works_with_ctrl_alt()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_mapping_works_with_shift()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_mapping_works_with_shift()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_mapping_works_with_shift_alt()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_mapping_works_with_shift_alt()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_mapping_works_with_shift_ctrl()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_mapping_works_with_shift_ctrl()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_mapping_works_with_shift_ctrl_alt()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_mapping_works_with_shift_ctrl_alt()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_mapping_works_with_shift_plain()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_mapping_works_with_shift_plain()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_mapping_works_with_unknown_modifiers()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_mapping_works_with_unknown_modifiers()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_modifyOtherKeys_after_partial_mapping()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_modifyOtherKeys_after_partial_mapping()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_modifyOtherKeys_ambiguous_mapping()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_modifyOtherKeys_ambiguous_mapping()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_modifyOtherKeys_basic()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_modifyOtherKeys_basic()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_modifyOtherKeys_mapped()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_modifyOtherKeys_mapped()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_modifyOtherKeys_no_mapping()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_modifyOtherKeys_no_mapping()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_modifyOtherKeys_shift_tab()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_modifyOtherKeys_shift_tab()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_mouse_alt_leftclick()",
+    "event": "begin"
+  }
+]

@@ -1,0 +1,94 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_acd_win_execute()",
+      "Test_verbose_pwd()",
+      "Test_set_filename_other_window()",
+      "Test_set_filename()",
+      "Test_multibyte()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_acd_win_execute()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_acd_win_execute()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_acd_win_execute(): Vim(new):E303: Unable to open swap file for \"file\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_acd_win_execute, line 7"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_multibyte()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_multibyte()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_set_filename()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_set_filename()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_set_filename(): Vim(write):E303: Unable to open swap file for \"samples/Xtest\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_set_filename, line 10"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_set_filename_other_window()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_set_filename_other_window()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_set_filename_other_window(): Vim(bwipeout):E303: Unable to open swap file for \"Xb/bbb.txt\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_set_filename_other_window, line 17"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_verbose_pwd()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_verbose_pwd()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_verbose_pwd(): Vim(split):E303: Unable to open swap file for \"Xautodir/local.txt\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_verbose_pwd, line 8"
+    ],
+    "event": "end"
+  },
+  {
+    "fail": 4,
+    "pending_errors": [],
+    "done": 5,
+    "skipped": [],
+    "errors": [
+      "Found errors in Test_acd_win_execute():",
+      "Caught exception in Test_acd_win_execute(): Vim(new):E303: Unable to open swap file for \"file\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_acd_win_execute, line 7",
+      "Found errors in Test_set_filename():",
+      "Caught exception in Test_set_filename(): Vim(write):E303: Unable to open swap file for \"samples/Xtest\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_set_filename, line 10",
+      "Found errors in Test_set_filename_other_window():",
+      "Caught exception in Test_set_filename_other_window(): Vim(bwipeout):E303: Unable to open swap file for \"Xb/bbb.txt\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_set_filename_other_window, line 17",
+      "Found errors in Test_verbose_pwd():",
+      "Caught exception in Test_verbose_pwd(): Vim(split):E303: Unable to open swap file for \"Xautodir/local.txt\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_verbose_pwd, line 8"
+    ],
+    "event": "finish"
+  }
+]

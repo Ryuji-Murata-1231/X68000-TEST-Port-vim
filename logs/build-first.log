@@ -1,0 +1,677 @@
+python3 prepare.py
+m68k-xelf-gcc -DHAVE_CONFIG_H -Ibuild/src -Ibuild/src/proto -m68000 -O2 -g -Wall -Wextra -ffunction-sections -fdata-sections -MMD -MP -c build/src/alloc.c -o build/obj/alloc.o
+m68k-xelf-gcc -DHAVE_CONFIG_H -Ibuild/src -Ibuild/src/proto -m68000 -O2 -g -Wall -Wextra -ffunction-sections -fdata-sections -MMD -MP -c build/src/arglist.c -o build/obj/arglist.o
+m68k-xelf-gcc -DHAVE_CONFIG_H -Ibuild/src -Ibuild/src/proto -m68000 -O2 -g -Wall -Wextra -ffunction-sections -fdata-sections -MMD -MP -c build/src/arabic.c -o build/obj/arabic.o
+m68k-xelf-gcc -DHAVE_CONFIG_H -Ibuild/src -Ibuild/src/proto -m68000 -O2 -g -Wall -Wextra -ffunction-sections -fdata-sections -MMD -MP -c build/src/autocmd.c -o build/obj/autocmd.o
+m68k-xelf-gcc -DHAVE_CONFIG_H -Ibuild/src -Ibuild/src/proto -m68000 -O2 -g -Wall -Wextra -ffunction-sections -fdata-sections -MMD -MP -c build/src/beval.c -o build/obj/beval.o
+m68k-xelf-gcc -DHAVE_CONFIG_H -Ibuild/src -Ibuild/src/proto -m68000 -O2 -g -Wall -Wextra -ffunction-sections -fdata-sections -MMD -MP -c build/src/blob.c -o build/obj/blob.o
+In file included from build/src/vim.h:478,
+                 from build/src/alloc.c:14:
+build/src/macros.h:172: warning: "mch_access" redefined
+  172 | #  define mch_access(n, p)      access((n), (p))
+      | 
+In file included from build/src/vim.h:270:
+build/src/os_x68k.h:20: note: this is the location of the previous definition
+   20 | #define mch_access(n,p) access((char *)(n),p)
+      | 
+build/src/macros.h:189: warning: "mch_stat" redefined
+  189 | #   define mch_stat(n, p)       stat((n), (p))
+      | 
+build/src/os_x68k.h:23: note: this is the location of the previous definition
+   23 | #define mch_stat(n,s) stat((char *)(n),s)
+      | 
+build/src/macros.h:200: warning: "mch_lstat" redefined
+  200 | #  define mch_lstat(n, p)       mch_stat((n), (p))
+      | 
+build/src/os_x68k.h:24: note: this is the location of the previous definition
+   24 | #define mch_lstat(n,s) stat((char *)(n),s)
+      | 
+In file included from build/src/vim.h:478,
+                 from build/src/beval.c:11:
+build/src/macros.h:172: warning: "mch_access" redefined
+  172 | #  define mch_access(n, p)      access((n), (p))
+      | 
+In file included from build/src/vim.h:478,
+                 from build/src/blob.c:14:
+build/src/macros.h:172: warning: "mch_access" redefined
+  172 | #  define mch_access(n, p)      access((n), (p))
+      | 
+In file included from build/src/vim.h:478,
+                 from build/src/autocmd.c:14:
+build/src/macros.h:172: warning: "mch_access" redefined
+  172 | #  define mch_access(n, p)      access((n), (p))
+      | 
+In file included from build/src/vim.h:270:
+build/src/os_x68k.h:20: note: this is the location of the previous definition
+   20 | #define mch_access(n,p) access((char *)(n),p)
+      | 
+build/src/macros.h:189: warning: "mch_stat" redefined
+  189 | #   define mch_stat(n, p)       stat((n), (p))
+      | 
+build/src/os_x68k.h:23: note: this is the location of the previous definition
+   23 | #define mch_stat(n,s) stat((char *)(n),s)
+      | 
+build/src/macros.h:200: warning: "mch_lstat" redefined
+  200 | #  define mch_lstat(n, p)       mch_stat((n), (p))
+      | 
+build/src/os_x68k.h:24: note: this is the location of the previous definition
+   24 | #define mch_lstat(n,s) stat((char *)(n),s)
+      | 
+In file included from build/src/vim.h:270:
+build/src/os_x68k.h:20: note: this is the location of the previous definition
+   20 | #define mch_access(n,p) access((char *)(n),p)
+      | 
+In file included from build/src/vim.h:478,
+                 from build/src/arglist.c:14:
+build/src/macros.h:172: warning: "mch_access" redefined
+  172 | #  define mch_access(n, p)      access((n), (p))
+      | 
+build/src/macros.h:189: warning: "mch_stat" redefined
+  189 | #   define mch_stat(n, p)       stat((n), (p))
+      | 
+build/src/os_x68k.h:23: note: this is the location of the previous definition
+   23 | #define mch_stat(n,s) stat((char *)(n),s)
+      | 
+In file included from build/src/vim.h:270:
+build/src/os_x68k.h:20: note: this is the location of the previous definition
+   20 | #define mch_access(n,p) access((char *)(n),p)
+      | 
+build/src/macros.h:200: warning: "mch_lstat" redefined
+  200 | #  define mch_lstat(n, p)       mch_stat((n), (p))
+      | 
+In file included from build/src/vim.h:478,
+                 from build/src/arabic.c:31:
+build/src/macros.h:172: warning: "mch_access" redefined
+  172 | #  define mch_access(n, p)      access((n), (p))
+      | 
+build/src/os_x68k.h:24: note: this is the location of the previous definition
+   24 | #define mch_lstat(n,s) stat((char *)(n),s)
+      | 
+build/src/macros.h:189: warning: "mch_stat" redefined
+  189 | #   define mch_stat(n, p)       stat((n), (p))
+      | 
+build/src/os_x68k.h:23: note: this is the location of the previous definition
+   23 | #define mch_stat(n,s) stat((char *)(n),s)
+      | 
+build/src/macros.h:200: warning: "mch_lstat" redefined
+  200 | #  define mch_lstat(n, p)       mch_stat((n), (p))
+      | 
+build/src/os_x68k.h:24: note: this is the location of the previous definition
+   24 | #define mch_lstat(n,s) stat((char *)(n),s)
+      | 
+In file included from build/src/vim.h:270:
+build/src/os_x68k.h:20: note: this is the location of the previous definition
+   20 | #define mch_access(n,p) access((char *)(n),p)
+      | 
+build/src/macros.h:189: warning: "mch_stat" redefined
+  189 | #   define mch_stat(n, p)       stat((n), (p))
+      | 
+build/src/os_x68k.h:23: note: this is the location of the previous definition
+   23 | #define mch_stat(n,s) stat((char *)(n),s)
+      | 
+In file included from build/src/vim.h:270:
+build/src/os_x68k.h:20: note: this is the location of the previous definition
+   20 | #define mch_access(n,p) access((char *)(n),p)
+      | 
+build/src/macros.h:200: warning: "mch_lstat" redefined
+  200 | #  define mch_lstat(n, p)       mch_stat((n), (p))
+      | 
+build/src/macros.h:189: warning: "mch_stat" redefined
+  189 | #   define mch_stat(n, p)       stat((n), (p))
+      | 
+build/src/os_x68k.h:24: note: this is the location of the previous definition
+   24 | #define mch_lstat(n,s) stat((char *)(n),s)
+      | 
+build/src/os_x68k.h:23: note: this is the location of the previous definition
+   23 | #define mch_stat(n,s) stat((char *)(n),s)
+      | 
+build/src/macros.h:200: warning: "mch_lstat" redefined
+  200 | #  define mch_lstat(n, p)       mch_stat((n), (p))
+      | 
+build/src/os_x68k.h:24: note: this is the location of the previous definition
+   24 | #define mch_lstat(n,s) stat((char *)(n),s)
+      | 
+In file included from build/src/vim.h:2065:
+build/src/option.h:113: warning: "DFLT_FFS_VIM" redefined
+  113 | # define DFLT_FFS_VIM   "dos,unix"
+      | 
+In file included from build/src/vim.h:2065:
+build/src/option.h:113: warning: "DFLT_FFS_VIM" redefined
+  113 | # define DFLT_FFS_VIM   "dos,unix"
+      | 
+build/src/os_x68k.h:19: note: this is the location of the previous definition
+   19 | #define DFLT_FFS_VIM "dos,unix,mac"
+      | 
+build/src/os_x68k.h:19: note: this is the location of the previous definition
+   19 | #define DFLT_FFS_VIM "dos,unix,mac"
+      | 
+In file included from build/src/vim.h:2065:
+build/src/option.h:113: warning: "DFLT_FFS_VIM" redefined
+  113 | # define DFLT_FFS_VIM   "dos,unix"
+      | 
+In file included from build/src/vim.h:2065:
+build/src/option.h:113: warning: "DFLT_FFS_VIM" redefined
+  113 | # define DFLT_FFS_VIM   "dos,unix"
+      | 
+build/src/os_x68k.h:19: note: this is the location of the previous definition
+   19 | #define DFLT_FFS_VIM "dos,unix,mac"
+      | 
+In file included from build/src/vim.h:2065:
+build/src/option.h:113: warning: "DFLT_FFS_VIM" redefined
+  113 | # define DFLT_FFS_VIM   "dos,unix"
+      | 
+In file included from build/src/vim.h:2065:
+build/src/option.h:113: warning: "DFLT_FFS_VIM" redefined
+  113 | # define DFLT_FFS_VIM   "dos,unix"
+      | 
+build/src/os_x68k.h:19: note: this is the location of the previous definition
+   19 | #define DFLT_FFS_VIM "dos,unix,mac"
+      | 
+build/src/os_x68k.h:19: note: this is the location of the previous definition
+   19 | #define DFLT_FFS_VIM "dos,unix,mac"
+      | 
+build/src/os_x68k.h:19: note: this is the location of the previous definition
+   19 | #define DFLT_FFS_VIM "dos,unix,mac"
+      | 
+build/src/vim.h:2587: warning: "mch_open" redefined
+ 2587 | # define mch_open(n, m, p)      open((n), (m), (p))
+      | 
+build/src/os_x68k.h:22: note: this is the location of the previous definition
+   22 | #define mch_open(n,f,m) open((char *)(n),f,m)
+      | 
+build/src/vim.h:2588: warning: "mch_fopen" redefined
+ 2588 | # define mch_fopen(n, p)        fopen((n), (p))
+      | 
+build/src/os_x68k.h:21: note: this is the location of the previous definition
+   21 | #define mch_fopen(n,m) fopen((char *)(n),m)
+      | 
+build/src/vim.h:2587: warning: "mch_open" redefined
+ 2587 | # define mch_open(n, m, p)      open((n), (m), (p))
+      | 
+build/src/os_x68k.h:22: note: this is the location of the previous definition
+   22 | #define mch_open(n,f,m) open((char *)(n),f,m)
+      | 
+build/src/vim.h:2588: warning: "mch_fopen" redefined
+ 2588 | # define mch_fopen(n, p)        fopen((n), (p))
+      | 
+build/src/os_x68k.h:21: note: this is the location of the previous definition
+   21 | #define mch_fopen(n,m) fopen((char *)(n),m)
+      | 
+build/src/vim.h:2587: warning: "mch_open" redefined
+ 2587 | # define mch_open(n, m, p)      open((n), (m), (p))
+      | 
+build/src/os_x68k.h:22: note: this is the location of the previous definition
+   22 | #define mch_open(n,f,m) open((char *)(n),f,m)
+      | 
+build/src/vim.h:2588: warning: "mch_fopen" redefined
+ 2588 | # define mch_fopen(n, p)        fopen((n), (p))
+      | 
+build/src/os_x68k.h:21: note: this is the location of the previous definition
+   21 | #define mch_fopen(n,m) fopen((char *)(n),m)
+      | 
+build/src/vim.h:2587: warning: "mch_open" redefined
+ 2587 | # define mch_open(n, m, p)      open((n), (m), (p))
+      | 
+build/src/os_x68k.h:22: note: this is the location of the previous definition
+   22 | #define mch_open(n,f,m) open((char *)(n),f,m)
+      | 
+build/src/vim.h:2588: warning: "mch_fopen" redefined
+ 2588 | # define mch_fopen(n, p)        fopen((n), (p))
+      | 
+build/src/os_x68k.h:21: note: this is the location of the previous definition
+   21 | #define mch_fopen(n,m) fopen((char *)(n),m)
+      | 
+build/src/vim.h:2587: warning: "mch_open" redefined
+ 2587 | # define mch_open(n, m, p)      open((n), (m), (p))
+      | 
+build/src/os_x68k.h:22: note: this is the location of the previous definition
+   22 | #define mch_open(n,f,m) open((char *)(n),f,m)
+      | 
+build/src/vim.h:2588: warning: "mch_fopen" redefined
+ 2588 | # define mch_fopen(n, p)        fopen((n), (p))
+      | 
+build/src/os_x68k.h:21: note: this is the location of the previous definition
+   21 | #define mch_fopen(n,m) fopen((char *)(n),m)
+      | 
+build/src/vim.h:2587: warning: "mch_open" redefined
+ 2587 | # define mch_open(n, m, p)      open((n), (m), (p))
+      | 
+build/src/os_x68k.h:22: note: this is the location of the previous definition
+   22 | #define mch_open(n,f,m) open((char *)(n),f,m)
+      | 
+build/src/vim.h:2588: warning: "mch_fopen" redefined
+ 2588 | # define mch_fopen(n, p)        fopen((n), (p))
+      | 
+build/src/os_x68k.h:21: note: this is the location of the previous definition
+   21 | #define mch_fopen(n,m) fopen((char *)(n),m)
+      | 
+build/src/arglist.c: In function 'alist_add':
+build/src/arglist.c:206:5: warning: implicit declaration of function 'slash_adjust'; did you mean 'mark_adjust'? [-Wimplicit-function-declaration]
+  206 |     slash_adjust(fname);
+      |     ^~~~~~~~~~~~
+      |     mark_adjust
+m68k-xelf-gcc -DHAVE_CONFIG_H -Ibuild/src -Ibuild/src/proto -m68000 -O2 -g -Wall -Wextra -ffunction-sections -fdata-sections -MMD -MP -c build/src/blowfish.c -o build/obj/blowfish.o
+m68k-xelf-gcc -DHAVE_CONFIG_H -Ibuild/src -Ibuild/src/proto -m68000 -O2 -g -Wall -Wextra -ffunction-sections -fdata-sections -MMD -MP -c build/src/buffer.c -o build/obj/buffer.o
+In file included from build/src/vim.h:478,
+                 from build/src/blowfish.c:23:
+build/src/macros.h:172: warning: "mch_access" redefined
+  172 | #  define mch_access(n, p)      access((n), (p))
+      | 
+In file included from build/src/vim.h:270:
+build/src/os_x68k.h:20: note: this is the location of the previous definition
+   20 | #define mch_access(n,p) access((char *)(n),p)
+      | 
+build/src/macros.h:189: warning: "mch_stat" redefined
+  189 | #   define mch_stat(n, p)       stat((n), (p))
+      | 
+build/src/os_x68k.h:23: note: this is the location of the previous definition
+   23 | #define mch_stat(n,s) stat((char *)(n),s)
+      | 
+build/src/macros.h:200: warning: "mch_lstat" redefined
+  200 | #  define mch_lstat(n, p)       mch_stat((n), (p))
+      | 
+build/src/os_x68k.h:24: note: this is the location of the previous definition
+   24 | #define mch_lstat(n,s) stat((char *)(n),s)
+      | 
+In file included from build/src/vim.h:2065:
+build/src/option.h:113: warning: "DFLT_FFS_VIM" redefined
+  113 | # define DFLT_FFS_VIM   "dos,unix"
+      | 
+build/src/os_x68k.h:19: note: this is the location of the previous definition
+   19 | #define DFLT_FFS_VIM "dos,unix,mac"
+      | 
+In file included from build/src/vim.h:478,
+                 from build/src/buffer.c:28:
+build/src/macros.h:172: warning: "mch_access" redefined
+  172 | #  define mch_access(n, p)      access((n), (p))
+      | 
+In file included from build/src/vim.h:270:
+build/src/os_x68k.h:20: note: this is the location of the previous definition
+   20 | #define mch_access(n,p) access((char *)(n),p)
+      | 
+build/src/macros.h:189: warning: "mch_stat" redefined
+  189 | #   define mch_stat(n, p)       stat((n), (p))
+      | 
+build/src/os_x68k.h:23: note: this is the location of the previous definition
+   23 | #define mch_stat(n,s) stat((char *)(n),s)
+      | 
+build/src/macros.h:200: warning: "mch_lstat" redefined
+  200 | #  define mch_lstat(n, p)       mch_stat((n), (p))
+      | 
+build/src/os_x68k.h:24: note: this is the location of the previous definition
+   24 | #define mch_lstat(n,s) stat((char *)(n),s)
+      | 
+m68k-xelf-gcc -DHAVE_CONFIG_H -Ibuild/src -Ibuild/src/proto -m68000 -O2 -g -Wall -Wextra -ffunction-sections -fdata-sections -MMD -MP -c build/src/change.c -o build/obj/change.o
+In file included from build/src/vim.h:2065:
+build/src/option.h:113: warning: "DFLT_FFS_VIM" redefined
+  113 | # define DFLT_FFS_VIM   "dos,unix"
+      | 
+build/src/os_x68k.h:19: note: this is the location of the previous definition
+   19 | #define DFLT_FFS_VIM "dos,unix,mac"
+      | 
+build/src/vim.h:2587: warning: "mch_open" redefined
+ 2587 | # define mch_open(n, m, p)      open((n), (m), (p))
+      | 
+build/src/os_x68k.h:22: note: this is the location of the previous definition
+   22 | #define mch_open(n,f,m) open((char *)(n),f,m)
+      | 
+build/src/vim.h:2588: warning: "mch_fopen" redefined
+ 2588 | # define mch_fopen(n, p)        fopen((n), (p))
+      | 
+build/src/os_x68k.h:21: note: this is the location of the previous definition
+   21 | #define mch_fopen(n,m) fopen((char *)(n),m)
+      | 
+m68k-xelf-gcc -DHAVE_CONFIG_H -Ibuild/src -Ibuild/src/proto -m68000 -O2 -g -Wall -Wextra -ffunction-sections -fdata-sections -MMD -MP -c build/src/charset.c -o build/obj/charset.o
+build/src/vim.h:2587: warning: "mch_open" redefined
+ 2587 | # define mch_open(n, m, p)      open((n), (m), (p))
+      | 
+build/src/os_x68k.h:22: note: this is the location of the previous definition
+   22 | #define mch_open(n,f,m) open((char *)(n),f,m)
+      | 
+build/src/vim.h:2588: warning: "mch_fopen" redefined
+ 2588 | # define mch_fopen(n, p)        fopen((n), (p))
+      | 
+build/src/os_x68k.h:21: note: this is the location of the previous definition
+   21 | #define mch_fopen(n,m) fopen((char *)(n),m)
+      | 
+In file included from build/src/vim.h:478,
+                 from build/src/change.c:14:
+build/src/macros.h:172: warning: "mch_access" redefined
+  172 | #  define mch_access(n, p)      access((n), (p))
+      | 
+In file included from build/src/vim.h:270:
+build/src/os_x68k.h:20: note: this is the location of the previous definition
+   20 | #define mch_access(n,p) access((char *)(n),p)
+      | 
+build/src/macros.h:189: warning: "mch_stat" redefined
+  189 | #   define mch_stat(n, p)       stat((n), (p))
+      | 
+build/src/os_x68k.h:23: note: this is the location of the previous definition
+   23 | #define mch_stat(n,s) stat((char *)(n),s)
+      | 
+build/src/macros.h:200: warning: "mch_lstat" redefined
+  200 | #  define mch_lstat(n, p)       mch_stat((n), (p))
+      | 
+build/src/os_x68k.h:24: note: this is the location of the previous definition
+   24 | #define mch_lstat(n,s) stat((char *)(n),s)
+      | 
+In file included from build/src/vim.h:2065:
+build/src/option.h:113: warning: "DFLT_FFS_VIM" redefined
+  113 | # define DFLT_FFS_VIM   "dos,unix"
+      | 
+build/src/os_x68k.h:19: note: this is the location of the previous definition
+   19 | #define DFLT_FFS_VIM "dos,unix,mac"
+      | 
+build/src/buffer.c: In function 'buflist_slash_adjust':
+build/src/buffer.c:3820:13: warning: implicit declaration of function 'slash_adjust'; did you mean 'mark_adjust'? [-Wimplicit-function-declaration]
+ 3820 |             slash_adjust(bp->b_ffname);
+      |             ^~~~~~~~~~~~
+      |             mark_adjust
+In file included from build/src/vim.h:478,
+                 from build/src/charset.c:10:
+build/src/macros.h:172: warning: "mch_access" redefined
+  172 | #  define mch_access(n, p)      access((n), (p))
+      | 
+In file included from build/src/vim.h:270:
+build/src/os_x68k.h:20: note: this is the location of the previous definition
+   20 | #define mch_access(n,p) access((char *)(n),p)
+      | 
+build/src/macros.h:189: warning: "mch_stat" redefined
+  189 | #   define mch_stat(n, p)       stat((n), (p))
+      | 
+build/src/os_x68k.h:23: note: this is the location of the previous definition
+   23 | #define mch_stat(n,s) stat((char *)(n),s)
+      | 
+build/src/macros.h:200: warning: "mch_lstat" redefined
+  200 | #  define mch_lstat(n, p)       mch_stat((n), (p))
+      | 
+build/src/os_x68k.h:24: note: this is the location of the previous definition
+   24 | #define mch_lstat(n,s) stat((char *)(n),s)
+      | 
+In file included from build/src/vim.h:2065:
+build/src/option.h:113: warning: "DFLT_FFS_VIM" redefined
+  113 | # define DFLT_FFS_VIM   "dos,unix"
+      | 
+build/src/os_x68k.h:19: note: this is the location of the previous definition
+   19 | #define DFLT_FFS_VIM "dos,unix,mac"
+      | 
+m68k-xelf-gcc -DHAVE_CONFIG_H -Ibuild/src -Ibuild/src/proto -m68000 -O2 -g -Wall -Wextra -ffunction-sections -fdata-sections -MMD -MP -c build/src/cindent.c -o build/obj/cindent.o
+build/src/vim.h:2587: warning: "mch_open" redefined
+ 2587 | # define mch_open(n, m, p)      open((n), (m), (p))
+      | 
+build/src/os_x68k.h:22: note: this is the location of the previous definition
+   22 | #define mch_open(n,f,m) open((char *)(n),f,m)
+      | 
+build/src/vim.h:2588: warning: "mch_fopen" redefined
+ 2588 | # define mch_fopen(n, p)        fopen((n), (p))
+      | 
+build/src/os_x68k.h:21: note: this is the location of the previous definition
+   21 | #define mch_fopen(n,m) fopen((char *)(n),m)
+      | 
+m68k-xelf-gcc -DHAVE_CONFIG_H -Ibuild/src -Ibuild/src/proto -m68000 -O2 -g -Wall -Wextra -ffunction-sections -fdata-sections -MMD -MP -c build/src/clientserver.c -o build/obj/clientserver.o
+build/src/vim.h:2587: warning: "mch_open" redefined
+ 2587 | # define mch_open(n, m, p)      open((n), (m), (p))
+      | 
+build/src/os_x68k.h:22: note: this is the location of the previous definition
+   22 | #define mch_open(n,f,m) open((char *)(n),f,m)
+      | 
+build/src/vim.h:2588: warning: "mch_fopen" redefined
+ 2588 | # define mch_fopen(n, p)        fopen((n), (p))
+      | 
+build/src/os_x68k.h:21: note: this is the location of the previous definition
+   21 | #define mch_fopen(n,m) fopen((char *)(n),m)
+      | 
+In file included from build/src/vim.h:478,
+                 from build/src/cindent.c:18:
+build/src/macros.h:172: warning: "mch_access" redefined
+  172 | #  define mch_access(n, p)      access((n), (p))
+      | 
+In file included from build/src/vim.h:270:
+build/src/os_x68k.h:20: note: this is the location of the previous definition
+   20 | #define mch_access(n,p) access((char *)(n),p)
+      | 
+build/src/macros.h:189: warning: "mch_stat" redefined
+  189 | #   define mch_stat(n, p)       stat((n), (p))
+      | 
+build/src/os_x68k.h:23: note: this is the location of the previous definition
+   23 | #define mch_stat(n,s) stat((char *)(n),s)
+      | 
+build/src/macros.h:200: warning: "mch_lstat" redefined
+  200 | #  define mch_lstat(n, p)       mch_stat((n), (p))
+      | 
+build/src/os_x68k.h:24: note: this is the location of the previous definition
+   24 | #define mch_lstat(n,s) stat((char *)(n),s)
+      | 
+In file included from build/src/vim.h:2065:
+build/src/option.h:113: warning: "DFLT_FFS_VIM" redefined
+  113 | # define DFLT_FFS_VIM   "dos,unix"
+      | 
+build/src/os_x68k.h:19: note: this is the location of the previous definition
+   19 | #define DFLT_FFS_VIM "dos,unix,mac"
+      | 
+In file included from build/src/vim.h:478,
+                 from build/src/clientserver.c:14:
+build/src/macros.h:172: warning: "mch_access" redefined
+  172 | #  define mch_access(n, p)      access((n), (p))
+      | 
+In file included from build/src/vim.h:270:
+build/src/os_x68k.h:20: note: this is the location of the previous definition
+   20 | #define mch_access(n,p) access((char *)(n),p)
+      | 
+build/src/macros.h:189: warning: "mch_stat" redefined
+  189 | #   define mch_stat(n, p)       stat((n), (p))
+      | 
+build/src/os_x68k.h:23: note: this is the location of the previous definition
+   23 | #define mch_stat(n,s) stat((char *)(n),s)
+      | 
+build/src/macros.h:200: warning: "mch_lstat" redefined
+  200 | #  define mch_lstat(n, p)       mch_stat((n), (p))
+      | 
+build/src/os_x68k.h:24: note: this is the location of the previous definition
+   24 | #define mch_lstat(n,s) stat((char *)(n),s)
+      | 
+In file included from build/src/vim.h:2065:
+build/src/option.h:113: warning: "DFLT_FFS_VIM" redefined
+  113 | # define DFLT_FFS_VIM   "dos,unix"
+      | 
+build/src/os_x68k.h:19: note: this is the location of the previous definition
+   19 | #define DFLT_FFS_VIM "dos,unix,mac"
+      | 
+build/src/vim.h:2587: warning: "mch_open" redefined
+ 2587 | # define mch_open(n, m, p)      open((n), (m), (p))
+      | 
+build/src/os_x68k.h:22: note: this is the location of the previous definition
+   22 | #define mch_open(n,f,m) open((char *)(n),f,m)
+      | 
+build/src/vim.h:2588: warning: "mch_fopen" redefined
+ 2588 | # define mch_fopen(n, p)        fopen((n), (p))
+      | 
+build/src/os_x68k.h:21: note: this is the location of the previous definition
+   21 | #define mch_fopen(n,m) fopen((char *)(n),m)
+      | 
+build/src/vim.h:2587: warning: "mch_open" redefined
+ 2587 | # define mch_open(n, m, p)      open((n), (m), (p))
+      | 
+build/src/os_x68k.h:22: note: this is the location of the previous definition
+   22 | #define mch_open(n,f,m) open((char *)(n),f,m)
+      | 
+build/src/vim.h:2588: warning: "mch_fopen" redefined
+ 2588 | # define mch_fopen(n, p)        fopen((n), (p))
+      | 
+build/src/os_x68k.h:21: note: this is the location of the previous definition
+   21 | #define mch_fopen(n,m) fopen((char *)(n),m)
+      | 
+m68k-xelf-gcc -DHAVE_CONFIG_H -Ibuild/src -Ibuild/src/proto -m68000 -O2 -g -Wall -Wextra -ffunction-sections -fdata-sections -MMD -MP -c build/src/clipboard.c -o build/obj/clipboard.o
+m68k-xelf-gcc -DHAVE_CONFIG_H -Ibuild/src -Ibuild/src/proto -m68000 -O2 -g -Wall -Wextra -ffunction-sections -fdata-sections -MMD -MP -c build/src/cmdexpand.c -o build/obj/cmdexpand.o
+In file included from build/src/vim.h:478,
+                 from build/src/clipboard.c:16:
+build/src/macros.h:172: warning: "mch_access" redefined
+  172 | #  define mch_access(n, p)      access((n), (p))
+      | 
+In file included from build/src/vim.h:270:
+build/src/os_x68k.h:20: note: this is the location of the previous definition
+   20 | #define mch_access(n,p) access((char *)(n),p)
+      | 
+build/src/macros.h:189: warning: "mch_stat" redefined
+  189 | #   define mch_stat(n, p)       stat((n), (p))
+      | 
+build/src/os_x68k.h:23: note: this is the location of the previous definition
+   23 | #define mch_stat(n,s) stat((char *)(n),s)
+      | 
+build/src/macros.h:200: warning: "mch_lstat" redefined
+  200 | #  define mch_lstat(n, p)       mch_stat((n), (p))
+      | 
+build/src/os_x68k.h:24: note: this is the location of the previous definition
+   24 | #define mch_lstat(n,s) stat((char *)(n),s)
+      | 
+In file included from build/src/vim.h:2065:
+build/src/option.h:113: warning: "DFLT_FFS_VIM" redefined
+  113 | # define DFLT_FFS_VIM   "dos,unix"
+      | 
+build/src/os_x68k.h:19: note: this is the location of the previous definition
+   19 | #define DFLT_FFS_VIM "dos,unix,mac"
+      | 
+In file included from build/src/vim.h:478,
+                 from build/src/cmdexpand.c:14:
+build/src/macros.h:172: warning: "mch_access" redefined
+  172 | #  define mch_access(n, p)      access((n), (p))
+      | 
+In file included from build/src/vim.h:270:
+build/src/os_x68k.h:20: note: this is the location of the previous definition
+   20 | #define mch_access(n,p) access((char *)(n),p)
+      | 
+build/src/macros.h:189: warning: "mch_stat" redefined
+  189 | #   define mch_stat(n, p)       stat((n), (p))
+      | 
+build/src/os_x68k.h:23: note: this is the location of the previous definition
+   23 | #define mch_stat(n,s) stat((char *)(n),s)
+      | 
+build/src/macros.h:200: warning: "mch_lstat" redefined
+  200 | #  define mch_lstat(n, p)       mch_stat((n), (p))
+      | 
+build/src/os_x68k.h:24: note: this is the location of the previous definition
+   24 | #define mch_lstat(n,s) stat((char *)(n),s)
+      | 
+In file included from build/src/vim.h:2065:
+build/src/option.h:113: warning: "DFLT_FFS_VIM" redefined
+  113 | # define DFLT_FFS_VIM   "dos,unix"
+      | 
+build/src/os_x68k.h:19: note: this is the location of the previous definition
+   19 | #define DFLT_FFS_VIM "dos,unix,mac"
+      | 
+build/src/vim.h:2587: warning: "mch_open" redefined
+ 2587 | # define mch_open(n, m, p)      open((n), (m), (p))
+      | 
+build/src/os_x68k.h:22: note: this is the location of the previous definition
+   22 | #define mch_open(n,f,m) open((char *)(n),f,m)
+      | 
+build/src/vim.h:2588: warning: "mch_fopen" redefined
+ 2588 | # define mch_fopen(n, p)        fopen((n), (p))
+      | 
+build/src/os_x68k.h:21: note: this is the location of the previous definition
+   21 | #define mch_fopen(n,m) fopen((char *)(n),m)
+      | 
+build/src/vim.h:2587: warning: "mch_open" redefined
+ 2587 | # define mch_open(n, m, p)      open((n), (m), (p))
+      | 
+build/src/os_x68k.h:22: note: this is the location of the previous definition
+   22 | #define mch_open(n,f,m) open((char *)(n),f,m)
+      | 
+build/src/vim.h:2588: warning: "mch_fopen" redefined
+ 2588 | # define mch_fopen(n, p)        fopen((n), (p))
+      | 
+build/src/os_x68k.h:21: note: this is the location of the previous definition
+   21 | #define mch_fopen(n,m) fopen((char *)(n),m)
+      | 
+In file included from build/src/vim.h:2071:
+build/src/cmdexpand.c: In function 'globpath':
+build/src/structs.h:5459:37: error: expected ')' before string constant
+ 5459 | #define STRLEN_LITERAL(s) (sizeof(s "") - 1)
+      |                                  ~  ^~
+build/src/cmdexpand.c:4536:15: note: in expansion of macro 'STRLEN_LITERAL'
+ 4536 |             ? STRLEN_LITERAL(TMP_PATHSEPSTR)
+      |               ^~~~~~~~~~~~~~
+m68k-xelf-gcc -DHAVE_CONFIG_H -Ibuild/src -Ibuild/src/proto -m68000 -O2 -g -Wall -Wextra -ffunction-sections -fdata-sections -MMD -MP -c build/src/cmdhist.c -o build/obj/cmdhist.o
+make: *** [Makefile:16: build/obj/cmdexpand.o] Error 1
+make: *** Waiting for unfinished jobs....
+m68k-xelf-gcc -DHAVE_CONFIG_H -Ibuild/src -Ibuild/src/proto -m68000 -O2 -g -Wall -Wextra -ffunction-sections -fdata-sections -MMD -MP -c build/src/crypt.c -o build/obj/crypt.o
+In file included from build/src/vim.h:478,
+                 from build/src/cmdhist.c:14:
+build/src/macros.h:172: warning: "mch_access" redefined
+  172 | #  define mch_access(n, p)      access((n), (p))
+      | 
+In file included from build/src/vim.h:270:
+build/src/os_x68k.h:20: note: this is the location of the previous definition
+   20 | #define mch_access(n,p) access((char *)(n),p)
+      | 
+build/src/macros.h:189: warning: "mch_stat" redefined
+  189 | #   define mch_stat(n, p)       stat((n), (p))
+      | 
+build/src/os_x68k.h:23: note: this is the location of the previous definition
+   23 | #define mch_stat(n,s) stat((char *)(n),s)
+      | 
+build/src/macros.h:200: warning: "mch_lstat" redefined
+  200 | #  define mch_lstat(n, p)       mch_stat((n), (p))
+      | 
+build/src/os_x68k.h:24: note: this is the location of the previous definition
+   24 | #define mch_lstat(n,s) stat((char *)(n),s)
+      | 
+In file included from build/src/vim.h:2065:
+build/src/option.h:113: warning: "DFLT_FFS_VIM" redefined
+  113 | # define DFLT_FFS_VIM   "dos,unix"
+      | 
+build/src/os_x68k.h:19: note: this is the location of the previous definition
+   19 | #define DFLT_FFS_VIM "dos,unix,mac"
+      | 
+In file included from build/src/vim.h:478,
+                 from build/src/crypt.c:13:
+build/src/macros.h:172: warning: "mch_access" redefined
+  172 | #  define mch_access(n, p)      access((n), (p))
+      | 
+In file included from build/src/vim.h:270:
+build/src/os_x68k.h:20: note: this is the location of the previous definition
+   20 | #define mch_access(n,p) access((char *)(n),p)
+      | 
+build/src/macros.h:189: warning: "mch_stat" redefined
+  189 | #   define mch_stat(n, p)       stat((n), (p))
+      | 
+build/src/os_x68k.h:23: note: this is the location of the previous definition
+   23 | #define mch_stat(n,s) stat((char *)(n),s)
+      | 
+build/src/macros.h:200: warning: "mch_lstat" redefined
+  200 | #  define mch_lstat(n, p)       mch_stat((n), (p))
+      | 
+build/src/os_x68k.h:24: note: this is the location of the previous definition
+   24 | #define mch_lstat(n,s) stat((char *)(n),s)
+      | 
+In file included from build/src/vim.h:2065:
+build/src/option.h:113: warning: "DFLT_FFS_VIM" redefined
+  113 | # define DFLT_FFS_VIM   "dos,unix"
+      | 
+build/src/os_x68k.h:19: note: this is the location of the previous definition
+   19 | #define DFLT_FFS_VIM "dos,unix,mac"
+      | 
+build/src/vim.h:2587: warning: "mch_open" redefined
+ 2587 | # define mch_open(n, m, p)      open((n), (m), (p))
+      | 
+build/src/os_x68k.h:22: note: this is the location of the previous definition
+   22 | #define mch_open(n,f,m) open((char *)(n),f,m)
+      | 
+build/src/vim.h:2588: warning: "mch_fopen" redefined
+ 2588 | # define mch_fopen(n, p)        fopen((n), (p))
+      | 
+build/src/os_x68k.h:21: note: this is the location of the previous definition
+   21 | #define mch_fopen(n,m) fopen((char *)(n),m)
+      | 
+build/src/vim.h:2587: warning: "mch_open" redefined
+ 2587 | # define mch_open(n, m, p)      open((n), (m), (p))
+      | 
+build/src/os_x68k.h:22: note: this is the location of the previous definition
+   22 | #define mch_open(n,f,m) open((char *)(n),f,m)
+      | 
+build/src/vim.h:2588: warning: "mch_fopen" redefined
+ 2588 | # define mch_fopen(n, p)        fopen((n), (p))
+      | 
+build/src/os_x68k.h:21: note: this is the location of the previous definition
+   21 | #define mch_fopen(n,m) fopen((char *)(n),m)
+      | 

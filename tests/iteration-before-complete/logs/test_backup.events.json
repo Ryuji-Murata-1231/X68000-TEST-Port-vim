@@ -1,0 +1,90 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_backup2_backupcopy()",
+      "Test_backup_backupskip()",
+      "Test_non_existing_backupdir()",
+      "Test_backup()",
+      "Test_backup2()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_backup()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_backup()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_backup(): Vim(let):E484: Can't open file Xbackup.txt~ @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_backup, line 9"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_backup2()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_backup2()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_backup2 line 12: Pattern '%testdir%Xbackup.txt\\\\~' does not match 'Xbackup.txt'"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_backup2_backupcopy()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_backup2_backupcopy()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_backup2_backupcopy line 12: Pattern '%testdir%Xbackup.txt\\\\~' does not match 'Xbackup.txt'"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_backup_backupskip()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_backup_backupskip()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_non_existing_backupdir()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_non_existing_backupdir()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 3,
+    "pending_errors": [],
+    "done": 5,
+    "skipped": [],
+    "errors": [
+      "Found errors in Test_backup():",
+      "Caught exception in Test_backup(): Vim(let):E484: Can't open file Xbackup.txt~ @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_backup, line 9",
+      "Found errors in Test_backup2():",
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_backup2 line 12: Pattern '%testdir%Xbackup.txt\\\\~' does not match 'Xbackup.txt'",
+      "Found errors in Test_backup2_backupcopy():",
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_backup2_backupcopy line 12: Pattern '%testdir%Xbackup.txt\\\\~' does not match 'Xbackup.txt'"
+    ],
+    "event": "finish"
+  }
+]

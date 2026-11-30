@@ -1,0 +1,12 @@
+
+
+From test_random.vim:
+Executed Test_Rand()                               in   0.100000 seconds
+Executed Test_issue_5587()                         in   0.190000 seconds
+Executed Test_srand()                              in   1.470000 seconds
+Executed 3 tests                         in   3.330000 seconds
+2 FAILED:
+Found errors in Test_Rand():
+command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_Rand line 11: Expected not equal to [2922911816, 41207074, 1539282195, 918785166]
+Found errors in Test_srand():
+command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_srand line 13: Expected range 0 - 4, but got 10

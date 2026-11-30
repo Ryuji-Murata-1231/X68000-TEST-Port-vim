@@ -1,0 +1,250 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_swap_split_win()",
+      "Test_swap_auto_delete()",
+      "Test_swap_recover()",
+      "Test_swap_symlink()",
+      "Test_swapchoice()",
+      "Test_missing_swap_file()",
+      "Test_swap_directory()",
+      "Test_no_swap_file()",
+      "Test_swap_prompt_splitwin()",
+      "Test_preserve()",
+      "Test_missing_dir()",
+      "Test_swapfile_delete()",
+      "Test_swap_recover_ext()",
+      "Test_swap_group()",
+      "Test_swapname()",
+      "Test_swapinfo()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_missing_dir()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_missing_dir()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_missing_swap_file()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_missing_swap_file()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_missing_swap_file line 4: command did not fail: file Xfile3"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_no_swap_file()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_no_swap_file()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_preserve()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_preserve()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_swap_auto_delete()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_swap_auto_delete()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_swap_directory()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_swap_directory()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_swap_group()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_swap_group()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_swap_group(): Vim(let):E282: Cannot read from \"E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968839/0\" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_swap_group, line 3"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_swap_prompt_splitwin()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_swap_prompt_splitwin(): cannot run Vim in a terminal window",
+    "test": "Test_swap_prompt_splitwin()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_swap_recover()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_swap_recover()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_swap_recover(): Vim(split):E303: Unable to open swap file for \"Xswap/text\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_swap_recover, line 11"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_swap_recover_ext()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_swap_recover_ext()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_swap_recover_ext(): Vim(split):E303: Unable to open swap file for \"Xtest.scr\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_swap_recover_ext, line 8"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_swap_split_win()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_swap_split_win()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_swap_symlink()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_swap_symlink()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_swap_symlink line 11: Pattern 'Xtestfile\\\\.swp$' does not match '.Xtestlink.swp'",
+      "Caught exception in Test_swap_symlink(): Vim(edit):E303: Unable to open swap file for \"Xtestlink\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_swap_symlink, line 18"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_swapchoice()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_swapchoice()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_swapchoice(): Vim(edit):E303: Unable to open swap file for \"Xfile5\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_swapchoice, line 2"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_swapfile_delete()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_swapfile_delete()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_swapfile_delete(): Vim(split):E303: Unable to open swap file for \"XswapfileText\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_swapfile_delete, line 14"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_swapinfo()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_swapinfo()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_swapinfo(): Vim(new):E303: Unable to open swap file for \"Xswapinfo\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_swapinfo, line 1"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_swapname()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_swapname()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_swapname(): Vim(edit):E303: Unable to open swap file for \"Xtest1\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_swapname, line 1"
+    ],
+    "event": "end"
+  },
+  {
+    "fail": 9,
+    "pending_errors": [],
+    "done": 16,
+    "skipped": [
+      "SKIPPED Test_swap_prompt_splitwin(): cannot run Vim in a terminal window"
+    ],
+    "errors": [
+      "Found errors in Test_missing_swap_file():",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_missing_swap_file line 4: command did not fail: file Xfile3",
+      "Found errors in Test_swap_group():",
+      "Caught exception in Test_swap_group(): Vim(let):E282: Cannot read from \"E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968839/0\" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_swap_group, line 3",
+      "Found errors in Test_swap_recover():",
+      "Caught exception in Test_swap_recover(): Vim(split):E303: Unable to open swap file for \"Xswap/text\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_swap_recover, line 11",
+      "Found errors in Test_swap_recover_ext():",
+      "Caught exception in Test_swap_recover_ext(): Vim(split):E303: Unable to open swap file for \"Xtest.scr\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_swap_recover_ext, line 8",
+      "Found errors in Test_swap_symlink():",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_swap_symlink line 11: Pattern 'Xtestfile\\\\.swp$' does not match '.Xtestlink.swp'",
+      "Caught exception in Test_swap_symlink(): Vim(edit):E303: Unable to open swap file for \"Xtestlink\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_swap_symlink, line 18",
+      "Found errors in Test_swapchoice():",
+      "Caught exception in Test_swapchoice(): Vim(edit):E303: Unable to open swap file for \"Xfile5\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_swapchoice, line 2",
+      "Found errors in Test_swapfile_delete():",
+      "Caught exception in Test_swapfile_delete(): Vim(split):E303: Unable to open swap file for \"XswapfileText\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_swapfile_delete, line 14",
+      "Found errors in Test_swapinfo():",
+      "Caught exception in Test_swapinfo(): Vim(new):E303: Unable to open swap file for \"Xswapinfo\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_swapinfo, line 1",
+      "Found errors in Test_swapname():",
+      "Caught exception in Test_swapname(): Vim(edit):E303: Unable to open swap file for \"Xtest1\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_swapname, line 1"
+    ],
+    "event": "finish"
+  }
+]

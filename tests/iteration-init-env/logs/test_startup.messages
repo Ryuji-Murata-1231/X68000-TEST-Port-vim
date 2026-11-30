@@ -1,0 +1,136 @@
+
+
+From test_startup.vim:
+Executed Test_A_H_arg()                            in   0.030000 seconds
+    Skipped
+Executed Test_D_arg()                              in   0.060000 seconds
+Executed Test_EXINIT()                             in   0.170000 seconds
+Executed Test_E_arg()                              in   0.090000 seconds
+Executed Test_F_arg()                              in   0.060000 seconds
+Executed Test_T_arg()                              in   0.140000 seconds
+Executed Test_VIMINIT()                            in   0.360000 seconds
+Executed Test_V_arg()                              in   4.750000 seconds
+Executed Test_V_file_arg()                         in   0.970000 seconds
+Executed Test_after_comes_later()                  in   0.200000 seconds
+Executed Test_b_arg()                              in   0.110000 seconds
+    Skipped
+Executed Test_background_foreground()              in   0.040000 seconds
+Executed Test_compatible_args()                    in   0.150000 seconds
+    Skipped
+Executed Test_cq_zero_exmode()                     in   0.040000 seconds
+    Skipped
+Executed Test_default_term()                       in   0.030000 seconds
+Executed Test_defaults_error()                     in   0.280000 seconds
+Executed Test_echo_true_in_cmd()                   in   0.090000 seconds
+    Skipped
+Executed Test_echo_wid()                           in   0.030000 seconds
+Executed Test_exrc()                               in   0.390000 seconds
+Executed Test_file_args()                          in   0.360000 seconds
+    Skipped
+Executed Test_font()                               in   0.030000 seconds
+    Skipped
+Executed Test_geometry()                           in   0.030000 seconds
+    Skipped
+Executed Test_gui_startup_size()                   in   0.030000 seconds
+Executed Test_h_arg()                              in   0.160000 seconds
+Executed Test_help_arg()                           in   0.200000 seconds
+    Skipped
+Executed Test_iconic()                             in   0.030000 seconds
+    Skipped
+Executed Test_invalid_args()                       in   0.040000 seconds
+    Skipped
+Executed Test_io_not_a_terminal()                  in   0.030000 seconds
+Executed Test_issue_3969()                         in   0.080000 seconds
+Executed Test_l_arg()                              in   0.090000 seconds
+    Skipped
+Executed Test_log()                                in   0.030000 seconds
+    Skipped
+Executed Test_log_nonexistent()                    in   0.050000 seconds
+    Skipped
+Executed Test_longopt_prefix_not_accepted()        in   0.030000 seconds
+Executed Test_m_M_R()                              in   0.260000 seconds
+    Skipped
+Executed Test_missing_vimrc()                      in   0.030000 seconds
+Executed Test_n_arg()                              in   0.110000 seconds
+    Skipped
+Executed Test_not_a_term()                         in   0.030000 seconds
+Executed Test_o_arg()                              in   0.330000 seconds
+Executed Test_p_arg()                              in   0.170000 seconds
+Executed Test_pack_in_rtp_when_plugins_run()       in   0.130000 seconds
+    Skipped
+Executed Test_progname()                           in   0.030000 seconds
+Executed Test_progpath()                           in   0.030000 seconds
+Executed Test_q_arg()                              in   0.390000 seconds
+    Skipped
+Executed Test_r_arg()                              in   0.030000 seconds
+Executed Test_read_stdin()                         in   0.110000 seconds
+    Skipped
+Executed Test_redirect_Ctrl_C()                    in   0.040000 seconds
+    Skipped
+Executed Test_rename_buffer_on_startup()           in   0.030000 seconds
+    Skipped
+Executed Test_reverse()                            in   0.030000 seconds
+Executed Test_s_arg()                              in   0.110000 seconds
+    Skipped
+Executed Test_silent_ex_mode()                     in   0.050000 seconds
+    Skipped
+Executed Test_start_in_minimal_window()            in   0.040000 seconds
+Executed Test_start_insertmode()                   in   0.090000 seconds
+    Skipped
+Executed Test_start_with_tabs()                    in   0.030000 seconds
+    Skipped
+Executed Test_startup_background()                 in   0.050000 seconds
+    Skipped
+Executed Test_startup_background_handoff()         in   0.030000 seconds
+    Skipped
+Executed Test_startup_background_wait()            in   0.030000 seconds
+    Skipped
+Executed Test_startup_background_wait_redirected() in   0.030000 seconds
+Executed Test_startup_script()                     in   0.770000 seconds
+Executed Test_startuptime()                        in   0.300000 seconds
+    Skipped
+Executed Test_stdin_no_newline()                   in   0.030000 seconds
+Executed Test_t_arg()                              in   0.190000 seconds
+Executed Test_too_many_edit_args()                 in   0.070000 seconds
+Executed Test_v_argv()                             in   0.090000 seconds
+Executed Test_version_arg()                        in   0.110000 seconds
+Executed Test_vim_did_init()                       in   0.120000 seconds
+Executed Test_w_arg()                              in   0.390000 seconds
+Executed Test_write_in_vimrc()                     in   0.190000 seconds
+    Skipped
+Executed Test_x_arg()                              in   0.030000 seconds
+Executed Test_zzz_startinsert()                    in   0.250000 seconds
+Executed 69 tests                        in  19.570000 seconds
+1 FAILED:
+Found errors in Test_exrc():
+Caught exception in Test_exrc(): Vim(call):E484: Can't open file Xrcdir/Xtestout @ command line..script L:/src20/testdir/runtest.vim[666]..function RunTheTest[65]..Test_exrc, line 13
+SKIPPED Test_D_arg(): cannot run Vim in a terminal window
+SKIPPED Test_background_foreground(): cannot start the GUI
+SKIPPED Test_cq_zero_exmode(): channel feature missing
+SKIPPED Test_default_term(): only works on Unix
+SKIPPED Test_echo_wid(): cannot start the GUI
+SKIPPED Test_font(): cannot start the GUI
+SKIPPED Test_geometry(): cannot start the GUI
+SKIPPED Test_gui_startup_size(): cannot start the GUI
+SKIPPED Test_iconic(): cannot start the GUI
+SKIPPED Test_invalid_args(): only works on Unix
+SKIPPED Test_io_not_a_terminal(): only works on Unix
+SKIPPED Test_log(): channel feature missing
+SKIPPED Test_log_nonexistent(): cannot run Vim in a terminal window
+SKIPPED Test_longopt_prefix_not_accepted(): clientserver feature missing
+SKIPPED Test_missing_vimrc(): cannot run Vim in a terminal window
+SKIPPED Test_not_a_term(): only works on Unix
+SKIPPED Test_progname(): only works on Unix
+SKIPPED Test_r_arg(): only works on Unix
+SKIPPED Test_redirect_Ctrl_C(): only works on Unix
+SKIPPED Test_rename_buffer_on_startup(): only works on Unix
+SKIPPED Test_reverse(): cannot start the GUI
+SKIPPED Test_silent_ex_mode(): only works on Unix
+SKIPPED Test_start_in_minimal_window(): cannot run Vim in a terminal window
+SKIPPED Test_start_with_tabs(): cannot make screendumps
+SKIPPED Test_startup_background(): cannot run Vim in a terminal window
+SKIPPED Test_startup_background_handoff(): only works on Unix
+SKIPPED Test_startup_background_wait(): cannot run Vim in a terminal window
+SKIPPED Test_startup_background_wait_redirected(): termresponse feature missing
+SKIPPED Test_stdin_no_newline(): cannot make screendumps
+SKIPPED Test_x_arg(): cannot run Vim in a terminal window

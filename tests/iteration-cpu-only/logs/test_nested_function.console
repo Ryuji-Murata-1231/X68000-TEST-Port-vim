@@ -1,0 +1,21 @@
+[0m[H[2J[>5l[31;1H[7mE303: Unable to open swap file for "test_nested_function.vim", recovery impossible[0m"test_nested_function.vim" [31;28H[KExecuting Test_max_nesting()
+run68 exec error: ÉÅÉCÉìÉÅÉÇÉä(ÉXÅ[ÉpÅ[ÉoÉCÉUóÃàÊ)($370100c7)Ç©ÇÁÇÃì«Ç›çûÇ›Ç≈ÉoÉXÉGÉâÅ[Ç™î≠ê∂ÇµÇ‹ÇµÇΩÅB PC=24B29E
+** EXECUTED INSTRUCTION HISTORY **
+ADDRESS OPCODE                    MNEMONIC
+-------------------------------------------------------
+$000998f2 4a84                    tst.l   d4
+$000998f4 6764                    beq.b   $09995A
+$0009995a 2f0b                    move.l  a3,-(a7)
+$0009995c 4eb9 0024 b284          jsr     $24b284
+$0024b284 48e7 1c1e               movem.l d3-d5/a3-a6,-(a7)
+$0024b288 282f 0020               move.l  32(a7),d4
+$0024b28c 2879 002e a8be          movea.l $2ea8be,a4
+$0024b292 b8fc 0000               cmpa.w  #$0,a4
+$0024b296 6700 00ac               beq.w   $24B344
+$0024b29a 202c 00c8               move.l  200(a4),d0
+ÉAÉhÉåÉXÅF$0024b29e
+D0-D7=0036AE27,0036AE2C,0000005F,00000008,0036AE1F,0000002C,0036AE1F,000436EC
+A0-A7=0036AE27,000436EC,0036AE1F,0036AE1F,3700FFFF,00329982,00329550,00329500
+  PC=0024B29E    SR=0008
+$0024b29e 2200                    move.l  d0,d1
+(run68)quit

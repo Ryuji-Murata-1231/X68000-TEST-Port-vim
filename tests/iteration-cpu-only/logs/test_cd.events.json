@@ -1,0 +1,261 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_cd_unknown_dir()",
+      "Test_lcd_win_execute()",
+      "Test_cd_from_non_existing_dir()",
+      "Test_cd_preserve_symlinks_relative_bufname()",
+      "Test_chdir_func()",
+      "Test_cd_completion()",
+      "Test_cd_preserve_symlinks()",
+      "Test_cd_shorten_bufname_with_duplicate_slashes()",
+      "Test_lcd_split()",
+      "Test_cd_up_and_down()",
+      "Test_cd_large_path()",
+      "Test_cd_minus()",
+      "Test_prev_dir()",
+      "Test_cd_symlinks()",
+      "Test_cd_preserve_symlinks_other_dir()",
+      "Test_getcwd_actual_dir()",
+      "Test_cd_no_arg()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_cd_completion()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_cd_completion()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_cd_from_non_existing_dir()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_cd_from_non_existing_dir()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_cd_from_non_existing_dir(): Vim(cd):E344: Can't find directory \"Xdeleted_dir\" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cd_from_non_existing_dir, line 8"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_cd_large_path()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_cd_large_path()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_cd_minus()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_cd_minus()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_cd_minus(): Vim(call):E484: Can't open file Xresult @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cd_minus, line 29"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_cd_no_arg()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_cd_no_arg()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cd_no_arg line 11: Pattern 'E:/X68_DEV/projects/vim/t/src0/testdir' does not match ''"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_cd_preserve_symlinks()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_cd_preserve_symlinks(): cannot create symlinks",
+    "test": "Test_cd_preserve_symlinks()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_cd_preserve_symlinks_other_dir()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_cd_preserve_symlinks_other_dir()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_cd_preserve_symlinks_other_dir(): Vim(cd):E344: Can't find directory \"Xcdsym\" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cd_preserve_symlinks_other_dir, line 7"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_cd_preserve_symlinks_relative_bufname()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_cd_preserve_symlinks_relative_bufname()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_cd_preserve_symlinks_relative_bufname(): Vim(cd):E344: Can't find directory \"Xcdrel/b\" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cd_preserve_symlinks_relative_bufname, line 8"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_cd_shorten_bufname_with_duplicate_slashes()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_cd_shorten_bufname_with_duplicate_slashes()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_cd_shorten_bufname_with_duplicate_slashes(): Vim(new):E303: Unable to open swap file for \"Xexistingdir//foo/bar\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cd_shorten_bufname_with_duplicate_slashes, line 3"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_cd_symlinks()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_cd_symlinks(): cannot create symlinks",
+    "test": "Test_cd_symlinks()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_cd_unknown_dir()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_cd_unknown_dir()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_cd_unknown_dir(): Vim(cd):E344: Can't find directory \"Xa\" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cd_unknown_dir, line 2"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_cd_up_and_down()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_cd_up_and_down()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_chdir_func()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_chdir_func()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_chdir_func(): Vim(cd):E344: Can't find directory \"Xchdir\" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_chdir_func, line 6"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_getcwd_actual_dir()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_getcwd_actual_dir()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_lcd_split()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_lcd_split()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_lcd_win_execute()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_lcd_win_execute()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prev_dir()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_prev_dir()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_prev_dir(): Vim(cd):E344: Can't find directory \"Xprevdir\" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_prev_dir, line 9"
+    ],
+    "event": "end"
+  },
+  {
+    "fail": 9,
+    "pending_errors": [],
+    "done": 17,
+    "skipped": [
+      "SKIPPED Test_cd_preserve_symlinks(): cannot create symlinks",
+      "SKIPPED Test_cd_symlinks(): cannot create symlinks"
+    ],
+    "errors": [
+      "Found errors in Test_cd_from_non_existing_dir():",
+      "Caught exception in Test_cd_from_non_existing_dir(): Vim(cd):E344: Can't find directory \"Xdeleted_dir\" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cd_from_non_existing_dir, line 8",
+      "Found errors in Test_cd_minus():",
+      "Caught exception in Test_cd_minus(): Vim(call):E484: Can't open file Xresult @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cd_minus, line 29",
+      "Found errors in Test_cd_no_arg():",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cd_no_arg line 11: Pattern 'E:/X68_DEV/projects/vim/t/src0/testdir' does not match ''",
+      "Found errors in Test_cd_preserve_symlinks_other_dir():",
+      "Caught exception in Test_cd_preserve_symlinks_other_dir(): Vim(cd):E344: Can't find directory \"Xcdsym\" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cd_preserve_symlinks_other_dir, line 7",
+      "Found errors in Test_cd_preserve_symlinks_relative_bufname():",
+      "Caught exception in Test_cd_preserve_symlinks_relative_bufname(): Vim(cd):E344: Can't find directory \"Xcdrel/b\" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cd_preserve_symlinks_relative_bufname, line 8",
+      "Found errors in Test_cd_shorten_bufname_with_duplicate_slashes():",
+      "Caught exception in Test_cd_shorten_bufname_with_duplicate_slashes(): Vim(new):E303: Unable to open swap file for \"Xexistingdir//foo/bar\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cd_shorten_bufname_with_duplicate_slashes, line 3",
+      "Found errors in Test_cd_unknown_dir():",
+      "Caught exception in Test_cd_unknown_dir(): Vim(cd):E344: Can't find directory \"Xa\" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cd_unknown_dir, line 2",
+      "Found errors in Test_chdir_func():",
+      "Caught exception in Test_chdir_func(): Vim(cd):E344: Can't find directory \"Xchdir\" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_chdir_func, line 6",
+      "Found errors in Test_prev_dir():",
+      "Caught exception in Test_prev_dir(): Vim(cd):E344: Can't find directory \"Xprevdir\" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_prev_dir, line 9"
+    ],
+    "event": "finish"
+  }
+]

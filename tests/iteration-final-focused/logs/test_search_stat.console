@@ -1,0 +1,49 @@
+[0m[H[2J[>5l[31;1H"test_search_stat.vim" [unix] 663L, 20849B00:00 Executing Test_search_stat()
+/fo*\(bar\?\)\?[31;78H[2/50]      [31;77H[50/50][31;77H[K[31;1H/.             [31;75H[>99/>99][31;75H         [31;75HW [1/>99][31;75H         [31;77H[2/>99]?[31;77H       [31;73HW [>99/>99]?foobar[31;73H           [31;75HW [20/20]/zzzzzz[31;75H         /fo*\(bar\?\)\?[31;78H[3/50]      [31;78H[5/50][31;1H[K[31;1H/fo*\(bar\?\)\?/+1[31;78H[3/50]      [31;78H[5/50][31;1H[K[31;1H/fooo/;/foobar//fooo          [31;78H[1/10]/foobar[31;78H      [31;78H[2/20][31;1H[K[31;1H/fooo/;/foobar/fooo         [31;78H[2/10]/foobar[31;78H      [31;78H[4/20]/find this[31;78H      [31;79H[1/2]     [31;79H[1/2]          00:02 Executing Test_search_stat_and_incsearch()
+00:02 Executing Test_search_stat_backwards()
+00:02 Executing Test_search_stat_foldopen()
+00:02 Executing Test_search_stat_narrow_screen()
+[>5h[31;1H[0m[H[2J[0m[H[2J[>5l[0m[H[2J[1;1Habc
+[1m[34m~               [3;1H~               [4;1H~               [5;1H~               [6;1H~               [7;1H~               [8;1H~               [9;1H~               [10;1H~               [11;1H~               [12;1H~               [13;1H~               [14;1H~               [15;1H~               [16;1H~               [17;1H~               [18;1H~               [19;1H~               [20;1H~               [21;1H~               [22;1H~               [23;1H~               [24;1H~               [25;1H~               [26;1H~               [27;1H~               [28;1H~               [29;1H~               [0m[30;1H[1m[7m<e] [+] 1,1  All[>5h[1;1H[>5l[31;1H[0m/abc... W [1[1;1H[>5h[>5l[31;1H[K[31;1H:quit![>5h[0m00:03 Executing Test_search_stat_option()
+[>5l[31;1H/fo*\(bar\?\)\?[31;79H[K[31;1H[31;59H[2/>999]/.             [31;59H        [31;56H[>999/>999][31;56H           [31;57HW [1/>999][31;57H          [31;59H[2/>999]?[31;59H        [31;54HW [>999/>999]/[31;54H             [31;59H[2/>500]?[31;59H        [31;54HW [>500/>500]/[31;54H             [31;60H[2/>20]?[31;60H       [31;56HW [>20/>20]?foobar[31;56H           [31;54HW [>999/>999]/zzzzzz[31;54H             00:49 Executing Test_search_stat_option_values()
+[1m[37m[41mError detected while processing command line..script J:/src19/testdir/runtest.vim[666]..functio[0m
+[30;96H[1m[37m[41mn[31;1H RunTheTest[65]..Test_search_stat_option_values:[0m
+[33mline    1:[0m
+[1m[37m[41mE487: Argument must be positive: maxsearchcount=0[0m
+[33mline    2:[0m
+[1m[37m[41mE474: Invalid argument: maxsearchcount=1000000:49 Executing Test_search_stat_screendump()
+00:49 Executing Test_search_stat_smartcase_ignorecase()
+00:49 Executing Test_search_stat_then_gd()
+00:49 Executing Test_searchcount_fails()
+[0m[31;1H[K[31;1H
+[1m[37m[41mError detected while processing command line..script J:/src19/testdir/runtest.vim[666]..functio[0m
+[30;96H[1m[37m[41mn[31;1H RunTheTest[65]..Test_searchcount_fails:[0m
+[33mline    1:[0m
+[1m[37m[41mE1206: Dictionary required for argument 1[0m
+{}[31;1H[K[31;1H
+[33mline    2:[0m
+[1m[37m[41mE745: Using a List as a Number[0m
+{}[31;1H[K[31;1H
+[33mline    3:[0m
+[1m[37m[41mE745: Using a List as a Number[0m
+{}[31;1H[K[31;1H
+[33mline    4:[0m
+[1m[37m[41mE730: Using a List as a String[0m
+{}[31;1H[K[31;1H
+[33mline    5:[0m
+[1m[37m[41mE475: Invalid argument: pos[0m
+{}[31;1H[K[31;1H
+[33mline    6:[0m
+[1m[37m[41mE475: Invalid argument: List format should be [lnum, col, off][0m
+{}[31;1H[K[31;1H
+[33mline    7:[0m
+[1m[37m[41mE745: Using a List as a Number[0m
+{}[31;1H[K[31;1H
+[33mline    8:[0m
+[1m[37m[41mE745: Using a List as a Number[0m
+{}[31;1H[K[31;1H
+[33mline    9:[0m
+[1m[37m[41mE745: Using a List as a Number[0m
+{}00:50 Executing Test_searchcount_in_statusline()
+"test_search_stat.res" [New][31;24H[K[31;24H[New] 0L, 0B written
+[34m^[[0m[1mExecuted 12 tests[31;47Hin  50.160000 seconds[34m^[[0m[0m"messages" [New][31;18H[K[31;12H[K[31;12H[New] 30L, 1545B written[>5h[0m

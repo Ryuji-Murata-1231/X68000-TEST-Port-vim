@@ -1,0 +1,16 @@
+
+
+From test_backup.vim:
+Executed Test_backup()                             in   0.080000 seconds
+Executed Test_backup2()                            in   0.120000 seconds
+Executed Test_backup2_backupcopy()                 in   0.160000 seconds
+Executed Test_backup_backupskip()                  in   0.160000 seconds
+Executed Test_non_existing_backupdir()             in   0.140000 seconds
+Executed 5 tests                         in   2.050000 seconds
+3 FAILED:
+Found errors in Test_backup():
+Caught exception in Test_backup(): Vim(let):E484: Can't open file Xbackup.txt~ @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_backup, line 9
+Found errors in Test_backup2():
+command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_backup2 line 12: Pattern '%testdir%Xbackup.txt\\~' does not match 'Xbackup.txt'
+Found errors in Test_backup2_backupcopy():
+command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_backup2_backupcopy line 12: Pattern '%testdir%Xbackup.txt\\~' does not match 'Xbackup.txt'

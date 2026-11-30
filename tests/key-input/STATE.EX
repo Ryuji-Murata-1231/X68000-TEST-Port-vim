@@ -1,0 +1,1 @@
+call writefile([json_encode({'lines':getline(1,'$'),'line':line('.'),'col':col('.'),'encoding':&encoding,'fileformat':&fileformat,'backspace':&backspace,'compatible':&compatible,'error':v:errmsg,'warning':v:warningmsg,'modified':&modified})], 'STATE.LOG')

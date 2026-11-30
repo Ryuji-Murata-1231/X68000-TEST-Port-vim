@@ -1,0 +1,506 @@
+[0m[H[2J[>5l[24;1H"test_ins_complete.vim" [unix] 7153L, 235623B04:05 Executing Test_complete_info_user_defined_fn()
+[31mBack at original[1;1H[0m[H[2J[2;16H[1m[34m                                                                 [3;16H                                                                 [4;16H                                                                 [5;16H                                                                 [6;1H~                                                                               [7;1H~                                                                               [8;1H~                                                                               [9;1H~                                                                               [10;1H~                                                                               [11;1H~                                                                               [0m[12;1H[1m[7m[No Name]                                                     0,1            All[0m[14;1H[1m[34m~                                                                               [15;1H~                                                                               [16;1H~                                                                               [17;1H~                                                                               [18;1H~                                                                               [19;1H~                                                                               [20;1H~                                                                               [21;1H~                                                                               [22;1H~                                                                               [0m[23;1H[7m[No Name]                                                     0,1            All[>5h[0m[2;1H[30m[45mfoo            
+bar            
+baz            
+qux            [1;1H[>5l[0m[24;1H[32mmatch 1 of 4[1;4H[0mfoo[12;11H[1m[7m[+][12;63H1,4[>5h[0m[2;1H[30m[47mfoo            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbar[>5h
+[30m[45mfoo            [0m
+[30m[47mbar            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;63H[1m[7m0,1[>5h[0m[3;1H[30m[45mbar            [1;1H[>5l[0m[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4Hfoo[12;63H[1m[7m1,4[>5h[0m[2;1H[30m[47mfoo            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbar[>5h
+[30m[45mfoo            [0m
+[30m[47mbar            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;63H[1m[7m0,1[>5h[0m[3;1H[30m[45mbar            [1;1H[>5l[0m[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4Hfoo[12;63H[1m[7m1,4[>5h[0m[2;1H[30m[47mfoo            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbar[>5h
+[30m[45mfoo            [0m
+[30m[47mbar            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;11H[1m[7m   [12;63H0,1[>5h[0m[3;1H[30m[45mbar            [1;1H[>5l[0m[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4Hfoo[12;11H[1m[7m[+][12;63H1,4[>5h[0m[2;1H[30m[47mfoo            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbar[>5h
+[30m[45mfoo            [0m
+[30m[47mbar            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mz[>5h
+
+[30m[45mbar            [0m
+[30m[47mbaz            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;63H[1m[7m0,1[>5h[0m[4;1H[30m[45mbaz            [1;1H[>5l[0m[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4Hfoo[12;63H[1m[7m1,4[>5h[0m[2;1H[30m[47mfoo            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbar[>5h
+[30m[45mfoo            [0m
+[30m[47mbar            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mz[>5h
+
+[30m[45mbar            [0m
+[30m[47mbaz            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;63H[1m[7m0,1[>5h[0m[4;1H[30m[45mbaz            [1;1H[>5l[0m[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4Hfoo[12;63H[1m[7m1,4[>5h[0m[2;1H[30m[47mfoo            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbar[>5h
+[30m[45mfoo            [0m
+[30m[47mbar            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mz[>5h
+
+[30m[45mbar            [0m
+[30m[47mbaz            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[32mmatch 1 of 4[1;4H[0mfoo[>5h
+[30m[47mfoo            [0m
+
+[30m[45mbaz            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbar[>5h
+[30m[45mfoo            [0m
+[30m[47mbar            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mz[>5h
+
+[30m[45mbar            [0m
+[30m[47mbaz            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[32mmatch 1 of 4[1;4H[0mfoo[>5h
+[30m[47mfoo            [0m
+
+[30m[45mbaz            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbar[>5h
+[30m[45mfoo            [0m
+[30m[47mbar            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mz[>5h
+
+[30m[45mbar            [0m
+[30m[47mbaz            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[32mmatch 1 of 4[1;4H[0mfoo[>5h
+[30m[47mfoo            [0m
+
+[30m[45mbaz            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbar[>5h
+[30m[45mfoo            [0m
+[30m[47mbar            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mz[>5h
+
+[30m[45mbar            [0m
+[30m[47mbaz            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[32mmatch 1 of 4[1;4H[0mfoo[>5h
+[30m[47mfoo            [0m
+
+[30m[45mbaz            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbar[>5h
+[30m[45mfoo            [0m
+[30m[47mbar            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mz[>5h
+
+[30m[45mbar            [0m
+[30m[47mbaz            [1;4H[>5l[0m[24;7H[32m4[1;4H[0mqux[>5h
+
+
+[30m[45mbaz            [0m
+[30m[47mqux            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[32mmatch 1 of 4[1;4H[0mfoo[>5h
+[30m[47mfoo            [0m
+
+
+[30m[45mqux            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbar[>5h
+[30m[45mfoo            [0m
+[30m[47mbar            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mz[>5h
+
+[30m[45mbar            [0m
+[30m[47mbaz            [1;4H[>5l[0m[24;7H[32m4[1;4H[0mqux[>5h
+
+
+[30m[45mbaz            [0m
+[30m[47mqux            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[32mmatch 1 of 4[1;4H[0mfoo[>5h
+[30m[47mfoo            [0m
+
+
+[30m[45mqux            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbar[>5h
+[30m[45mfoo            [0m
+[30m[47mbar            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mz[>5h
+
+[30m[45mbar            [0m
+[30m[47mbaz            [1;4H[>5l[0m[24;7H[32m4[1;4H[0mqux[>5h
+
+
+[30m[45mbaz            [0m
+[30m[47mqux            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[32mmatch 1 of 4[1;4H[0mfoo[>5h
+[30m[47mfoo            [0m
+
+
+[30m[45mqux            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbar[>5h
+[30m[45mfoo            [0m
+[30m[47mbar            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mz[>5h
+
+[30m[45mbar            [0m
+[30m[47mbaz            [1;4H[>5l[0m[24;7H[32m4[1;4H[0mqux[>5h
+
+
+[30m[45mbaz            [0m
+[30m[47mqux            [1;4H[>5l[0m[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;65H[1m[7m1[>5h[0m[5;1H[30m[45mqux            [1;1H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[32mmatch 1 of 4[1;4H[0mfoo[12;65H[1m[7m4[>5h[0m[2;1H[30m[47mfoo            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbar[>5h
+[30m[45mfoo            [0m
+[30m[47mbar            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mz[>5h
+
+[30m[45mbar            [0m
+[30m[47mbaz            [1;4H[>5l[0m[24;7H[32m4[1;4H[0mqux[>5h
+
+
+[30m[45mbaz            [0m
+[30m[47mqux            [1;4H[>5l[0m[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;65H[1m[7m1[>5h[0m[5;1H[30m[45mqux            [1;1H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[32mmatch 1 of 4[1;4H[0mfoo[12;65H[1m[7m4[>5h[0m[2;1H[30m[47mfoo            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbar[>5h
+[30m[45mfoo            [0m
+[30m[47mbar            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mz[>5h
+
+[30m[45mbar            [0m
+[30m[47mbaz            [1;4H[>5l[0m[24;7H[32m4[1;4H[0mqux[>5h
+
+
+[30m[45mbaz            [0m
+[30m[47mqux            [1;4H[>5l[0m[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;65H[1m[7m1[>5h[0m[5;1H[30m[45mqux            [1;1H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[31mBack at original[1;1H[0m[12;11H[1m[7m   [12;63H0[>5h[1;1H[>5l[0m[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4Hqux[12;11H[1m[7m[+][12;63H1,4[>5h[0m[5;1H[30m[47mqux            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbaz[>5h
+
+
+[30m[47mbaz            [0m
+[30m[45mqux            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;63H[1m[7m0,1[>5h[0m[4;1H[30m[45mbaz            [1;1H[>5l[0m[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4Hqux[12;63H[1m[7m1,4[>5h[0m[5;1H[30m[47mqux            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbaz[>5h
+
+
+[30m[47mbaz            [0m
+[30m[45mqux            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;63H[1m[7m0,1[>5h[0m[4;1H[30m[45mbaz            [1;1H[>5l[0m[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4Hqux[12;63H[1m[7m1,4[>5h[0m[5;1H[30m[47mqux            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbaz[>5h
+
+
+[30m[47mbaz            [0m
+[30m[45mqux            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;11H[1m[7m   [12;63H0,1[>5h[0m[4;1H[30m[45mbaz            [1;1H[>5l[0m[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4Hqux[12;11H[1m[7m[+][12;63H1,4[>5h[0m[5;1H[30m[47mqux            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbaz[>5h
+
+
+[30m[47mbaz            [0m
+[30m[45mqux            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mr[>5h
+
+[30m[47mbar            [0m
+[30m[45mbaz            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;63H[1m[7m0,1[>5h[0m[3;1H[30m[45mbar            [1;1H[>5l[0m[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4Hqux[12;63H[1m[7m1,4[>5h[0m[5;1H[30m[47mqux            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbaz[>5h
+
+
+[30m[47mbaz            [0m
+[30m[45mqux            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mr[>5h
+
+[30m[47mbar            [0m
+[30m[45mbaz            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;63H[1m[7m0,1[>5h[0m[3;1H[30m[45mbar            [1;1H[>5l[0m[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4Hqux[12;63H[1m[7m1,4[>5h[0m[5;1H[30m[47mqux            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbaz[>5h
+
+
+[30m[47mbaz            [0m
+[30m[45mqux            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mr[>5h
+
+[30m[47mbar            [0m
+[30m[45mbaz            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;11H[1m[7m   [12;63H0,1[>5h[0m[3;1H[30m[45mbar            [1;1H[>5l[0m[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4Hqux[12;11H[1m[7m[+][12;63H1,4[>5h[0m[5;1H[30m[47mqux            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbaz[>5h
+
+
+[30m[47mbaz            [0m
+[30m[45mqux            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mr[>5h
+
+[30m[47mbar            [0m
+[30m[45mbaz            [1;4H[>5l[0m[24;7H[32m4[1;4H[0mfoo[>5h
+[30m[47mfoo            [0m
+[30m[45mbar            [1;4H[>5l[0m[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;65H[1m[7m1[>5h[0m[2;1H[30m[45mfoo            [1;1H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[31mBack at original[1;1H[0m[12;63H[1m[7m0[>5h[1;1H[>5l[0m[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4Hqux[12;63H[1m[7m1,4[>5h[0m[5;1H[30m[47mqux            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbaz[>5h
+
+
+[30m[47mbaz            [0m
+[30m[45mqux            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mr[>5h
+
+[30m[47mbar            [0m
+[30m[45mbaz            [1;4H[>5l[0m[24;7H[32m4[1;4H[0mfoo[>5h
+[30m[47mfoo            [0m
+[30m[45mbar            [1;4H[>5l[0m[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;65H[1m[7m1[>5h[0m[2;1H[30m[45mfoo            [1;1H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[31mBack at original[1;1H[0m[12;63H[1m[7m0[>5h[1;1H[>5l[0m[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4Hqux[12;63H[1m[7m1,4[>5h[0m[5;1H[30m[47mqux            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbaz[>5h
+
+
+[30m[47mbaz            [0m
+[30m[45mqux            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mr[>5h
+
+[30m[47mbar            [0m
+[30m[45mbaz            [1;4H[>5l[0m[24;7H[32m4[1;4H[0mfoo[>5h
+[30m[47mfoo            [0m
+[30m[45mbar            [1;4H[>5l[0m[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;65H[1m[7m1[>5h[0m[2;1H[30m[45mfoo            [1;1H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[32mmatch 1 of 4[1;4H[0mfoo[12;65H[1m[7m4[>5h[0m[2;1H[30m[47mfoo            [1;4H[>5l[0m[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;65H[1m[7m1[>5h[0m[2;1H[30m[45mfoo            [1;1H[>5l[0m[24;1H[32mmatch 4 of 4[0m[24;13H[K[1;4Hqux[12;65H[1m[7m4[>5h[0m[5;1H[30m[47mqux            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[32mmatch 1 of 4[1;4H[0mfoo[>5h
+[30m[47mfoo            [0m
+
+
+[30m[45mqux            [1;4H[>5l[0m[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;65H[1m[7m1[>5h[0m[2;1H[30m[45mfoo            [1;1H[>5l[0m[24;1H[32mmatch 4 of 4[0m[24;13H[K[1;4Hqux[12;65H[1m[7m4[>5h[0m[5;1H[30m[47mqux            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[32mmatch 1 of 4[1;4H[0mfoo[>5h
+[30m[47mfoo            [0m
+
+
+[30m[45mqux            [1;4H[>5l[0m[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;65H[1m[7m1[>5h[0m[2;1H[30m[45mfoo            [1;1H[>5l[0m[24;1H[32mmatch 4 of 4[0m[24;13H[K[1;4Hqux[12;65H[1m[7m4[>5h[0m[5;1H[30m[47mqux            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[32mmatch 1 of 4[1;4H[0mfoo[>5h
+[30m[47mfoo            [0m
+
+
+[30m[45mqux            [1;4H[>5l[0m[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;65H[1m[7m1[>5h[0m[2;1H[30m[45mfoo            [1;1H[>5l[0m[24;1H[32mmatch 4 of 4[0m[24;13H[K[1;4Hqux[12;65H[1m[7m4[>5h[0m[5;1H[30m[47mqux            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mbaz[>5h
+
+
+[30m[47mbaz            [0m
+[30m[45mqux            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[32mmatch 1 of 4[1;4H[0mfoo[>5h
+[30m[47mfoo            [0m
+
+[30m[45mbaz            [1;4H[>5l[0m[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;65H[1m[7m1[>5h[0m[2;1H[30m[45mfoo            [1;1H[>5l[0m[24;1H[32mmatch 4 of 4[0m[24;13H[K[1;4Hqux[12;65H[1m[7m4[>5h[0m[5;1H[30m[47mqux            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mbaz[>5h
+
+
+[30m[47mbaz            [0m
+[30m[45mqux            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[32mmatch 1 of 4[1;4H[0mfoo[>5h
+[30m[47mfoo            [0m
+
+[30m[45mbaz            [1;4H[>5l[0m[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;65H[1m[7m1[>5h[0m[2;1H[30m[45mfoo            [1;1H[>5l[0m[24;1H[32mmatch 4 of 4[0m[24;13H[K[1;4Hqux[12;65H[1m[7m4[>5h[0m[5;1H[30m[47mqux            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mbaz[>5h
+
+
+[30m[47mbaz            [0m
+[30m[45mqux            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;11H[1m[7m   [12;63H0,1[>5h[0m[4;1H[30m[45mbaz            [1;1H[>5l[0m[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4Hfoo[12;11H[1m[7m[+][12;63H1,4[>5h[0m[2;1H[30m[47mfoo            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbar[>5h
+[30m[45mfoo            [0m
+[30m[47mbar            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mz[>5h
+
+[30m[45mbar            [0m
+[30m[47mbaz            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mr[>5h
+
+[30m[47mbar            [0m
+[30m[45mbaz            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;63H[1m[7m0,1[>5h[0m[3;1H[30m[45mbar            [1;1H[>5l[0m[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4Hfoo[12;63H[1m[7m1,4[>5h[0m[2;1H[30m[47mfoo            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbar[>5h
+[30m[45mfoo            [0m
+[30m[47mbar            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mz[>5h
+
+[30m[45mbar            [0m
+[30m[47mbaz            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mr[>5h
+
+[30m[47mbar            [0m
+[30m[45mbaz            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;63H[1m[7m0,1[>5h[0m[3;1H[30m[45mbar            [1;1H[>5l[0m[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4Hfoo[12;63H[1m[7m1,4[>5h[0m[2;1H[30m[47mfoo            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbar[>5h
+[30m[45mfoo            [0m
+[30m[47mbar            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mz[>5h
+
+[30m[45mbar            [0m
+[30m[47mbaz            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mr[>5h
+
+[30m[47mbar            [0m
+[30m[45mbaz            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;11H[1m[7m   [12;63H0,1[>5h[0m[3;1H[30m[45mbar            [1;1H[>5l[0m[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4Hfoo[12;11H[1m[7m[+][12;63H1,4[>5h[0m[2;1H[30m[47mfoo            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbar[>5h
+[30m[45mfoo            [0m
+[30m[47mbar            [1;4H[>5l[0m[24;7H[32m1[1;4H[0mfoo[>5h
+[30m[47mfoo            [0m
+[30m[45mbar            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;63H[1m[7m0,1[>5h[0m[2;1H[30m[45mfoo            [1;1H[>5l[0m[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4Hfoo[12;63H[1m[7m1,4[>5h[0m[2;1H[30m[47mfoo            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbar[>5h
+[30m[45mfoo            [0m
+[30m[47mbar            [1;4H[>5l[0m[24;7H[32m1[1;4H[0mfoo[>5h
+[30m[47mfoo            [0m
+[30m[45mbar            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;63H[1m[7m0,1[>5h[0m[2;1H[30m[45mfoo            [1;1H[>5l[0m[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4Hfoo[12;63H[1m[7m1,4[>5h[0m[2;1H[30m[47mfoo            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbar[>5h
+[30m[45mfoo            [0m
+[30m[47mbar            [1;4H[>5l[0m[24;7H[32m1[1;4H[0mfoo[>5h
+[30m[47mfoo            [0m
+[30m[45mbar            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[32mmatch 1 of 4[1;4H[>5h[>5l[24;7H2[1;4H[0mbar[>5h
+[30m[45mfoo            [0m
+[30m[47mbar            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mz[>5h
+
+[30m[45mbar            [0m
+[30m[47mbaz            [1;4H[>5l[0m[24;7H[32m4[1;4H[0mqux[>5h
+
+
+[30m[45mbaz            [0m
+[30m[47mqux            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mbaz[>5h
+
+
+[30m[47mbaz            [0m
+[30m[45mqux            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[32mmatch 1 of 4[1;4H[0mfoo[>5h
+[30m[47mfoo            [0m
+
+[30m[45mbaz            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbar[>5h
+[30m[45mfoo            [0m
+[30m[47mbar            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mz[>5h
+
+[30m[45mbar            [0m
+[30m[47mbaz            [1;4H[>5l[0m[24;7H[32m4[1;4H[0mqux[>5h
+
+
+[30m[45mbaz            [0m
+[30m[47mqux            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mbaz[>5h
+
+
+[30m[47mbaz            [0m
+[30m[45mqux            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[32mmatch 1 of 4[1;4H[0mfoo[>5h
+[30m[47mfoo            [0m
+
+[30m[45mbaz            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbar[>5h
+[30m[45mfoo            [0m
+[30m[47mbar            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mz[>5h
+
+[30m[45mbar            [0m
+[30m[47mbaz            [1;4H[>5l[0m[24;7H[32m4[1;4H[0mqux[>5h
+
+
+[30m[45mbaz            [0m
+[30m[47mqux            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mbaz[>5h
+
+
+[30m[47mbaz            [0m
+[30m[45mqux            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[32mmatch 1 of 4[1;4H[0mfoo[>5h
+[30m[47mfoo            [0m
+
+[30m[45mbaz            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbar[>5h
+[30m[45mfoo            [0m
+[30m[47mbar            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mz[>5h
+
+[30m[45mbar            [0m
+[30m[47mbaz            [1;4H[>5l[0m[24;7H[32m4[1;4H[0mqux[>5h
+
+
+[30m[45mbaz            [0m
+[30m[47mqux            [1;4H[>5l[0m[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;65H[1m[7m1[>5h[0m[5;1H[30m[45mqux            [1;1H[>5l[0m[24;1H[32mmatch 4 of 4[0m[24;13H[K[1;4Hqux[12;65H[1m[7m4[>5h[0m[5;1H[30m[47mqux            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[32mmatch 1 of 4[1;4H[0mfoo[>5h
+[30m[47mfoo            [0m
+
+
+[30m[45mqux            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbar[>5h
+[30m[45mfoo            [0m
+[30m[47mbar            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mz[>5h
+
+[30m[45mbar            [0m
+[30m[47mbaz            [1;4H[>5l[0m[24;7H[32m4[1;4H[0mqux[>5h
+
+
+[30m[45mbaz            [0m
+[30m[47mqux            [1;4H[>5l[0m[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;65H[1m[7m1[>5h[0m[5;1H[30m[45mqux            [1;1H[>5l[0m[24;1H[32mmatch 4 of 4[0m[24;13H[K[1;4Hqux[12;65H[1m[7m4[>5h[0m[5;1H[30m[47mqux            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[32mmatch 1 of 4[1;4H[0mfoo[>5h
+[30m[47mfoo            [0m
+
+
+[30m[45mqux            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbar[>5h
+[30m[45mfoo            [0m
+[30m[47mbar            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mz[>5h
+
+[30m[45mbar            [0m
+[30m[47mbaz            [1;4H[>5l[0m[24;7H[32m4[1;4H[0mqux[>5h
+
+
+[30m[45mbaz            [0m
+[30m[47mqux            [1;4H[>5l[0m[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;65H[1m[7m1[>5h[0m[5;1H[30m[45mqux            [1;1H[>5l[0m[24;1H[32mmatch 4 of 4[0m[24;13H[K[1;4Hqux[12;65H[1m[7m4[>5h[0m[5;1H[30m[47mqux            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[32mmatch 1 of 4[1;4H[0mfoo[>5h
+[30m[47mfoo            [0m
+
+
+[30m[45mqux            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbar[>5h
+[30m[45mfoo            [0m
+[30m[47mbar            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mz[>5h
+
+[30m[45mbar            [0m
+[30m[47mbaz            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mr[>5h
+
+[30m[47mbar            [0m
+[30m[45mbaz            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[32mmatch 1 of 4[1;4H[0mfoo[>5h
+[30m[47mfoo            [0m
+[30m[45mbar            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbar[>5h
+[30m[45mfoo            [0m
+[30m[47mbar            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mz[>5h
+
+[30m[45mbar            [0m
+[30m[47mbaz            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mr[>5h
+
+[30m[47mbar            [0m
+[30m[45mbaz            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[32mmatch 1 of 4[1;4H[0mfoo[>5h
+[30m[47mfoo            [0m
+[30m[45mbar            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbar[>5h
+[30m[45mfoo            [0m
+[30m[47mbar            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mz[>5h
+
+[30m[45mbar            [0m
+[30m[47mbaz            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mr[>5h
+
+[30m[47mbar            [0m
+[30m[45mbaz            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;11H[1m[7m   [12;63H0,1[>5h[0m[3;1H[30m[45mbar            [1;1H[>5l[0m[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4Hqux[12;11H[1m[7m[+][12;63H1,4[>5h[0m[5;1H[30m[47mqux            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbaz[>5h
+
+
+[30m[47mbaz            [0m
+[30m[45mqux            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mr[>5h
+
+[30m[47mbar            [0m
+[30m[45mbaz            [1;4H[>5l[0m[24;7H[32m4[1;4H[0mfoo[>5h
+[30m[47mfoo            [0m
+[30m[45mbar            [1;4H[>5l[0m[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;65H[1m[7m1[>5h[0m[2;1H[30m[45mfoo            [1;1H[>5l[0m[24;1H[32mmatch 4 of 4[0m[24;13H[K[1;4Hfoo[12;65H[1m[7m4[>5h[0m[2;1H[30m[47mfoo            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;63H[1m[7m0,1[>5h[0m[2;1H[30m[45mfoo            [1;1H[>5l[0m[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4Hqux[12;63H[1m[7m1,4[>5h[0m[5;1H[30m[47mqux            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbaz[>5h
+
+
+[30m[47mbaz            [0m
+[30m[45mqux            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mr[>5h
+
+[30m[47mbar            [0m
+[30m[45mbaz            [1;4H[>5l[0m[24;7H[32m4[1;4H[0mfoo[>5h
+[30m[47mfoo            [0m
+[30m[45mbar            [1;4H[>5l[0m[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;65H[1m[7m1[>5h[0m[2;1H[30m[45mfoo            [1;1H[>5l[0m[24;1H[32mmatch 4 of 4[0m[24;13H[K[1;4Hfoo[12;65H[1m[7m4[>5h[0m[2;1H[30m[47mfoo            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;63H[1m[7m0,1[>5h[0m[2;1H[30m[45mfoo            [1;1H[>5l[0m[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4Hqux[12;63H[1m[7m1,4[>5h[0m[5;1H[30m[47mqux            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbaz[>5h
+
+
+[30m[47mbaz            [0m
+[30m[45mqux            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mr[>5h
+
+[30m[47mbar            [0m
+[30m[45mbaz            [1;4H[>5l[0m[24;7H[32m4[1;4H[0mfoo[>5h
+[30m[47mfoo            [0m
+[30m[45mbar            [1;4H[>5l[0m[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;65H[1m[7m1[>5h[0m[2;1H[30m[45mfoo            [1;1H[>5l[0m[24;1H[32mmatch 4 of 4[0m[24;13H[K[1;4Hfoo[12;65H[1m[7m4[>5h[0m[2;1H[30m[47mfoo            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;11H[1m[7m   [12;63H0,1[>5h[0m[2;1H[30m[45mfoo            [1;1H[>5l[0m[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4Hqux[12;11H[1m[7m[+][12;63H1,4[>5h[0m[5;1H[30m[47mqux            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbaz[>5h
+
+
+[30m[47mbaz            [0m
+[30m[45mqux            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mr[>5h
+
+[30m[47mbar            [0m
+[30m[45mbaz            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mz[>5h
+
+[30m[45mbar            [0m
+[30m[47mbaz            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;63H[1m[7m0,1[>5h[0m[4;1H[30m[45mbaz            [1;1H[>5l[0m[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4Hqux[12;63H[1m[7m1,4[>5h[0m[5;1H[30m[47mqux            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbaz[>5h
+
+
+[30m[47mbaz            [0m
+[30m[45mqux            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mr[>5h
+
+[30m[47mbar            [0m
+[30m[45mbaz            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mz[>5h
+
+[30m[45mbar            [0m
+[30m[47mbaz            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;63H[1m[7m0,1[>5h[0m[4;1H[30m[45mbaz            [1;1H[>5l[0m[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4Hqux[12;63H[1m[7m1,4[>5h[0m[5;1H[30m[47mqux            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbaz[>5h
+
+
+[30m[47mbaz            [0m
+[30m[45mqux            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mr[>5h
+
+[30m[47mbar            [0m
+[30m[45mbaz            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mz[>5h
+
+[30m[45mbar            [0m
+[30m[47mbaz            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[32mmatch 1 of 4[1;4H[0mfoo[>5h
+[30m[47mfoo            [0m
+
+[30m[45mbaz            [1;4H[>5l[0m[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;65H[1m[7m1[>5h[0m[2;1H[30m[45mfoo            [1;1H[>5l[0m[24;1H[32mmatch 4 of 4[0m[24;13H[K[1;4Hqux[12;65H[1m[7m4[>5h[0m[5;1H[30m[47mqux            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mbaz[>5h
+
+
+[30m[47mbaz            [0m
+[30m[45mqux            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mr[>5h
+
+[30m[47mbar            [0m
+[30m[45mbaz            [1;4H[>5l[0m[24;7H[32m1[1;4H[0mfoo[>5h
+[30m[47mfoo            [0m
+[30m[45mbar            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbar[>5h
+[30m[45mfoo            [0m
+[30m[47mbar            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[32mmatch 1 of 4[1;4H[0mfoo[>5h
+[30m[47mfoo            [0m
+[30m[45mbar            [1;4H[>5l[0m[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;65H[1m[7m1[>5h[0m[2;1H[30m[45mfoo            [1;1H[>5l[0m[24;1H[32mmatch 4 of 4[0m[24;13H[K[1;4Hqux[12;65H[1m[7m4[>5h[0m[5;1H[30m[47mqux            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mbaz[>5h
+
+
+[30m[47mbaz            [0m
+[30m[45mqux            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mr[>5h
+
+[30m[47mbar            [0m
+[30m[45mbaz            [1;4H[>5l[0m[24;7H[32m1[1;4H[0mfoo[>5h
+[30m[47mfoo            [0m
+[30m[45mbar            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbar[>5h
+[30m[45mfoo            [0m
+[30m[47mbar            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[32mmatch 1 of 4[1;4H[0mfoo[>5h
+[30m[47mfoo            [0m
+[30m[45mbar            [1;4H[>5l[0m[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;65H[1m[7m1[>5h[0m[2;1H[30m[45mfoo            [1;1H[>5l[0m[24;1H[32mmatch 4 of 4[0m[24;13H[K[1;4Hqux[12;65H[1m[7m4[>5h[0m[5;1H[30m[47mqux            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mbaz[>5h
+
+
+[30m[47mbaz            [0m
+[30m[45mqux            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mr[>5h
+
+[30m[47mbar            [0m
+[30m[45mbaz            [1;4H[>5l[0m[24;7H[32m1[1;4H[0mfoo[>5h
+[30m[47mfoo            [0m
+[30m[45mbar            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbar[>5h
+[30m[45mfoo            [0m
+[30m[47mbar            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[32mmatch 1 of 4[1;4H[0mfoo[>5h
+[30m[47mfoo            [0m
+[30m[45mbar            [1;4H[>5l[0m[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;65H[1m[7m1[>5h[0m[2;1H[30m[45mfoo            [1;1H[>5l[0m[24;1H[32mmatch 4 of 4[0m[24;13H[K[1;4Hqux[12;65H[1m[7m4[>5h[0m[5;1H[30m[47mqux            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mbaz[>5h
+
+
+[30m[47mbaz            [0m
+[30m[45mqux            [1;4H[>5l[0m[24;7H[32m4[1;4H[0mqux[>5h
+
+
+[30m[45mbaz            [0m
+[30m[47mqux            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[32mmatch 1 of 4[1;4H[0mfoo[>5h
+[30m[47mfoo            [0m
+
+
+[30m[45mqux            [1;4H[>5l[0m[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;65H[1m[7m1[>5h[0m[2;1H[30m[45mfoo            [1;1H[>5l[0m[24;1H[32mmatch 4 of 4[0m[24;13H[K[1;4Hqux[12;65H[1m[7m4[>5h[0m[5;1H[30m[47mqux            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mbaz[>5h
+
+
+[30m[47mbaz            [0m
+[30m[45mqux            [1;4H[>5l[0m[24;7H[32m4[1;4H[0mqux[>5h
+
+
+[30m[45mbaz            [0m
+[30m[47mqux            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[32mmatch 1 of 4[1;4H[0mfoo[>5h
+[30m[47mfoo            [0m
+
+
+[30m[45mqux            [1;4H[>5l[0m[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;65H[1m[7m1[>5h[0m[2;1H[30m[45mfoo            [1;1H[>5l[0m[24;1H[32mmatch 4 of 4[0m[24;13H[K[1;4Hqux[12;65H[1m[7m4[>5h[0m[5;1H[30m[47mqux            [1;4H[>5l[0m[24;7H[32m3[1;4H[0mbaz[>5h
+
+
+[30m[47mbaz            [0m
+[30m[45mqux            [1;4H[>5l[0m[24;7H[32m4[1;4H[0mqux[>5h
+
+
+[30m[45mbaz            [0m
+[30m[47mqux            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[32mmatch 1 of 4[1;4H[0mfoo[>5h
+[30m[47mfoo            [0m
+
+
+[30m[45mqux            [1;4H[>5l[0m[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;65H[1m[7m1[>5h[0m[2;1H[30m[45mfoo            [1;1H[>5l[0m[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4Hfoo[12;65H[1m[7m4[>5h[0m[2;1H[30m[47mfoo            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbar[>5h
+[30m[45mfoo            [0m
+[30m[47mbar            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[32mmatch 1 of 4[1;4H[0mfoo[>5h
+[30m[47mfoo            [0m
+[30m[45mbar            [1;4H[>5l[0m[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;65H[1m[7m1[>5h[0m[2;1H[30m[45mfoo            [1;1H[>5l[0m[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4Hfoo[12;65H[1m[7m4[>5h[0m[2;1H[30m[47mfoo            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbar[>5h
+[30m[45mfoo            [0m
+[30m[47mbar            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H[32mmatch 1 of 4[1;4H[0mfoo[>5h
+[30m[47mfoo            [0m
+[30m[45mbar            [1;4H[>5l[0m[24;1H[31mBack at original[1;1H[0m[1;1H[K[12;65H[1m[7m1[>5h[0m[2;1H[30m[45mfoo            [1;1H[>5l[0m[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4Hfoo[12;65H[1m[7m4[>5h[0m[2;1H[30m[47mfoo            [1;4H[>5l[0m[24;7H[32m2[1;4H[0mbar[>5h
+[30m[45mfoo            [0m
+[30m[47mbar            [1;4H[>5l[0m[24;1H[K[24;1H=string(complete_info())[24;1H[K[24;1H"test_ins_complete.res" [New][24;25H[K[24;25H[New] 0L, 0B written
+[34m^[[0m[1mExecuted 1 test[24;47Hin   8.150000 seconds[34m^[[0m[0m"messages" [New][24;17H[K[24;12H[K[24;12H[New] 5L, 171B written[>5h[0m

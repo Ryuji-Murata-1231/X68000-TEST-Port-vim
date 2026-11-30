@@ -1,0 +1,158 @@
+[0m[H[2J[>5l[24;1H"test_writefile.vim" [unix] 1036L, 30539B00:00 Executing Test_backupcopy()
+00:01 Executing Test_backupcopy_auto_restrictive_umask()
+00:01 Executing Test_nowrite_quit_split()
+"Xnqsfile" [New]"help.txt[24;12H[K[24;12H[readonly][unix] 259L, 9700B[>5h00:02 Executing Test_patchmode()
+[>5l"Xpafile" [24;12H[K[24;11H[unix] 1L, 4B[24;11H[K[24;11H[unix] 1L, 4B written[24;11H[K[24;11H[unix] 1L, 6B written
+2 buffers wiped out"Xpafile" [New][24;17H[K[24;11H[K00:02 Executing Test_read_write_bin()
+[24;11H[New] 1L, 5B written"XNoEolSetEol" [24;17H[K[24;16H[noeol][unix] 1L, 5B[24;16H[K00:02 Executing Test_readwrite_file_with_bom()
+[24;16H[unix] 1L, 6B written"Xrwtest1" [24;12H[K[24;12H[converted][unix] 1L, 12B"Xrwfile2[24;12H[K[24;12H[converted][New][unix] 1L, 12B written"Xrwtest3[24;12H[K[24;12H[converted][New][unix] 1L, 12B written
+3 buffers wiped out"Xrwtest1" [24;12H[K[24;12H[unix] 1L, 9B"Xrwfile2[24;12H[K[24;12H[converted][unix] 1L, 6B written"Xrwtest3[24;12H[K[24;12H[unix] 1L, 9B written
+3 buffers wiped out"Xrwtest1" [24;12H[K[24;12H[converted][unix] 1L, 17B"Xrwfile2[24;12H[K[24;12H[converted][unix] 1L, 17B written"Xrwtest3[24;12H[K[24;12H[unix] 1L, 17B written
+3 buffers wiped out"Xrwtest1" [24;12H[K[24;12H[converted][unix] 1L, 8B"Xrwfile2[24;12H[K[24;12H[converted][unix] 1L, 6B written"Xrwtest3[24;12H[K[24;12H[converted][unix] 1L, 8B written
+3 buffers wiped out"Xrwtest1" [24;12H[K[24;12H[converted][unix] 1L, 10B"Xrwfile2[24;12H[K[24;12H[converted][unix] 1L, 8B written"Xrwtest3[24;12H[K[24;12H[converted][unix] 1L, 10B written
+3 buffers wiped out"Xrwtest1" [24;12H[K[24;12H[converted][unix] 1L, 10B"Xrwfile2[24;12H[K[24;12H[converted][unix] 1L, 6B written"Xrwtest3[24;12H[K[24;12H[converted][unix] 1L, 10B written
+3 buffers wiped out"Xrwtest1" [24;12H[K[24;12H[converted][unix] 1L, 12B"Xrwfile2[24;12H[K[24;12H[converted][unix] 1L, 8B written"Xrwtest3[24;12H[K00:03 Executing Test_saveas()
+[24;12H[converted][unix] 1L, 12B written
+3 buffers wiped out
+[1m[37m[41mError detected while processing command line..script L:/src28/testdir/runtest.v[0m
+[23;80H[1m[37m[41mi[24;1Hm[666]..function RunTheTest[65]..Test_saveas:[0m
+[33mline    1:[0m
+[1m[37m[41mE471: Argument required[0m"Xsafile" [24;11H[K[24;11H[unix] 1L, 3B
+[33mline    6:[0m
+[1m[37m[41mE139: File is loaded in another buffer[0m"Xsaveas.pl" [24;14H[K[24;14H[New] 0L, 0B written
+5 buffers wiped out
+[33mline   21:[0m
+[1m[37m[41mE676: No matching autocommands for buftype=nofile buffer00:07 Executing Test_wq_quitpre_autocommand()
+[0m"Xsomefile" [New][24;18H[K[24;13H[K[24;13H[New] 1L, 7B written00:08 Executing Test_write_BufWritePre_cd_away()
+"file.txt" [New][24;17H[K[24;2HL:/src28/testdir/Xcdaway/file.txt" [New] 1L, 7B written00:08 Executing Test_write_acwrite_error()
+[24;53H[K[24;2HXwaefile" [New][24;17H[K[24;1H
+[1m[37m[41mError detected while processing command line..script L:/src28/testdir/runtest.v[0m
+[23;80H[1m[37m[41mi[24;1Hm[666]..function RunTheTest[65]..Test_write_acwrite_error:[0m
+[33mline    4:[0m
+[1m[37m[41mE676: No matching autocommands for buftype=acwrite buffer[0m
+[33mline    5:[0m
+[1m[37m[41mE676: No matching autocommands for buftype=acwrite buffer[0m
+[33mline    6:[0m
+[1m[37m[41mE676: No matching autocommands for buftype=acwrite buffer00:09 Executing Test_write_autocmd_add_remove_lines()
+[0m
+2 buffers wiped out"Xwaafile" [New][24;17H[K[24;1H
+[1m[37m[41mError detected while processing command line..script L:/src28/testdir/runtest.v[0m
+[23;80H[1m[37m[41mi[24;1Hm[666]..function RunTheTest[65]..Test_write_autocmd_add_remove_lines:[0m
+[33mline    9:[0m
+[1m[37m[41mE204: Autocommand changed number of lines in unexpected way[0m"Xwaafile" [24;12H[K[24;12H[New] 4L, 20B written[24;12H[K[24;12H2L, 10B written00:09 Executing Test_write_autocmd_unloadbuf_lockmark()
+
+2 buffers wiped out"Xwaufile" [New][24;17H[K[24;1H
+[1m[37m[41mError detected while processing command line..script L:/src28/testdir/runtest.v[0m
+[23;80H[1m[37m[41mi[24;1Hm[666]..function RunTheTest[65]..Test_write_autocmd_unloadbuf_lockmark[5]..BufW[0m
+[23;80H[1m[37m[41mr[24;1Hite Autocommands for "Xwaufile":[0m
+[1m[37m[41mE32: No file name[0m
+[1m[37m[41mError detected while processing command line..script L:/src28/testdir/runtest.v[0m
+[23;80H[1m[37m[41mi[24;1Hm[666]..function RunTheTest[65]..Test_write_autocmd_unloadbuf_lockmark:[0m
+[33mline    5:[0m
+[1m[37m[41mE203: Autocommands deleted or unloaded buffer to be written00:10 Executing Test_write_backup_symlink()
+00:10 Executing Test_write_binary_file()
+[0m
+2 buffers wiped out"Xwbfile1" [24;12H[K[24;12H[noeol] 1L, 3B[24;9H2[24;12H[K[24;12H[New][noeol][unix] 1L, 3B written[24;9H3[24;12H[K00:10 Executing Test_write_defer_delete_chdir()
+00:11 Executing Test_write_errors()
+[24;12H[New] 1L, 5B written
+3 buffers wiped out"Xwefile"[24;11H[K[24;11H[unix] 3L, 9B
+[1m[37m[41mError detected while processing command line..script L:/src28/testdir/runtest.v[0m
+[23;80H[1m[37m[41mi[24;1Hm[666]..function RunTheTest[65]..Test_write_errors:[0m
+[33mline    4:[0m
+[1m[37m[41mE140: Use ! to write partial buffer[0m
+[33mline    7:[0m
+[1m[37m[41mE494: Use w or w>>: w > Xtest[0m
+Already only one window
+[33mline   19:[0m
+[1m[37m[41mE141: No file name for buffer 40[0m"Xwefile" [24;11H[K[24;11H[unix] 3L, 9B
+[33mline   25:[0m
+[1m[37m[41mE45: 'readonly' option is set (add ! to override)[0m"Xwefile" [24;11H[K[24;11H[unix] 3L, 9B
+[33mline   31:[0m
+[1m[37m[41mE505: "Xwefile" is read-only (add ! to override)[0m
+[33mline   41:[0m
+[1m[37m[41mE482: Can't create file <empty>[0m
+[33mline   45:[0m
+[1m[37m[41mE75: Name too long[0m
+[33mline   46:[0m
+[1m[37m[41mE482: Can't create file nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn[0m
+[23;80H[1m[37m[41mn[24;1Hnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn[0m
+[23;80H[1m[37m[41mn[24;1Hnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn[0m
+[23;80H[1m[37m[41mn[24;1Hnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn[0m
+[23;80H[1m[37m[41mn[24;1Hnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn[0m
+[23;80H[1m[37m[41mn[24;1Hnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn[0m
+[23;80H[1m[37m[41mn[24;1Hnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn[0m
+[23;80H[1m[37m[41mn[24;1Hnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn[0m
+[23;80H[1m[37m[41mn[24;1Hnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn[0m
+[23;80H[1m[37m[41mn[24;1Hnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn[0m
+[23;80H[1m[37m[41mn[24;1Hnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn[0m
+[23;80H[1m[37m[41mn[24;1Hnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn[0m
+[23;80H[1m[37m[41mn[24;1Hnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn00:12 Executing Test_write_file_encoding()
+00:12 Executing Test_write_file_mtime()
+00:12 Executing Test_write_invalid_encoding()
+[0m
+4 buffers wiped out"Xiefile"[24;11H[K[24;1H
+[1m[37m[41mError detected while processing command line..script L:/src28/testdir/runtest.v[0m
+[23;80H[1m[37m[41mi[24;1Hm[666]..function RunTheTest[65]..Test_write_invalid_encoding:[0m
+[33mline    3:[0m
+[1m[37m[41m"Xiefile" E213: Cannot convert (add ! to write without conversion)00:13 Executing Test_write_pipe_to_cmd()
+00:13 Executing Test_write_quit_split()
+[0m
+2 buffers wiped out"Xwqsfile" [New][24;17H[K[24;1H
+"Xwqsfile" [New] 1L, 9B written[>5h00:13 Executing Test_write_readonly()
+[>5l"Xwro[24;12H[K[24;12H[readonly] 0L, 0B
+[1m[37m[41mError detected while processing command line..script L:/src28/testdir/runtest.v[0m
+[23;80H[1m[37m[41mi[24;1Hm[666]..function RunTheTest[65]..Test_write_readonly:[0m
+[33mline    5:[0m
+[1m[37m[41mE505: "Xwrofile" is read-only (add ! to override)[0m"Xwrofile" [24;12H[K[24;1H
+[33mline    8:[0m
+[1m[37m[41mE504: "Xwrofile" is read-only (cannot override: "W" in 'cpoptions')[0m"Xwrofile" [24;12H[K[24;12H1L, 7B written[24;12H[K[24;12H[readonly] 1L, 7B[24;12H[K[24;1H
+[33mline   19:[0m
+[1m[37m[41mE505: "Xwrofile" is read-only (add ! to override)[0m
+[1m[37m[41mE37: No write since last change (add ! to override)[0m"Xwrofile" [24;12H[K[24;1H
+[33mline   21:[0m
+[1m[37m[41mE504: "Xwrofile" is read-only (cannot override: "W" in 'cpoptions')[0m
+[1m[37m[41mE37: No write since last change (add ! to override)00:14 Executing Test_write_readonly_dir()
+00:14 Executing Test_write_utf16()
+[0m"Xw16file" [24;12H[K[24;12H[converted][New] 1L, 6B written00:15 Executing Test_write_with_deferred_delete()
+00:15 Executing Test_write_with_xattr_support()
+00:15 Executing Test_writefile()
+
+[1m[37m[41mError detected while processing command line..script L:/src28/testdir/runtest.v[0m
+[23;80H[1m[37m[41mi[24;1Hm[666]..function RunTheTest[65]..Test_writefile:[0m
+[33mline   14:[0m
+[1m[37m[41mE475: Invalid argument: writefile() first argument must be a List or a Blob00:15 Executing Test_writefile_autowrite()
+[0m[24;53H[K[24;1H"Xa" [New][24;11H[K[24;6H[K[24;6H[New] 1L, 5B written"Xb[24;12H[K[24;1H
+[1m[37m[41mError detected while processing command line..script L:/src28/testdir/runtest.v[0m
+[23;80H[1m[37m[41mi[24;1Hm[666]..function RunTheTest[65]..Test_writefile_autowrite:[0m
+[33mline    8:[0m
+[1m[37m[41mE37: No write since last change (add ! to override)[0m"Xb" [24;6H[K[24;6H[New] 1L, 5B written"XX[24;12H[K00:16 Executing Test_writefile_autowrite_nowrite()
+[24;1H
+4 buffers wiped out"Xa" [New][24;11H[K[24;3HXa00:17 Executing Test_writefile_fails_conversion()
+
+4 buffers wiped out"Xwfcfil"[24;11H[K[24;11H[unix] 2L, 18B[24;11H[K[24;1H
+[1m[37m[41mError detected while processing command line..script L:/src28/testdir/runtest.v[0m
+[23;80H[1m[37m[41mi[24;1Hm[666]..function RunTheTest[65]..Test_writefile_fails_conversion:[0m
+[33mline   13:[0m
+[1m[37m[41m"Xwfcfil" E513: Write error, conversion failed (make 'fenc' empty to override)[0m
+[1m[37m[41mWARNING: Original file may be lost or damaged[0m
+[1m[37m[41mdon't quit the editor until the file is successfully written![0m[22;1H"Xwfcfil" [22;11H[K[23;1H[K[24;1H[K[23;1H[33mline   20:00:18 Executing Test_writefile_fails_conversion2()
+[0m
+[1m[37m[41m"Xwfcfil" E513: Write error, conversion failed (make 'fenc' empty to override)[0m
+2 buffers wiped out
+2 buffers wiped out"Xwf2con"[24;11H[K00:19 Executing Test_writefile_fails_gently()
+[24;11H[unix] 2L, 18B
+[1m[37m[41mError detected while processing command line..script L:/src28/testdir/runtest.v[0m
+[23;80H[1m[37m[41mi[24;1Hm[666]..function RunTheTest[65]..Test_writefile_fails_gently:[0m
+[33mline    1:[0m
+[1m[37m[41mE730: Using a List as a String[0m
+[33mline    5:[0m
+[1m[37m[41mE730: Using a List as a String[0m
+[33mline    9:[0m
+[1m[37m[41mE730: Using a List as a String[0m
+[33mline   13:[0m
+[1m[37m[41mE730: Using a List as a String00:19 Executing Test_writefile_ignore_regexp_error()
+[0m
+"Xt[z-a]est.txt"00:20 Executing Test_writefile_sync_arg()
+00:20 Executing Test_writefile_sync_dev_stdout()
+ [converted][New] 0L, 0B written"test_writefile.res" [New][24;27H[K[24;22H[K[24;22H[converted][New] 0L, 0B written
+[34m^[[0m[1mExecuted 35 tests[24;47Hin  20.870000 seconds[34m^[[0m[0m"messages" [New][24;18H[K[24;12H[K[24;12H[converted][New] 57L, 3340B written[>5h[0m

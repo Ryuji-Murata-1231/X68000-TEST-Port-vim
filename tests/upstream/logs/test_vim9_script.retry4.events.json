@@ -1,0 +1,1191 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_vim9_comment_not_compiled()",
+      "Test_invalid_sid()",
+      "Test_error_in_nested_function()",
+      "Test_mapping_line_number()",
+      "Test_while_loop_in_script()",
+      "Test_option_set()",
+      "Test_defer_after_exception()",
+      "Test_try_ends_in_return()",
+      "Test_unreachable_after_if_basic()",
+      "Test_script_var_in_autocmd()",
+      "Test_nocatch_throw_silenced()",
+      "Test_if_elseif_else_fails()",
+      "Test_vim9script_mix()",
+      "Test_has_func_shortcircuit()",
+      "Test_block_failure()",
+      "Test_skip_elseif_dead_branch()",
+      "Test_multikey_dict_in_block()",
+      "Test_interrupt_loop()",
+      "Test_misplaced_type()",
+      "Test_throw_in_nested_try()",
+      "Test_defer_invalid_func_arg()",
+      "Test_echo_uninit_variables()",
+      "Test_skipped_redir()",
+      "Test_nested_autocmd_block_in_def()",
+      "Test_try_catch_match()",
+      "Test_fixed_size_list()",
+      "Test_vim9script_reload_delfunc()",
+      "Test_g_variable_not_shadowed_by_function()",
+      "Test_string_reduce_error_funccal()",
+      "Test_for_loop()",
+      "Test_lambda_split()",
+      "Test_for_loop_script_var()",
+      "Test_execute_cmd()",
+      "Test_defer_lambda_func()",
+      "Test_if_else_func_using_var()",
+      "Test_try_catch_nested()",
+      "Test_reject_declaration()",
+      "Test_silent_list_errors()",
+      "Test_substitute_cmd()",
+      "Test_echowindow_cmd()",
+      "Test_method_call_with_list_arg()",
+      "Test_script_var_gone_when_sourced_twice()",
+      "Test_no_redraw_when_restoring_cpo()",
+      "Test_if_cond_shortcircuit_skip_indexing()",
+      "Test_for_empty_line_after_lambda()",
+      "Test_block()",
+      "Test_shortened_invalid_vim9()",
+      "Test_nocatch_return_in_try()",
+      "Test_invalid_range()",
+      "Test_while_skipped_block()",
+      "Test_try_catch_twice()",
+      "Test_command_block_heredoc()",
+      "Test_echoerr_cmd()",
+      "Test_unknown_type_in_typecast()",
+      "Test_delfunction()",
+      "Test_block_local_vars_with_func()",
+      "Test_while_loop_fails()",
+      "Test_if_const_expr_fails()",
+      "Test_call_stack_string()",
+      "Test_script_var_scope()",
+      "Test_finish()",
+      "Test_block_in_a_string()",
+      "Test_script_var_shadows_function()",
+      "Test_while_loop()",
+      "Test_abort_after_error()",
+      "Test_eval_lambda_block()",
+      "Test_execute_finish()",
+      "Test_for_outside_of_function()",
+      "Test_for_skipped_block()",
+      "Test_builtin_fullcommand()",
+      "Test_white_space_after_command()",
+      "Test_error_in_catch()",
+      "Test_throw_line_number()",
+      "Test_vim9_copen()",
+      "Test_error_in_autoload_script()",
+      "Test_vim9script_reload_lambda_def_func()",
+      "Test_catch_exception_in_callback()",
+      "Test_free_type_before_use()",
+      "Test_if_elseif_else()",
+      "Test_try_catch_skipped()",
+      "Test_restoring_cpo()",
+      "Test_script_var_shadows_command()",
+      "Test_function_shadows_script_var()",
+      "Test_unreachable_after_if_finally()",
+      "Test_def_line_starting_with_string_not_heredoc()",
+      "Test_too_many_nested_blocks()",
+      "Test_forward_declaration()",
+      "Test_try_in_catch()",
+      "Test_defer_lambda_funcref()",
+      "Test_vim9script_feature()",
+      "Test_automatic_line_continuation()",
+      "Test_echoerr_cmd_vimscript()",
+      "Test_define_global_closure_in_loops()",
+      "Test_skip_elseif_with_has_in_dead_branch()",
+      "Test_if_const_expr()",
+      "Test_echoconsole_cmd()",
+      "Test_len_func_shortcircuit()",
+      "Test_echomsg_cmd()",
+      "Test_multidefer_with_exception()",
+      "Test_no_insert_xit()",
+      "Test_continue_in_try_in_while()",
+      "Test_try_catch_fails()",
+      "Test_defer_invalid_func()",
+      "Test_throw_vimscript()",
+      "Test_throw_skipped()",
+      "Test_statusline_syntax()",
+      "Test_script_namespace()",
+      "Test_for_loop_with_try_continue()",
+      "Test_vim9script_fails()",
+      "Test_script_wrong_type()",
+      "Test_list_vimscript()",
+      "Test_cexpr_vimscript()",
+      "Test_execute_cmd_vimscript()",
+      "Test_vim9_comment_gui()",
+      "Test_echomsg_cmd_vimscript()",
+      "Test_type_func_with_void()",
+      "Test_defer_skipped()",
+      "Test_unreachable_after_if_trycatch()",
+      "Test_vim9script_call_wrong_type()",
+      "Test_for_loop_unpack()",
+      "Test_xxx_echoerr_line_number()",
+      "Test_lock_script_var()",
+      "Test_func_redefine_fails()",
+      "Test_unreachable_after()",
+      "Test_nested_if()",
+      "Test_try_var_decl()",
+      "Test_unset_any_variable()",
+      "Test_source_func_script_var()",
+      "Test_defer_non_existing_func()",
+      "Test_for_loop_fails()",
+      "Test_option_set_line_number()",
+      "Test_invalid_type_in_for()",
+      "Test_block_command_with_comment()",
+      "Test_for_loop_list_of_lists()",
+      "Test_debug_running_out_of_lines()",
+      "Test_block_local_vars()",
+      "Test_refer_funcref_instr_after_realloc()",
+      "Test_if_false_elseif_true_still_takes_elseif()",
+      "Test_defer_func_without_paren()",
+      "Test_func_redefine_error()",
+      "Test_range_no_colon()",
+      "Test_range_only()",
+      "Test_command_block()",
+      "Test_unsupported_commands()",
+      "Test_define_func_at_command_line()",
+      "Test_block_var_override_with_script_var()",
+      "Test_autocommand_block()",
+      "Test_unreachable_after_if_nested()",
+      "Test_const_bang()",
+      "Test_error_in_autoload_script_foldexpr()",
+      "Test_vim9script_reload_delvar()",
+      "Test_ambiguous_command_error()",
+      "Test_for_stmt_space_before_type()",
+      "Test_autocmd_trailing_curly_no_block_in_def()",
+      "Test_invoke_normal_in_visual_mode()",
+      "Test_break_in_try_in_for()",
+      "Test_unreachable_after_if_loop()",
+      "Test_for_loop_with_closure_after_another_loop()",
+      "Test_const()",
+      "Test_option_modifier()",
+      "Test_try_catch_throw()",
+      "Test_g_variable_shadow_multi_context()",
+      "Test_cnext_works_in_catch()",
+      "Test_profile_with_lambda()",
+      "Test_null_values()",
+      "Test_declare_script_var_in_func()",
+      "Test_vim9_comment()",
+      "Test_debug_with_lambda()",
+      "Test_vim9script_not_global()",
+      "Test_for_loop_with_closure()",
+      "Test_echo_cmd()",
+      "Test_no_unknown_error_after_error()",
+      "Test_wrong_type()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_has_func_shortcircuit()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_has_func_shortcircuit()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_if_cond_shortcircuit_skip_indexing()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_if_cond_shortcircuit_skip_indexing()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_if_const_expr()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_if_const_expr()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_if_const_expr_fails()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_if_const_expr_fails()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_if_else_func_using_var()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_if_else_func_using_var()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_if_elseif_else()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_if_elseif_else()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_if_elseif_else_fails()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_if_elseif_else_fails()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_if_false_elseif_true_still_takes_elseif()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_if_false_elseif_true_still_takes_elseif()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_interrupt_loop()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_interrupt_loop()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_invalid_range()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_invalid_range()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_invalid_sid()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_invalid_sid()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_invalid_sid(): Vim(call):E484: Can't open file Xdidit @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_invalid_sid, line 4"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_invalid_type_in_for()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_invalid_type_in_for()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_invoke_normal_in_visual_mode()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_invoke_normal_in_visual_mode()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_lambda_split()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_lambda_split()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_len_func_shortcircuit()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_len_func_shortcircuit()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_list_vimscript()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_list_vimscript()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_lock_script_var()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_lock_script_var()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_mapping_line_number()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_mapping_line_number()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_method_call_with_list_arg()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_method_call_with_list_arg()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_misplaced_type()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_misplaced_type(): cannot make screendumps",
+    "test": "Test_misplaced_type()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_multidefer_with_exception()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_multidefer_with_exception()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_multikey_dict_in_block()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_multikey_dict_in_block()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_nested_autocmd_block_in_def()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_nested_autocmd_block_in_def()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_nested_if()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_nested_if()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_no_insert_xit()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_no_insert_xit()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_no_redraw_when_restoring_cpo()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_no_redraw_when_restoring_cpo(): cannot make screendumps",
+    "test": "Test_no_redraw_when_restoring_cpo()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_no_unknown_error_after_error()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_no_unknown_error_after_error(): not unix of missing +job feature",
+    "test": "Test_no_unknown_error_after_error()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_nocatch_return_in_try()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_nocatch_return_in_try()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_nocatch_throw_silenced()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_nocatch_throw_silenced()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_null_values()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_null_values()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_option_modifier()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_option_modifier()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_option_set()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_option_set()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_option_set_line_number()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_option_set_line_number()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_profile_with_lambda()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_profile_with_lambda(): profile feature missing",
+    "test": "Test_profile_with_lambda()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_range_no_colon()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_range_no_colon()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_range_only()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_range_only()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_refer_funcref_instr_after_realloc()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_refer_funcref_instr_after_realloc()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_reject_declaration()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_reject_declaration(): cannot make screendumps",
+    "test": "Test_reject_declaration()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_restoring_cpo()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_restoring_cpo()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_restoring_cpo(): Vim(call):E484: Can't open file Xdone @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_restoring_cpo, line 4"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_script_namespace()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_script_namespace()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_script_var_gone_when_sourced_twice()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_script_var_gone_when_sourced_twice()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_script_var_in_autocmd()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_script_var_in_autocmd()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_script_var_scope()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_script_var_scope()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_script_var_shadows_command()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_script_var_shadows_command()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_script_var_shadows_function()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_script_var_shadows_function()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_script_wrong_type()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_script_wrong_type()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_shortened_invalid_vim9()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_shortened_invalid_vim9()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_silent_list_errors()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_silent_list_errors()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_skip_elseif_dead_branch()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_skip_elseif_dead_branch()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_skip_elseif_with_has_in_dead_branch()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_skip_elseif_with_has_in_dead_branch()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_skipped_redir()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_skipped_redir()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_source_func_script_var()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_source_func_script_var()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_statusline_syntax()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_statusline_syntax()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_string_reduce_error_funccal()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_string_reduce_error_funccal(): requires an ASAN build",
+    "test": "Test_string_reduce_error_funccal()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_substitute_cmd()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_substitute_cmd()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_throw_in_nested_try()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_throw_in_nested_try()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_throw_line_number()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_throw_line_number()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_throw_skipped()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_throw_skipped()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_throw_vimscript()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_throw_vimscript()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_too_many_nested_blocks()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_too_many_nested_blocks()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_try_catch_fails()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_try_catch_fails()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_try_catch_match()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_try_catch_match()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_try_catch_nested()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_try_catch_nested()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_try_catch_skipped()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_try_catch_skipped()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_try_catch_throw()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_try_catch_throw()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_try_catch_twice()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_try_catch_twice()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_try_ends_in_return()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_try_ends_in_return()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_try_in_catch()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_try_in_catch()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_try_var_decl()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_try_var_decl()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_type_func_with_void()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_type_func_with_void()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_unknown_type_in_typecast()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_unknown_type_in_typecast()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_unreachable_after()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_unreachable_after()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_unreachable_after_if_basic()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_unreachable_after_if_basic()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_unreachable_after_if_finally()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_unreachable_after_if_finally()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_unreachable_after_if_loop()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_unreachable_after_if_loop()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_unreachable_after_if_nested()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_unreachable_after_if_nested()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_unreachable_after_if_trycatch()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_unreachable_after_if_trycatch()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_unset_any_variable()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_unset_any_variable()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_unsupported_commands()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_unsupported_commands()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_vim9_comment()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_vim9_comment()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_vim9_comment_gui()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_vim9_comment_gui(): cannot start the GUI",
+    "test": "Test_vim9_comment_gui()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_vim9_comment_not_compiled()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_vim9_comment_not_compiled()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_vim9_copen()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_vim9_copen()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_vim9script_call_wrong_type()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_vim9script_call_wrong_type()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_vim9script_fails()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_vim9script_fails()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_vim9script_feature()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_vim9script_feature()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_vim9script_mix()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_vim9script_mix()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_vim9script_not_global()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_vim9script_not_global()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_vim9script_reload_delfunc()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_vim9script_reload_delfunc()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_vim9script_reload_delvar()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_vim9script_reload_delvar()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_vim9script_reload_lambda_def_func()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_vim9script_reload_lambda_def_func(): timers feature missing",
+    "test": "Test_vim9script_reload_lambda_def_func()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_while_loop()",
+    "event": "begin"
+  }
+]

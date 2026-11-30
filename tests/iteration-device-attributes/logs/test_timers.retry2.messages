@@ -1,0 +1,24 @@
+
+
+From test_timers.vim:
+Test_nocatch_timer_garbage_collect() matches $TEST_SKIP_PAT
+Executed Test_timer_catch_error()                  in   0.190000 seconds
+    Skipped
+Executed Test_timer_changing_function_list()       in   0.040000 seconds
+Executed Test_timer_delete_myself()                in   0.070000 seconds
+    Skipped
+Executed Test_timer_error_in_timer_callback()      in   0.030000 seconds
+Executed Test_timer_errors()                       in   0.140000 seconds
+Executed Test_timer_errors_are_independent()       in   0.110000 seconds
+Executed Test_timer_ex_mode()                      in   0.140000 seconds
+Executed Test_timer_garbage_collect()              in   0.050000 seconds
+Executed Test_timer_getchar_zero()                 in   0.090000 seconds
+Executed Test_timer_info()                         in   0.110000 seconds
+Filtered 1 tests with $TEST_FILTER and $TEST_SKIP_PAT
+Executed 10 tests                        in   2.110000 seconds
+1 FAILED:
+Found errors in Test_timer_input_in_timer():
+
+Test caused Vim to exit: Test_timer_input_in_timer()
+SKIPPED Test_timer_changing_function_list(): cannot run Vim in a terminal window
+SKIPPED Test_timer_error_in_timer_callback(): cannot run Vim in a terminal window

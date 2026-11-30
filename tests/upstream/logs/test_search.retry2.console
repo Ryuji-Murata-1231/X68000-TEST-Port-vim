@@ -1,0 +1,83 @@
+[0m[H[2J[>5l[31;1H"test_search.vim" [unix] 2501L, 75941BExecuting Test_search_undefined_behaviour()
+Executing Test_search_undefined_behaviour2()
+Executing Test_search_visual_area_linewise()
+/\%'<[31;1H[K[31;1H/\%'>[31;1H[K[31;1H/\%'<[31;1H[K[31;1H/\%'>Executing Test_search_with_invalid_range()
+
+[7msearch hit BOTTOM, continuing at TOPExecuting Test_search_with_last_substitute_pat()
+[0m[>5h[31;1HExecuting Test_search_with_no_last_pat()
+[31;1H[31;1HExecuting Test_searchc()
+Executing Test_searchcount_maxcount_cached()
+Executing Test_searchdecl()
+Executing Test_searchforward_var()
+[>5l[31;1H/foo [31;6H[K[31;1H?Executing Test_searchpair()
+Executing Test_searchpair_errors()
+ " cursor here
+ " cursor here
+[7msearch hit BOTTOM, continuing at TOPError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_searchpair_errors:[0m
+line    1:
+[7mE730: Using a List as a String[0m
+line    2:
+[7mE729: Using a Funcref as a String[0m
+line    3:
+[7mE731: Using a Dictionary as a String[0m
+line    4:
+[7mE475: Invalid argument: flags[0m
+line    5:
+[7mE475: Invalid argument: -99[0m
+line    7:
+[7mE475: Invalid argument: e[0m
+line    8:
+[7mE475: Invalid argument: snExecuting Test_searchpair_leak()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_searchpair_leak:[0m
+line    5:
+[7mE15: Invalid expression: " 2"Executing Test_searchpair_skip()
+Executing Test_searchpair_timeout()
+Executing Test_searchpair_timeout_with_skip()
+[0m
+foo
+foo
+foo
+foo
+foo"../evalfunc.c" [New]Executing Test_searchpairpos()
+Executing Test_searchpairpos_errors()
+
+ " cursor here
+ " cursor here
+[7msearch hit BOTTOM, continuing at TOP[0m2 buffers wiped out[31;20H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_searchpairpos_errors:[0m
+line    1:
+[7mE730: Using a List as a String[0m
+line    2:
+[7mE729: Using a Funcref as a String[0m
+line    3:
+[7mE731: Using a Dictionary as a String[0m
+line    4:
+[7mE475: Invalid argument: flags[0m
+line    5:
+[7mE475: Invalid argument: -99[0m
+line    7:
+[7mE475: Invalid argument: e[0m
+line    8:
+[7mE475: Invalid argument: snExecuting Test_subst_word_under_cursor()
+[0m[31;86H/[31;1H[K[31;1H/LongName[31;86H:[31;1H[K[31;1H:%s/xxx/"[31;9H[K[31;9HSomeLongName/g3 substitutions on 1 lineExecuting Test_use_sub_pat()
+Executing Test_word_under_cursor_after_match()
+
+[7msearch hit BOTTOM, continuing at TOP[0m[31;86H/[31;1H[K[31;1H/foo"[31;5H[K[31;5Hbar[7msearch hit BOTTOM, continuing at TOPError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[699]..function FinishTesting[3]..Delete_Xtest_Files:[0m
+line   12:
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/v968816/0"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/v968816/1"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/v968816/2"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/v968816/3"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/v968816/4"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/v968816/5"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/v968816/6"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/v968816/7"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/v968816/8"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/v968816/9"[0m[31;69H[K[31;1H"test.log" [New][31;17H[K[31;12H[K[31;12H[New] 13L, 1495B written
+Executed 21 tests
+5 FAILED:"messages" [New][31;12H[K[31;12H[New] 106L, 5883B written[>5h[0m

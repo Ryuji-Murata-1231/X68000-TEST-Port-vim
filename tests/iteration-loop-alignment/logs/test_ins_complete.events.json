@@ -1,0 +1,1758 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_omni_dash()",
+      "Test_complete_add_onechar()",
+      "Test_mapped_ctrl_n_during_complete_function()",
+      "Test_complete_from_unlistedbuf()",
+      "Test_scriptlocal_autoload_func()",
+      "Test_issue_7021()",
+      "Test_ins_complete_invalid_byte()",
+      "Test_cpt_func_callback()",
+      "Test_complete_multiline_marks()",
+      "Test_fuzzy_select_item_when_acl()",
+      "Test_pum_with_folds_two_tabs()",
+      "Test_completefunc_first_call_complete_add()",
+      "Test_complete_func_startcol_redo()",
+      "Test_ins_complete_dedup()",
+      "Test_ins_completeslash()",
+      "Test_pum_position_with_concealed_match()",
+      "Test_omnifunc_callback()",
+      "Test_complete_cpt_func_setglobal()",
+      "Test_CompleteDoneDictNoUserData()",
+      "Test_complete_unloaded_buf_refresh_always()",
+      "Test_complete_with_longest()",
+      "Test_complete_info_completed()",
+      "Test_complete_wholeline()",
+      "Test_compl_feedkeys()",
+      "Test_autocompletedelay()",
+      "Test_recursive_complete_func()",
+      "Test_CompleteDone_vevent_keys()",
+      "Test_autocomplete_longest()",
+      "Test_completeopt_buffer_local()",
+      "Test_longest_preinsert_accept()",
+      "Test_complete_overrun()",
+      "Test_omni_throw()",
+      "Test_complete_across_line()",
+      "Test_complete_fuzzy_match_tie()",
+      "Test_complete_item_refresh_always()",
+      "Test_complete_info_user_defined_fn()",
+      "Test_complete_info_auto()",
+      "Test_no_mapping_for_ctrl_x_key()",
+      "Test_nonkeyword_trigger()",
+      "Test_complete_cmdline()",
+      "Test_completefunc_callback()",
+      "Test_complete_included_file_name()",
+      "Test_complete_special_chars()",
+      "Test_complete_with_multiple_function_sources()",
+      "Test_complete_unreadable_thesaurus_file()",
+      "Test_complete_check_mapped_typed_key()",
+      "Test_call_complete_while_filtering()",
+      "Test_complete_fuzzy_resort()",
+      "Test_completeopt_preinsert()",
+      "Test_complete_fuzzy_collect()",
+      "Test_refresh_always_with_fuzzy()",
+      "Test_register_completion()",
+      "Test_complete_local_expansion()",
+      "Test_completefunc_invalid_data()",
+      "Test_complete_wholeline_unlistedbuf()",
+      "Test_complete_fuzzy_keep_order_as_leader_changes()",
+      "Test_completetimeout_autocompletetimeout()",
+      "Test_complete_undo()",
+      "Test_complete_fuzzy_wholeline_no_hang()",
+      "Test_autocompletedelay_longest_preinsert()",
+      "Test_thesaurusfunc_callback()",
+      "Test_ins_register_preinsert_autocomplete()",
+      "Test_complete_changed_complete_info()",
+      "Test_complete_with_cindent()",
+      "Test_complete_fuzzy_collect_multiwin()",
+      "Test_ins_complete_add()",
+      "Test_fuzzy_filenames_compl_autocompl()",
+      "Test_complete_asked_for_during_delay()",
+      "Test_cpt_func_refresh_always_fail()",
+      "Test_pum_stopped_by_timer()",
+      "Test_complete_opt_fuzzy()",
+      "Test_complete_joinspaces()",
+      "Test_CompleteDoneList()",
+      "Test_scroll_info_window()",
+      "Test_complete_cpt_func_changes_complete()",
+      "Test_complete_func_error()",
+      "Test_complete_mbyte_char_add()",
+      "Test_autocomplete_completeopt_preinsert()",
+      "Test_shortmess()",
+      "Test_ins_complete_files_in_path()",
+      "Test_autocompletedelay_ctrl_k()",
+      "Test_CompleteDoneNone()",
+      "Test_completefunc_args()",
+      "Test_complete_wholeline_unloadedbuf()",
+      "Test_completion_with_mapped_ctrl_r()",
+      "Test_pum_position_with_concealed_rl()",
+      "Test_omni_start_invalid_col()",
+      "Test_cpt_multi_func_refresh_always()",
+      "Test_completefunc_leader()",
+      "Test_smartcase_normal_mode()",
+      "Test_tagfunc_wipes_out_buffer()",
+      "Test_ins_complete()",
+      "Test_helptags_autocomplete_timeout()",
+      "Test_complete_info_hlgroup()",
+      "Test_ins_complete_end_of_line()",
+      "Test_pum_position_with_concealed_wrap()",
+      "Test_cfc_with_longest()",
+      "Test_complete_wrapscan()",
+      "Test_z1_complete_no_history()",
+      "Test_CompleteDone_modify()",
+      "Test_scrollbar_on_wide_char()",
+      "Test_CompleteDoneDict()",
+      "Test_autocompletedelay_ctrl_g_U()",
+      "Test_complete_info_index()",
+      "Test_complete_backwards_default()",
+      "Test_complete_append_selected_match_default()",
+      "Test_complete_info_matches()",
+      "Test_complete_items()",
+      "Test_smartcase_longest()",
+      "Test_complete_match_count()",
+      "Test_ins_compl_tag_sft()",
+      "Test_completion_restart()",
+      "Test_cpt_select_item_refresh_always()",
+      "Test_infercase_very_long_line()",
+      "Test_pum_statusline_ruler()",
+      "Test_complete_reginsert()",
+      "Test_completefunc_error()",
+      "Test_complete_smartindent()",
+      "Test_mouse_scroll_move_during_completion()",
+      "Test_autocompletedelay_no_record()",
+      "Test_complete_longest_match()",
+      "Test_CompleteDone_undo()",
+      "Test_autocomplete_with_auto_format()",
+      "Test_pum_with_preview_win()",
+      "Test_completefunc_info()",
+      "Test_complete_long_word()",
+      "Test_complete_spell()",
+      "Test_complete_fuzzy_omnifunc_backspace()",
+      "Test_complete_stop()",
+      "Test_tagfunc_calls_complete()",
+      "Test_autocomplete_preinsert_null_leader()",
+      "Test_complete_from_unloadedbuf()",
+      "Test_nearest_cpt_option()",
+      "Test_autocomplete_trigger()",
+      "Test_complete_info_selected()",
+      "Test_complete_stopinsert_startinsert()",
+      "Test_autocomplete_timer()",
+      "Test_ins_complete_popup_position()",
+      "Test_pum_position_with_concealed_text()",
+      "Test_completefuzzycollect_with_completeslash()",
+      "Test_complete_erase_firstmatch()",
+      "Test_omni_autoload()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_CompleteDoneDict()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_CompleteDoneDict()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_CompleteDoneDictNoUserData()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_CompleteDoneDictNoUserData()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_CompleteDoneList()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_CompleteDoneList()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_CompleteDoneNone()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_CompleteDoneNone()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_CompleteDone_modify()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_CompleteDone_modify()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_CompleteDone_undo()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_CompleteDone_undo()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_CompleteDone_vevent_keys()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_CompleteDone_vevent_keys()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_CompleteDone_vevent_keys line 78: Expected 'Theater' but got ''"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_autocomplete_completeopt_preinsert()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_autocomplete_completeopt_preinsert()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_autocomplete_longest()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_autocomplete_longest()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_autocomplete_preinsert_null_leader()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_autocomplete_preinsert_null_leader()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_autocomplete_timer()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_autocomplete_timer()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_autocomplete_trigger()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_autocomplete_trigger()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_autocomplete_with_auto_format()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_autocomplete_with_auto_format()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_autocompletedelay()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_autocompletedelay(): cannot make screendumps",
+    "test": "Test_autocompletedelay()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_autocompletedelay_ctrl_g_U()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_autocompletedelay_ctrl_g_U()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_autocompletedelay_ctrl_k()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_autocompletedelay_ctrl_k()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_autocompletedelay_longest_preinsert()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_autocompletedelay_longest_preinsert(): cannot make screendumps",
+    "test": "Test_autocompletedelay_longest_preinsert()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_autocompletedelay_no_record()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_autocompletedelay_no_record()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_call_complete_while_filtering()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_call_complete_while_filtering()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_cfc_with_longest()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_cfc_with_longest()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_compl_feedkeys()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_compl_feedkeys()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_across_line()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_across_line()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_add_onechar()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_add_onechar()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_append_selected_match_default()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_append_selected_match_default()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_asked_for_during_delay()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_asked_for_during_delay()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_backwards_default()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_backwards_default()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_changed_complete_info()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_complete_changed_complete_info(): cannot run Vim in a terminal window",
+    "test": "Test_complete_changed_complete_info()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_check_mapped_typed_key()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_check_mapped_typed_key()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_cmdline()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_cmdline()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_cpt_func_changes_complete()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_cpt_func_changes_complete()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_cpt_func_setglobal()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_cpt_func_setglobal()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_erase_firstmatch()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_erase_firstmatch()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_from_unlistedbuf()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_from_unlistedbuf()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_from_unloadedbuf()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_from_unloadedbuf()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_func_error()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_func_error()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_func_startcol_redo()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_func_startcol_redo()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_fuzzy_collect()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_fuzzy_collect()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_fuzzy_collect_multiwin()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_fuzzy_collect_multiwin()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_fuzzy_keep_order_as_leader_changes()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_fuzzy_keep_order_as_leader_changes()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_fuzzy_match_tie()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_fuzzy_match_tie()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_fuzzy_omnifunc_backspace()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_fuzzy_omnifunc_backspace()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_fuzzy_resort()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_fuzzy_resort()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_fuzzy_wholeline_no_hang()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_fuzzy_wholeline_no_hang()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_included_file_name()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_complete_included_file_name(): cannot run Vim in a terminal window",
+    "test": "Test_complete_included_file_name()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_info_auto()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_info_auto()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_info_completed()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_info_completed()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_info_hlgroup()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_info_hlgroup()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_info_index()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_info_index()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_info_matches()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_info_matches()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_info_selected()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_info_selected()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_info_user_defined_fn()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_info_user_defined_fn()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_item_refresh_always()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_item_refresh_always()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_items()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_items()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_joinspaces()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_joinspaces()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_local_expansion()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_local_expansion()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_long_word()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_long_word()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_longest_match()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_longest_match()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_match_count()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_match_count()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_mbyte_char_add()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_mbyte_char_add()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_multiline_marks()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_multiline_marks()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_opt_fuzzy()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_opt_fuzzy()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_overrun()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_overrun()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_reginsert()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_reginsert()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_smartindent()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_smartindent()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_special_chars()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_special_chars()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_spell()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_spell()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_stop()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_stop()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_stopinsert_startinsert()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_stopinsert_startinsert()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_undo()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_undo()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_unloaded_buf_refresh_always()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_unloaded_buf_refresh_always()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_unreadable_thesaurus_file()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_complete_unreadable_thesaurus_file(): only works on Unix",
+    "test": "Test_complete_unreadable_thesaurus_file()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_wholeline()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_wholeline()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_wholeline_unlistedbuf()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_wholeline_unlistedbuf()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_wholeline_unloadedbuf()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_wholeline_unloadedbuf()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_with_cindent()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_with_cindent()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_with_longest()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_with_longest()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_with_multiple_function_sources()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_with_multiple_function_sources()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_complete_wrapscan()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_complete_wrapscan()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_completefunc_args()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_completefunc_args()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_completefunc_callback()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_completefunc_callback()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_completefunc_error()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_completefunc_error()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_completefunc_first_call_complete_add()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_completefunc_first_call_complete_add()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_completefunc_info()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_completefunc_info()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_completefunc_invalid_data()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_completefunc_invalid_data()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_completefunc_leader()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_completefunc_leader()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_completefuzzycollect_with_completeslash()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_completefuzzycollect_with_completeslash(): only works on MS-Windows",
+    "test": "Test_completefuzzycollect_with_completeslash()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_completeopt_buffer_local()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_completeopt_buffer_local()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_completeopt_preinsert()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_completeopt_preinsert()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_completetimeout_autocompletetimeout()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_completetimeout_autocompletetimeout()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_completetimeout_autocompletetimeout line 46: Expected True but got 0",
+      "Caught exception in Test_completetimeout_autocompletetimeout(): Vim(call):E342: Out of memory!  (allocating 69 bytes) @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_completetimeout_autocompletetimeout, line 53"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_completion_restart()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_completion_restart()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_completion_with_mapped_ctrl_r()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_completion_with_mapped_ctrl_r()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_cpt_func_callback()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_cpt_func_callback()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_cpt_func_refresh_always_fail()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_cpt_func_refresh_always_fail()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_cpt_multi_func_refresh_always()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_cpt_multi_func_refresh_always()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_cpt_select_item_refresh_always()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_cpt_select_item_refresh_always()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_fuzzy_filenames_compl_autocompl()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_fuzzy_filenames_compl_autocompl(): cannot make screendumps",
+    "test": "Test_fuzzy_filenames_compl_autocompl()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_fuzzy_select_item_when_acl()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_fuzzy_select_item_when_acl(): cannot make screendumps",
+    "test": "Test_fuzzy_select_item_when_acl()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_helptags_autocomplete_timeout()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_helptags_autocomplete_timeout()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_infercase_very_long_line()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_infercase_very_long_line()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_ins_compl_tag_sft()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_ins_compl_tag_sft()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_ins_complete()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_ins_complete()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_ins_complete_add()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_ins_complete_add()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_ins_complete_dedup()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_ins_complete_dedup()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_ins_complete_end_of_line()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_ins_complete_end_of_line()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_ins_complete_files_in_path()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_ins_complete_files_in_path()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_ins_complete_invalid_byte()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_ins_complete_invalid_byte()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_ins_complete_popup_position()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_ins_complete_popup_position(): cannot make screendumps",
+    "test": "Test_ins_complete_popup_position()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_ins_completeslash()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_ins_completeslash(): only works on MS-Windows",
+    "test": "Test_ins_completeslash()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_ins_register_preinsert_autocomplete()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_ins_register_preinsert_autocomplete()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_issue_7021()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_issue_7021(): only works on MS-Windows",
+    "test": "Test_issue_7021()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_longest_preinsert_accept()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_longest_preinsert_accept()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_mapped_ctrl_n_during_complete_function()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_mapped_ctrl_n_during_complete_function()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_mouse_scroll_move_during_completion()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_mouse_scroll_move_during_completion()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_nearest_cpt_option()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_nearest_cpt_option()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_no_mapping_for_ctrl_x_key()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_no_mapping_for_ctrl_x_key()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_nonkeyword_trigger()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_nonkeyword_trigger()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_omni_autoload()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_omni_autoload()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_omni_dash()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_omni_dash()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_omni_start_invalid_col()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_omni_start_invalid_col()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_omni_start_invalid_col(): Vim(function):E122: Function OmniFunc already exists, add ! to replace it @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_omni_start_invalid_col, line 1"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_omni_throw()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_omni_throw()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_omnifunc_callback()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_omnifunc_callback()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_pum_position_with_concealed_match()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_pum_position_with_concealed_match(): cannot make screendumps",
+    "test": "Test_pum_position_with_concealed_match()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_pum_position_with_concealed_rl()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_pum_position_with_concealed_rl(): cannot make screendumps",
+    "test": "Test_pum_position_with_concealed_rl()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_pum_position_with_concealed_text()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_pum_position_with_concealed_text(): cannot make screendumps",
+    "test": "Test_pum_position_with_concealed_text()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_pum_position_with_concealed_wrap()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_pum_position_with_concealed_wrap(): cannot make screendumps",
+    "test": "Test_pum_position_with_concealed_wrap()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_pum_statusline_ruler()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_pum_statusline_ruler(): cannot make screendumps",
+    "test": "Test_pum_statusline_ruler()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_pum_stopped_by_timer()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_pum_stopped_by_timer(): cannot make screendumps",
+    "test": "Test_pum_stopped_by_timer()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_pum_with_folds_two_tabs()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_pum_with_folds_two_tabs(): cannot make screendumps",
+    "test": "Test_pum_with_folds_two_tabs()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_pum_with_preview_win()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_pum_with_preview_win(): cannot make screendumps",
+    "test": "Test_pum_with_preview_win()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_recursive_complete_func()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_recursive_complete_func()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_refresh_always_with_fuzzy()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_refresh_always_with_fuzzy()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_register_completion()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_register_completion()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_scriptlocal_autoload_func()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_scriptlocal_autoload_func()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_scroll_info_window()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_scroll_info_window()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_scrollbar_on_wide_char()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_scrollbar_on_wide_char(): cannot make screendumps",
+    "test": "Test_scrollbar_on_wide_char()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_shortmess()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_shortmess(): cannot make screendumps",
+    "test": "Test_shortmess()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_smartcase_longest()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_smartcase_longest()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_smartcase_normal_mode()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_smartcase_normal_mode()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_tagfunc_calls_complete()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_tagfunc_calls_complete()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_tagfunc_wipes_out_buffer()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_tagfunc_wipes_out_buffer()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_thesaurusfunc_callback()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_thesaurusfunc_callback()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_z1_complete_no_history()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_z1_complete_no_history()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 3,
+    "pending_errors": [],
+    "done": 142,
+    "skipped": [
+      "SKIPPED Test_autocompletedelay(): cannot make screendumps",
+      "SKIPPED Test_autocompletedelay_longest_preinsert(): cannot make screendumps",
+      "SKIPPED Test_complete_changed_complete_info(): cannot run Vim in a terminal window",
+      "SKIPPED Test_complete_included_file_name(): cannot run Vim in a terminal window",
+      "SKIPPED Test_complete_unreadable_thesaurus_file(): only works on Unix",
+      "SKIPPED Test_completefuzzycollect_with_completeslash(): only works on MS-Windows",
+      "SKIPPED Test_fuzzy_filenames_compl_autocompl(): cannot make screendumps",
+      "SKIPPED Test_fuzzy_select_item_when_acl(): cannot make screendumps",
+      "SKIPPED Test_ins_complete_popup_position(): cannot make screendumps",
+      "SKIPPED Test_ins_completeslash(): only works on MS-Windows",
+      "SKIPPED Test_issue_7021(): only works on MS-Windows",
+      "SKIPPED Test_pum_position_with_concealed_match(): cannot make screendumps",
+      "SKIPPED Test_pum_position_with_concealed_rl(): cannot make screendumps",
+      "SKIPPED Test_pum_position_with_concealed_text(): cannot make screendumps",
+      "SKIPPED Test_pum_position_with_concealed_wrap(): cannot make screendumps",
+      "SKIPPED Test_pum_statusline_ruler(): cannot make screendumps",
+      "SKIPPED Test_pum_stopped_by_timer(): cannot make screendumps",
+      "SKIPPED Test_pum_with_folds_two_tabs(): cannot make screendumps",
+      "SKIPPED Test_pum_with_preview_win(): cannot make screendumps",
+      "SKIPPED Test_scrollbar_on_wide_char(): cannot make screendumps",
+      "SKIPPED Test_shortmess(): cannot make screendumps"
+    ],
+    "errors": [
+      "Found errors in Test_CompleteDone_vevent_keys():",
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_CompleteDone_vevent_keys line 78: Expected 'Theater' but got ''",
+      "Found errors in Test_completetimeout_autocompletetimeout():",
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_completetimeout_autocompletetimeout line 46: Expected True but got 0",
+      "Caught exception in Test_completetimeout_autocompletetimeout(): Vim(call):E342: Out of memory!  (allocating 69 bytes) @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_completetimeout_autocompletetimeout, line 53",
+      "Found errors in Test_omni_start_invalid_col():",
+      "Caught exception in Test_omni_start_invalid_col(): Vim(function):E122: Function OmniFunc already exists, add ! to replace it @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_omni_start_invalid_col, line 1"
+    ],
+    "event": "finish"
+  }
+]

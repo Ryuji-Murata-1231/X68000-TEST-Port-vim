@@ -1,0 +1,9 @@
+
+
+From test_vim9_import.vim:
+Found errors in Test_export_value_sources_autoload_script():
+Caught exception in Test_export_value_sources_autoload_script(): Vim(call):E482: Can't create file Xexportvalue_const1.vim @ command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_export_value_sources_autoload_script, line 9
+Found errors in Test_import_autoload_fails():
+command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_import_autoload_fails[17]..<SNR>9_CheckScriptFailure line 6: ['vim9script', 'import autoload ''/dir/doesNotExist.vim''']: Expected 'E282:' but got 'E1053: Could not import "/dir/doesNotExist.vim"': ['vim9script', 'import autoload ''/dir/doesNotExist.vim''']
+Found errors in Test_vim9_autoload_error():
+Caught exception in Test_vim9_autoload_error(): Vim(call):E484: Can't open file Xdidit @ command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_vim9_autoload_error, line 31

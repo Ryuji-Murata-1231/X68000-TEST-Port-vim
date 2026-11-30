@@ -1,0 +1,209 @@
+[0m[H[2J[>5l[31;1H"test25.in" [unix] 108L, 2025B[1;1HTest character classes in regexp using regexpengine 0, 1, 2.
+
+STARTTEST
+/^start-here/+1
+Y:s/\%#=0\d//g
+p:s/\%#=1\d//g
+p:s/\%#=2\d//g
+p:s/\%#=0[0-9]//g
+p:s/\%#=1[0-9]//g
+p:s/\%#=2[0-9]//g
+p:s/\%#=0\D//g
+p:s/\%#=1\D//g
+p:s/\%#=2\D//g
+p:s/\%#=0[^0-9]//g
+p:s/\%#=1[^0-9]//g
+p:s/\%#=2[^0-9]//g
+p:s/\%#=0\o//g
+p:s/\%#=1\o//g
+p:s/\%#=2\o//g
+p:s/\%#=0[0-7]//g
+p:s/\%#=1[0-7]//g
+p:s/\%#=2[0-7]//g
+p:s/\%#=0\O//g
+p:s/\%#=1\O//g
+p:s/\%#=2\O//g
+p:s/\%#=0[^0-7]//g
+p:s/\%#=1[^0-7]//g
+p:s/\%#=2[^0-7]//g
+p:s/\%#=0\x//g
+p:s/\%#=1\x//g[31;79H1,1[31;93HTop[>5h[1;1H[>5l[31;1H[K[31;1H:s[>5het cp[>5l[>5h[1;1H[>5l[31;1H[K[31;1H:[>5hmap dotest /^STARTTEST^^Mj:set ff=unix cpo-=A^^M:.,/ENDTEST/-1w! Xdotest^^M:set ff& cpo+=A^^Mnj0:s
+[30;96Ho[31;1H! Xdotest^^Mdotest[>5l[0m[1;1HTest character classes in regexp using regexpengine 0, 1, 2.[1;61H[K[2;1H[K[3;1HSTARTTEST[3;10H[K[4;1H/^start-here/+1[4;16H[K[5;1HY:s/\%#=0\d//g[5;15H[K[6;1Hp:s/\%#=1\d//g[6;15H[K[7;1Hp:s/\%#=2\d//g[7;15H[K[8;1Hp:s/\%#=0[0-9]//g[8;18H[K[9;1Hp:s/\%#=1[0-9]//g[9;18H[K[10;1Hp:s/\%#=2[0-9]//g[10;18H[K[11;1Hp:s/\%#=0\D//g[11;15H[K[12;1Hp:s/\%#=1\D//g[12;15H[K[13;1Hp:s/\%#=2\D//g[13;15H[K[14;1Hp:s/\%#=0[^0-9]//g[14;19H[K[15;1Hp:s/\%#=1[^0-9]//g[15;19H[K[16;1Hp:s/\%#=2[^0-9]//g[16;19H[K[17;1Hp:s/\%#=0\o//g[17;15H[K[18;1Hp:s/\%#=1\o//g[18;15H[K[19;1Hp:s/\%#=2\o//g[19;15H[K[20;1Hp:s/\%#=0[0-7]//g[20;18H[K[21;1Hp:s/\%#=1[0-7]//g[21;18H[K[22;1Hp:s/\%#=2[0-7]//g[22;18H[K[23;1Hp:s/\%#=0\O//g[23;15H[K[24;1Hp:s/\%#=1\O//g[24;15H[K[25;1Hp:s/\%#=2\O//g[25;15H[K[26;1Hp:s/\%#=0[^0-7]//g[26;19H[K[27;1Hp:s/\%#=1[^0-7]//g[27;19H[K[28;1Hp:s/\%#=2[^0-7]//g[28;19H[K[29;1Hp:s/\%#=0\x//g[29;15H[K[30;1Hp:s/\%#=1\x//g[30;15H[K[31;1H[K[>5h[1;1H[>5l[31;1H/^STARTTEST[>5h[3;1H
+[>5l[31;1H[K[31;1H:set ff=unix cpo-=A[>5h[4;1H[>5l[31;1H[K[31;1H:.,/ENDTEST/-1w! Xdotest"Xdotest" [31;11H[K[31;11H[unix format] 101 lines, 1850 bytes written[4;1H[>5h[>5l[31;1H[K[31;1H:set ff& cpo+=A[>5h[4;1H[>5l[31;1H/ENDTEST[31;10H[K[31;1H[1;1Hp:s/\%#=2\l//g[1;16H[K[2;1Hp:s/\%#=0[a-z]//g
+p:s/\%#=1[a-z]//g
+p:s/\%#=2[a-z]//g
+p[5;11HL[6;11HL[7;11HL[8;11H^a-z]//g[9;11H^a-z]//g[10;11H^a-z]//g[11;11Hu[12;11Hu[13;11Hu[14;11HA-Z]//g[14;18H[K[15;11HA-Z]//g[15;18H[K[16;11HA-Z]//g[16;18H[K[17;11HU[18;11HU[19;11HU[20;11H^A-Z]//g[21;11H^A-Z]//g[22;11H^A-Z]//g[23;11H%204l^\t...//g[24;11H%205l^\t...//g[25;11H%206l^\t...//g
+:/^start-here/+1,$wq! test.out
+ENDTEST[27;8H[K[28;1H[K[29;1Hstart-here[29;11H[K[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[27;1H
+[>5l[31;1H[K[31;1H:so! Xdotest[28;1H[>5h[>5l[31;1H[K[31;1H/[>5h^start-here/+1[>5l[30;8H[>5h[>5l[31;1H[K[31;1H:[>5hs/\%#=0\d//g[>5l10 substitutions on 1 line[30;29H:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[30;85H[K[>5h[>5l[30;9H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=1\d//g[>5l10 substitutions on 1 line[30;29H:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[30;85H[K[>5h[>5l[30;9H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=2\d//g[>5l10 substitutions on 1 line[30;29H:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[30;85H[K[>5h[>5l[30;9H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=0[0-9]//g[>5l10 substitutions on 1 line[30;29H:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[30;85H[K[>5h[>5l[30;9H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=1[0-9]//g[>5l10 substitutions on 1 line[30;29H:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[30;85H[K[>5h[>5l[30;9H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=2[0-9]//g[>5l10 substitutions on 1 line[30;29H:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[30;85H[K[>5h[>5l[30;9H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=0\D//g[>5l70 substitutions on 1 line[30;1H0123456789[30;11H[K[>5h[>5l[30;1H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=1\D//g[>5l70 substitutions on 1 line[30;1H0123456789[30;11H[K[>5h[>5l[30;1H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=2\D//g[>5l70 substitutions on 1 line[30;1H0123456789[30;11H[K[>5h[>5l[30;1H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=0[^0-9]//g[>5l70 substitutions on 1 line[30;1H0123456789[30;11H[K[>5h[>5l[30;1H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=1[^0-9]//g[>5l70 substitutions on 1 line[30;1H0123456789[30;11H[K[>5h[>5l[30;1H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=2[^0-9]//g[>5l70 substitutions on 1 line[30;1H0123456789[30;11H[K[>5h[>5l[30;1H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=0\o//g[>5l8 substitutions on 1 line[30;29H89:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[30;87H[K[>5h[>5l[30;9H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=1\o//g[>5l8 substitutions on 1 line[30;29H89:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[30;87H[K[>5h[>5l[30;9H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=2\o//g[>5l8 substitutions on 1 line[30;29H89:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[30;87H[K[>5h[>5l[30;9H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=0[0-7]//g[>5l8 substitutions on 1 line[30;29H89:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[30;87H[K[>5h[>5l[30;9H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=1[0-7]//g[>5l8 substitutions on 1 line[30;29H89:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[30;87H[K[>5h[>5l[30;9H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=2[0-7]//g[>5l8 substitutions on 1 line[30;29H89:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[30;87H[K[>5h[>5l[30;9H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=0\O//g[>5l72 substitutions on 1 line[30;1H01234567[30;9H[K[>5h[>5l[30;1H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=1\O//g[>5l72 substitutions on 1 line[30;1H01234567[30;9H[K[>5h[>5l[30;1H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=2\O//g[>5l72 substitutions on 1 line[30;1H01234567[30;9H[K[>5h[>5l[30;1H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=0[^0-7]//g[>5l72 substitutions on 1 line[30;1H01234567[30;9H[K[>5h[>5l[30;1H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=1[^0-7]//g[>5l72 substitutions on 1 line[30;1H01234567[30;9H[K[>5h[>5l[30;1H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=2[^0-7]//g[>5l72 substitutions on 1 line[30;1H01234567[30;9H[K[>5h[>5l[30;1H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=0\x//g[>5l22 substitutions on 1 line[30;29H:;<=>?@GHIXYZ[\]^_`ghiwxyz{|}~^?~@‚›¦±¼ÇÓ|[30;73H[K[>5h[>5l[30;9H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=1\x//g[>5l22 substitutions on 1 line[30;29H:;<=>?@GHIXYZ[\]^_`ghiwxyz{|}~^?~@‚›¦±¼ÇÓ|[30;73H[K[>5h[>5l[30;9H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=2\x//g[>5l22 substitutions on 1 line[30;29H:;<=>?@GHIXYZ[\]^_`ghiwxyz{|}~^?~@‚›¦±¼ÇÓ|[30;73H[K[>5h[>5l[30;9H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=0[0-9A-Fa-f]//g[>5l22 substitutions on 1 line[30;29H:;<=>?@GHIXYZ[\]^_`ghiwxyz{|}~^?~@‚›¦±¼ÇÓ|[30;73H[K[>5h[>5l[30;9H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=1[0-9A-Fa-f]//g[>5l22 substitutions on 1 line[30;29H:;<=>?@GHIXYZ[\]^_`ghiwxyz{|}~^?~@‚›¦±¼ÇÓ|[30;73H[K[>5h[>5l[30;9H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=2[0-9A-Fa-f]//g[>5l22 substitutions on 1 line[30;29H:;<=>?@GHIXYZ[\]^_`ghiwxyz{|}~^?~@‚›¦±¼ÇÓ|[30;73H[K[>5h[>5l[30;9H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=0\X//g[>5l58 substitutions on 1 line[30;1H0123456789ABCDEFabcdef[30;23H[K[>5h[>5l[30;1H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=1\X//g[>5l58 substitutions on 1 line[30;1H0123456789ABCDEFabcdef[30;23H[K[>5h[>5l[30;1H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=2\X//g[>5l58 substitutions on 1 line[30;1H0123456789ABCDEFabcdef[30;23H[K[>5h[>5l[30;1H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=0[^0-9A-Fa-f]//g[>5l58 substitutions on 1 line[30;1H0123456789ABCDEFabcdef[30;23H[K[>5h[>5l[30;1H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=1[^0-9A-Fa-f]//g[>5l58 substitutions on 1 line[30;1H0123456789ABCDEFabcdef[30;23H[K[>5h[>5l[30;1H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=2[^0-9A-Fa-f]//g[>5l58 substitutions on 1 line[30;1H0123456789ABCDEFabcdef[30;23H[K[>5h[>5l[30;1H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=0\w//g[>5l36 substitutions on 1 line[30;29H:;<=>?@[\]^`{|}~^?~@‚›¦±¼ÇÓ|i[30;59H[K[>5h[>5l[30;9H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=1\w//g[>5l36 substitutions on 1 line[30;29H:;<=>?@[\]^`{|}~^?~@‚›¦±¼ÇÓ|i[30;59H[K[>5h[>5l[30;9H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=2\w//g[>5l36 substitutions on 1 line[30;29H:;<=>?@[\]^`{|}~^?~@‚›¦±¼ÇÓ|i[30;59H[K[>5h[>5l[30;9H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=0[0-9A-Za-z_]//g[>5l36 substitutions on 1 line[30;29H:;<=>?@[\]^`{|}~^?~@‚›¦±¼ÇÓ|i[30;59H[K[>5h[>5l[30;9H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=1[0-9A-Za-z_]//g[>5l36 substitutions on 1 line[30;29H:;<=>?@[\]^`{|}~^?~@‚›¦±¼ÇÓ|i[30;59H[K[>5h[>5l[30;9H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=2[0-9A-Za-z_]//g[>5l36 substitutions on 1 line[30;29H:;<=>?@[\]^`{|}~^?~@‚›¦±¼ÇÓ|i[30;59H[K[>5h[>5l[30;9H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=0\W//g[>5l44 substitutions on 1 line[30;1H0123456789ABCDEFGHIXYZ_abcdefghiwxyz[30;37H[K[>5h[>5l[30;1H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=1\W//g[>5l44 substitutions on 1 line[30;1H0123456789ABCDEFGHIXYZ_abcdefghiwxyz[30;37H[K[>5h[>5l[30;1H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=2\W//g[>5l44 substitutions on 1 line[30;1H0123456789ABCDEFGHIXYZ_abcdefghiwxyz[30;37H[K[>5h[>5l[30;1H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=0[^0-9A-Za-z_]//g[>5l44 substitutions on 1 line[30;1H0123456789ABCDEFGHIXYZ_abcdefghiwxyz[30;37H[K[>5h[>5l[30;1H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=1[^0-9A-Za-z_]//g[>5l44 substitutions on 1 line[30;1H0123456789ABCDEFGHIXYZ_abcdefghiwxyz[30;37H[K[>5h[>5l[30;1H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=2[^0-9A-Za-z_]//g[>5l44 substitutions on 1 line[30;1H0123456789ABCDEFGHIXYZ_abcdefghiwxyz[30;37H[K[>5h[>5l[30;1H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=0\h//g[>5l26 substitutions on 1 line[30;46H[\]^`{|}~^?~@‚›¦±¼ÇÓ|i[30;69H[K[>5h[>5l[30;9H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=1\h//g[>5l26 substitutions on 1 line[30;46H[\]^`{|}~^?~@‚›¦±¼ÇÓ|i[30;69H[K[>5h[>5l[30;9H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=2\h//g[>5l26 substitutions on 1 line[30;46H[\]^`{|}~^?~@‚›¦±¼ÇÓ|i[30;69H[K[>5h[>5l[30;9H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=0[A-Za-z_]//g[>5l26 substitutions on 1 line[30;46H[\]^`{|}~^?~@‚›¦±¼ÇÓ|i[30;69H[K[>5h[>5l[30;9H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=1[A-Za-z_]//g[>5l26 substitutions on 1 line[30;46H[\]^`{|}~^?~@‚›¦±¼ÇÓ|i[30;69H[K[>5h[>5l[30;9H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=2[A-Za-z_]//g[>5l26 substitutions on 1 line[30;46H[\]^`{|}~^?~@‚›¦±¼ÇÓ|i[30;69H[K[>5h[>5l[30;9H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=0\H//g[>5l54 substitutions on 1 line[30;1HABCDEFGHIXYZ_abcdefghiwxyz[30;27H[K[>5h[>5l[30;1H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=1\H//g[>5l54 substitutions on 1 line[30;1HABCDEFGHIXYZ_abcdefghiwxyz[30;27H[K[>5h[>5l[30;1H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=2\H//g[>5l54 substitutions on 1 line[30;1HABCDEFGHIXYZ_abcdefghiwxyz[30;27H[K[>5h[>5l[30;1H[>5h[>5l
+
+[30;1H        ^L^M !"#$%&'()#+'-./0123456789:;<=>?@ABCDEFGHIXYZ[\]^_`abcdefghiwxyz{|}~^?~@‚›¦±¼ÇÓ|i[>5h[30;9H[>5l
+:[>5hs/\%#=

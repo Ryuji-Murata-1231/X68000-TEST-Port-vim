@@ -1,0 +1,36 @@
+
+
+From test_spell.vim:
+Executed Test_compl_with_CTRL_X_CTRL_K_using_spell() in   1.420000 seconds
+Executed Test_compl_with_CTRL_X_s()                in  10.450000 seconds
+Executed Test_curswant()                           in   1.440000 seconds
+Executed Test_region_error()                       in   0.120000 seconds
+Executed Test_spell_camelcase()                    in   1.410000 seconds
+    Skipped
+Executed Test_spell_compatible()                   in   0.100000 seconds
+Executed Test_spell_dump_word_length()             in   8.640000 seconds
+Executed Test_spell_file_missing()                 in   1.570000 seconds
+Executed Test_spell_file_missing_bwipe()           in   0.170000 seconds
+Executed Test_spell_file_missing_z_equal()         in   0.110000 seconds
+Executed Test_spell_good_word_invalid()            in   9.530000 seconds
+Executed Test_spell_good_word_slash()              in   1.290000 seconds
+Executed Test_spell_long_word()                    in   1.330000 seconds
+    Skipped
+Executed Test_spell_screendump()                   in   0.090000 seconds
+    Skipped
+Executed Test_spell_screendump_spellcap()          in   0.100000 seconds
+Executed Test_spellbadword()                       in   1.380000 seconds
+Executed 16 tests                        in  86.730000 seconds
+3 FAILED:
+Found errors in Test_compl_with_CTRL_X_s():
+command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_compl_with_CTRL_X_s line 6: Expected ['Theater'] but got ['Cheater']
+Caught exception in Test_compl_with_CTRL_X_s(): Vim(call):E121: Undefined variable: g:msg @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_compl_with_CTRL_X_s, line 7
+Found errors in Test_spell_camelcase():
+command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_spell_camelcase line 14: Expected ['', ''] but got ['Http', 'local']
+Found errors in Test_spelldump():
+Test timed out: Test_spelldump() after 45 seconds
+
+Test caused Vim to exit: Test_spelldump()
+SKIPPED Test_spell_compatible(): cannot make screendumps
+SKIPPED Test_spell_screendump(): cannot make screendumps
+SKIPPED Test_spell_screendump_spellcap(): cannot make screendumps

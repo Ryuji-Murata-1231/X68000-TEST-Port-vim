@@ -1,0 +1,46 @@
+
+
+From test_regexp_latin.vim:
+Executed Test_backref()                            in   0.060000 seconds
+Executed Test_column_success_failure()             in   0.080000 seconds
+Executed Test_compare_column_matchstr()            in   0.040000 seconds
+Executed Test_compare_columns()                    in   0.050000 seconds
+Executed Test_eow_with_optional()                  in   0.050000 seconds
+Executed Test_equivalence_re1()                    in  21.300000 seconds
+Executed Test_equivalence_re2()                    in  23.410000 seconds
+Executed Test_get_equi_class()                     in   0.030000 seconds
+Executed Test_lookbehind_across_line()             in   0.050000 seconds
+Executed Test_lookbehind_large_limit()             in   0.110000 seconds
+Executed Test_matching_curpos()                    in  11.470000 seconds
+Executed Test_matching_marks()                     in   0.170000 seconds
+Executed Test_matching_pos()                       in   0.250000 seconds
+Executed Test_matching_visual_area()               in   0.070000 seconds
+Executed Test_matchstr_with_ze()                   in   0.050000 seconds
+Executed Test_multi_failure()                      in   0.060000 seconds
+Executed Test_nested_backrefs()                    in   0.070000 seconds
+Executed Test_out_of_memory()                      in   2.810000 seconds
+Executed Test_pattern_compile_speed()              in   6.220000 seconds
+Executed Test_range_with_newline()                 in   0.100000 seconds
+Executed Test_recognize_char_class_old_engine()    in   0.090000 seconds
+Executed Test_recursive_addstate()                 in   3.970000 seconds
+Executed Test_recursive_substitute()               in   0.090000 seconds
+Executed Test_recursive_substitute_expr()          in   0.090000 seconds
+Executed Test_regexp_error()                       in   0.190000 seconds
+Executed Test_regexp_last_subst_string()           in   0.080000 seconds
+Executed Test_regexp_multiline_pat()               in   5.410000 seconds
+Executed Test_regexp_recursion_limit()             in   1.250000 seconds
+Executed Test_regexp_single_line_pat()             in  38.910000 seconds
+Executed Test_rex_init()                           in   0.080000 seconds
+Executed Test_start_end_of_buffer_match()          in   0.090000 seconds
+Executed Test_using_invalid_visual_position()      in   0.030000 seconds
+Executed Test_using_mark_position()                in   0.060000 seconds
+Executed Test_using_two_engines_pattern()          in   0.090000 seconds
+Executed Test_using_visual_position()              in   0.040000 seconds
+Executed Test_ze_before_zs()                       in   0.040000 seconds
+Executed 36 tests                        in 121.920000 seconds
+2 FAILED:
+Found errors in Test_pattern_compile_speed():
+Caught exception in Test_pattern_compile_speed(): Vim(set):E342: Out of memory!  (allocating 5318496 bytes) @ command line..script L:/src7/testdir/runtest.vim[666]..function RunTheTest[65]..Test_pattern_compile_speed, line 6
+Found errors in Test_regexp_recursion_limit():
+command line..script L:/src7/testdir/runtest.vim[666]..function RunTheTest[65]..Test_regexp_recursion_limit line 2: command did not fail: call matchstr('x', '%#=2' .. nested)
+command line..script L:/src7/testdir/runtest.vim[666]..function RunTheTest[65]..Test_regexp_recursion_limit line 3: command did not fail: call matchstr('x', '%#=1' .. nested)

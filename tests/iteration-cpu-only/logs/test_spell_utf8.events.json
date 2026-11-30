@@ -1,0 +1,236 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_check_for_valid_word()",
+      "Test_spellfile_value()",
+      "Test_spell_basic()",
+      "Test_spell_sal_and_addition()",
+      "Test_spell_affix_flags()",
+      "Test_spell_affix()",
+      "Test_no_crash_with_weird_text()",
+      "Test_spell_prefixes()",
+      "Test_spellfile_long_sal_rule()",
+      "Test_spell_NOSLITSUGS()",
+      "Test_check_empty_line()",
+      "Test_spell_Numbers()",
+      "Test_word_index()",
+      "Test_spell_compound()",
+      "Test_spell_suggest_too_long()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_check_empty_line()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_check_empty_line()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_check_empty_line(): Vim(set):E759: Format error in spell file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_check_empty_line[2]..E:/X68_DEV/projects/vim/t/runtime/spell/en.utf-8.spl"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_check_for_valid_word()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_check_for_valid_word()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_no_crash_with_weird_text()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_no_crash_with_weird_text()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_no_crash_with_weird_text(): Vim(normal):E759: Format error in spell file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_no_crash_with_weird_text[11]..E:/X68_DEV/projects/vim/t/runtime/spell/en.utf-8.spl"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_spell_NOSLITSUGS()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_spell_NOSLITSUGS()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_spell_Numbers()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_spell_Numbers()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_spell_Numbers(): Vim(set):E759: Format error in spell file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_spell_Numbers[1]..LoadAffAndDic[7]..Xtest.utf-8.spl"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_spell_affix()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_spell_affix()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_spell_affix_flags()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_spell_affix_flags()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_spell_basic()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_spell_basic()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_spell_basic[2]..RunGoodBad line 4: Expected ['Comment', 'deol', 'déôr', 'input', 'OK', 'output', 'outputs', 'outtest', 'put', 'puts', 'test', 'testen', 'testn', 'the end', 'uk', 'wrong'] but got ['Comment', 'deol', 'déôr', 'input', 'OK', 'output', 'outputs', 'outtest', 'puts', 'test', 'testen', 'testn', 'the end', 'uk', 'wrong']",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_spell_basic[2]..RunGoodBad line 6: Expected [['bad', ['put', 'uk', 'OK']], ['inputs', ['input', 'puts', 'outputs']], ['comment', ['Comment', 'outtest', 'the end']], ['ok', ['OK', 'uk', 'put']], ['Ok', ['OK', 'Uk', 'Put']], ['test', ['Test', 'testn', 'testen']], ['déôl', ['deol', 'déôr', 'test']], ['end', ['put', 'uk', 'test']], ['the', ['put', 'uk', 'test']]] but got [['bad', ['uk', 'OK', 'deol']], ['inputs', ['input', 'puts', 'outputs']], ['comment', ['Comment', 'outtest', 'testen']], ['ok', ['OK', 'uk', 'deol']], ['Ok', ['OK', 'Uk', 'Deol']], ['test', ['Test', 'testn', 'testen']], ['déôl', ['deol', 'déôr', 'test']], ['end', ['uk', 'test', 'OK']], ['the', ['uk', 'test', 'OK']]]"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_spell_compound()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_spell_compound()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_spell_prefixes()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_spell_prefixes()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_spell_prefixes(): Vim(set):E759: Format error in spell file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_spell_prefixes[1]..LoadAffAndDic[7]..Xtest.utf-8.spl"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_spell_sal_and_addition()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_spell_sal_and_addition()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_spell_sal_and_addition(): Vim(set):E759: Format error in spell file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_spell_sal_and_addition[38]..E:/X68_DEV/projects/vim/t/runtime/spell/en.utf-8.spl"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_spell_suggest_too_long()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_spell_suggest_too_long()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_spell_suggest_too_long(): Vim(normal):E759: Format error in spell file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_spell_suggest_too_long[4]..E:/X68_DEV/projects/vim/t/runtime/spell/en.utf-8.spl"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_spellfile_long_sal_rule()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_spellfile_long_sal_rule()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_spellfile_long_sal_rule(): Vim(set):E759: Format error in spell file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_spellfile_long_sal_rule[8]..E:/X68_DEV/projects/vim/t/runtime/spell/en.utf-8.spl"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_spellfile_value()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_spellfile_value()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_word_index()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_word_index()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_word_index(): Vim(spellgood):E759: Format error in spell file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_word_index[3]..E:/X68_DEV/projects/vim/t/runtime/spell/en.utf-8.spl"
+    ],
+    "event": "end"
+  },
+  {
+    "fail": 9,
+    "pending_errors": [],
+    "done": 15,
+    "skipped": [],
+    "errors": [
+      "Found errors in Test_check_empty_line():",
+      "Caught exception in Test_check_empty_line(): Vim(set):E759: Format error in spell file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_check_empty_line[2]..E:/X68_DEV/projects/vim/t/runtime/spell/en.utf-8.spl",
+      "Found errors in Test_no_crash_with_weird_text():",
+      "Caught exception in Test_no_crash_with_weird_text(): Vim(normal):E759: Format error in spell file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_no_crash_with_weird_text[11]..E:/X68_DEV/projects/vim/t/runtime/spell/en.utf-8.spl",
+      "Found errors in Test_spell_Numbers():",
+      "Caught exception in Test_spell_Numbers(): Vim(set):E759: Format error in spell file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_spell_Numbers[1]..LoadAffAndDic[7]..Xtest.utf-8.spl",
+      "Found errors in Test_spell_basic():",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_spell_basic[2]..RunGoodBad line 4: Expected ['Comment', 'deol', 'déôr', 'input', 'OK', 'output', 'outputs', 'outtest', 'put', 'puts', 'test', 'testen', 'testn', 'the end', 'uk', 'wrong'] but got ['Comment', 'deol', 'déôr', 'input', 'OK', 'output', 'outputs', 'outtest', 'puts', 'test', 'testen', 'testn', 'the end', 'uk', 'wrong']",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_spell_basic[2]..RunGoodBad line 6: Expected [['bad', ['put', 'uk', 'OK']], ['inputs', ['input', 'puts', 'outputs']], ['comment', ['Comment', 'outtest', 'the end']], ['ok', ['OK', 'uk', 'put']], ['Ok', ['OK', 'Uk', 'Put']], ['test', ['Test', 'testn', 'testen']], ['déôl', ['deol', 'déôr', 'test']], ['end', ['put', 'uk', 'test']], ['the', ['put', 'uk', 'test']]] but got [['bad', ['uk', 'OK', 'deol']], ['inputs', ['input', 'puts', 'outputs']], ['comment', ['Comment', 'outtest', 'testen']], ['ok', ['OK', 'uk', 'deol']], ['Ok', ['OK', 'Uk', 'Deol']], ['test', ['Test', 'testn', 'testen']], ['déôl', ['deol', 'déôr', 'test']], ['end', ['uk', 'test', 'OK']], ['the', ['uk', 'test', 'OK']]]",
+      "Found errors in Test_spell_prefixes():",
+      "Caught exception in Test_spell_prefixes(): Vim(set):E759: Format error in spell file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_spell_prefixes[1]..LoadAffAndDic[7]..Xtest.utf-8.spl",
+      "Found errors in Test_spell_sal_and_addition():",
+      "Caught exception in Test_spell_sal_and_addition(): Vim(set):E759: Format error in spell file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_spell_sal_and_addition[38]..E:/X68_DEV/projects/vim/t/runtime/spell/en.utf-8.spl",
+      "Found errors in Test_spell_suggest_too_long():",
+      "Caught exception in Test_spell_suggest_too_long(): Vim(normal):E759: Format error in spell file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_spell_suggest_too_long[4]..E:/X68_DEV/projects/vim/t/runtime/spell/en.utf-8.spl",
+      "Found errors in Test_spellfile_long_sal_rule():",
+      "Caught exception in Test_spellfile_long_sal_rule(): Vim(set):E759: Format error in spell file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_spellfile_long_sal_rule[8]..E:/X68_DEV/projects/vim/t/runtime/spell/en.utf-8.spl",
+      "Found errors in Test_word_index():",
+      "Caught exception in Test_word_index(): Vim(spellgood):E759: Format error in spell file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_word_index[3]..E:/X68_DEV/projects/vim/t/runtime/spell/en.utf-8.spl"
+    ],
+    "event": "finish"
+  }
+]

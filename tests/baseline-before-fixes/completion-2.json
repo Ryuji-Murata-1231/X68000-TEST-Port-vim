@@ -1,0 +1,451 @@
+[
+  {
+    "file": "test_writefile.vim",
+    "attempt": 2,
+    "exit_code": 0,
+    "elapsed": 12.803,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_write_file_mtime()",
+          "Test_write_autocmd_unloadbuf_lockmark()",
+          "Test_write_pipe_to_cmd()",
+          "Test_write_defer_delete_chdir()",
+          "Test_write_file_encoding()",
+          "Test_writefile_fails_gently()",
+          "Test_write_quit_split()",
+          "Test_write_acwrite_error()",
+          "Test_backupcopy_auto_restrictive_umask()",
+          "Test_writefile_ignore_regexp_error()",
+          "Test_writefile()",
+          "Test_write_readonly_dir()",
+          "Test_write_readonly()",
+          "Test_patchmode()",
+          "Test_nowrite_quit_split()",
+          "Test_read_write_bin()",
+          "Test_write_invalid_encoding()",
+          "Test_write_BufWritePre_cd_away()",
+          "Test_writefile_sync_dev_stdout()",
+          "Test_write_with_deferred_delete()",
+          "Test_wq_quitpre_autocommand()",
+          "Test_writefile_fails_conversion()",
+          "Test_write_backup_symlink()",
+          "Test_writefile_sync_arg()",
+          "Test_backupcopy()",
+          "Test_writefile_autowrite_nowrite()",
+          "Test_write_errors()",
+          "Test_write_utf16()",
+          "Test_readwrite_file_with_bom()",
+          "Test_write_binary_file()",
+          "Test_write_with_xattr_support()",
+          "Test_saveas()",
+          "Test_writefile_autowrite()",
+          "Test_write_autocmd_add_remove_lines()",
+          "Test_writefile_fails_conversion2()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_patchmode()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_patchmode()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_read_write_bin()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_read_write_bin()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_readwrite_file_with_bom()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_readwrite_file_with_bom()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_saveas()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_saveas()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_wq_quitpre_autocommand()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_wq_quitpre_autocommand()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_write_BufWritePre_cd_away()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_write_BufWritePre_cd_away()",
+        "skipped": false,
+        "errors": [
+          "Caught exception in Test_write_BufWritePre_cd_away(): Vim(cd):E344: Can't find directory \"Xcdaway\" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src/testdir6/runtest.vim[646]..function RunTheTest[64]..Test_write_BufWritePre_cd_away, line 4"
+        ],
+        "event": "end"
+      },
+      {
+        "test": "Test_write_acwrite_error()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_write_acwrite_error()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_write_autocmd_add_remove_lines()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_write_autocmd_add_remove_lines()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_write_autocmd_unloadbuf_lockmark()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_write_autocmd_unloadbuf_lockmark()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_write_backup_symlink()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_write_backup_symlink()",
+        "skipped": false,
+        "errors": [
+          "command line..script E:/X68_DEV/projects/vim/t/src/testdir6/runtest.vim[646]..function RunTheTest[64]..Test_write_backup_symlink line 11: Expected 'link' but got 'file'",
+          "command line..script E:/X68_DEV/projects/vim/t/src/testdir6/runtest.vim[646]..function RunTheTest[64]..Test_write_backup_symlink line 12: Expected 'Xwbsfile' but got 'Xwbsfile.bak'",
+          "command line..script E:/X68_DEV/projects/vim/t/src/testdir6/runtest.vim[646]..function RunTheTest[64]..Test_write_backup_symlink line 16: Expected True but got 0"
+        ],
+        "event": "end"
+      },
+      {
+        "test": "Test_write_binary_file()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_write_binary_file()",
+        "skipped": false,
+        "errors": [
+          "command line..script E:/X68_DEV/projects/vim/t/src/testdir6/runtest.vim[646]..function RunTheTest[64]..Test_write_binary_file line 10: Expected 0z6161610A but got 0z6161610D.0A"
+        ],
+        "event": "end"
+      },
+      {
+        "test": "Test_write_defer_delete_chdir()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_write_defer_delete_chdir()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_write_errors()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_write_errors()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_write_file_encoding()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_write_file_encoding(): only works on MS-Windows",
+        "test": "Test_write_file_encoding()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_write_file_mtime()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_write_file_mtime(): cannot run Vim in a terminal window",
+        "test": "Test_write_file_mtime()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_write_invalid_encoding()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_write_invalid_encoding()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_write_pipe_to_cmd()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_write_pipe_to_cmd()",
+        "skipped": false,
+        "errors": [
+          "Caught exception in Test_write_pipe_to_cmd(): Vim(call):E484: Can't open file Xptfile @ command line..script E:/X68_DEV/projects/vim/t/src/testdir6/runtest.vim[646]..function RunTheTest[64]..Test_write_pipe_to_cmd, line 5"
+        ],
+        "event": "end"
+      },
+      {
+        "test": "Test_write_quit_split()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_write_quit_split()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_write_readonly()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_write_readonly()",
+        "skipped": false,
+        "errors": [
+          "Caught exception in Test_write_readonly(): Vim(write):E207: Can't delete backup file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir6/runtest.vim[646]..function RunTheTest[64]..Test_write_readonly, line 11"
+        ],
+        "event": "end"
+      },
+      {
+        "test": "Test_write_readonly_dir()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_write_readonly_dir()",
+        "skipped": false,
+        "errors": [
+          "Caught exception in Test_write_readonly_dir(): Vim(elseif):E282: Cannot read from \"E:/X68_DEV/projects/vim/t/src/testdir6/v971498/1\" @ command line..script E:/X68_DEV/projects/vim/t/src/testdir6/runtest.vim[646]..function RunTheTest[64]..Test_write_readonly_dir[4]..CheckNotRoot[1]..IsRoot, line 3"
+        ],
+        "event": "end"
+      },
+      {
+        "test": "Test_write_utf16()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_write_utf16()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_write_with_deferred_delete()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_write_with_deferred_delete()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_write_with_xattr_support()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_write_with_xattr_support(): only works on Linux",
+        "test": "Test_write_with_xattr_support()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_writefile()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_writefile()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_writefile_autowrite()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_writefile_autowrite()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_writefile_autowrite_nowrite()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_writefile_autowrite_nowrite()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_writefile_fails_conversion()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_writefile_fails_conversion(): iconv feature missing",
+        "test": "Test_writefile_fails_conversion()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_writefile_fails_conversion2()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_writefile_fails_conversion2(): iconv feature missing",
+        "test": "Test_writefile_fails_conversion2()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_writefile_fails_gently()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_writefile_fails_gently()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_writefile_ignore_regexp_error()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_writefile_ignore_regexp_error()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_writefile_sync_arg()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_writefile_sync_arg()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_writefile_sync_dev_stdout()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_writefile_sync_dev_stdout(): /dev/stdout is not writable",
+        "test": "Test_writefile_sync_dev_stdout()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 6,
+        "pending_errors": [],
+        "done": 32,
+        "skipped": [
+          "SKIPPED Test_write_file_encoding(): only works on MS-Windows",
+          "SKIPPED Test_write_file_mtime(): cannot run Vim in a terminal window",
+          "SKIPPED Test_write_with_xattr_support(): only works on Linux",
+          "SKIPPED Test_writefile_fails_conversion(): iconv feature missing",
+          "SKIPPED Test_writefile_fails_conversion2(): iconv feature missing",
+          "SKIPPED Test_writefile_sync_dev_stdout(): /dev/stdout is not writable"
+        ],
+        "errors": [
+          "Found errors in Test_write_BufWritePre_cd_away():",
+          "Caught exception in Test_write_BufWritePre_cd_away(): Vim(cd):E344: Can't find directory \"Xcdaway\" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src/testdir6/runtest.vim[646]..function RunTheTest[64]..Test_write_BufWritePre_cd_away, line 4",
+          "Found errors in Test_write_backup_symlink():",
+          "command line..script E:/X68_DEV/projects/vim/t/src/testdir6/runtest.vim[646]..function RunTheTest[64]..Test_write_backup_symlink line 11: Expected 'link' but got 'file'",
+          "command line..script E:/X68_DEV/projects/vim/t/src/testdir6/runtest.vim[646]..function RunTheTest[64]..Test_write_backup_symlink line 12: Expected 'Xwbsfile' but got 'Xwbsfile.bak'",
+          "command line..script E:/X68_DEV/projects/vim/t/src/testdir6/runtest.vim[646]..function RunTheTest[64]..Test_write_backup_symlink line 16: Expected True but got 0",
+          "Found errors in Test_write_binary_file():",
+          "command line..script E:/X68_DEV/projects/vim/t/src/testdir6/runtest.vim[646]..function RunTheTest[64]..Test_write_binary_file line 10: Expected 0z6161610A but got 0z6161610D.0A",
+          "Found errors in Test_write_pipe_to_cmd():",
+          "Caught exception in Test_write_pipe_to_cmd(): Vim(call):E484: Can't open file Xptfile @ command line..script E:/X68_DEV/projects/vim/t/src/testdir6/runtest.vim[646]..function RunTheTest[64]..Test_write_pipe_to_cmd, line 5",
+          "Found errors in Test_write_readonly():",
+          "Caught exception in Test_write_readonly(): Vim(write):E207: Can't delete backup file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir6/runtest.vim[646]..function RunTheTest[64]..Test_write_readonly, line 11",
+          "Found errors in Test_write_readonly_dir():",
+          "Caught exception in Test_write_readonly_dir(): Vim(elseif):E282: Cannot read from \"E:/X68_DEV/projects/vim/t/src/testdir6/v971498/1\" @ command line..script E:/X68_DEV/projects/vim/t/src/testdir6/runtest.vim[646]..function RunTheTest[64]..Test_write_readonly_dir[4]..CheckNotRoot[1]..IsRoot, line 3"
+        ],
+        "event": "finish"
+      }
+    ],
+    "res": false,
+    "messages": "\r\n\r\nFrom test_writefile.vim:\r\nTest_backupcopy() matches $TEST_SKIP_PAT\r\nTest_backupcopy_auto_restrictive_umask() matches $TEST_SKIP_PAT\r\nTest_nowrite_quit_split() matches $TEST_SKIP_PAT\r\nExecuted Test_patchmode()\r\nExecuted Test_read_write_bin()\r\nExecuted Test_readwrite_file_with_bom()\r\nExecuted Test_saveas()\r\nExecuted Test_wq_quitpre_autocommand()\r\nExecuted Test_write_BufWritePre_cd_away()\r\nExecuted Test_write_acwrite_error()\r\nFound swap files: ['./.Xwaefile.swp']\r\nExecuted Test_write_autocmd_add_remove_lines()\r\nExecuted Test_write_autocmd_unloadbuf_lockmark()\r\nExecuted Test_write_backup_symlink()\r\nExecuted Test_write_binary_file()\r\nExecuted Test_write_defer_delete_chdir()\r\nExecuted Test_write_errors()\r\n    Skipped\r\nExecuted Test_write_file_encoding()\r\n    Skipped\r\nExecuted Test_write_file_mtime()\r\nExecuted Test_write_invalid_encoding()\r\nFound swap files: ['./.Xiefile.swp']\r\nExecuted Test_write_pipe_to_cmd()\r\nExecuted Test_write_quit_split()\r\nExecuted Test_write_readonly()\r\nFound swap files: ['./.4913.swp', './.5036.swp']\r\nExecuted Test_write_readonly_dir()\r\nFound swap files: ['./.4913.swp', './.5036.swp']\r\nExecuted Test_write_utf16()\r\nFound swap files: ['./.4913.swp', './.5036.swp']\r\nExecuted Test_write_with_deferred_delete()\r\nFound swap files: ['./.4913.swp', './.5036.swp']\r\n    Skipped\r\nExecuted Test_write_with_xattr_support()\r\nExecuted Test_writefile()\r\nFound swap files: ['./.4913.swp', './.5036.swp']\r\nExecuted Test_writefile_autowrite()\r\nFound swap files: ['./.4913.swp', './.5036.swp']\r\nExecuted Test_writefile_autowrite_nowrite()\r\nFound swap files: ['./.4913.swp', './.5036.swp']\r\n    Skipped\r\nExecuted Test_writefile_fails_conversion()\r\n    Skipped\r\nExecuted Test_writefile_fails_conversion2()\r\nExecuted Test_writefile_fails_gently()\r\nFound swap files: ['./.4913.swp', './.5036.swp']\r\nExecuted Test_writefile_ignore_regexp_error()\r\nFound swap files: ['./.4913.swp', './.5036.swp']\r\nExecuted Test_writefile_sync_arg()\r\nFound swap files: ['./.4913.swp', './.5036.swp']\r\n    Skipped\r\nExecuted Test_writefile_sync_dev_stdout()\r\nFiltered 3 tests with $TEST_FILTER and $TEST_SKIP_PAT\r\nExecuted 32 tests\r\n6 FAILED:\r\nFound errors in Test_write_BufWritePre_cd_away():\r\nCaught exception in Test_write_BufWritePre_cd_away(): Vim(cd):E344: Can't find directory \"Xcdaway\" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src/testdir6/runtest.vim[646]..function RunTheTest[64]..Test_write_BufWritePre_cd_away, line 4\r\nFound errors in Test_write_backup_symlink():\r\ncommand line..script E:/X68_DEV/projects/vim/t/src/testdir6/runtest.vim[646]..function RunTheTest[64]..Test_write_backup_symlink line 11: Expected 'link' but got 'file'\r\ncommand line..script E:/X68_DEV/projects/vim/t/src/testdir6/runtest.vim[646]..function RunTheTest[64]..Test_write_backup_symlink line 12: Expected 'Xwbsfile' but got 'Xwbsfile.bak'\r\ncommand line..script E:/X68_DEV/projects/vim/t/src/testdir6/runtest.vim[646]..function RunTheTest[64]..Test_write_backup_symlink line 16: Expected True but got 0\r\nFound errors in Test_write_binary_file():\r\ncommand line..script E:/X68_DEV/projects/vim/t/src/testdir6/runtest.vim[646]..function RunTheTest[64]..Test_write_binary_file line 10: Expected 0z6161610A but got 0z6161610D.0A\r\nFound errors in Test_write_pipe_to_cmd():\r\nCaught exception in Test_write_pipe_to_cmd(): Vim(call):E484: Can't open file Xptfile @ command line..script E:/X68_DEV/projects/vim/t/src/testdir6/runtest.vim[646]..function RunTheTest[64]..Test_write_pipe_to_cmd, line 5\r\nFound errors in Test_write_readonly():\r\nCaught exception in Test_write_readonly(): Vim(write):E207: Can't delete backup file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir6/runtest.vim[646]..function RunTheTest[64]..Test_write_readonly, line 11\r\nFound errors in Test_write_readonly_dir():\r\nCaught exception in Test_write_readonly_dir(): Vim(elseif):E282: Cannot read from \"E:/X68_DEV/projects/vim/t/src/testdir6/v971498/1\" @ command line..script E:/X68_DEV/projects/vim/t/src/testdir6/runtest.vim[646]..function RunTheTest[64]..Test_write_readonly_dir[4]..CheckNotRoot[1]..IsRoot, line 3\r\nSKIPPED Test_write_file_encoding(): only works on MS-Windows\r\nSKIPPED Test_write_file_mtime(): cannot run Vim in a terminal window\r\nSKIPPED Test_write_with_xattr_support(): only works on Linux\r\nSKIPPED Test_writefile_fails_conversion(): iconv feature missing\r\nSKIPPED Test_writefile_fails_conversion2(): iconv feature missing\r\nSKIPPED Test_writefile_sync_dev_stdout(): /dev/stdout is not writable\r\n",
+    "test.log": "\r\n\r\nFrom test_writefile.vim:\r\nFound errors in Test_write_BufWritePre_cd_away():\r\nCaught exception in Test_write_BufWritePre_cd_away(): Vim(cd):E344: Can't find directory \"Xcdaway\" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src/testdir6/runtest.vim[646]..function RunTheTest[64]..Test_write_BufWritePre_cd_away, line 4\r\nFound errors in Test_write_backup_symlink():\r\ncommand line..script E:/X68_DEV/projects/vim/t/src/testdir6/runtest.vim[646]..function RunTheTest[64]..Test_write_backup_symlink line 11: Expected 'link' but got 'file'\r\ncommand line..script E:/X68_DEV/projects/vim/t/src/testdir6/runtest.vim[646]..function RunTheTest[64]..Test_write_backup_symlink line 12: Expected 'Xwbsfile' but got 'Xwbsfile.bak'\r\ncommand line..script E:/X68_DEV/projects/vim/t/src/testdir6/runtest.vim[646]..function RunTheTest[64]..Test_write_backup_symlink line 16: Expected True but got 0\r\nFound errors in Test_write_binary_file():\r\ncommand line..script E:/X68_DEV/projects/vim/t/src/testdir6/runtest.vim[646]..function RunTheTest[64]..Test_write_binary_file line 10: Expected 0z6161610A but got 0z6161610D.0A\r\nFound errors in Test_write_pipe_to_cmd():\r\nCaught exception in Test_write_pipe_to_cmd(): Vim(call):E484: Can't open file Xptfile @ command line..script E:/X68_DEV/projects/vim/t/src/testdir6/runtest.vim[646]..function RunTheTest[64]..Test_write_pipe_to_cmd, line 5\r\nFound errors in Test_write_readonly():\r\nCaught exception in Test_write_readonly(): Vim(write):E207: Can't delete backup file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir6/runtest.vim[646]..function RunTheTest[64]..Test_write_readonly, line 11\r\nFound errors in Test_write_readonly_dir():\r\nCaught exception in Test_write_readonly_dir(): Vim(elseif):E282: Cannot read from \"E:/X68_DEV/projects/vim/t/src/testdir6/v971498/1\" @ command line..script E:/X68_DEV/projects/vim/t/src/testdir6/runtest.vim[646]..function RunTheTest[64]..Test_write_readonly_dir[4]..CheckNotRoot[1]..IsRoot, line 3\r\n"
+  }
+]

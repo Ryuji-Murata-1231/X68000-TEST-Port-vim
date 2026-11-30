@@ -1,0 +1,1 @@
+Complete 323-file run. Only Test_vim9_autoload_error failed because the retained parent import contexts left 3.56 MiB of contiguous RAM for the child. This run is NOT green. Original harness, manifest, reports, make exit status and logs are preserved. A new full run uses a separate parent for this unchanged child regression.

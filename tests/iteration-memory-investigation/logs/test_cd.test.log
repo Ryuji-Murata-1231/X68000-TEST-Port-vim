@@ -1,0 +1,18 @@
+
+
+From test_cd.vim:
+Found errors in Test_cd_from_non_existing_dir():
+command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cd_from_non_existing_dir line 12: command did not fail: pwd
+command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cd_from_non_existing_dir line 13: Expected '' but got 'E:/X68_DEV/projects/vim/t/src0/testdir/Xdeleted_dir'
+Found errors in Test_cd_no_arg():
+command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cd_no_arg line 11: Pattern 'E:/X68_DEV/projects/vim/t/src0/testdir' does not match ''
+Found errors in Test_cd_preserve_symlinks_relative_bufname():
+Caught exception in Test_cd_preserve_symlinks_relative_bufname(): Vim(edit):E303: Unable to open swap file for "E:/X68_DEV/projects/vim/t/src0/testdir/Xcdrel/a/foo.txt", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cd_preserve_symlinks_relative_bufname, line 9
+Found errors in Test_cd_shorten_bufname_with_duplicate_slashes():
+Caught exception in Test_cd_shorten_bufname_with_duplicate_slashes(): Vim(new):E303: Unable to open swap file for "Xexistingdir//foo/bar", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cd_shorten_bufname_with_duplicate_slashes, line 3
+Found errors in Test_cd_unknown_dir():
+Caught exception in Test_cd_unknown_dir(): Vim(edit):E303: Unable to open swap file for "Xa/Xb.txt", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cd_unknown_dir, line 4
+Found errors in Test_getcwd_actual_dir():
+Caught exception in Test_getcwd_actual_dir(): Vim(edit):E303: Unable to open swap file for "file.txt", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_getcwd_actual_dir, line 7
+Found errors in Test_lcd_win_execute():
+Caught exception in Test_lcd_win_execute(): Vim(edit):E303: Unable to open swap file for "file", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_lcd_win_execute, line 7

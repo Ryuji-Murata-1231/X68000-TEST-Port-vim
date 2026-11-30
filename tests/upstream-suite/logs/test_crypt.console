@@ -1,0 +1,106 @@
+[0m[H[2J[>5l[24;1H"test_crypt.vim" [unix] 518L, 17014B03:41 Executing Test_crypt_blowfish()
+"Xtest_uncrypt.txt" [New][24;1H[K[24;1H:X
+Warning: Using a weak encryption method; see :help 'cm'
+Enter encryption key: ******
+Enter same key again: ******
+[23;1H"Xtest_uncrypt.txt" [23;21H[K[23;21H[New][blowfish] 3L, 103B written
+:split Xtest_uncrypt.txt"Xtest_uncrypt.txt" [24;21H[K[24;1HNeed encryption key for "Xtest_uncrypt.txt"
+Warning: Using a weak encryption method; see :help 'cm'
+Enter encryption key: ******
+"Xtest_uncrypt.txt" [blowfish] 3L, 103B03:57 Executing Test_crypt_blowfish2()
+[24;22HNew][24;26H[K[24;1H[K[24;1H:X[24;1H[K[24;1HEnter encryption key: ******[24;1H[K[24;1HEnter same key again: ******
+[23;1H"Xtest_uncrypt.txt" [23;21H[K[23;21H[New][blowfish2] 3L, 103B written
+:split Xtest_uncrypt.txt"Xtest_uncrypt.txt" [24;21H[K[24;1HNeed encryption key for "Xtest_uncrypt.txt"
+Enter encryption key: ******
+"Xtest_uncrypt.txt" [blowfish2] 3L, 103B04:09 Executing Test_crypt_key_mismatch()
+[24;8Hmismatch.txt" [New][24;27H[K[24;1H[K[24;1H:X
+Warning: Using a weak encryption method; see :help 'cm'
+Enter encryption key: ******
+Enter same key again: *******
+Keys don't match!
+Enter encryption key: [24;1H[K04:12 Executing Test_crypt_off_by_one()
+04:12 Executing Test_crypt_set_key_changes_buffer()
+[24;1H"Xtest1.txt" [New][24;1H[K[24;1H:X[24;1H[K[24;1HEnter encryption key: ******[24;1H[K[24;1HEnter same key again: ******
+[1m[37m[41mError detected while processing command line..script J:/src4/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_crypt_set_key_changes_buffer:[0m
+[33mline    6:[0m
+[1m[37m[41mE37: No write since last change (add ! to override)[0m"Xtest1.txt" [24;14H[K[24;14H[New][blowfish2] 1L, 9B written
+[33mline    9:[0m
+[1m[37m[41mE89: No write since last change for buffer 8 (add ! to override)[0m"Xtest1.txt" [24;14H[K[24;14H[blowfish2] 1L, 9B written[24;1H[K[24;1H:X[24;1H[K[24;1HEnter encryption key: ******[24;1H[K[24;1HEnter same key again: ******
+[33mline   12:[0m
+[1m[37m[41mE89: No write since last change for buffer 8 (add ! to override)[0m"Xtest1.txt" [24;14H[K[24;14H[blowfish2] 1L, 9B written
+[33mline   18:[0m
+[1m[37m[41mE89: No write since last change for buffer 8 (add ! to override)[0m"Xtest1.txt" [24;14H[K[24;14H[blowfish2] 1L, 9B written04:37 Executing Test_crypt_set_key_disallow_append_subtract()
+[24;7H4" [New][24;15H[K[24;1H
+[1m[37m[41mError detected while processing command line..script J:/src4/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_crypt_set_key_disallow_append_subtract:[0m
+[33mline    7:[0m
+[1m[37m[41mE474: Invalid argument: key-=foo[0m
+[33mline    8:[0m
+[1m[37m[41mE474: Invalid argument: key-=bar[0m
+[33mline    9:[0m
+[1m[37m[41mE474: Invalid argument: key-=foobar[0m
+[33mline   10:[0m
+[1m[37m[41mE474: Invalid argument: key-=test1[0m
+[33mline   15:[0m
+[1m[37m[41mE474: Invalid argument: key+=test2[0m
+[33mline   16:[0m
+[1m[37m[41mE474: Invalid argument: key^=test304:40 Executing Test_crypt_set_key_segfault()
+04:41 Executing Test_crypt_sodium()
+04:41 Executing Test_crypt_sodium_short_body()
+04:41 Executing Test_crypt_sodium_v2()
+04:41 Executing Test_crypt_sodium_v2_startup()
+04:41 Executing Test_crypt_zip()
+[0m"Xtest_uncrypt.txt" [New][24;26H[K[24;1H[K[24;1H:X
+Warning: Using a weak encryption method; see :help 'cm'
+Enter encryption key: ******
+Enter same key again: ******
+[23;1H"Xtest_uncrypt.txt" [23;21H[K[23;21H[New][crypted] 3L, 103B written
+:split Xtest_uncrypt.txt"Xtest_uncrypt.txt" [24;21H[K[24;1HNeed encryption key for "Xtest_uncrypt.txt"
+Warning: Using a weak encryption method; see :help 'cm'
+Enter encryption key: ******
+"Xtest_uncrypt.txt" [crypted] 3L, 103B04:41 Executing Test_encrypt_xchacha20_missing()
+"Xcrypt_sodium_undo.txt" [New][24;31H[K[24;1H
+[1m[37m[41mError detected while processing command line..script J:/src4/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_encrypt_xchacha20_missing:[0m
+[33mline    5:[0m
+[1m[37m[41mE474: Invalid argument: cryptmethod=xchacha20[0m
+[33mline    6:[0m
+[1m[37m[41mE474: Invalid argument: cryptmethod=xchacha20v204:43 Executing Test_head_only_2()
+[0m"Xtest_head.txt" [New][24;23H[K[24;18H[K[24;18H[New] 1L, 17B written[24;1H[K[24;1H:split Xtest_head.txt"Xtest_head.txt" [24;18H[K[24;1HNeed encryption key for "Xtest_head.txt"
+Warning: Using a weak encryption method; see :help 'cm'
+Enter encryption key: ******
+"Xtest_head.txt" [readonly] 1L, 17B04:43 Executing Test_head_only_3()
+[24;19HNew][24;23H[K[24;18H[K[24;18H[New] 1L, 17B written[24;1H[K[24;1H:split Xtest_head.txt"Xtest_head.txt" [24;18H[K[24;1HNeed encryption key for "Xtest_head.txt"
+Enter encryption key: ******
+"Xtest_head.txt" [readonly] 1L, 17B04:44 Executing Test_head_only_4()
+04:44 Executing Test_uncrypt_blowfish()
+[24;8Hstable.txt" [New][24;25H[K[24;20H[K[24;20H[converted][New][noeol][unix] 1L, 80B written[24;1H[K[24;1H:split Xtest_stable.txt"Xtest_stable.txt" [24;20H[K[24;1HNeed encryption key for "Xtest_stable.txt"
+Warning: Using a weak encryption method; see :help 'cm'
+Enter encryption key: ******
+"Xtest_stable.txt" [blowfish][unix] 2L, 27B04:48 Executing Test_uncrypt_blowfish2()
+[24;21HNew][24;25H[K[24;20H[K[24;20H[converted][New][noeol][unix] 1L, 103B written[24;1H[K[24;1H:split Xtest_stable.txt"Xtest_stable.txt" [24;20H[K[24;1HNeed encryption key for "Xtest_stable.txt"
+Enter encryption key: *******
+"Xtest_stable.txt" [blowfish2][unix] 2L, 44B04:53 Executing Test_uncrypt_blowfish2a()
+[24;21HNew][24;25H[K[24;20H[K[24;20H[converted][New][noeol][unix] 1L, 103B written[24;1H[K[24;1H:split Xtest_stable.txt"Xtest_stable.txt" [24;20H[K[24;1HNeed encryption key for "Xtest_stable.txt"
+Enter encryption key: *******
+"Xtest_stable.txt" [blowfish2][unix] 2L, 44B04:57 Executing Test_uncrypt_empty()
+04:57 Executing Test_uncrypt_unknown_method()
+"Xuncrypt_unknown.txt" [New][24;29H[K[24;24H[K[24;24H[converted][New][noeol][unix] 1L, 15B written[24;54H[K[24;24H[K[24;1H
+[1m[37m[41mError detected while processing command line..script J:/src4/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_uncrypt_unknown_method:[0m
+[33mline    7:[0m
+[1m[37m[41mE821: File is encrypted with unknown method[0m
+"Xuncrypt_unknown.txt" [ILLEGAL BYTE in line 1] 1L, 14B04:58 Executing Test_uncrypt_xchacha20()
+04:58 Executing Test_uncrypt_xchacha20_2()
+04:58 Executing Test_uncrypt_xchacha20_3_persistent_undo()
+04:58 Executing Test_uncrypt_xchacha20_invalid()
+04:58 Executing Test_uncrypt_xchacha20v2()
+04:58 Executing Test_uncrypt_xchacha20v2_2()
+04:58 Executing Test_uncrypt_xchacha20v2_custom()
+04:58 Executing Test_uncrypt_zip()
+[24;53H[K[24;3Htest_stable.txt" [New][24;25H[K[24;20H[K[24;20H[converted][New][noeol][unix] 1L, 45B written[24;1H[K[24;1H:split Xtest_stable.txt"Xtest_stable.txt" [24;20H[K[24;1HNeed encryption key for "Xtest_stable.txt"
+Warning: Using a weak encryption method; see :help 'cm'
+Enter encryption key: ******
+"Xtest_stable.txt" [converted][crypted][unix] 2L, 26B[24;53H[K[24;2Htest_crypt.res" [New][24;23H[K[24;18H[K[24;18H[converted][New] 0L, 0B written
+[34m^[[0m[1mExecuted 29 tests[24;47Hin  78.230000 seconds[34m^[[0m[0m"messages" [New][24;18H[K[24;12H[K[24;12H[converted][New] 63L, 3348B written[>5h[0m

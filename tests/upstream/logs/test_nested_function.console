@@ -1,0 +1,21 @@
+[0m[H[2J[>5l[31;1H[7mE303: Unable to open swap file for "test_nested_function.vim", recovery impossible[0m"test_nested_function.vim" [31;28H[KExecuting Test_max_nesting()
+run68 exec error: GVRAM($89d001f4)Ç©ÇÁÇÃì«Ç›çûÇ›Ç≈ÉoÉXÉGÉâÅ[Ç™î≠ê∂ÇµÇ‹ÇµÇΩÅB PC=2249EA
+** EXECUTED INSTRUCTION HISTORY **
+ADDRESS OPCODE                    MNEMONIC
+-------------------------------------------------------
+$000581a6 0800 000e               btst    #14,d0
+$000581aa 672a                    beq.b   $0581D6
+$000581d6 4eb9 0023 0fdc          jsr     $230fdc
+$00230fdc 4eb9 0022 49ba          jsr     $2249ba
+$002249ba 2079 002e a7ee          movea.l $2ea7ee,a0
+$002249c0 b0fc 0000               cmpa.w  #$0,a0
+$002249c4 672a                    beq.b   $2249F0
+$002249c6 2239 002e 4faa          move.l  $2e4faa,d1
+$002249cc 6f18                    ble.b   $2249E6
+$002249e6 4aa8 01be               tst.l   446(a0)
+ÉAÉhÉåÉXÅF$002249ea
+D0-D7=00000000,00000000,00000005,002A1749,00340DC8,0033F028,002A9D67,00000286
+A0-A7=89D00036,0033EC5F,002E0ADC,0033F028,00000004,0033EC5F,001BDE8E,002EBB74
+  PC=002249EA    SR=0004
+$002249ea 6704                    beq.b   $2249F0
+(run68)quit

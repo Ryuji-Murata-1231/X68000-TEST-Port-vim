@@ -1,0 +1,181 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_packadd_completion()",
+      "Test_colorscheme_completion()",
+      "Test_packloadall()",
+      "Test_packadd()",
+      "Test_packadd_start()",
+      "Test_start_autoload()",
+      "Test_packadd_symlink_dir()",
+      "Test_helptags()",
+      "Test_colorscheme()",
+      "Test_packadd_symlink_dir2()",
+      "Test_runtime()",
+      "Test_runtime_completion()",
+      "Test_packadd_noload()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_colorscheme()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_colorscheme()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_colorscheme_completion()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_colorscheme_completion()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_helptags()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_helptags()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_packadd()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_packadd()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_packadd(): Vim(let):E121: Undefined variable: first_after_entry @ command line..script L:/src5/testdir/runtest.vim[666]..function RunTheTest[65]..Test_packadd, line 56"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_packadd_completion()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_packadd_completion()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_packadd_noload()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_packadd_noload()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_packadd_start()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_packadd_start()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_packadd_symlink_dir()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_packadd_symlink_dir(): only works on Unix",
+    "test": "Test_packadd_symlink_dir()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_packadd_symlink_dir2()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_packadd_symlink_dir2(): only works on Unix",
+    "test": "Test_packadd_symlink_dir2()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_packloadall()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_packloadall()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_runtime()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_runtime()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_runtime_completion()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_runtime_completion()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_start_autoload()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_start_autoload()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 1,
+    "pending_errors": [],
+    "done": 13,
+    "skipped": [
+      "SKIPPED Test_packadd_symlink_dir(): only works on Unix",
+      "SKIPPED Test_packadd_symlink_dir2(): only works on Unix"
+    ],
+    "errors": [
+      "Found errors in Test_packadd():",
+      "Caught exception in Test_packadd(): Vim(let):E121: Undefined variable: first_after_entry @ command line..script L:/src5/testdir/runtest.vim[666]..function RunTheTest[65]..Test_packadd, line 56"
+    ],
+    "event": "finish"
+  }
+]

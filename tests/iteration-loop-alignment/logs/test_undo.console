@@ -1,0 +1,173 @@
+[0m[H[2J[>5l[31;1H"test_undo.vim" [unix] 1278L, 35084B46:24 Executing Test_U_command()
+46:24 Executing Test_cmd_in_reg_undo()
+"test_undo.vim" [unix] 1278L, 35084B2 changes; before #1  0 seconds ago[31;36H[K46:25 Executing Test_corrupted_undofile()
+46:25 Executing Test_global_local_undolevels()
+[31;1H
+Finished reading undo file Xundo"one" [New][31;12H[K[31;1H
+6 fewer lines; before #8  0 seconds ago"two" [New][31;12H[K[31;1H
+3 fewer lines; before #11  0 seconds ago"three" [New][31;14H[K46:25 Executing Test_insert_expr()
+[31;1H
+2 buffers wiped out
+3 buffers wiped out[31;1H[K[31;1H=setline('.','1234')1 line less; before #4  0 seconds ago[31;22H3[31;1H[K[31;1H=setline('.','1234')1 line less; before #7  0 seconds ago[31;1H[K[31;1H=string(123)46:25 Executing Test_load_existing_undofile()
+1 line less; before #9  0 seconds ago"samples/test_undo.txt"[31;25H[K46:25 Executing Test_redo_empty_line()
+46:25 Executing Test_redo_multibyte_in_insert_mode()
+46:26 Executing Test_redo_repeat_numbered_register()
+46:26 Executing Test_restore_cursor_position_after_undo()
+[31;25H[unix] 3L, 14B1 line less; before #3  2024/11/28 06:03:02[31;22H2[31;43H1[31;22H1[31;43H01 more line; after #1  2024/11/28 06:03:0[31;43H[K[31;21H2[31;42H1[31;21H3[31;42H21 line less; before #1  0 seconds ago[31;38H[K[31;1H"samples/test_undo.txt"[31;25H[K46:26 Executing Test_rundo_errors()
+[31;25H[unix] 3L, 14B
+three2 more lines; before #1  0 seconds ago
+[1m[37m[41mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[1m[37m[41mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_rundo_errors:[0m
+[33mline    1:[0m
+[1m[37m[41mE822: Cannot open undo file for reading: XfileDoesNotExist[0m
+[33mline    4:[0m
+[1m[37m[41mE823: Not an undo file: Xundofile46:26 Executing Test_undo_0()
+46:26 Executing Test_undo_after_write()
+46:26 Executing Test_undo_append()
+46:26 Executing Test_undo_del_chars()
+[0m
+1 line less; before #1  0 seconds ago
+1 line less; before #2  0 seconds ago
+1 line less; before #3  0 seconds ago
+1 more line; after #3  0 seconds ago
+2 changes; after #2  0 seconds ago
+1 line less; before #2  0 seconds ago
+1 more line; after #2  0 seconds ago
+2 changes; after #1  0 seconds ago
+1 line less; before #1  0 seconds ago
+1 more line; after #1  0 seconds ago[31;86H11 line less; before #1  0 seconds ago[31;86H[K[31;86H1 
+2 buffers wiped out1 change; before #3  0 seconds ago[31;19H21
+[1m[37m[41mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[1m[37m[41mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_undo_del_chars:[0m
+[33mline   17:[0m
+[1m[37m[41mE492: Not an editor command: BackOne('123-456')[0m1 change; before #6  1 second ago[31;34H[K[31;19H54[31;9Hs; after #31[31;9H; before #21
+[33mline   33:[0m
+[1m[37m[41mE492: Not an editor command: BackOne('123-456')[0m3 changes; after #6  1 second ago[31;34H[K[31;12Hbefore #7  0 seconds ago46:27 Executing Test_undo_line_backspace_after_insert_cmd_cursor_movement()
+46:27 Executing Test_undo_line_backspace_after_insert_cmd_edit()
+46:27 Executing Test_undo_line_backspace_after_insert_func_edit()
+46:27 Executing Test_undo_mark()
+46:27 Executing Test_undo_range_normal()
+46:27 Executing Test_undo_redo_noop()
+46:28 Executing Test_undo_write()
+
+3 changes; before #1  3 seconds ago
+3 changes; after #6  3 seconds ago
+3 changes; after #9  0 seconds ago1 more line; before #2  0 seconds ago1 line less[31;22H11 change; before #2  0 seconds ago[31;35H[K[31;3Hline less; before #4  0 seconds ago
+2 changes; before #2  0 seconds ago
+[1m[37m[41mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[1m[37m[41mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_undo_redo_noop:[0m
+[33mline    2:[0m
+[1m[37m[41mE830: Undo number 2 not found[0m
+Already at oldest change
+Already at newest change"Xtest" [New][31;14H[K[31;9H[K[31;9H[New] 1L, 13B written[31;9H[K[31;9H3L, 23B written1 line less; before #4  0 seconds ago
+2 fewer lines; before #2  0 seconds ago
+1 line less; before #1  0 seconds ago
+1 more line; after #1  0 seconds ago
+2 more lines; after #3  0 seconds ago
+1 more line; after #4  0 seconds ago
+[1m[37m[41mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[1m[37m[41mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_undo_write:[0m
+[33mline   27:[0m
+[1m[37m[41mE475: Invalid argument: xyz46:28 Executing Test_undofile()
+46:28 Executing Test_undofile_2()
+[0m"Xtestfile" [New][31;18H[K[31;13H[K[31;13H[New] 2L, 20B written[31;13H[K[31;13H2L, 20B
+1 change; before #2  0 seconds ago"Xtestfile" [31;13H[K[31;13H2L, 20B[31;13H[K[31;13H2L, 20B written[31;13H[K[31;13H2L, 20B
+Already at oldest change"Xtestfile" [31;13H[K[31;13H4L, 21B written[31;13H[K[31;13H4L, 21B1 more line; before #7  0 seconds ago[31;22H65
+1 line less; before #8  0 seconds ago"Xtestfile" [31;14H[K46:28 Executing Test_undofile_branches()
+[31;13H4L, 21B1 more line; before #7  0 seconds ago[31;22H65432"Xubranches.txt" [New][31;25H[K[31;18H[K[31;18H[New] 1L, 10B written[31;18H[K46:28 Executing Test_undofile_cryptmethod_blowfish()
+[31;18H1L, 10B
+Finished reading undo file Xubranches.undo"Xtestfile" [New][31;18H[K[31;1H
+Warning: Using a weak encryption method; see :help 'cm'
+Enter encryption key: ******
+Enter same key again: ******
+[30;1H"Xtestfile" [30;13H[K[30;13H[New][blowfish] 5L, 26B written[30;13H[K[30;1HNeed encryption key for "Xtestfile"
+Warning: Using a weak encryption method; see :help 'cm'
+Enter encryption key: ******
+"Xtestfile" [blowfish] 5L, 26B46:42 Executing Test_undofile_cryptmethod_blowfish2()
+
+1 change; before #4  0 seconds ago
+1 more line; before #3  0 seconds ago
+1 change; before #2  0 seconds ago"Xtestfile" [New][31;18H[K[31;1H
+Enter encryption key: *******
+Enter same key again: *******
+[30;1H"Xtestfile" [30;13H[K[30;13H[New][blowfish2] 5L, 26B written[30;13H[K[30;1HNeed encryption key for "Xtestfile"
+Enter encryption key: *******
+"Xtestfile" [blowfish2] 5L, 26B46:52 Executing Test_undofile_cryptmethod_zip()
+[30;1H1 change; before #4  0 seconds ago[31;1H[K[30;3Hmore line; before #3  0 seconds ago1 change; before #2  0 seconds ago[30;35H[K[30;1H"Xtestfile" [New][30;18H[K[31;1HWarning: Using a weak encryption method; see :help 'cm'
+Enter encryption key: ******
+Enter same key again: ******
+[30;1H"Xtestfile" [30;13H[K[30;13H[New][crypted] 3L, 18B written[30;13H[K[30;1HNeed encryption key for "Xtestfile"
+Warning: Using a weak encryption method; see :help 'cm'
+Enter encryption key: ******
+"Xtestfile" [crypted] 3L, 18B46:53 Executing Test_undofile_duplicate_seq()
+[30;1H1 more line; before #4  0 seconds ago[31;1H[K[30;22H3"Xudupseq.txt" [New][30;21H[K[30;16H[K[30;16H[New] 1L, 7B written
+[1m[37m[41mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[1m[37m[41mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_undofile_duplicate_seq:[0m
+[33mline   50:[0m
+[1m[37m[41mE825: Corrupted undo file (duplicate uh_seq): Xudupseq.undo46:57 Executing Test_undofile_earlier()
+[0m"XfileEarlier" [New][31;21H[K[31;16H[K[31;16H[New] 3L, 17B written[31;16H[K[31;16H3L, 17B46:58 Executing Test_undofile_header_cycle()
+
+Finished reading undo file Xundofile
+3 fewer lines; before #1  2026/11/29 17:04:56"Xucycle.txt" [New][31;20H[K[31;15H[K[31;15H[New] 1L, 5B written
+[1m[37m[41mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[1m[37m[41mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_undofile_header_cycle:[0m
+[33mline   30:[0m
+[1m[37m[41mE825: Corrupted undo file (header links): Xucycle.undo47:01 Executing Test_undofile_missing_oldhead()
+[0m"Xunoold.txt" [New][31;20H[K[31;15H[K[31;15H[New] 1L, 5B written
+[1m[37m[41mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[1m[37m[41mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_undofile_missing_oldhead:[0m
+[33mline   22:[0m
+[1m[37m[41mE825: Corrupted undo file (header links): Xunoold.undo47:01 Executing Test_undofile_next()
+[0m"Xfoo.txt" [New][31;17H[K[31;12H[K[31;12H[New] 1L, 5B written[31;12H[K[31;12H1L, 5B47:01 Executing Test_undofile_reversed_header_chain()
+"Xurevchain.txt" [New][31;18H[K[31;18H[New] 1L, 5B written
+[1m[37m[41mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[1m[37m[41mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_undofile_reversed_header_chain:[0m
+[33mline   28:[0m
+[1m[37m[41mE825: Corrupted undo file (header links): Xurevchain.undo47:04 Executing Test_undofile_truncated()
+[0m
+[1m[37m[41mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[1m[37m[41mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_undofile_truncated:[0m
+[33mline   10:[0m
+[1m[37m[41mE825: Corrupted undo file (hash): Xundofile[0m
+[1m[37m[41mE825: Corrupted undo file (line lnum/col): Xundofile[0m
+[1m[37m[41mE825: Corrupted undo file (num_head): Xundofile[0m
+[1m[37m[41mE825: Corrupted undo file (truncated): Xundofile[0m
+[1m[37m[41mE825: Corrupted undo file (truncated): Xundofile[0m
+[1m[37m[41mE825: Corrupted undo file (truncated): Xundofile[0m
+[1m[37m[41mE825: Corrupted undo file (truncated): Xundofile[0m
+[1m[37m[41mE825: Corrupted undo file (truncated): Xundofile[0m
+[1m[37m[41mE825: Corrupted undo file (truncated): Xundofile[0m
+[1m[37m[41mE825: Corrupted undo file (truncated): Xundofile[0m
+[1m[37m[41mE825: Corrupted undo file (truncated): Xundofile[0m
+[1m[37m[41mE825: Corrupted undo file (truncated): Xundofile[0m
+[1m[37m[41mE825: Corrupted undo file (truncated): Xundofile[0m
+[1m[37m[41mE825: Corrupted undo file (truncated): Xundofile[0m
+[1m[37m[41mE825: Corrupted undo file (truncated): Xundofile47:05 Executing Test_undofile_zero_headers()
+[0m"Xuzero.txt" [31;14H[K[31;14H[unix] 2L, 12B[31;14H[K[31;14H[unix] 2L, 12B47:05 Executing Test_undojoin()
+47:05 Executing Test_undojoin_after_undo()
+
+Finished reading undo file Xuzero.undo1 line less; before #2  0 seconds ago[31;38H[K[31;1H2 fewer lines; before #3  0 seconds ago1 line less; before #1  0 seconds ago[31;38H[K[31;1H
+[1m[37m[41mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[1m[37m[41mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_undojoin_after_undo:[0m
+[33mline    3:[0m
+[1m[37m[41mE790: undojoin is not allowed after undo47:05 Executing Test_undojoin_noop()
+[0m[31;1H[K[31;1H:undojoinAlready at oldest change[31;1H[K[31;1H:undojoin47:05 Executing Test_undojoin_redo()
+[31;1H[K[31;1H:undojoin | redoAlready at newest change47:05 Executing Test_undolist()
+1 change; before #2  0 seconds ago"Xundolist.txt" [31;18H[K[31;17H[New] 1L, 22B written47:06 Executing Test_undotree()
+
+1 change; before #2  0 seconds ago
+1 change; before #3  0 seconds ago"Xtest" [31;9H[K47:06 Executing Test_undotree_bufnr()
+[31;9H[New] 1L, 5B written
+[1m[37m[41mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[1m[37m[41mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_undotree_bufnr:[0m
+[33mline   42:[0m
+[1m[37m[41mE158: Invalid buffer name: -1[0m
+[33mline   43:[0m
+[1m[37m[41mE158: Invalid buffer name: nosuchbuf[0m"nosuchbuf" [New][31;18H[K47:06 Executing Test_wundo_errors()
+[31;1H
+[1m[37m[41mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[1m[37m[41mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_wundo_errors:[0m
+[33mline    3:[0m
+[1m[37m[41mE828: Cannot open undo file for writing: Xdoesnotexist/Xundofile[0m"test.log" [New][31;17H[K[31;12H[K[31;12H[New] 5L, 321B written
+[34m^[[0m[1mExecuted 44 tests[31;47Hin  42.660000 seconds[34m^[[0m[0m
+1 FAILED:"messages" [New][31;12H[K[31;12H[New] 53L, 3756B written[>5h[0m

@@ -1,0 +1,63 @@
+
+
+From test_writefile.vim:
+Test_backupcopy() matches $TEST_SKIP_PAT
+Test_backupcopy_auto_restrictive_umask() matches $TEST_SKIP_PAT
+Test_nowrite_quit_split() matches $TEST_SKIP_PAT
+Test_patchmode() matches $TEST_SKIP_PAT
+Test_read_write_bin() matches $TEST_SKIP_PAT
+Test_readwrite_file_with_bom() matches $TEST_SKIP_PAT
+Test_saveas() matches $TEST_SKIP_PAT
+Executed Test_wq_quitpre_autocommand()             in   0.060000 seconds
+Executed Test_write_BufWritePre_cd_away()          in   0.390000 seconds
+Executed Test_write_acwrite_error()                in   0.060000 seconds
+Found swap files: ['./Xwaefile.swp']
+Executed Test_write_autocmd_add_remove_lines()     in   0.090000 seconds
+Executed Test_write_autocmd_unloadbuf_lockmark()   in   0.060000 seconds
+    Skipped
+Executed Test_write_backup_symlink()               in   0.040000 seconds
+Executed Test_write_binary_file()                  in   0.070000 seconds
+Executed Test_write_defer_delete_chdir()           in   0.050000 seconds
+Executed Test_write_errors()                       in   0.160000 seconds
+    Skipped
+Executed Test_write_file_encoding()                in   0.040000 seconds
+    Skipped
+Executed Test_write_file_mtime()                   in   0.040000 seconds
+Executed Test_write_invalid_encoding()             in   0.070000 seconds
+Found swap files: ['./Xiefile.swp']
+    Skipped
+Executed Test_write_pipe_to_cmd()                  in   0.050000 seconds
+Executed Test_write_quit_split()                   in   0.110000 seconds
+Executed Test_write_readonly()                     in   0.110000 seconds
+    Skipped
+Executed Test_write_readonly_dir()                 in   0.050000 seconds
+Executed Test_write_utf16()                        in   0.060000 seconds
+Executed Test_write_with_deferred_delete()         in   0.070000 seconds
+    Skipped
+Executed Test_write_with_xattr_support()           in   0.050000 seconds
+Executed Test_writefile()                          in   0.060000 seconds
+Executed Test_writefile_autowrite()                in   0.110000 seconds
+Executed Test_writefile_autowrite_nowrite()        in   0.080000 seconds
+Executed Test_writefile_fails_conversion()         in   0.090000 seconds
+Executed Test_writefile_fails_conversion2()        in   0.050000 seconds
+Executed Test_writefile_fails_gently()             in   0.060000 seconds
+Executed Test_writefile_ignore_regexp_error()      in   0.050000 seconds
+Executed Test_writefile_sync_arg()                 in   0.050000 seconds
+    Skipped
+Executed Test_writefile_sync_dev_stdout()          in   0.050000 seconds
+Filtered 7 tests with $TEST_FILTER and $TEST_SKIP_PAT
+Executed 28 tests                        in   4.630000 seconds
+3 FAILED:
+Found errors in Test_write_binary_file():
+command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_write_binary_file line 10: Expected 0z6161610A but got 0z6161610D.0A
+Found errors in Test_writefile_fails_conversion():
+Caught exception in Test_writefile_fails_conversion(): Vim(call):E484: Can't open file Xwfcfile~ @ command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_writefile_fails_conversion, line 22
+Found errors in Test_writefile_fails_conversion2():
+Caught exception in Test_writefile_fails_conversion2(): Vim(call):E482: Can't create file Xwf2file_conversion_err @ command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_writefile_fails_conversion2, line 9
+SKIPPED Test_write_backup_symlink(): only works on Unix
+SKIPPED Test_write_file_encoding(): only works on MS-Windows
+SKIPPED Test_write_file_mtime(): cannot run Vim in a terminal window
+SKIPPED Test_write_pipe_to_cmd(): only works on Unix
+SKIPPED Test_write_readonly_dir(): only works on Unix
+SKIPPED Test_write_with_xattr_support(): only works on Linux
+SKIPPED Test_writefile_sync_dev_stdout(): only works on Unix

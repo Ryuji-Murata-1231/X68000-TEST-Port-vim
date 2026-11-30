@@ -1,0 +1,2728 @@
+[
+  {
+    "file": "test_assert.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 6.242,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_test_option_not_set()",
+          "Test_assert_notequal()",
+          "Test_assert_wrong_arg_emsg_off()",
+          "Test_assert_exception()",
+          "Test_assert_false()",
+          "Test_user_is_happy()",
+          "Test_match()",
+          "Test_assert_equal_dict()",
+          "Test_notmatch()",
+          "Test_assert_equal_typed()",
+          "Test_assert_true()",
+          "Test_zz_quit_detected()",
+          "Test_test_alloc_fail()",
+          "Test_mouse_position()",
+          "Test_assert_fails_in_timer()",
+          "Test_assert_fails_in_try_block()",
+          "Test_assert_nobeep()",
+          "Test_override()",
+          "Test_assert_equal()",
+          "Test_assert_fail_fails()",
+          "Test_assert_inrange()",
+          "Test_assert_with_msg()",
+          "Test_assert_equalfile()",
+          "Test_assert_beeps()",
+          "Test_compare_fail()",
+          "Test_wrong_error_type()",
+          "Test_assert_report()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_assert_beeps()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_assert_beeps()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_assert_equal()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_assert_equal()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_assert_equal_dict()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_assert_equal_dict()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_assert_equal_typed()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_assert_equal_typed()",
+        "skipped": false,
+        "errors": [
+          "Caught exception in Test_assert_equal_typed(): Vim(call):E484: Can't open file Xerrors @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_assert_equal_typed, line 7"
+        ],
+        "event": "end"
+      },
+      {
+        "test": "Test_assert_equalfile()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_assert_equalfile()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_assert_exception()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_assert_exception()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_assert_fail_fails()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_assert_fail_fails()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_assert_fails_in_timer()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_assert_fails_in_timer(): cannot run Vim in a terminal window",
+        "test": "Test_assert_fails_in_timer()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_assert_fails_in_try_block()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_assert_fails_in_try_block()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_assert_false()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_assert_false()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_assert_inrange()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_assert_inrange()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_assert_nobeep()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_assert_nobeep()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_assert_notequal()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_assert_notequal()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_assert_report()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_assert_report()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_assert_true()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_assert_true()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_assert_with_msg()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_assert_with_msg()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_assert_wrong_arg_emsg_off()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_assert_wrong_arg_emsg_off()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_compare_fail()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_compare_fail()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_match()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_match()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_mouse_position()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_mouse_position()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_notmatch()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_notmatch()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_override()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_override()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_test_alloc_fail()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_test_alloc_fail()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_test_option_not_set()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_test_option_not_set()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_user_is_happy()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_user_is_happy()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_wrong_error_type()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_wrong_error_type()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_zz_quit_detected()",
+        "event": "begin"
+      },
+      {
+        "fail": 1,
+        "pending_errors": [],
+        "done": 26,
+        "skipped": [
+          "SKIPPED Test_assert_fails_in_timer(): cannot run Vim in a terminal window"
+        ],
+        "errors": [
+          "Found errors in Test_assert_equal_typed():",
+          "Caught exception in Test_assert_equal_typed(): Vim(call):E484: Can't open file Xerrors @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_assert_equal_typed, line 7"
+        ],
+        "event": "finish"
+      }
+    ],
+    "res": false,
+    "messages": "\r\n\r\nFrom test_assert.vim:\r\nExecuted Test_assert_beeps()\r\nExecuted Test_assert_equal()\r\nExecuted Test_assert_equal_dict()\r\nExecuted Test_assert_equal_typed()\r\nExecuted Test_assert_equalfile()\r\nExecuted Test_assert_exception()\r\nExecuted Test_assert_fail_fails()\r\n    Skipped\r\nExecuted Test_assert_fails_in_timer()\r\nExecuted Test_assert_fails_in_try_block()\r\nExecuted Test_assert_false()\r\nExecuted Test_assert_inrange()\r\nExecuted Test_assert_nobeep()\r\nExecuted Test_assert_notequal()\r\nExecuted Test_assert_report()\r\nExecuted Test_assert_true()\r\nExecuted Test_assert_with_msg()\r\nExecuted Test_assert_wrong_arg_emsg_off()\r\nExecuted Test_compare_fail()\r\nExecuted Test_match()\r\nExecuted Test_mouse_position()\r\nExecuted Test_notmatch()\r\nExecuted Test_override()\r\nExecuted Test_test_alloc_fail()\r\nExecuted Test_test_option_not_set()\r\nExecuted Test_user_is_happy()\r\nExecuted Test_wrong_error_type()\r\nExecuted 26 tests\r\n1 FAILED:\r\nFound errors in Test_assert_equal_typed():\r\nCaught exception in Test_assert_equal_typed(): Vim(call):E484: Can't open file Xerrors @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_assert_equal_typed, line 7\r\nSKIPPED Test_assert_fails_in_timer(): cannot run Vim in a terminal window\r\n",
+    "test.log": "\r\n\r\nFrom test_assert.vim:\r\nFound errors in Test_assert_equal_typed():\r\nCaught exception in Test_assert_equal_typed(): Vim(call):E484: Can't open file Xerrors @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_assert_equal_typed, line 7\r\n"
+  },
+  {
+    "file": "test_number.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 4.164,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_number_rightleft()",
+          "Test_number_with_linewrap1()",
+          "Test_number_with_linewrap2()",
+          "Test_number_with_linewrap3()",
+          "Test_number_no_text_virtual_edit()",
+          "Test_set_options()",
+          "Test_number_insert_delete_lines()",
+          "Test_relativenumber_callback()",
+          "Test_set_global_and_local()",
+          "Test_numberwidth()",
+          "Test_number_with_relativenumber()",
+          "Test_relativenumber_uninitialised()",
+          "Test_numberwidth_adjusted()",
+          "Test_relativenumber_colors_wrapped()",
+          "Test_relativenumber()",
+          "Test_relativenumber_colors()",
+          "Test_number()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_number()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_number()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_number_insert_delete_lines()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_number_insert_delete_lines(): cannot make screendumps",
+        "test": "Test_number_insert_delete_lines()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_number_no_text_virtual_edit()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_number_no_text_virtual_edit()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_number_rightleft()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_number_rightleft(): rightleft feature missing",
+        "test": "Test_number_rightleft()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_number_with_linewrap1()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_number_with_linewrap1()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_number_with_linewrap2()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_number_with_linewrap2()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_number_with_linewrap3()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_number_with_linewrap3()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_number_with_relativenumber()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_number_with_relativenumber()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_numberwidth()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_numberwidth()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_numberwidth_adjusted()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_numberwidth_adjusted()",
+        "skipped": false,
+        "errors": [
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_numberwidth_adjusted[10]..<SNR>8_compare_lines line 1: Expected ['    1 aa', '    2 aa', '    3 aa'] but got ['   1 aaa', '   2 aaa', '   3 aaa']",
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_numberwidth_adjusted[19]..<SNR>8_compare_lines line 1: Expected [' 9998 aa', ' 9999 aa', '10000 aa'] but got ['2319 aaa', '2320 aaa', '2321 aaa']",
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_numberwidth_adjusted[28]..<SNR>8_compare_lines line 1: Expected ['    2 aa', '    1 aa', '10000 aa'] but got ['   2 aaa', '   1 aaa', '2321 aaa']"
+        ],
+        "event": "end"
+      },
+      {
+        "test": "Test_relativenumber()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_relativenumber()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_relativenumber_callback()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_relativenumber_callback(): cannot make screendumps",
+        "test": "Test_relativenumber_callback()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_relativenumber_colors()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_relativenumber_colors(): cannot make screendumps",
+        "test": "Test_relativenumber_colors()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_relativenumber_colors_wrapped()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_relativenumber_colors_wrapped(): cannot make screendumps",
+        "test": "Test_relativenumber_colors_wrapped()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_relativenumber_uninitialised()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_relativenumber_uninitialised()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_set_global_and_local()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_set_global_and_local()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_set_options()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_set_options()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 1,
+        "pending_errors": [],
+        "done": 17,
+        "skipped": [
+          "SKIPPED Test_number_insert_delete_lines(): cannot make screendumps",
+          "SKIPPED Test_number_rightleft(): rightleft feature missing",
+          "SKIPPED Test_relativenumber_callback(): cannot make screendumps",
+          "SKIPPED Test_relativenumber_colors(): cannot make screendumps",
+          "SKIPPED Test_relativenumber_colors_wrapped(): cannot make screendumps"
+        ],
+        "errors": [
+          "Found errors in Test_numberwidth_adjusted():",
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_numberwidth_adjusted[10]..<SNR>8_compare_lines line 1: Expected ['    1 aa', '    2 aa', '    3 aa'] but got ['   1 aaa', '   2 aaa', '   3 aaa']",
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_numberwidth_adjusted[19]..<SNR>8_compare_lines line 1: Expected [' 9998 aa', ' 9999 aa', '10000 aa'] but got ['2319 aaa', '2320 aaa', '2321 aaa']",
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_numberwidth_adjusted[28]..<SNR>8_compare_lines line 1: Expected ['    2 aa', '    1 aa', '10000 aa'] but got ['   2 aaa', '   1 aaa', '2321 aaa']"
+        ],
+        "event": "finish"
+      }
+    ],
+    "res": false,
+    "messages": "\r\n\r\nFrom test_number.vim:\r\nExecuted Test_number()\r\n    Skipped\r\nExecuted Test_number_insert_delete_lines()\r\nExecuted Test_number_no_text_virtual_edit()\r\n    Skipped\r\nExecuted Test_number_rightleft()\r\nExecuted Test_number_with_linewrap1()\r\nExecuted Test_number_with_linewrap2()\r\nExecuted Test_number_with_linewrap3()\r\nExecuted Test_number_with_relativenumber()\r\nExecuted Test_numberwidth()\r\nExecuted Test_numberwidth_adjusted()\r\nExecuted Test_relativenumber()\r\n    Skipped\r\nExecuted Test_relativenumber_callback()\r\n    Skipped\r\nExecuted Test_relativenumber_colors()\r\n    Skipped\r\nExecuted Test_relativenumber_colors_wrapped()\r\nExecuted Test_relativenumber_uninitialised()\r\nExecuted Test_set_global_and_local()\r\nExecuted Test_set_options()\r\nExecuted 17 tests\r\n1 FAILED:\r\nFound errors in Test_numberwidth_adjusted():\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_numberwidth_adjusted[10]..<SNR>8_compare_lines line 1: Expected ['    1 aa', '    2 aa', '    3 aa'] but got ['   1 aaa', '   2 aaa', '   3 aaa']\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_numberwidth_adjusted[19]..<SNR>8_compare_lines line 1: Expected [' 9998 aa', ' 9999 aa', '10000 aa'] but got ['2319 aaa', '2320 aaa', '2321 aaa']\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_numberwidth_adjusted[28]..<SNR>8_compare_lines line 1: Expected ['    2 aa', '    1 aa', '10000 aa'] but got ['   2 aaa', '   1 aaa', '2321 aaa']\r\nSKIPPED Test_number_insert_delete_lines(): cannot make screendumps\r\nSKIPPED Test_number_rightleft(): rightleft feature missing\r\nSKIPPED Test_relativenumber_callback(): cannot make screendumps\r\nSKIPPED Test_relativenumber_colors(): cannot make screendumps\r\nSKIPPED Test_relativenumber_colors_wrapped(): cannot make screendumps\r\n",
+    "test.log": "\r\n\r\nFrom test_number.vim:\r\nFound errors in Test_numberwidth_adjusted():\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_numberwidth_adjusted[10]..<SNR>8_compare_lines line 1: Expected ['    1 aa', '    2 aa', '    3 aa'] but got ['   1 aaa', '   2 aaa', '   3 aaa']\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_numberwidth_adjusted[19]..<SNR>8_compare_lines line 1: Expected [' 9998 aa', ' 9999 aa', '10000 aa'] but got ['2319 aaa', '2320 aaa', '2321 aaa']\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_numberwidth_adjusted[28]..<SNR>8_compare_lines line 1: Expected ['    2 aa', '    1 aa', '10000 aa'] but got ['   2 aaa', '   1 aaa', '2321 aaa']\r\n"
+  },
+  {
+    "file": "test_bufline.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 2.756,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_deletebufline()",
+          "Test_change_bufline_with_textlock()",
+          "Test_setbufline_startup_nofile()",
+          "Test_appendbufline_redraw()",
+          "Test_deletebufline_select_mode()",
+          "Test_appendbufline()",
+          "Test_setbufline_getbufline_fold()",
+          "Test_deletebufline_popup_window()",
+          "Test_setline_startup()",
+          "Test_setbufline_getbufline_fold_tab()",
+          "Test_setbufline_getbufline()",
+          "Test_setbufline_select_mode()",
+          "Test_appendbufline_no_E315()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_appendbufline()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_appendbufline()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_appendbufline_no_E315()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_appendbufline_no_E315()",
+        "skipped": false,
+        "errors": [
+          "Caught exception in Test_appendbufline_no_E315(): Vim(call):E484: Can't open file Xerror @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_appendbufline_no_E315, line 22"
+        ],
+        "event": "end"
+      },
+      {
+        "test": "Test_appendbufline_redraw()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_appendbufline_redraw(): cannot make screendumps",
+        "test": "Test_appendbufline_redraw()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_change_bufline_with_textlock()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_change_bufline_with_textlock()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_deletebufline()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_deletebufline()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_deletebufline_popup_window()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_deletebufline_popup_window()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_deletebufline_select_mode()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_deletebufline_select_mode()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_setbufline_getbufline()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_setbufline_getbufline()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_setbufline_getbufline_fold()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_setbufline_getbufline_fold()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_setbufline_getbufline_fold_tab()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_setbufline_getbufline_fold_tab()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_setbufline_select_mode()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_setbufline_select_mode()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_setbufline_startup_nofile()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_setbufline_startup_nofile()",
+        "skipped": false,
+        "errors": [
+          "Caught exception in Test_setbufline_startup_nofile(): Vim(call):E484: Can't open file Xresult @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_setbufline_startup_nofile, line 16"
+        ],
+        "event": "end"
+      },
+      {
+        "test": "Test_setline_startup()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_setline_startup()",
+        "skipped": false,
+        "errors": [
+          "Caught exception in Test_setline_startup(): Vim(call):E282: Cannot read from \"E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/v967827/0\" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_setline_startup, line 6"
+        ],
+        "event": "end"
+      },
+      {
+        "fail": 3,
+        "pending_errors": [],
+        "done": 13,
+        "skipped": [
+          "SKIPPED Test_appendbufline_redraw(): cannot make screendumps"
+        ],
+        "errors": [
+          "Found errors in Test_appendbufline_no_E315():",
+          "Caught exception in Test_appendbufline_no_E315(): Vim(call):E484: Can't open file Xerror @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_appendbufline_no_E315, line 22",
+          "Found errors in Test_setbufline_startup_nofile():",
+          "Caught exception in Test_setbufline_startup_nofile(): Vim(call):E484: Can't open file Xresult @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_setbufline_startup_nofile, line 16",
+          "Found errors in Test_setline_startup():",
+          "Caught exception in Test_setline_startup(): Vim(call):E282: Cannot read from \"E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/v967827/0\" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_setline_startup, line 6"
+        ],
+        "event": "finish"
+      }
+    ],
+    "res": false,
+    "messages": "\r\n\r\nFrom test_bufline.vim:\r\nExecuted Test_appendbufline()\r\nExecuted Test_appendbufline_no_E315()\r\n    Skipped\r\nExecuted Test_appendbufline_redraw()\r\nExecuted Test_change_bufline_with_textlock()\r\nExecuted Test_deletebufline()\r\nExecuted Test_deletebufline_popup_window()\r\nExecuted Test_deletebufline_select_mode()\r\nExecuted Test_setbufline_getbufline()\r\nExecuted Test_setbufline_getbufline_fold()\r\nExecuted Test_setbufline_getbufline_fold_tab()\r\nExecuted Test_setbufline_select_mode()\r\nExecuted Test_setbufline_startup_nofile()\r\nExecuted Test_setline_startup()\r\nExecuted 13 tests\r\n3 FAILED:\r\nFound errors in Test_appendbufline_no_E315():\r\nCaught exception in Test_appendbufline_no_E315(): Vim(call):E484: Can't open file Xerror @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_appendbufline_no_E315, line 22\r\nFound errors in Test_setbufline_startup_nofile():\r\nCaught exception in Test_setbufline_startup_nofile(): Vim(call):E484: Can't open file Xresult @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_setbufline_startup_nofile, line 16\r\nFound errors in Test_setline_startup():\r\nCaught exception in Test_setline_startup(): Vim(call):E282: Cannot read from \"E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/v967827/0\" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_setline_startup, line 6\r\nSKIPPED Test_appendbufline_redraw(): cannot make screendumps\r\n",
+    "test.log": "\r\n\r\nFrom test_bufline.vim:\r\nFound errors in Test_appendbufline_no_E315():\r\nCaught exception in Test_appendbufline_no_E315(): Vim(call):E484: Can't open file Xerror @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_appendbufline_no_E315, line 22\r\nFound errors in Test_setbufline_startup_nofile():\r\nCaught exception in Test_setbufline_startup_nofile(): Vim(call):E484: Can't open file Xresult @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_setbufline_startup_nofile, line 16\r\nFound errors in Test_setline_startup():\r\nCaught exception in Test_setline_startup(): Vim(call):E282: Cannot read from \"E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/v967827/0\" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_setline_startup, line 6\r\n"
+  },
+  {
+    "file": "test_undo.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 22.732,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_corrupted_undofile()",
+          "Test_U_command()",
+          "Test_undotree()",
+          "Test_redo_repeat_numbered_register()",
+          "Test_undo_after_write()",
+          "Test_undo_write()",
+          "Test_undofile_zero_headers()",
+          "Test_undofile_cryptmethod_zip()",
+          "Test_undojoin_redo()",
+          "Test_insert_expr()",
+          "Test_undofile_reversed_header_chain()",
+          "Test_undojoin_after_undo()",
+          "Test_undo_del_chars()",
+          "Test_undo_line_backspace_after_insert_cmd_cursor_movement()",
+          "Test_undo_redo_noop()",
+          "Test_undofile_duplicate_seq()",
+          "Test_undofile_cryptmethod_blowfish2()",
+          "Test_redo_empty_line()",
+          "Test_restore_cursor_position_after_undo()",
+          "Test_undolist()",
+          "Test_undofile_next()",
+          "Test_undofile_cryptmethod_blowfish()",
+          "Test_undofile()",
+          "Test_undofile_earlier()",
+          "Test_undo_line_backspace_after_insert_cmd_edit()",
+          "Test_undotree_bufnr()",
+          "Test_undo_0()",
+          "Test_load_existing_undofile()",
+          "Test_cmd_in_reg_undo()",
+          "Test_undo_append()",
+          "Test_rundo_errors()",
+          "Test_wundo_errors()",
+          "Test_redo_multibyte_in_insert_mode()",
+          "Test_undofile_header_cycle()",
+          "Test_global_local_undolevels()",
+          "Test_undo_range_normal()",
+          "Test_undofile_missing_oldhead()",
+          "Test_undo_mark()",
+          "Test_undo_line_backspace_after_insert_func_edit()",
+          "Test_undojoin_noop()",
+          "Test_undofile_branches()",
+          "Test_undojoin()",
+          "Test_undofile_2()",
+          "Test_undofile_truncated()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_U_command()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_U_command()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_cmd_in_reg_undo()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_cmd_in_reg_undo()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_corrupted_undofile()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_corrupted_undofile()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_global_local_undolevels()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_global_local_undolevels()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_insert_expr()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_insert_expr()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_load_existing_undofile()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_load_existing_undofile()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_redo_empty_line()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_redo_empty_line()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_redo_multibyte_in_insert_mode()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_redo_multibyte_in_insert_mode()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_redo_repeat_numbered_register()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_redo_repeat_numbered_register()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_restore_cursor_position_after_undo()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_restore_cursor_position_after_undo()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_rundo_errors()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_rundo_errors()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_undo_0()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_undo_0()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_undo_after_write()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_undo_after_write(): cannot make screendumps",
+        "test": "Test_undo_after_write()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_undo_append()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_undo_append()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_undo_del_chars()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_undo_del_chars()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_undo_line_backspace_after_insert_cmd_cursor_movement()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_undo_line_backspace_after_insert_cmd_cursor_movement()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_undo_line_backspace_after_insert_cmd_edit()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_undo_line_backspace_after_insert_cmd_edit()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_undo_line_backspace_after_insert_func_edit()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_undo_line_backspace_after_insert_func_edit()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_undo_mark()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_undo_mark()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_undo_range_normal()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_undo_range_normal()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_undo_redo_noop()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_undo_redo_noop()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_undo_write()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_undo_write()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_undofile()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_undofile()",
+        "skipped": false,
+        "errors": [
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile line 19: Expected 'Xundodir/E:%X68_DEV%projects%vim%tests%upstream%work%src%testdir%Xundofoo' but got 'Xundodir/E%%X68_DEV%projects%vim%tests%upstream%work%src%testdir%Xundofoo'"
+        ],
+        "event": "end"
+      },
+      {
+        "test": "Test_undofile_2()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_undofile_2()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_undofile_branches()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_undofile_branches()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_undofile_cryptmethod_blowfish()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_undofile_cryptmethod_blowfish()",
+        "skipped": false,
+        "errors": [
+          "Caught exception in Test_undofile_cryptmethod_blowfish(): Vim(set):E817: Blowfish big/little endian use wrong @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_cryptmethod_blowfish, line 2"
+        ],
+        "event": "end"
+      },
+      {
+        "test": "Test_undofile_cryptmethod_blowfish2()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_undofile_cryptmethod_blowfish2()",
+        "skipped": false,
+        "errors": [
+          "Caught exception in Test_undofile_cryptmethod_blowfish2(): Vim(set):E817: Blowfish big/little endian use wrong @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_cryptmethod_blowfish2, line 2"
+        ],
+        "event": "end"
+      },
+      {
+        "test": "Test_undofile_cryptmethod_zip()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_undofile_cryptmethod_zip()",
+        "skipped": false,
+        "errors": [
+          "Caught exception in Test_undofile_cryptmethod_zip(): Vim(set):E817: Blowfish big/little endian use wrong @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_cryptmethod_zip, line 30"
+        ],
+        "event": "end"
+      },
+      {
+        "test": "Test_undofile_duplicate_seq()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_undofile_duplicate_seq()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_undofile_earlier()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_undofile_earlier()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_undofile_header_cycle()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_undofile_header_cycle()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_undofile_missing_oldhead()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_undofile_missing_oldhead()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_undofile_next()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_undofile_next()",
+        "skipped": false,
+        "errors": [
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_next line 10: Expected 'xy' but got 'xyz'",
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_next line 12: Expected 'x' but got 'xyz'"
+        ],
+        "event": "end"
+      },
+      {
+        "test": "Test_undofile_reversed_header_chain()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_undofile_reversed_header_chain()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_undofile_truncated()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_undofile_truncated()",
+        "skipped": false,
+        "errors": [
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile",
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile",
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile",
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile",
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile",
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile",
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile",
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile",
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile",
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile",
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile",
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile",
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile",
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile"
+        ],
+        "event": "end"
+      },
+      {
+        "test": "Test_undofile_zero_headers()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_undofile_zero_headers()",
+        "skipped": false,
+        "errors": [
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_zero_headers line 23: Expected '' but got 'File contents changed, cannot use undo info'"
+        ],
+        "event": "end"
+      },
+      {
+        "test": "Test_undojoin()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_undojoin()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_undojoin_after_undo()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_undojoin_after_undo()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_undojoin_noop()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_undojoin_noop()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_undojoin_redo()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_undojoin_redo()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_undolist()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_undolist()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_undotree()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_undotree()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_undotree_bufnr()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_undotree_bufnr()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_wundo_errors()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_wundo_errors()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 7,
+        "pending_errors": [],
+        "done": 44,
+        "skipped": [
+          "SKIPPED Test_undo_after_write(): cannot make screendumps"
+        ],
+        "errors": [
+          "Found errors in Test_undofile():",
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile line 19: Expected 'Xundodir/E:%X68_DEV%projects%vim%tests%upstream%work%src%testdir%Xundofoo' but got 'Xundodir/E%%X68_DEV%projects%vim%tests%upstream%work%src%testdir%Xundofoo'",
+          "Found errors in Test_undofile_cryptmethod_blowfish():",
+          "Caught exception in Test_undofile_cryptmethod_blowfish(): Vim(set):E817: Blowfish big/little endian use wrong @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_cryptmethod_blowfish, line 2",
+          "Found errors in Test_undofile_cryptmethod_blowfish2():",
+          "Caught exception in Test_undofile_cryptmethod_blowfish2(): Vim(set):E817: Blowfish big/little endian use wrong @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_cryptmethod_blowfish2, line 2",
+          "Found errors in Test_undofile_cryptmethod_zip():",
+          "Caught exception in Test_undofile_cryptmethod_zip(): Vim(set):E817: Blowfish big/little endian use wrong @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_cryptmethod_zip, line 30",
+          "Found errors in Test_undofile_next():",
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_next line 10: Expected 'xy' but got 'xyz'",
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_next line 12: Expected 'x' but got 'xyz'",
+          "Found errors in Test_undofile_truncated():",
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile",
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile",
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile",
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile",
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile",
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile",
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile",
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile",
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile",
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile",
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile",
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile",
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile",
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile",
+          "Found errors in Test_undofile_zero_headers():",
+          "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_zero_headers line 23: Expected '' but got 'File contents changed, cannot use undo info'"
+        ],
+        "event": "finish"
+      }
+    ],
+    "res": false,
+    "messages": "\r\n\r\nFrom test_undo.vim:\r\nExecuted Test_U_command()\r\nExecuted Test_cmd_in_reg_undo()\r\nExecuted Test_corrupted_undofile()\r\nExecuted Test_global_local_undolevels()\r\nExecuted Test_insert_expr()\r\nExecuted Test_load_existing_undofile()\r\nExecuted Test_redo_empty_line()\r\nExecuted Test_redo_multibyte_in_insert_mode()\r\nExecuted Test_redo_repeat_numbered_register()\r\nExecuted Test_restore_cursor_position_after_undo()\r\nExecuted Test_rundo_errors()\r\nExecuted Test_undo_0()\r\n    Skipped\r\nExecuted Test_undo_after_write()\r\nExecuted Test_undo_append()\r\nExecuted Test_undo_del_chars()\r\nExecuted Test_undo_line_backspace_after_insert_cmd_cursor_movement()\r\nExecuted Test_undo_line_backspace_after_insert_cmd_edit()\r\nExecuted Test_undo_line_backspace_after_insert_func_edit()\r\nExecuted Test_undo_mark()\r\nExecuted Test_undo_range_normal()\r\nExecuted Test_undo_redo_noop()\r\nExecuted Test_undo_write()\r\nExecuted Test_undofile()\r\nExecuted Test_undofile_2()\r\nExecuted Test_undofile_branches()\r\nExecuted Test_undofile_cryptmethod_blowfish()\r\nExecuted Test_undofile_cryptmethod_blowfish2()\r\nExecuted Test_undofile_cryptmethod_zip()\r\nExecuted Test_undofile_duplicate_seq()\r\nExecuted Test_undofile_earlier()\r\nExecuted Test_undofile_header_cycle()\r\nExecuted Test_undofile_missing_oldhead()\r\nExecuted Test_undofile_next()\r\nExecuted Test_undofile_reversed_header_chain()\r\nExecuted Test_undofile_truncated()\r\nExecuted Test_undofile_zero_headers()\r\nExecuted Test_undojoin()\r\nExecuted Test_undojoin_after_undo()\r\nExecuted Test_undojoin_noop()\r\nExecuted Test_undojoin_redo()\r\nExecuted Test_undolist()\r\nExecuted Test_undotree()\r\nExecuted Test_undotree_bufnr()\r\nExecuted Test_wundo_errors()\r\nExecuted 44 tests\r\n7 FAILED:\r\nFound errors in Test_undofile():\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile line 19: Expected 'Xundodir/E:%X68_DEV%projects%vim%tests%upstream%work%src%testdir%Xundofoo' but got 'Xundodir/E%%X68_DEV%projects%vim%tests%upstream%work%src%testdir%Xundofoo'\r\nFound errors in Test_undofile_cryptmethod_blowfish():\r\nCaught exception in Test_undofile_cryptmethod_blowfish(): Vim(set):E817: Blowfish big/little endian use wrong @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_cryptmethod_blowfish, line 2\r\nFound errors in Test_undofile_cryptmethod_blowfish2():\r\nCaught exception in Test_undofile_cryptmethod_blowfish2(): Vim(set):E817: Blowfish big/little endian use wrong @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_cryptmethod_blowfish2, line 2\r\nFound errors in Test_undofile_cryptmethod_zip():\r\nCaught exception in Test_undofile_cryptmethod_zip(): Vim(set):E817: Blowfish big/little endian use wrong @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_cryptmethod_zip, line 30\r\nFound errors in Test_undofile_next():\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_next line 10: Expected 'xy' but got 'xyz'\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_next line 12: Expected 'x' but got 'xyz'\r\nFound errors in Test_undofile_truncated():\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile\r\nFound errors in Test_undofile_zero_headers():\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_zero_headers line 23: Expected '' but got 'File contents changed, cannot use undo info'\r\nSKIPPED Test_undo_after_write(): cannot make screendumps\r\n",
+    "test.log": "\r\n\r\nFrom test_undo.vim:\r\nFound errors in Test_undofile():\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile line 19: Expected 'Xundodir/E:%X68_DEV%projects%vim%tests%upstream%work%src%testdir%Xundofoo' but got 'Xundodir/E%%X68_DEV%projects%vim%tests%upstream%work%src%testdir%Xundofoo'\r\nFound errors in Test_undofile_cryptmethod_blowfish():\r\nCaught exception in Test_undofile_cryptmethod_blowfish(): Vim(set):E817: Blowfish big/little endian use wrong @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_cryptmethod_blowfish, line 2\r\nFound errors in Test_undofile_cryptmethod_blowfish2():\r\nCaught exception in Test_undofile_cryptmethod_blowfish2(): Vim(set):E817: Blowfish big/little endian use wrong @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_cryptmethod_blowfish2, line 2\r\nFound errors in Test_undofile_cryptmethod_zip():\r\nCaught exception in Test_undofile_cryptmethod_zip(): Vim(set):E817: Blowfish big/little endian use wrong @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_cryptmethod_zip, line 30\r\nFound errors in Test_undofile_next():\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_next line 10: Expected 'xy' but got 'xyz'\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_next line 12: Expected 'x' but got 'xyz'\r\nFound errors in Test_undofile_truncated():\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile\r\nFound errors in Test_undofile_zero_headers():\r\ncommand line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_undofile_zero_headers line 23: Expected '' but got 'File contents changed, cannot use undo info'\r\n"
+  },
+  {
+    "file": "test_vim9_expr.vim",
+    "attempt": 1,
+    "exit_code": "timeout",
+    "elapsed": 160.046,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_expr_member_vim9script()",
+          "Test_expr9_call_2bool()",
+          "Test_expr9_blob()",
+          "Test_expr2()",
+          "Test_expr9_environment()",
+          "Test_expr6()",
+          "Test_expr7_float()",
+          "Test_expr8()",
+          "Test_slice_const_list()",
+          "Test_expr4_fails()",
+          "Test_expr9_list()",
+          "Test_expr3_fails()",
+          "Test_expr4_compare_none()",
+          "Test_expr9_namespace()",
+          "Test_expr6_vim9script_channel()",
+          "Test_expr9_parens()",
+          "Test_expr4_match()",
+          "Test_expr9_subscript_linebreak()",
+          "Test_expr6_fails()",
+          "Test_expr9_dict_in_block()",
+          "Test_expr3()",
+          "Test_expr9_not()",
+          "Test_expr9_method_call_linebreak()",
+          "Test_expr7()",
+          "Test_expr2_vimscript()",
+          "Test_expr9_string()",
+          "Test_expr9_number()",
+          "Test_expr4_smaller()",
+          "Test_expr7_float_fails()",
+          "Test_expr9_dict()",
+          "Test_expr4_is()",
+          "Test_expr9_method_call_import()",
+          "Test_expr9_string_subscript()",
+          "Test_expr7_fails()",
+          "Test_expr1_ternary_vimscript()",
+          "Test_expr9_call()",
+          "Test_expr_fails()",
+          "Test_expr4_wrong_type()",
+          "Test_expr9_list_vim9script()",
+          "Test_expr9funcref()",
+          "Test_expr_member()",
+          "Test_expr9_autoload_var()",
+          "Test_expr9_negate_add()",
+          "Test_expr4_smallerequal()",
+          "Test_expr4_isnot()",
+          "Test_expr9_lambda()",
+          "Test_expr9_const_any_index_slice()",
+          "Test_expr9_fails()",
+          "Test_expr6_fails_channel()",
+          "Test_expr1_falsy()",
+          "Test_expr9_new_lambda()",
+          "Test_expr9_vimvar()",
+          "Test_expr9_any_index_slice()",
+          "Test_expr4_greater()",
+          "Test_expr9_legacy_script()",
+          "Test_expr6_vim9script()",
+          "Test_expr9_blob_subscript()",
+          "Test_expr4_vim9script()",
+          "Test_expr4_equal()",
+          "Test_expr4_greaterequal()",
+          "Test_expr9_namespace_loop_script()",
+          "Test_expr9_negate()",
+          "Test_expr4_nomatch()",
+          "Test_expr6_float()",
+          "Test_expr9_dict_vim9script()",
+          "Test_expr9_namespace_loop_def()",
+          "Test_expr9_option()",
+          "Test_expr4_compare_null()",
+          "Test_expr3_vimscript()",
+          "Test_expr9_special()",
+          "Test_expr9_call_global()",
+          "Test_expr9_trailing()",
+          "Test_expr9_list_subscript()",
+          "Test_expr_deeply_nested_parens()",
+          "Test_expr9_trailing_fails()",
+          "Test_expr2_skipped_member_call()",
+          "Test_expr1_ternary()",
+          "Test_expr9_register()",
+          "Test_expr9_null_dict_missing_key()",
+          "Test_expr9_method_call()",
+          "Test_expr9_float()",
+          "Test_expr4_notequal()",
+          "Test_expr9_lambda_block()",
+          "Test_expr9_lambda_vim9script()",
+          "Test_expr9_dict_subscript()",
+          "Test_expr1_ternary_fails()",
+          "Test_expr6_list_add()",
+          "Test_expr9_funcref_subscript()",
+          "Test_expr2_fails()",
+          "Test_expr9_call_autoload()",
+          "Test_expr7_vim9script()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_expr1_falsy()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr1_falsy()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr1_ternary()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr1_ternary()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr1_ternary_fails()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr1_ternary_fails()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr1_ternary_vimscript()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr1_ternary_vimscript()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr2()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr2()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr2_fails()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr2_fails()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr2_skipped_member_call()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr2_skipped_member_call()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr2_vimscript()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr2_vimscript()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr3()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr3()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr3_fails()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr3_fails()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr3_vimscript()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr3_vimscript()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr4_compare_none()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr4_compare_none()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr4_compare_null()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr4_compare_null()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr4_equal()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr4_equal()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr4_fails()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr4_fails()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr4_greater()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr4_greater()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr4_greaterequal()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr4_greaterequal()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr4_is()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr4_is()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr4_isnot()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr4_isnot()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr4_match()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr4_match()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr4_nomatch()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr4_nomatch()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr4_notequal()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr4_notequal()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr4_smaller()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr4_smaller()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr4_smallerequal()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr4_smallerequal()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr4_vim9script()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr4_vim9script()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr4_wrong_type()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr4_wrong_type()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr6()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr6()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr6_fails()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr6_fails()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr6_fails_channel()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_expr6_fails_channel(): channel feature missing",
+        "test": "Test_expr6_fails_channel()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr6_float()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr6_float()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr6_list_add()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr6_list_add()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr6_vim9script()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr6_vim9script()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr6_vim9script_channel()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_expr6_vim9script_channel(): channel feature missing",
+        "test": "Test_expr6_vim9script_channel()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr7()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr7()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr7_fails()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr7_fails()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr7_float()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr7_float()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr7_float_fails()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr7_float_fails()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr7_vim9script()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr7_vim9script()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr8()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr8()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_any_index_slice()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_any_index_slice()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_autoload_var()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_autoload_var()",
+        "skipped": false,
+        "errors": [
+          "Caught exception in Test_expr9_autoload_var(): Vim(call):E482: Can't create file Xruntime/autoload/autofile.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_expr9_autoload_var, line 5"
+        ],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_blob()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_blob()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_blob_subscript()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_blob_subscript()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_call()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_call()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_call_2bool()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_call_2bool()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_call_autoload()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_call_autoload()",
+        "skipped": false,
+        "errors": [
+          "Caught exception in Test_expr9_call_autoload(): Vim(call):E482: Can't create file Xruntime/autoload/some.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir/runtest.vim[646]..function RunTheTest[64]..Test_expr9_call_autoload, line 7"
+        ],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_call_global()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_call_global()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_const_any_index_slice()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_const_any_index_slice()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_dict()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_dict()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_dict_in_block()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_dict_in_block()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_dict_subscript()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_dict_subscript()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_dict_vim9script()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_dict_vim9script()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_environment()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_environment()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_fails()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_fails()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_float()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_float()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_funcref_subscript()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_funcref_subscript()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_lambda()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_lambda()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_lambda_block()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_lambda_block()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_lambda_vim9script()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_lambda_vim9script()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_legacy_script()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_legacy_script()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_list()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_list()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_list_subscript()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_list_subscript()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_list_vim9script()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_list_vim9script()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_method_call()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_method_call()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_method_call_import()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_method_call_import()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_method_call_linebreak()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_method_call_linebreak()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_namespace()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_namespace()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_namespace_loop_def()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_namespace_loop_def()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_namespace_loop_script()",
+        "event": "begin"
+      }
+    ],
+    "res": false
+  },
+  {
+    "file": "test_vim9_expr.vim",
+    "attempt": 2,
+    "exit_code": 248,
+    "elapsed": 8.225,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_expr_member_vim9script()",
+          "Test_expr9_call_2bool()",
+          "Test_expr9_blob()",
+          "Test_expr2()",
+          "Test_expr9_environment()",
+          "Test_expr6()",
+          "Test_expr7_float()",
+          "Test_expr8()",
+          "Test_slice_const_list()",
+          "Test_expr4_fails()",
+          "Test_expr9_list()",
+          "Test_expr3_fails()",
+          "Test_expr4_compare_none()",
+          "Test_expr9_namespace()",
+          "Test_expr6_vim9script_channel()",
+          "Test_expr9_parens()",
+          "Test_expr4_match()",
+          "Test_expr9_subscript_linebreak()",
+          "Test_expr6_fails()",
+          "Test_expr9_dict_in_block()",
+          "Test_expr3()",
+          "Test_expr9_not()",
+          "Test_expr9_method_call_linebreak()",
+          "Test_expr7()",
+          "Test_expr2_vimscript()",
+          "Test_expr9_string()",
+          "Test_expr9_number()",
+          "Test_expr4_smaller()",
+          "Test_expr7_float_fails()",
+          "Test_expr9_dict()",
+          "Test_expr4_is()",
+          "Test_expr9_method_call_import()",
+          "Test_expr9_string_subscript()",
+          "Test_expr7_fails()",
+          "Test_expr1_ternary_vimscript()",
+          "Test_expr9_call()",
+          "Test_expr_fails()",
+          "Test_expr4_wrong_type()",
+          "Test_expr9_list_vim9script()",
+          "Test_expr9funcref()",
+          "Test_expr_member()",
+          "Test_expr9_autoload_var()",
+          "Test_expr9_negate_add()",
+          "Test_expr4_smallerequal()",
+          "Test_expr4_isnot()",
+          "Test_expr9_lambda()",
+          "Test_expr9_const_any_index_slice()",
+          "Test_expr9_fails()",
+          "Test_expr6_fails_channel()",
+          "Test_expr1_falsy()",
+          "Test_expr9_new_lambda()",
+          "Test_expr9_vimvar()",
+          "Test_expr9_any_index_slice()",
+          "Test_expr4_greater()",
+          "Test_expr9_legacy_script()",
+          "Test_expr6_vim9script()",
+          "Test_expr9_blob_subscript()",
+          "Test_expr4_vim9script()",
+          "Test_expr4_equal()",
+          "Test_expr4_greaterequal()",
+          "Test_expr9_namespace_loop_script()",
+          "Test_expr9_negate()",
+          "Test_expr4_nomatch()",
+          "Test_expr6_float()",
+          "Test_expr9_dict_vim9script()",
+          "Test_expr9_namespace_loop_def()",
+          "Test_expr9_option()",
+          "Test_expr4_compare_null()",
+          "Test_expr3_vimscript()",
+          "Test_expr9_special()",
+          "Test_expr9_call_global()",
+          "Test_expr9_trailing()",
+          "Test_expr9_list_subscript()",
+          "Test_expr_deeply_nested_parens()",
+          "Test_expr9_trailing_fails()",
+          "Test_expr2_skipped_member_call()",
+          "Test_expr1_ternary()",
+          "Test_expr9_register()",
+          "Test_expr9_null_dict_missing_key()",
+          "Test_expr9_method_call()",
+          "Test_expr9_float()",
+          "Test_expr4_notequal()",
+          "Test_expr9_lambda_block()",
+          "Test_expr9_lambda_vim9script()",
+          "Test_expr9_dict_subscript()",
+          "Test_expr1_ternary_fails()",
+          "Test_expr6_list_add()",
+          "Test_expr9_funcref_subscript()",
+          "Test_expr2_fails()",
+          "Test_expr9_call_autoload()",
+          "Test_expr7_vim9script()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_expr9_negate()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_negate()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_negate_add()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_negate_add()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_new_lambda()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_new_lambda()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_not()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_not()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_null_dict_missing_key()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_null_dict_missing_key()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_number()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_number()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_option()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_option()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_parens()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_parens()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_register()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_register()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_special()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_special()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_string()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_string()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_string_subscript()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_string_subscript()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_subscript_linebreak()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_subscript_linebreak()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_trailing()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_trailing()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_trailing_fails()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_trailing_fails()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9_vimvar()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9_vimvar()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr9funcref()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr9funcref()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr_deeply_nested_parens()",
+        "event": "begin"
+      }
+    ],
+    "res": false
+  },
+  {
+    "file": "test_vim9_expr.vim",
+    "attempt": 3,
+    "exit_code": 0,
+    "elapsed": 4.937,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_expr_member_vim9script()",
+          "Test_expr9_call_2bool()",
+          "Test_expr9_blob()",
+          "Test_expr2()",
+          "Test_expr9_environment()",
+          "Test_expr6()",
+          "Test_expr7_float()",
+          "Test_expr8()",
+          "Test_slice_const_list()",
+          "Test_expr4_fails()",
+          "Test_expr9_list()",
+          "Test_expr3_fails()",
+          "Test_expr4_compare_none()",
+          "Test_expr9_namespace()",
+          "Test_expr6_vim9script_channel()",
+          "Test_expr9_parens()",
+          "Test_expr4_match()",
+          "Test_expr9_subscript_linebreak()",
+          "Test_expr6_fails()",
+          "Test_expr9_dict_in_block()",
+          "Test_expr3()",
+          "Test_expr9_not()",
+          "Test_expr9_method_call_linebreak()",
+          "Test_expr7()",
+          "Test_expr2_vimscript()",
+          "Test_expr9_string()",
+          "Test_expr9_number()",
+          "Test_expr4_smaller()",
+          "Test_expr7_float_fails()",
+          "Test_expr9_dict()",
+          "Test_expr4_is()",
+          "Test_expr9_method_call_import()",
+          "Test_expr9_string_subscript()",
+          "Test_expr7_fails()",
+          "Test_expr1_ternary_vimscript()",
+          "Test_expr9_call()",
+          "Test_expr_fails()",
+          "Test_expr4_wrong_type()",
+          "Test_expr9_list_vim9script()",
+          "Test_expr9funcref()",
+          "Test_expr_member()",
+          "Test_expr9_autoload_var()",
+          "Test_expr9_negate_add()",
+          "Test_expr4_smallerequal()",
+          "Test_expr4_isnot()",
+          "Test_expr9_lambda()",
+          "Test_expr9_const_any_index_slice()",
+          "Test_expr9_fails()",
+          "Test_expr6_fails_channel()",
+          "Test_expr1_falsy()",
+          "Test_expr9_new_lambda()",
+          "Test_expr9_vimvar()",
+          "Test_expr9_any_index_slice()",
+          "Test_expr4_greater()",
+          "Test_expr9_legacy_script()",
+          "Test_expr6_vim9script()",
+          "Test_expr9_blob_subscript()",
+          "Test_expr4_vim9script()",
+          "Test_expr4_equal()",
+          "Test_expr4_greaterequal()",
+          "Test_expr9_namespace_loop_script()",
+          "Test_expr9_negate()",
+          "Test_expr4_nomatch()",
+          "Test_expr6_float()",
+          "Test_expr9_dict_vim9script()",
+          "Test_expr9_namespace_loop_def()",
+          "Test_expr9_option()",
+          "Test_expr4_compare_null()",
+          "Test_expr3_vimscript()",
+          "Test_expr9_special()",
+          "Test_expr9_call_global()",
+          "Test_expr9_trailing()",
+          "Test_expr9_list_subscript()",
+          "Test_expr_deeply_nested_parens()",
+          "Test_expr9_trailing_fails()",
+          "Test_expr2_skipped_member_call()",
+          "Test_expr1_ternary()",
+          "Test_expr9_register()",
+          "Test_expr9_null_dict_missing_key()",
+          "Test_expr9_method_call()",
+          "Test_expr9_float()",
+          "Test_expr4_notequal()",
+          "Test_expr9_lambda_block()",
+          "Test_expr9_lambda_vim9script()",
+          "Test_expr9_dict_subscript()",
+          "Test_expr1_ternary_fails()",
+          "Test_expr6_list_add()",
+          "Test_expr9_funcref_subscript()",
+          "Test_expr2_fails()",
+          "Test_expr9_call_autoload()",
+          "Test_expr7_vim9script()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_expr_fails()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr_fails()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr_member()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr_member()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expr_member_vim9script()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expr_member_vim9script()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_slice_const_list()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_slice_const_list()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 4,
+        "skipped": [],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": false,
+    "messages": "\r\n\r\nFrom test_vim9_expr.vim:\r\nTest_expr1_falsy() matches $TEST_SKIP_PAT\r\nTest_expr1_ternary() matches $TEST_SKIP_PAT\r\nTest_expr1_ternary_fails() matches $TEST_SKIP_PAT\r\nTest_expr1_ternary_vimscript() matches $TEST_SKIP_PAT\r\nTest_expr2() matches $TEST_SKIP_PAT\r\nTest_expr2_fails() matches $TEST_SKIP_PAT\r\nTest_expr2_skipped_member_call() matches $TEST_SKIP_PAT\r\nTest_expr2_vimscript() matches $TEST_SKIP_PAT\r\nTest_expr3() matches $TEST_SKIP_PAT\r\nTest_expr3_fails() matches $TEST_SKIP_PAT\r\nTest_expr3_vimscript() matches $TEST_SKIP_PAT\r\nTest_expr4_compare_none() matches $TEST_SKIP_PAT\r\nTest_expr4_compare_null() matches $TEST_SKIP_PAT\r\nTest_expr4_equal() matches $TEST_SKIP_PAT\r\nTest_expr4_fails() matches $TEST_SKIP_PAT\r\nTest_expr4_greater() matches $TEST_SKIP_PAT\r\nTest_expr4_greaterequal() matches $TEST_SKIP_PAT\r\nTest_expr4_is() matches $TEST_SKIP_PAT\r\nTest_expr4_isnot() matches $TEST_SKIP_PAT\r\nTest_expr4_match() matches $TEST_SKIP_PAT\r\nTest_expr4_nomatch() matches $TEST_SKIP_PAT\r\nTest_expr4_notequal() matches $TEST_SKIP_PAT\r\nTest_expr4_smaller() matches $TEST_SKIP_PAT\r\nTest_expr4_smallerequal() matches $TEST_SKIP_PAT\r\nTest_expr4_vim9script() matches $TEST_SKIP_PAT\r\nTest_expr4_wrong_type() matches $TEST_SKIP_PAT\r\nTest_expr6() matches $TEST_SKIP_PAT\r\nTest_expr6_fails() matches $TEST_SKIP_PAT\r\nTest_expr6_fails_channel() matches $TEST_SKIP_PAT\r\nTest_expr6_float() matches $TEST_SKIP_PAT\r\nTest_expr6_list_add() matches $TEST_SKIP_PAT\r\nTest_expr6_vim9script() matches $TEST_SKIP_PAT\r\nTest_expr6_vim9script_channel() matches $TEST_SKIP_PAT\r\nTest_expr7() matches $TEST_SKIP_PAT\r\nTest_expr7_fails() matches $TEST_SKIP_PAT\r\nTest_expr7_float() matches $TEST_SKIP_PAT\r\nTest_expr7_float_fails() matches $TEST_SKIP_PAT\r\nTest_expr7_vim9script() matches $TEST_SKIP_PAT\r\nTest_expr8() matches $TEST_SKIP_PAT\r\nTest_expr9_any_index_slice() matches $TEST_SKIP_PAT\r\nTest_expr9_autoload_var() matches $TEST_SKIP_PAT\r\nTest_expr9_blob() matches $TEST_SKIP_PAT\r\nTest_expr9_blob_subscript() matches $TEST_SKIP_PAT\r\nTest_expr9_call() matches $TEST_SKIP_PAT\r\nTest_expr9_call_2bool() matches $TEST_SKIP_PAT\r\nTest_expr9_call_autoload() matches $TEST_SKIP_PAT\r\nTest_expr9_call_global() matches $TEST_SKIP_PAT\r\nTest_expr9_const_any_index_slice() matches $TEST_SKIP_PAT\r\nTest_expr9_dict() matches $TEST_SKIP_PAT\r\nTest_expr9_dict_in_block() matches $TEST_SKIP_PAT\r\nTest_expr9_dict_subscript() matches $TEST_SKIP_PAT\r\nTest_expr9_dict_vim9script() matches $TEST_SKIP_PAT\r\nTest_expr9_environment() matches $TEST_SKIP_PAT\r\nTest_expr9_fails() matches $TEST_SKIP_PAT\r\nTest_expr9_float() matches $TEST_SKIP_PAT\r\nTest_expr9_funcref_subscript() matches $TEST_SKIP_PAT\r\nTest_expr9_lambda() matches $TEST_SKIP_PAT\r\nTest_expr9_lambda_block() matches $TEST_SKIP_PAT\r\nTest_expr9_lambda_vim9script() matches $TEST_SKIP_PAT\r\nTest_expr9_legacy_script() matches $TEST_SKIP_PAT\r\nTest_expr9_list() matches $TEST_SKIP_PAT\r\nTest_expr9_list_subscript() matches $TEST_SKIP_PAT\r\nTest_expr9_list_vim9script() matches $TEST_SKIP_PAT\r\nTest_expr9_method_call() matches $TEST_SKIP_PAT\r\nTest_expr9_method_call_import() matches $TEST_SKIP_PAT\r\nTest_expr9_method_call_linebreak() matches $TEST_SKIP_PAT\r\nTest_expr9_namespace() matches $TEST_SKIP_PAT\r\nTest_expr9_namespace_loop_def() matches $TEST_SKIP_PAT\r\nTest_expr9_namespace_loop_script() matches $TEST_SKIP_PAT\r\nTest_expr9_negate() matches $TEST_SKIP_PAT\r\nTest_expr9_negate_add() matches $TEST_SKIP_PAT\r\nTest_expr9_new_lambda() matches $TEST_SKIP_PAT\r\nTest_expr9_not() matches $TEST_SKIP_PAT\r\nTest_expr9_null_dict_missing_key() matches $TEST_SKIP_PAT\r\nTest_expr9_number() matches $TEST_SKIP_PAT\r\nTest_expr9_option() matches $TEST_SKIP_PAT\r\nTest_expr9_parens() matches $TEST_SKIP_PAT\r\nTest_expr9_register() matches $TEST_SKIP_PAT\r\nTest_expr9_special() matches $TEST_SKIP_PAT\r\nTest_expr9_string() matches $TEST_SKIP_PAT\r\nTest_expr9_string_subscript() matches $TEST_SKIP_PAT\r\nTest_expr9_subscript_linebreak() matches $TEST_SKIP_PAT\r\nTest_expr9_trailing() matches $TEST_SKIP_PAT\r\nTest_expr9_trailing_fails() matches $TEST_SKIP_PAT\r\nTest_expr9_vimvar() matches $TEST_SKIP_PAT\r\nTest_expr9funcref() matches $TEST_SKIP_PAT\r\nTest_expr_deeply_nested_parens() matches $TEST_SKIP_PAT\r\nExecuted Test_expr_fails()\r\nExecuted Test_expr_member()\r\nExecuted Test_expr_member_vim9script()\r\nExecuted Test_slice_const_list()\r\nFiltered 87 tests with $TEST_FILTER and $TEST_SKIP_PAT\r\nExecuted 4 tests\r\n"
+  }
+]

@@ -1,0 +1,48 @@
+
+
+From test_buffer.vim:
+Executed Test_badd_options()
+Executed Test_balt()
+Executed Test_bdel_with_confirm()
+Executed Test_bdelete_cmd()
+Executed Test_bdelete_skip_closing_bufs()
+Executed Test_bnext_bprev_help()
+Executed Test_buf_pattern_invalid()
+Executed Test_bufadd_autocmd_bwipe()
+Executed Test_buffer_edit_altfile()
+Executed Test_buffer_error()
+Executed Test_buffer_maxmem()
+Executed Test_buffer_sbuf_cleanup()
+    Skipped
+Executed Test_buffer_scheme()
+Executed Test_buffer_statusmsg()
+    Skipped
+Executed Test_buffer_switch_to_name_with_percent()
+Executed Test_buffer_switchbuf()
+Executed Test_buflist_alloc_failure()
+Executed Test_buflist_browse()
+Executed Test_bunload_with_offset()
+Executed Test_bwipe_during_save()
+Executed Test_closed_buffer_still_in_window()
+Executed Test_dialog_changed_keep_modified_on_write_fail()
+Executed Test_goto_buf_with_confirm()
+Executed Test_load_buf_with_text_locked()
+Executed Test_sball_with_count()
+Executed Test_split_window_in_BufLeave_from_switching_buffer()
+Executed Test_split_window_in_BufLeave_from_tab_sbuffer()
+Executed Test_switch_to_previously_viewed_buffer()
+Executed Test_wipe_other_buffers_in_WinLeave_from_bwipe()
+Executed 29 tests
+4 FAILED:
+Found errors in Test_buf_pattern_invalid():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_buf_pattern_invalid[5]..SwapExists Autocommands for "*"..function HandleSwapExists line 13: Unexpected swap file: .00000000000000000000000000.swp
+Caught exception in Test_buf_pattern_invalid(): Vim(vsplit):E303: Unable to open swap file for "00000000000000000000000000", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_buf_pattern_invalid, line 5
+Found errors in Test_buffer_maxmem():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_buffer_maxmem[8]..SwapExists Autocommands for "*"..function HandleSwapExists line 13: Unexpected swap file: .test_eval_stuff.vim.swp
+Caught exception in Test_buffer_maxmem(): Vim(edit):E303: Unable to open swap file for "test_eval_stuff.vim", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_buffer_maxmem, line 8
+Found errors in Test_buflist_alloc_failure():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_buflist_alloc_failure line 54: command did not fail: checktime
+Found errors in Test_dialog_changed_keep_modified_on_write_fail():
+Caught exception in Test_dialog_changed_keep_modified_on_write_fail(): Vim(elseif):E282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir1/v969020/1" @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_dialog_changed_keep_modified_on_write_fail[5]..CheckNotRoot[1]..IsRoot, line 3
+SKIPPED Test_buffer_scheme(): only works on MS-Windows
+SKIPPED Test_buffer_switch_to_name_with_percent(): only works on MS-Windows

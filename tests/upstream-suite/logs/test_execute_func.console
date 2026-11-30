@@ -1,0 +1,57 @@
+[0m[H[2J[>5l[24;1H"test_execute_func.vim" [unix] 228L, 6132B06:42 Executing Test_execute_does_not_change_col()
+06:43 Executing Test_execute_func_with_null()
+
+abcdxyz
+[1m[37m[41mError detected while processing command line..script J:/src2/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_execute_func_with_null:[0m
+[33mline    3:[0m
+[1m[37m[41mE731: Using a Dictionary as a String[0m
+[33mline    4:[0m
+[1m[37m[41mE976: Using a Blob as a String[0m
+[33mline    5:[0m
+[1m[37m[41mE729: Using a Funcref as a String06:43 Executing Test_execute_list()
+06:43 Executing Test_execute_not_silent()
+06:43 Executing Test_execute_string()
+[0m
+abcd234
+xyz
+this
+theend
+[1m[37m[41mError detected while processing command line..script J:/src2/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_execute_string:[0m
+[33mline   15:[0m
+[1m[37m[41mE492: Not an editor command: doesnotexist[0m
+[1m[37m[41mError detected while processing command line..script J:/src2/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_execute_string[16]..NestedRedir:[0m
+[33mline    1:[0m
+[1m[37m[41mE930: Cannot use :redir inside execute()[0m
+broken
+[33mline    3:[0m
+[1m[37m[41mE930: Cannot use :redir inside execute()[0m
+something
+[1m[37m[41mError detected while processing command line..script J:/src2/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_execute_string:[0m
+[33mline   22:[0m
+[1m[37m[41mE492: Not an editor command: 3.4[0m
+x
+[1m[37m[41mError detected while compiling command line..script J:/src2/testdir/runtest.vim[0m
+[23;80H[1m[37m[41m[[24;1H696]..function RunTheTest[65]..Test_execute_string[24]..<SNR>9_CheckDefExecAndS[0m
+[23;80H[1m[37m[41mc[24;1HriptFailure[13]..<SNR>9_CheckDefExecFailure[7]..Func:[0m
+[33mline    2:[0m
+[1m[37m[41mE1013: Argument 2: type mismatch, expected string but got float[0m
+[1m[37m[41mError detected while processing command line..script J:/src2/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_execute_string[24]..<SNR>9_CheckDefExecAnd[0m
+[23;80H[1m[37m[41mS[24;1HcriptFailure[14]..<SNR>9_CheckScriptFailure[6]..script J:/src2/testdir/XScriptF[0m
+[23;80H[1m[37m[41ma[24;1Hilure2:[0m
+[33mline    2:[0m
+[1m[37m[41mE1174: String required for argument 206:43 Executing Test_win_execute()
+[0m[H[2J[1;1Hthe new window
+[1m[34m~ [2;16H                                                                 [3;1H~                                                                               [4;1H~                                                                               [5;1H~                                                                               [6;1H~                                                                               [7;1H~                                                                               [8;1H~                                                                               [9;1H~                                                                               [10;1H~                                                                               [11;1H~                                                                               [0m[12;1H[7m[No Name] [+]                                                 1,1            All[0m[14;1H[1m[34m~                                                                               [15;1H~                                                                               [16;1H~                                                                               [17;1H~                                                                               [18;1H~                                                                               [19;1H~                                                                               [20;1H~                                                                               [21;1H~                                                                               [22;1H~                                                                               [0m[23;1H[1m[7m[No Name]                                                     0,0-1          All[0m[2;3H[30m[45mthe popup win[>5h[13;1H[0m[>5l[24;1H"Xother" [New]06:44 Executing Test_win_execute_on_startup()
+06:44 Executing Test_win_execute_other_tab()
+06:44 Executing Test_win_execute_tabpagewinnr()
+06:44 Executing Test_win_execute_update_ruler()
+
+2 buffers wiped out[0m[1;1H19[1;3H[K[2;1H20[2;3H[K[3;1H21[3;3H[K[4;1H22[4;3H[K[5;1H23[5;3H[K[6;1H24[6;3H[K[7;1H25[7;3H[K[8;1H26[8;3H[K[9;1H27[9;3H[K[10;1H28[10;3H[K[11;1H29[11;3H[K[12;1H[7m[No Name] [+]                                                 20,1            3%[0m[13;1H11[13;3H[K[14;1H12[14;3H[K[15;1H13[15;3H[K[16;1H14[16;3H[K[17;1H15[17;3H[K[18;1H16[18;3H[K[19;1H17[19;3H[K[20;1H18[20;3H[K[21;1H19[21;3H[K[22;1H20[22;3H[K[23;1H[1m[7m[No Name] [+]                                                 20,1            2%[0m[24;1H[K[>5h[21;1H[>5l[12;63H[7m100,1[>5h[21;1H[0m06:45 Executing Test_win_execute_visual_redraw()
+[>5l[24;70H1x1[1;1H[K[2;1H[1m[34m~                                                                               [3;1H~                                                                               [4;1H~                                                                               [5;1H~                                                                               [6;1H~                                                                               [7;1H~                                                                               [8;1H~                                                                               [9;1H~                                                                               [10;1H~                                                                               [11;1H~                                                                               [0m[12;1H[1m[7m[No Name]                                                     0,0-1          All[0m[13;1Ha[13;2H[K[14;1Hb[14;2H[K[15;1Hc[15;2H[K[16;1H[1m[34m~                                                                               [17;1H~                                                                               [18;1H~                                                                               [19;1H~                                                                               [20;1H~                                                                               [21;1H~                                                                               [22;1H~                                                                               [0m[23;1H[7m[No Name] [+]                                                 3,1            All[>5h[1;1H[0m[>5l[24;70H   1x1   1x1[1;1Ha
+b[2;2H[K[3;1Hc[3;2H[K[12;1H[7m[No Name] [+]                                                 3,1            All[0m[13;1H[K[14;1H[1m[34m~                                                                               [15;1H~                                                                               [0m[23;1H[1m[7m[No Name]                                                     0,0-1          All[13;1H[>5h[0m[>5l[24;70H   "test_execute_func.res" [New][24;25H[K[24;25H[New] 0L, 0B written
+[34m^[[0m[1mExecuted 11 tests[24;47Hin   3.750000 seconds[34m^[[0m[0m"messages" [New][24;18H[K[24;12H[K[24;12H[New] 17L, 1000B written[>5h[0m

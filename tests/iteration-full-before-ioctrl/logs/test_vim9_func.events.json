@@ -1,0 +1,2275 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_white_space_before_paren()",
+      "Test_restore_modifiers()",
+      "Test_opfunc_error()",
+      "Test_error_in_nested_function()",
+      "Test_nested_def_list()",
+      "Test_closing_brace_at_start_of_line()",
+      "Test_call_def_comments()",
+      "Test_closure_in_for_loop_fails()",
+      "Test_closure_append_get()",
+      "Test_continues_with_silent_error()",
+      "Test_return_bool()",
+      "Test_call_def_varargs()",
+      "Test_failure_in_called_function()",
+      "Test_too_many_arguments()",
+      "Test_compiling_error()",
+      "Test_legacy()",
+      "Test_nested_lambda()",
+      "Test_closure_in_map()",
+      "Test_nested_function_fails()",
+      "Test_funcref_with_base()",
+      "Test_nested_function_with_args_split()",
+      "Test_call_legacy_with_dict()",
+      "Test_return_type_wrong()",
+      "Test_ignore_silent_error()",
+      "Test_not_nested_function()",
+      "Test_func_return_type()",
+      "Test_wrong_function_name()",
+      "Test_numbered_function_reference()",
+      "Test_vim9script_call_fail_const()",
+      "Test_listing_function_error()",
+      "Test_using_var_as_arg()",
+      "Test_nested_closure()",
+      "Test_call_default_args()",
+      "Test_set_opfunc_to_global_function()",
+      "Test_arg_type_wrong()",
+      "Test_call_closure_not_compiled()",
+      "Test_break_in_skipped_block()",
+      "Test_lambda_return_type()",
+      "Test_call_varargs_only()",
+      "Test_autoload_name_mismatch()",
+      "Test_nested_closure_fails()",
+      "Test_nested_closure_used()",
+      "Test_lambda_in_reduce_line_break()",
+      "Test_endfunc_enddef()",
+      "Test_lambda_invalid_block()",
+      "Test_cmd_modifier()",
+      "Test_ignored_argument()",
+      "Test_keytyped_in_nested_function()",
+      "Test_defer()",
+      "Test_lambda_type_allocated()",
+      "Test_global_closure_called_directly()",
+      "Test_dict_member_with_silent()",
+      "Test_cmdmod_silent_nested_load_error()",
+      "Test_global_closure()",
+      "Test_invalid_redir()",
+      "Test_convert_number_to_float()",
+      "Test_function_python()",
+      "Test_closure_ref_after_return()",
+      "Test_deleted_function()",
+      "Test_closure_using_argument()",
+      "Test_global_function_not_found()",
+      "Test_if_else_with_throw()",
+      "Test_error_in_function_args()",
+      "Test_autoload_error_in_script()",
+      "Test_define_lambda_in_execute()",
+      "Test_assign_mkdir_ret_value()",
+      "Test_comment_error()",
+      "Test_return_any_two_types()",
+      "Test_nested_closure_funcref()",
+      "Test_return_void_comment_follows()",
+      "Test_cexpr_errmsg_line_number()",
+      "Test_lambda_allocation_failure()",
+      "Test_E1056_1059()",
+      "Test_argv_return_type()",
+      "Test_abort_with_silent_call()",
+      "Test_ignore_silent_error_in_filter()",
+      "Test_closure_simple()",
+      "Test_legacy_errors()",
+      "Test_recursive_call()",
+      "Test_comment_after_inner_block()",
+      "Test_call_white_space()",
+      "Test_func_type_varargs()",
+      "Test_missing_endfunc_enddef()",
+      "Test_nested_closure_in_dict()",
+      "Test_numbered_function_call()",
+      "Test_void_method_chain()",
+      "Test_redef_failure()",
+      "Test_nested_closure_using_argument()",
+      "Test_vim9script_func()",
+      "Test_did_emsg_reset()",
+      "Test_partial_null_function()",
+      "Test_lambda_with_following_cmd()",
+      "Test_abort_even_with_silent()",
+      "Test_func_type()",
+      "Test_call_funcref_wrong_args()",
+      "Test_check_func_arg_types()",
+      "Test_compile_error_in_called_function()",
+      "Test_cmdmod_silent_nested()",
+      "Test_closure_two_refs()",
+      "Test_nested_function()",
+      "Test_global_local_function()",
+      "Test_term_wait_in_job_exit_cb()",
+      "Test_varargs_mismatch()",
+      "Test_def_basic()",
+      "Test_check_argument_type()",
+      "Test_triple_nested_closure()",
+      "Test_func_with_comments()",
+      "Test_call_default_args_from_func()",
+      "Test_enddef_dict_key()",
+      "Test_autoload_names()",
+      "Test_func_type_fails()",
+      "Test_call_varargs()",
+      "Test_vim9script_call()",
+      "Test_test_override_defcompile()",
+      "Test_multiple_funcref()",
+      "Test_return_list_any()",
+      "Test_local_function_shadows_global()",
+      "Test_func_type_part()",
+      "Test_lambda_block_variable()",
+      "Test_using_vnone_default()",
+      "Test_legacy_lambda()",
+      "Test_go_beyond_end_of_cmd()",
+      "Test_set_opfunc_to_lambda()",
+      "Test_cmdmod_silent_restored()",
+      "Test_call_wrong_args()",
+      "Test_delfunc()",
+      "Test_partial_call()",
+      "Test_opfunc()",
+      "Test_callstack_def()",
+      "Test_missing_return()",
+      "Test_list_any_type_checked()",
+      "Test_free_dict_while_in_funcstack()",
+      "Test_block_scoped_var()",
+      "Test_call_modified_import_func()",
+      "Test_assign_to_argument()",
+      "Test_nested_lambda_in_closure()",
+      "Test_call_func_defined_later()",
+      "Test_reset_did_emsg()",
+      "Test_call_ufunc_failure()",
+      "Test_lambda_arg_shadows_func()",
+      "Test_closure_two_indirect_refs()",
+      "Test_repeat_return_type()",
+      "Test_multiline()",
+      "Test_vim9script_call_fail_type()",
+      "Test_skip_cmds_with_silent()",
+      "Test_return_something()",
+      "Test_script_var_in_lambda()",
+      "Test_null_default_argument()",
+      "Test_nested_function_with_nextcmd()",
+      "Test_line_continuation_in_lambda()",
+      "Test_not_missing_return()",
+      "Test_vim9script_call_fail_decl()",
+      "Test_closure_called_from_legacy()",
+      "Test_nested_inline_lambda()",
+      "Test_lambda_type_error()",
+      "Test_argument_names()",
+      "Test_multiline_not_vim9()",
+      "Test_return_invalid()",
+      "Test_compile_error()",
+      "Test_unknown_function()",
+      "Test_white_space_before_comma()",
+      "Test_double_closure_fails()",
+      "Test_line_continuation_in_def()",
+      "Test_call_func_with_null()",
+      "Test_access_var_from_legacy_def()",
+      "Test_func_common_type()",
+      "Test_compiling_referenced_func_no_shadow()",
+      "Test_pass_legacy_lambda_to_def_func()",
+      "Test_list_lambda()",
+      "Test_partial_double_nested()",
+      "Test_call_ufunc_count()",
+      "Test_nested_global_function()",
+      "Test_silent_echo()",
+      "Test_error_reporting()",
+      "Test_use_script_func_name_with_prefix()",
+      "Test_double_nested_lambda()",
+      "Test_return_nothing()",
+      "Test_white_space_after_comma()",
+      "Test_null_return()",
+      "Test_lambda_uses_assigned_var()",
+      "Test_call_funcref()",
+      "Test_funcdepth_error()",
+      "Test_lambda_line_nr()",
+      "Test_lambda_argument_type_check()",
+      "Test_invalid_function_name()",
+      "Test_script_local_other_script()",
+      "Test_call_lambda_args()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_E1056_1059()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_E1056_1059()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_abort_even_with_silent()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_abort_even_with_silent()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_abort_with_silent_call()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_abort_with_silent_call()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_access_var_from_legacy_def()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_access_var_from_legacy_def()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_arg_type_wrong()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_arg_type_wrong()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_argument_names()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_argument_names()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_argv_return_type()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_argv_return_type()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_assign_mkdir_ret_value()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_assign_mkdir_ret_value()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_assign_to_argument()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_assign_to_argument()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_autoload_error_in_script()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_autoload_error_in_script()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_autoload_name_mismatch()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_autoload_name_mismatch()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_autoload_names()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_autoload_names()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_block_scoped_var()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_block_scoped_var()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_break_in_skipped_block()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_break_in_skipped_block()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_call_closure_not_compiled()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_call_closure_not_compiled()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_call_def_comments()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_call_def_comments()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_call_def_varargs()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_call_def_varargs()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_call_default_args()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_call_default_args()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_call_default_args_from_func()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_call_default_args_from_func()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_call_func_defined_later()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_call_func_defined_later()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_call_func_with_null()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_call_func_with_null()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_call_funcref()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_call_funcref()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_call_funcref_wrong_args()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_call_funcref_wrong_args()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_call_lambda_args()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_call_lambda_args()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_call_legacy_with_dict()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_call_legacy_with_dict()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_call_modified_import_func()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_call_modified_import_func()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_call_modified_import_func(): Vim(call):E482: Can't create file XcallModifiedImportFunc.vim @ command line..script W:/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_call_modified_import_func, line 20"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_call_ufunc_count()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_call_ufunc_count()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_call_ufunc_failure()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_call_ufunc_failure()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_call_varargs()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_call_varargs()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_call_varargs_only()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_call_varargs_only()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_call_white_space()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_call_white_space()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_call_wrong_args()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_call_wrong_args()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_callstack_def()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_callstack_def()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_cexpr_errmsg_line_number()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_cexpr_errmsg_line_number()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_check_argument_type()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_check_argument_type()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_check_func_arg_types()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_check_func_arg_types()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_closing_brace_at_start_of_line()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_closing_brace_at_start_of_line()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_closure_append_get()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_closure_append_get()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_closure_called_from_legacy()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_closure_called_from_legacy()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_closure_in_for_loop_fails()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_closure_in_for_loop_fails(): cannot make screendumps",
+    "test": "Test_closure_in_for_loop_fails()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_closure_in_map()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_closure_in_map()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_closure_ref_after_return()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_closure_ref_after_return()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_closure_simple()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_closure_simple()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_closure_two_indirect_refs()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_closure_two_indirect_refs()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_closure_two_refs()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_closure_two_refs()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_closure_using_argument()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_closure_using_argument()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_cmd_modifier()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_cmd_modifier()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_cmdmod_silent_nested()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_cmdmod_silent_nested()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_cmdmod_silent_nested_load_error()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_cmdmod_silent_nested_load_error()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_cmdmod_silent_restored()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_cmdmod_silent_restored()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_comment_after_inner_block()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_comment_after_inner_block()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_comment_error()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_comment_error()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_compile_error()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_compile_error()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_compile_error_in_called_function()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_compile_error_in_called_function()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_compiling_error()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_compiling_error(): cannot run Vim in a terminal window",
+    "test": "Test_compiling_error()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_compiling_referenced_func_no_shadow()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_compiling_referenced_func_no_shadow()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_continues_with_silent_error()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_continues_with_silent_error()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_convert_number_to_float()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_convert_number_to_float()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_def_basic()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_def_basic()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_defer()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_defer()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_define_lambda_in_execute()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_define_lambda_in_execute()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_deleted_function()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_deleted_function()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_delfunc()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_delfunc()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_dict_member_with_silent()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_dict_member_with_silent()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_did_emsg_reset()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_did_emsg_reset()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_double_closure_fails()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_double_closure_fails()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_double_nested_lambda()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_double_nested_lambda()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_enddef_dict_key()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_enddef_dict_key()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_endfunc_enddef()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_endfunc_enddef()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_error_in_function_args()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_error_in_function_args()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_error_in_nested_function()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_error_in_nested_function()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_error_reporting()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_error_reporting()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_failure_in_called_function()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_failure_in_called_function()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_free_dict_while_in_funcstack()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_free_dict_while_in_funcstack(): only works on Unix",
+    "test": "Test_free_dict_while_in_funcstack()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_func_common_type()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_func_common_type()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_func_return_type()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_func_return_type()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_func_type()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_func_type()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_func_type_fails()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_func_type_fails()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_func_type_part()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_func_type_part()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_func_type_varargs()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_func_type_varargs()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_func_with_comments()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_func_with_comments()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_funcdepth_error()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_funcdepth_error()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_funcref_with_base()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_funcref_with_base()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_function_python()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_function_python(): python3 feature missing",
+    "test": "Test_function_python()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_global_closure()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_global_closure()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_global_closure_called_directly()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_global_closure_called_directly()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_global_function_not_found()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_global_function_not_found()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_global_local_function()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_global_local_function()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_go_beyond_end_of_cmd()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_go_beyond_end_of_cmd()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_if_else_with_throw()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_if_else_with_throw()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_ignore_silent_error()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_ignore_silent_error()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_ignore_silent_error_in_filter()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_ignore_silent_error_in_filter()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_ignored_argument()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_ignored_argument()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_invalid_function_name()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_invalid_function_name()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_invalid_redir()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_invalid_redir()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_keytyped_in_nested_function()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_keytyped_in_nested_function(): cannot make screendumps",
+    "test": "Test_keytyped_in_nested_function()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_lambda_allocation_failure()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_lambda_allocation_failure()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_lambda_arg_shadows_func()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_lambda_arg_shadows_func()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_lambda_argument_type_check()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_lambda_argument_type_check()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_lambda_block_variable()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_lambda_block_variable()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_lambda_in_reduce_line_break()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_lambda_in_reduce_line_break()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_lambda_invalid_block()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_lambda_invalid_block()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_lambda_line_nr()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_lambda_line_nr()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_lambda_return_type()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_lambda_return_type()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_lambda_type_allocated()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_lambda_type_allocated()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_lambda_type_error()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_lambda_type_error()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_lambda_uses_assigned_var()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_lambda_uses_assigned_var()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_lambda_with_following_cmd()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_lambda_with_following_cmd()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_legacy()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_legacy()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_legacy_errors()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_legacy_errors()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_legacy_lambda()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_legacy_lambda()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_line_continuation_in_def()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_line_continuation_in_def()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_line_continuation_in_lambda()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_line_continuation_in_lambda()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_list_any_type_checked()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_list_any_type_checked()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_list_lambda()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_list_lambda()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_listing_function_error()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_listing_function_error()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_local_function_shadows_global()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_local_function_shadows_global()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_missing_endfunc_enddef()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_missing_endfunc_enddef()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_missing_return()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_missing_return()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_multiline()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_multiline()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_multiline_not_vim9()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_multiline_not_vim9()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_multiple_funcref()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_multiple_funcref()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_nested_closure()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_nested_closure()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_nested_closure_fails()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_nested_closure_fails()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_nested_closure_funcref()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_nested_closure_funcref()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_nested_closure_in_dict()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_nested_closure_in_dict()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_nested_closure_used()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_nested_closure_used()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_nested_closure_using_argument()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_nested_closure_using_argument()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_nested_def_list()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_nested_def_list()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_nested_function()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_nested_function()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_nested_function_fails()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_nested_function_fails()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_nested_function_with_args_split()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_nested_function_with_args_split()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_nested_function_with_nextcmd()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_nested_function_with_nextcmd()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_nested_global_function()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_nested_global_function()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_nested_inline_lambda()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_nested_inline_lambda()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_nested_lambda()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_nested_lambda()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_nested_lambda_in_closure()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_nested_lambda_in_closure()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_not_missing_return()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_not_missing_return()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_not_nested_function()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_not_nested_function()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_null_default_argument()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_null_default_argument()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_null_return()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_null_return()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_numbered_function_call()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_numbered_function_call()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_numbered_function_reference()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_numbered_function_reference()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_opfunc()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_opfunc()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_opfunc_error()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_opfunc_error(): cannot make screendumps",
+    "test": "Test_opfunc_error()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_partial_call()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_partial_call()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_partial_double_nested()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_partial_double_nested()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_partial_null_function()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_partial_null_function()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_pass_legacy_lambda_to_def_func()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_pass_legacy_lambda_to_def_func()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_recursive_call()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_recursive_call()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_redef_failure()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_redef_failure()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_repeat_return_type()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_repeat_return_type()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_reset_did_emsg()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_reset_did_emsg()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_restore_modifiers()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_restore_modifiers()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_return_any_two_types()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_return_any_two_types()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_return_bool()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_return_bool()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_return_invalid()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_return_invalid()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_return_list_any()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_return_list_any()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_return_nothing()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_return_nothing()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_return_something()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_return_something()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_return_type_wrong()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_return_type_wrong()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_return_void_comment_follows()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_return_void_comment_follows()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_script_local_other_script()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_script_local_other_script()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_script_var_in_lambda()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_script_var_in_lambda()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_set_opfunc_to_global_function()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_set_opfunc_to_global_function()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_set_opfunc_to_lambda()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_set_opfunc_to_lambda()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_silent_echo()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_silent_echo(): cannot make screendumps",
+    "test": "Test_silent_echo()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_skip_cmds_with_silent()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_skip_cmds_with_silent()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_term_wait_in_job_exit_cb()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_term_wait_in_job_exit_cb(): only works on Unix",
+    "test": "Test_term_wait_in_job_exit_cb()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_test_override_defcompile()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_test_override_defcompile()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_too_many_arguments()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_too_many_arguments()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_triple_nested_closure()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_triple_nested_closure()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_unknown_function()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_unknown_function()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_use_script_func_name_with_prefix()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_use_script_func_name_with_prefix()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_using_var_as_arg()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_using_var_as_arg()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_using_vnone_default()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_using_vnone_default()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_varargs_mismatch()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_varargs_mismatch()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_vim9script_call()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_vim9script_call()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_vim9script_call_fail_const()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_vim9script_call_fail_const()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_vim9script_call_fail_decl()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_vim9script_call_fail_decl()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_vim9script_call_fail_type()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_vim9script_call_fail_type()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_vim9script_func()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_vim9script_func()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_void_method_chain()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_void_method_chain()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_white_space_after_comma()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_white_space_after_comma()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_white_space_before_comma()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_white_space_before_comma()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_white_space_before_paren()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_white_space_before_paren()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_wrong_function_name()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_wrong_function_name()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 1,
+    "pending_errors": [],
+    "done": 187,
+    "skipped": [
+      "SKIPPED Test_closure_in_for_loop_fails(): cannot make screendumps",
+      "SKIPPED Test_compiling_error(): cannot run Vim in a terminal window",
+      "SKIPPED Test_free_dict_while_in_funcstack(): only works on Unix",
+      "SKIPPED Test_function_python(): python3 feature missing",
+      "SKIPPED Test_keytyped_in_nested_function(): cannot make screendumps",
+      "SKIPPED Test_opfunc_error(): cannot make screendumps",
+      "SKIPPED Test_silent_echo(): cannot make screendumps",
+      "SKIPPED Test_term_wait_in_job_exit_cb(): only works on Unix"
+    ],
+    "errors": [
+      "Found errors in Test_call_modified_import_func():",
+      "Caught exception in Test_call_modified_import_func(): Vim(call):E482: Can't create file XcallModifiedImportFunc.vim @ command line..script W:/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_call_modified_import_func, line 20"
+    ],
+    "event": "finish"
+  }
+]

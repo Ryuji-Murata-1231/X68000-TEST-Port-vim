@@ -1,0 +1,37 @@
+{
+  "vim": {
+    "repository": "https://github.com/vim/vim",
+    "commit": "afbacaf4176261df7fb95e46610b6b26d3429860",
+    "version": "9.2.1428",
+    "retrieved": "2026-11-29",
+    "license": "Vim license: upstream LICENSE and runtime/doc/uganda.txt"
+  },
+  "run68x": {
+    "repository": "https://github.com/kg68k/run68x",
+    "commit": "fc28826dd795b1f0a3241f0b03fe2353e12e7233",
+    "changes": [
+      "DOS WRITE length=0 truncates at current offset",
+      "DOS_FILES/NFILES basename and extension fields plus search handle cleanup",
+      "CMPA.W computes longword flags after sign extension",
+      "DOS EXEC saves parent registers and independently duplicated descriptor tables",
+      "DOS_DUP/DUP2/CLOSE support standard handles; ALLCLOSE preserves standard descriptors, EXEC exit releases their private copies",
+      "IOCTRL preserves guest CON through DUP/EXEC and identifies redirected disk/pipe/NUL handles",
+      "NAMESTS preserves explicit/current drive and supports 18-byte basenames",
+      "CHGDRV returns available drive count on success, not the selected index"
+    ],
+    "license": "GPL-2.0-or-later"
+  },
+  "libiconv": {
+    "version": "1.19.1",
+    "url": "https://ftp.gnu.org/gnu/libiconv/libiconv-1.19.1.tar.gz",
+    "sha256": "9a06844846d664d7122161700c10a64480d7c7bcead3091925a785b38c91edab",
+    "license": "LGPL-2.1-or-later",
+    "source": "/e/X68_DEV/sources/libiconv-1.19.1",
+    "library": "build/libiconv/lib/.libs/libiconv.a"
+  },
+  "archives": {
+    "libiconv-1.19.1.tar.gz": "9a06844846d664d7122161700c10a64480d7c7bcead3091925a785b38c91edab",
+    "run68x-source.tar.gz": "bdeb23eeef33e08855089f18184c69b6987e27c6f53f1074a6cce2ff0c6e26bc",
+    "vim-source.tar.gz": "ae9436cd30891e097ff655b82f3a33dc39f3d4e32f9fdbd3dd1551f7a1e739a7"
+  }
+}

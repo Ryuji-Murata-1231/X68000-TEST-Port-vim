@@ -1,0 +1,110 @@
+[0m[H[2J[>5l[31;1H"test_arglist.vim" [unix] 846L, 20720B00:00 Executing Test_all_command()
+"Xargnew1" [New]
+2 buffers wiped out"Xargold1" [New][31;17H[K[31;6Hnewold2newold3
+5 buffers wiped out"Xargold1" [New][31;17H[K[31;9H2345new12
+7 buffers wiped out"Xargold1" [New][31;17H[K[31;9H2345new12
+7 buffers wiped out"Xargnew1" [New][31;17H[K[31;9H23
+5 buffers wiped out"Xargnew1" [New][31;17H[K[31;9H23451
+5 buffers wiped out"Xargtemp1" [New][31;18H[K[31;10H2new1" [New][31;17H[K[31;9H21
+7 buffers wiped out"Xargnew1" [New][31;17H[K[31;1H
+[1m[37m[41mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src0/testdir/run[0m
+[30;96H[1m[37m[41mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_all_command:[0m
+[33mline  102:[0m
+[1m[37m[41mE36: Not enough room[0m"Xargnew1" [New][31;17H[K[31;1H
+[33mline  110:[0m
+[1m[37m[41mE36: Not enough room00:01 Executing Test_all_not_allowed_from_cmdwin()
+[0m"x" [New][31;10H[K[31;1H[K[31;1H?[31;1H[K00:01 Executing Test_arg_all_expand()
+[31;1H"notexist" [New]"Xx x" [New][31;13H[K[31;2Hruntest.vim" [unix] 701L, 20927B00:01 Executing Test_argadd()
+"a" [New][31;10H[K[31;2Hbababababdsome file" [New]"d" [New][31;10H[K[31;2Hbacxy00:02 Executing Test_argadd_empty_curbuf()
+Xargadd" [unix] 2L, 13B00:02 Executing Test_argc()
+
+2 buffers wiped out"a" [New][31;11H[K[31;2Hb00:02 Executing Test_argdedupe()
+abcacbaa" [New]00:02 Executing Test_argdelete()
+"a" [New][31;10H[K[31;3Ha" [New]"bb
+[1m[37m[41mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src0/testdir/run[0m
+[30;96H[1m[37m[41mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_argdelete:[0m
+[33mline   15:[0m
+[1m[37m[41mE16: Invalid range: 1,100argdelete[0m
+[33mline   16:[0m
+[1m[37m[41mE55: Unmatched \)[0m
+[33mline   17:[0m
+[1m[37m[41mE474: Invalid argument[0m"a" [New][31;10H[K[31;3Ha" [New]"b" [New][31;10H[K[31;2Hab
+[33mline   46:[0m
+[1m[37m[41mE480: No match: does_not_exist[0m"a" [New][31;10H[K[31;3Ha" [New]"bbc" [New][31;10H[K[31;2Hdaaa" [New]00:03 Executing Test_argdelete_completion()
+"foo[31;1H[K[31;1H:argdelete ...bar foo:"argdelete bar foo:"[31;1H[K[31;1H:argdelete x ...bar foo:"argdelete x bar foo:""bar" [New][31;13H[K00:03 Executing Test_argdo()
+[31;2HXa.c" [New]
+"Xa.c" [New File] --No lines in buffer-- (file 1 of 3)
+"Xb.c" [New File]
+"Xc.c" [New File]
+"Xa.c" [New File] --No lines in buffer-- (file 1 of 3)
+"Xb.c" [New File]
+"Xc.c" [New File]00:03 Executing Test_argedit()
+
+3 buffers wiped out
+2 buffers wiped out"a" [New][31;11H[K[31;2HbaCx
+[1m[37m[41mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src0/testdir/run[0m
+[30;96H[1m[37m[41mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_argedit:[0m
+[33mline   29:[0m
+[1m[37m[41mE37: No write since last change (add ! to override)[0m"x" [New][31;10H[K[31;2Haxby00:04 Executing Test_argidx()
+
+2 buffers wiped out"a" [New][31;11H[K[31;2Hc
+[1m[37m[41mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src0/testdir/run[0m
+[30;96H[1m[37m[41mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_argidx:[0m
+[33mline    9:[0m
+[1m[37m[41mE16: Invalid range: 2argdelete[0m"a" [New][31;10H[K[31;2Hbcba00:04 Executing Test_arglist_autocmd()
+Xxx1" [31;8H[K[31;8H[unix] 1L, 15B"Xxx2[31;8H[K[31;8H[unix] 1L, 15B
+[1m[37m[41mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src0/testdir/run[0m
+[30;96H[1m[37m[41mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_arglist_autocmd[11]..BufRead Autocommands for "Xxx2[0m
+[30;96H[1m[37m[41m"[31;1H:[0m
+[1m[37m[41mE1156: Cannot change the argument list recursively[0m"Xxx3" [31;8H[K00:04 Executing Test_arglist_w_locked_unlock()
+[31;8H[unix] 1L, 15B
+3 buffers wiped out
+2 buffers wiped out"a" [New][31;11H[K[31;2Hb00:04 Executing Test_arglistid()
+
+2 buffers wiped out"a" [New][31;11H[K00:05 Executing Test_argpos()
+[31;1H
+4 buffers wiped out"a" [New][31;11H[K[31;2Hd
+[1m[37m[41mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src0/testdir/run[0m
+[30;96H[1m[37m[41mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_argpos:[0m
+[33mline    5:[0m
+[1m[37m[41mE165: Cannot go beyond last file[0m"c" [New][31;10H[K[31;2Hba
+[33mline   12:[0m
+[1m[37m[41mE164: Cannot go before first file[0m"d" [New][31;10H[K[31;2Hadbc00:05 Executing Test_args_with_quote()
+00:05 Executing Test_argument()
+adcba[31;11H--No lines in buffer-- (1 of 4)"c[31;35H3[31;11H[K[0m[H[2J[>5h[>5l[31;1H"1" [New]<XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX" [New][0m[H[2J[>5h[>5l[31;1H[1m[37m[41mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src0/testdir/run[0m
+[30;96H[1m[37m[41mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_argument:[0m
+[33mline   80:[0m
+[1m[37m[41mE37: No write since last change (add ! to override)[0m"x" [New][31;10H[K[31;2Hz
+[33mline   89:[0m
+[1m[37m[41mE163: There is only one file to edit[0m"x" [New][31;10H[K[31;1H<XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX" [New]"1" [New][31;10H[K[31;2Hcyef2345678910" [New]"112345678920123456789301234567894012345678950123456789601234567897012345678980100:07 Executing Test_argv()
+
+3 buffers wiped out"a" [New][31;11H[K[31;2He00:08 Executing Test_clear_arglist_in_all()
+
+9 buffers wiped out"0" [New][31;11H[K[31;1H
+[1m[37m[41mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src0/testdir/run[0m
+[30;96H[1m[37m[41mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_clear_arglist_in_all[3]..WinNew Autocommands for "0[0m
+[30;96H[1m[37m[41m"[31;1H:[0m
+[1m[37m[41mE1156: Cannot change the argument list recursively[0m"00" [New][31;11H[K[31;4H0" [New]"0000" [New]"00000" [New][31;7H0" [New]00:08 Executing Test_crash_arglist_uaf()
+"one" [New][31;12H[K[31;2HXUAFlocal" [New]"two" [New][31;13H[K[31;3Hhree" [New]00:08 Executing Test_crash_arglist_uaf2()
+
+2 buffers wiped out"XUAFlocal" [New][31;18H[K[31;19H--No lines in buffer-- ((6) of 6)[0m[H[2J[2;1H[1m[34m~                                                                                               [3;1H~                                                                                               [4;1H~                                                                                               [5;1H~                                                                                               [6;1H~                                                                                               [7;1H~                                                                                               [8;1H~                                                                                               [9;1H~                                                                                               [10;1H~                                                                                               [11;1H~                                                                                               [12;1H~                                                                                               [13;1H~                                                                                               [14;1H~                                                                                               [15;1H~                                                                                               [16;1H~                                                                                               [17;1H~                                                                                               [18;1H~                                                                                               [19;1H~                                                                                               [20;1H~                                                                                               [21;1H~                                                                                               [22;1H~                                                                                               [23;1H~                                                                                               [24;1H~                                                                                               [25;1H~                                                                                               [26;1H~                                                                                               [27;1H~                                                                                               [28;1H~                                                                                               [29;1H~                                                                                               [30;1H~                                                                                               [0m[31;79H0,0-1[31;93HAll[>5h[1;1H[>5l[31;1H[33m  2 [0mabc[31;79H[K00:08 Executing Test_large_arg()
+00:08 Executing Test_list_arguments()
+[31;1H
+0
+00
+000
+0000
+00000
+[000000]
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+[30;96Hx[31;1H
+2 buffers wiped out"a" [New][31;11H[K[31;1H
+[aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa] cccccccccccccccccccccccccccccccccccccccccccc
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb   dddddddddddddddddddddddddddddddddddddddddddd
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+[bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb]
+cccccccccccccccccccccccccccccccccccccccccccc
+dddddddddddddddddddddddddddddddddddddddddddd[28;1H"[28;46H" [New][29;1H[K[30;1H[K[31;1H[K[28;2Hbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"cccccccccccccccccccccccccccccccccccccccccccc"dddddddddddddddddddddddddddddddddddddddddddd"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa" [New]00:09 Executing Test_quit_with_arglist()
+00:09 Executing Test_zero_argadd()
+"a" [New][28;10H[K[28;2Hbabedited" [New]"a" [New][28;10H[K[28;2Hfile with spaces" [New]"a" [New][28;10H[K[28;2Hedited" [New]"b" [New][28;10H[K[28;2Hcdadded" [New]"thir"another" [New]"file" [New][28;13H[K[28;2Htest_arglist.res" [New][28;20H[K[28;20H[New] 0L, 0B written
+[34m^[[0m[1mExecuted 26 tests[29;47Hin   9.580000 seconds[34m^[[0m[0m"messages" [New][29;18H[K[29;12H[K[29;12H[New] 34L, 2165B written[>5h[0m

@@ -1,0 +1,20 @@
+[0m[H[2J[>5l[31;1H"test_paste.vim" [unix] 342L, 10144B[>5h[>4;2m[?1h=[?2004h[?1004h[1;31r[29m[m[H[2J30:49 Executing Test_paste_clipboard()
+[1;31r30:49 Executing Test_paste_cmdline()
+[?25l[31;1H[29m[m:afoo^Mbarb:"afoo^Mbarb:"30:49 Executing Test_paste_ex_mode()
+Entering Ex mode.  Type "visual" to go to Normal mode.[?25h
+:let foo=":let foo="foo^Mbar"
+:vi
+[?25lEntering Ex mode.  Type "visual" to go to Normal mode.[?25h
+:s/.*/0000000000000000000000000000000000000000000000000000000000000000/
+000000000000000000000000000000000000000000000000000000000000000030:50 Executing Test_paste_insert_mode()
+30:50 Executing Test_paste_normal_mode()
+30:50 Executing Test_paste_onechar()
+30:50 Executing Test_paste_opt_restore()
+30:50 Executing Test_paste_visual_mode()
+30:51 Executing Test_pastetoggle()
+[?25l2 buffers wiped out[31;20H[K[31;1H1 change; before #2  0 seconds ago[31;11Hafter #2  0 seconds ago[31;34H[K[31;11Hbefore #3  0 seconds ago[31;11Hafter #3  0 seconds ago[31;34H[K[31;11Hbefore #5  0 seconds ago[31;11Hafter #5  0 seconds ago[31;34H[K[31;3Hmore line; before #7  0 seconds ago1 line less; after #7  0 seconds ago[31;37H[K[31;3Hmore line; before #9  0 seconds ago1 line less; after #9  0 seconds ago[31;37H[K[31;3Hmore line; before #11  0 seconds ago1 line less; after #11  0 seconds ago[31;38H[K[31;1H3 changes; before #13  0 seconds ago[31;37H[K[31;12Hafter #13  1 second ago[31;35H[K[31;1H[K[31;1H:set pastetoggle=...<F4>:"set pastetoggle=<F4>:"30:51 Executing Test_pastetoggle_timeout_no_typed_after_mapped()
+30:51 Executing Test_pastetoggle_timeout_typed_after_mapped()
+30:51 Executing Test_pastetoggle_timeout_typed_after_noremap()
+30:51 Executing Test_xrestore()
+"test_paste.res" [New][31;18H[K[31;18H[New] 0L, 0B written
+^[[1mExecuted 13 tests[24Cin   2.780000 seconds^[[0m"messages" [New][31;18H[K[31;12H[K[31;12H[New] 27L, 1538B written[?1004l[?2004l[?1l>[?25h[>4;m[0m

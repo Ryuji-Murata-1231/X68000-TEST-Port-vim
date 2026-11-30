@@ -1,0 +1,25 @@
+--- upstream/xdiff.h
++++ standalone/xdiff.h
+@@ -120,16 +120,12 @@
+ 	long bsize;
+ } bdiffparam_t;
+ 
+-#ifdef VMS
+-# include "[]vim.h"
+-#else
+-# include "../vim.h"
+-#endif
+-
+-#define xdl_malloc(x) lalloc((x), TRUE)
+-#define xdl_calloc(n, sz) lalloc_clear(n*sz, TRUE)
+-#define xdl_free(ptr) vim_free(ptr)
+-#define xdl_realloc(ptr,x) vim_realloc((ptr),(x))
++#include <stdlib.h>
++#include <stdbool.h>
++#define xdl_malloc malloc
++#define xdl_calloc calloc
++#define xdl_free free
++#define xdl_realloc realloc
+ 
+ void *xdl_mmfile_first(mmfile_t *mmf, long *size);
+ long xdl_mmfile_size(mmfile_t *mmf);

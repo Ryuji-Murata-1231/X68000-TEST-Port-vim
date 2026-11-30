@@ -1,0 +1,16 @@
+
+
+From test_edit.vim:
+Found errors in Test_edit_CTRL_I():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_edit_CTRL_I line 13: Expected ['#include Xinclude.txt', 'one', ''] but got ['#include Xinclude.txt', '', '']
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_edit_CTRL_I line 15: Expected ['#include Xinclude.txt', 'two', ''] but got ['#include Xinclude.txt', '', '', '']
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_edit_CTRL_I line 17: Expected ['#include Xinclude.txt', 'three', ''] but got ['#include Xinclude.txt', '', '', '', '']
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_edit_CTRL_I line 19: Expected ['#include Xinclude.txt', '', ''] but got ['#include Xinclude.txt', '', '', '', '', '']
+Found errors in Test_edit_CTRL_S():
+Caught exception in Test_edit_CTRL_S(): Vim(setlocal):E759: Format error in spell file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_edit_CTRL_S[20]..E:/X68_DEV/projects/vim/t/runtime/spell/en.utf-8.spl
+Found errors in Test_edit_F1():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_edit_F1 line 7: Expected 'help' but got ''
+Found errors in Test_edit_file_no_read_perm():
+Caught exception in Test_edit_file_no_read_perm(): Vim(elseif):E282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir3/v969252/4" @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_edit_file_no_read_perm[2]..CheckNotRoot[1]..IsRoot, line 3
+Found errors in Test_edit_overlong_file_name():
+Caught exception in Test_edit_overlong_file_name(): Vim(file):E325: ATTENTION @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_edit_overlong_file_name, line 3

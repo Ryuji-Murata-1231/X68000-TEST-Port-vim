@@ -1,0 +1,581 @@
+{
+  "source_project": "E:/X68_DEV/projects/vim",
+  "excluded_directories": [
+    "build",
+    "t",
+    "work",
+    "__pycache__",
+    ".git"
+  ],
+  "excluded_build_products": [
+    {
+      "path": "vim.x",
+      "area": "project",
+      "bytes": 4177994,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "vim.x.elf",
+      "area": "project",
+      "bytes": 23759604,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\layout_probe.x",
+      "area": "project",
+      "bytes": 62536,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\layout_probe.x.elf",
+      "area": "project",
+      "bytes": 589324,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\malloc_probe.x",
+      "area": "project",
+      "bytes": 63300,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\malloc_probe.x.elf",
+      "area": "project",
+      "bytes": 602176,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\numeric_probe.x",
+      "area": "project",
+      "bytes": 71594,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\numeric_probe.x.elf",
+      "area": "project",
+      "bytes": 639356,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\backup-default\\before.x",
+      "area": "project",
+      "bytes": 4176500,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\backup-default\\upstream\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\baseline-before-fixes\\vim.x",
+      "area": "project",
+      "bytes": 3257810,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\cursor-visibility\\before.x",
+      "area": "project",
+      "bytes": 4177498,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\diagnosis-latest\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\help-performance\\before.x",
+      "area": "project",
+      "bytes": 4177150,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\help-performance\\budget-probe.x",
+      "area": "project",
+      "bytes": 4177744,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\help-performance\\profile.x",
+      "area": "project",
+      "bytes": 4193230,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\help-performance\\bench-after\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\help-performance\\bench-before\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\help-performance\\default\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\help-performance\\no_examples\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\help-performance\\optimized\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\help-performance\\profile\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\help-performance\\profile-optimized\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\help-performance\\upstream\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\help-performance\\upstream-budget\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\help-performance\\upstream-budget\\engine\\vim.x",
+      "area": "project",
+      "bytes": 4177498,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\help-performance\\upstream-color\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\help-performance\\upstream-color\\engine\\vim.x",
+      "area": "project",
+      "bytes": 4177498,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\help-performance\\upstream-final\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\help-performance\\upstream-final\\engine\\vim.x",
+      "area": "project",
+      "bytes": 4177318,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\help-performance\\upstream-runtime\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\help-performance\\upstream-runtime\\engine\\vim.x",
+      "area": "project",
+      "bytes": 4177318,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\help-performance\\utf8\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\iteration-before-import-isolation\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\iteration-before-utf8-specs\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\iteration-completion-isolated\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\iteration-final-cases\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\iteration-final-completion\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\iteration-final-depth\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\iteration-final-window\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\iteration-full-before-zero-poll\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\iteration-help-list-copy\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\iteration-help-memory\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\iteration-help-memory-confirmed\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\iteration-import-child\\full\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\iteration-import-child\\single\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\iteration-import-child-v2\\full\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\iteration-import-child-v2\\single\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\iteration-import-child-v3\\full\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\iteration-import-child-v3\\single\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\iteration-import-child-v4\\full\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\iteration-import-child-v4\\single\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\iteration-import-child-v5\\full\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\iteration-import-child-v5\\single\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\iteration-import-partition\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\iteration-init-env\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\iteration-poll-fixed\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\iteration-poll-fixed-clean\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\iteration-regexp-direct\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\iteration-regexp-state\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\iteration-small\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\iteration-spell-timeout\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\iteration-spelldump-native\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\iteration-swap-autocmd\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\iteration-timeouts-latest\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\iteration-utf8-cwd\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\iteration-window-clean\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\iteration-window-isolated\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\iteration-window-preconditions\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\key-input\\before-vim.x",
+      "area": "project",
+      "bytes": 4177498,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\key-input\\keydump.x",
+      "area": "project",
+      "bytes": 65418,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\key-input\\keydump.x.elf",
+      "area": "project",
+      "bytes": 648568,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\key-input\\keyguard.x",
+      "area": "project",
+      "bytes": 73578,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\key-input\\keyguard.x.elf",
+      "area": "project",
+      "bytes": 687356,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\key-input\\rawkeys.x",
+      "area": "project",
+      "bytes": 65444,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\key-input\\rawkeys.x.elf",
+      "area": "project",
+      "bytes": 644232,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\startup-defaults\\before.x",
+      "area": "project",
+      "bytes": 4176500,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tests\\upstream-suite\\engine\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tools\\cat.x",
+      "area": "project",
+      "bytes": 80736,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tools\\cat.x.elf",
+      "area": "project",
+      "bytes": 757672,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tools\\cp.x",
+      "area": "project",
+      "bytes": 80736,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tools\\diff.x",
+      "area": "project",
+      "bytes": 89582,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tools\\diff.x.elf",
+      "area": "project",
+      "bytes": 851624,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tools\\hndprobe.x",
+      "area": "project",
+      "bytes": 64958,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tools\\hndprobe.x.elf",
+      "area": "project",
+      "bytes": 632224,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tools\\lineflt.x",
+      "area": "project",
+      "bytes": 64812,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tools\\lineflt.x.elf",
+      "area": "project",
+      "bytes": 637144,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tools\\mv.x",
+      "area": "project",
+      "bytes": 80736,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tools\\printf.x",
+      "area": "project",
+      "bytes": 34892,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tools\\printf.x.elf",
+      "area": "project",
+      "bytes": 422248,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tools\\resprobe.x",
+      "area": "project",
+      "bytes": 62760,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tools\\resprobe.x.elf",
+      "area": "project",
+      "bytes": 590412,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tools\\run68-candidate.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    },
+    {
+      "path": "tools\\run68.exe",
+      "area": "project",
+      "bytes": 373634,
+      "reason": "rebuildable executable/object; current release supplied separately"
+    }
+  ],
+  "history_directories": [
+    "development-history/workspace",
+    "development-history/port",
+    "development-history/jpcheck"
+  ]
+}

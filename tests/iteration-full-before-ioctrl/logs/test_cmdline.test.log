@@ -1,0 +1,15 @@
+
+
+From test_cmdline.vim:
+Found errors in Test_cmdline_complete_various():
+command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cmdline_complete_various line 157: Expected '"buf {someFile}' but got '"buf \\{someFile}'
+command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cmdline_complete_various line 222: Expected '"set tags=Xcomma\\,foo' but got '"set tags=Xcomma\\,foobar.txt'
+command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cmdline_complete_various line 225: Expected '"set tags=Xcomma\\\\,foobar.txt' but got '"set tags=Xcomma\\,foobar.txt'
+command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cmdline_complete_various line 228: Expected '"set dictionary=Xcomma\\\\,foobar.txt' but got '"set dictionary=Xcomma\\\\\\,foo'
+command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cmdline_complete_various line 233: Expected '"set dictionary=Xcomma\\\\,foobar.txt' but got '"set dictionary=Xcomma\\,foobar.txt'
+Caught exception in Test_cmdline_complete_various(): Vim(call):E482: Can't create file Xcomma\,fooslash.txt @ command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cmdline_complete_various, line 246
+Found errors in Test_cmdline_expand_special():
+command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cmdline_expand_special line 11: Expected '"e Xfile.cpp Xfile.java' but got '"e Xfile.cpp Xfile.java Xfile_cp.swp'
+Found errors in Test_complete_wildmenu():
+command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_complete_wildmenu line 17: Expected 'testfile2' but got ''
+command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_complete_wildmenu line 19: Expected 'testfile1' but got 'testfile2'

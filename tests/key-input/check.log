@@ -1,0 +1,14 @@
+python3 prepare_iconv.py
+make[1]: Entering directory '/e/X68_DEV/projects/vim/build/libiconv/lib'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/e/X68_DEV/projects/vim/build/libiconv/lib'
+python3 tests/check.py
+PASS: terminal arrow decoding, CP932 Backspace, line join, command editing and key restoration
+PASS: target cursor hide/show capabilities, redraw and exit sequence
+PASS: startup auto
+PASS: startup runtime
+PASS: startup direct
+PASS: startup envvim
+PASS: startup envrt
+PASS: startup invalid
+PASS: version, poll, edit, crlf, buffers, undo, backup_default, backup, sjis, binary, normal, diff, paths, shell, shorten, vim9, swaps, handles, runtime, help, timeout, keyboard, cursor, startup

@@ -1,0 +1,70 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_nocatch_retab_endless()",
+      "Test_retab_error()",
+      "Test_retab()",
+      "Test_retab_endless()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_nocatch_retab_endless()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_nocatch_retab_endless()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[56]..Test_nocatch_retab_endless line 3: Expected 'E1240:' but got 'E1240: Resulting text too long': call RetabLoop()"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_retab()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_retab()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_retab_endless()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_retab_endless()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_retab_error()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_retab_error()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 1,
+    "pending_errors": [],
+    "done": 4,
+    "skipped": [],
+    "errors": [
+      "Found errors in Test_nocatch_retab_endless():",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[56]..Test_nocatch_retab_endless line 3: Expected 'E1240:' but got 'E1240: Resulting text too long': call RetabLoop()"
+    ],
+    "event": "finish"
+  }
+]

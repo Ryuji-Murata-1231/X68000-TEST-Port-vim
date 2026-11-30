@@ -1,0 +1,57 @@
+
+
+From test_tagjump.vim:
+Executed Test_cancel_ptjump()                      in   0.700000 seconds
+Executed Test_comment_search()                     in   0.080000 seconds
+Executed Test_define_search()                      in   0.080000 seconds
+Executed Test_duplicate_tagjump()                  in   0.080000 seconds
+Executed Test_getsettagstack()                     in   0.310000 seconds
+Executed Test_inc_search()                         in   0.200000 seconds
+Executed Test_isearch_copy_line()                  in   0.050000 seconds
+Executed Test_keyword_jump()                       in   0.110000 seconds
+Executed Test_ltag()                               in   0.110000 seconds
+Executed Test_macro_search()                       in   0.200000 seconds
+Executed Test_multimatch_non_existing_files()      in   0.140000 seconds
+Executed Test_preview_tag_multimatch()             in   0.110000 seconds
+Executed Test_ptag_with_notagstack()               in   0.060000 seconds
+Executed Test_ptjump()                             in   0.110000 seconds
+Executed Test_stag_close_window_on_error()         in   0.080000 seconds
+Executed Test_static_tagjump()                     in   0.070000 seconds
+Executed Test_tag_backtick_filename_not_expanded() in   0.070000 seconds
+Executed Test_tag_envvar()                         in   0.060000 seconds
+Executed Test_tag_excmd_with_nostartofline()       in   0.080000 seconds
+Executed Test_tag_excmd_with_number_vim9script()   in   0.090000 seconds
+Executed Test_tag_file_encoding()                  in   0.300000 seconds
+Executed Test_tag_fold()                           in   0.080000 seconds
+Executed Test_tag_guess()                          in   0.130000 seconds
+Executed Test_tag_guess_short()                    in   0.060000 seconds
+Executed Test_tag_last_search_pat()                in   0.080000 seconds
+Executed Test_tag_length()                         in   0.100000 seconds
+Executed Test_tag_line_toolong()                   in   0.220000 seconds
+Executed Test_tag_multimatch()                     in   0.120000 seconds
+Executed Test_tag_preview()                        in   0.100000 seconds
+Executed Test_tag_sort()                           in   0.110000 seconds
+Executed Test_tag_stack()                          in   1.850000 seconds
+    Skipped
+Executed Test_tag_symbolic()                       in   0.040000 seconds
+Executed Test_tag_with_count()                     in   0.140000 seconds
+Executed Test_tagbsearch()                         in   0.230000 seconds
+Executed Test_tagfile_errors()                     in   0.090000 seconds
+    Skipped
+Executed Test_tagjump_etags()                      in   0.040000 seconds
+Executed Test_tagjump_refuse_url()                 in   0.100000 seconds
+Executed Test_tagjump_switchbuf()                  in   0.250000 seconds
+Executed Test_tagline()                            in   0.080000 seconds
+Executed Test_tagnr_recall()                       in   0.110000 seconds
+Executed Test_tnext_multimatch()                   in   0.160000 seconds
+    Skipped
+Executed Test_tselect()                            in   0.050000 seconds
+Executed Test_tselect_listing()                    in   0.080000 seconds
+Executed 43 tests                        in  11.910000 seconds
+1 FAILED:
+Found errors in Test_stag_close_window_on_error():
+command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_stag_close_window_on_error line 15: Expected 1 but got 2
+command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_stag_close_window_on_error line 16: Expected '' but got 'Xfile'
+SKIPPED Test_tag_symbolic(): only works on Unix
+SKIPPED Test_tagjump_etags(): emacs_tags feature missing
+SKIPPED Test_tselect(): cannot make screendumps

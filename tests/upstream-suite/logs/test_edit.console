@@ -1,0 +1,495 @@
+[0m[H[2J[>5h[24;1H"test_edit.vim" [unix] 2584L, 76428B00:00 Executing Test_autoindent_no_strip_after_cmd_setline()
+00:01 Executing Test_autoindent_no_strip_after_cursorholdi()
+[24;70Ho [>5l[>5h^[[>5l[>5h  00:01 Executing Test_autoindent_no_strip_cross_line()
+00:01 Executing Test_autoindent_remove_indent()
+00:01 Executing Test_autoindent_remove_indent_with_autocomplete()
+00:01 Executing Test_edit_00a_CTRL_A()
+00:01 Executing Test_edit_00b()
+:set im[24;1H[K[24;1H:set noim00:01 Executing Test_edit_01()
+00:02 Executing Test_edit_02()
+00:02 Executing Test_edit_03()
+[24;1H[K[24;1H:s/$/efg/00:02 Executing Test_edit_04()
+[24;1H[K[24;1H:stopinsert[24;1H[K00:02 Executing Test_edit_05()
+00:02 Executing Test_edit_06()
+00:02 Executing Test_edit_07()
+[24;1H=ListMonths()[32mmatch 1 of 12[1;8H[0m[H[2J[1;1HJanuary[2;16H[1m[34m                                                                 [3;16H                                                                 [4;16H                                                                 [5;16H                                                                 [6;16H                                                                 [7;16H                                                                 [8;16H                                                                 [9;16H                                                                 [10;16H                                                                 [11;16H                                                                 [0m[12;16H[1m[7m                                               1,8            All[0m[14;1H[1m[34m~                                                                               [15;1H~                                                                               [16;1H~                                                                               [17;1H~                                                                               [18;1H~                                                                               [19;1H~                                                                               [20;1H~                                                                               [21;1H~                                                                               [22;1H~                                                                               [0m[23;1H[7m[No Name]                                                     0,1            All[>5l[0m[2;1H[30m[47mJanuary        [0m
+[30m[45mFebruary       
+March          
+April          
+May            
+June           
+July           
+August         
+September      
+October        
+November       
+December       [1;8H[>5h[0m[24;1H[31mBack at original[1;2H[0m[1;2H[K[12;65H[1m[7m2[>5l[0m[2;1H[30m[45mJanuary        [1;2H[>5h[0m[24;1H[32mmatch 1 of 12[0m[24;14H[K[1;2H[>5l
+[30m[47mJanuary        [1;2H[>5h[0m[24;7H[32m2[1;2H[>5l[0m
+[30m[45mJanuary        [0m
+[30m[47mFebruary       [1;2H[>5h[0m[24;7H[32m3[1;2H[>5l[0m
+
+[30m[45mFebruary       [0m
+[30m[47mMarch          [1;2H[>5h[0m[24;7H[32m4[1;2H[>5l[0m
+
+
+[30m[45mMarch          [0m
+[30m[47mApril          [1;2H[>5h[0m[24;7H[32m5[1;2H[>5l[0m[5;1H[30m[45mApril          [0m
+[30m[47mMay            [1;2H[>5h[0m[24;7H[32m6[1;2H[>5l[0m[6;1H[30m[45mMay            [0m
+[30m[47mJune           [1;2H[0m [>5hu
+
+
+[1m[34m~              
+~              
+~              
+~              
+~              
+~              
+~              
+~              [0m
+[1m[7m[No Name] [+]  [12;65H3[0m[13;1H[K[>5l[2;1H[30m[47mJune           [0m
+[30m[45mJuly    [1;3H[>5h[0m[24;7H[32m7[1;3H[>5l[0m
+[30m[45mJune           [0m
+[30m[47mJuly           [1;3H[0m [>5hl
+
+[1m[34m~              [0m[12;65H[1m[7m4[>5l[0m[2;1H[30m[47mJuly           [1;4H[0m[24;1H[K[24;1H
+[>5h=ListMonths()[32mmatch 1 of 12[1;8H[0m[1;1HJanuary[1;8H[K[2;16H[1m[34m                                                                 [3;16H                                                                 [4;16H                                                                 [5;16H                                                                 [6;16H                                                                 [7;16H                                                                 [8;16H                                                                 [9;16H                                                                 [10;16H                                                                 [11;16H                                                                 [0m[12;16H[1m[7m                                               1,8            All[0m[13;16H                                                                 [14;1H[1m[34m~                                                                               [15;1H~                                                                               [16;1H~                                                                               [17;1H~                                                                               [18;1H~                                                                               [19;1H~                                                                               [20;1H~                                                                               [21;1H~                                                                               [22;1H~                                                                               [0m[23;1H[7m[No Name]                                                     0,1            All[0m[24;1H[K[>5l[2;1H[30m[47mJanuary        [0m
+[30m[45mFebruary       
+March          
+April          
+May            
+June           
+July           
+August         
+September      
+October        
+November       
+December       [1;8H[>5h[0m[24;1H[31mBack at original[1;2H[0m[1;2H[K[12;65H[1m[7m2[>5l[0m[2;1H[30m[45mJanuary        [1;2H[0m [>5ha
+
+[1m[34m~              
+~              
+~              
+~              
+~              
+~              
+~              
+~              
+~              [0m
+[1m[7m[No Name] [+]  [12;65H3[0m[13;1H[K[>5l[1;3H [>5hn[12;65H[1m[7m4[>5l[1;4H[0m[24;1H[K[>5h[24;1H=ListMonths()[32mmatch 1 of 12[1;8H[0muary[12;65H[1m[7m8[>5l[0m[2;1H[30m[47mJanuary        [0m
+[30m[45mFebruary       
+March          
+April          
+May            
+June           
+July           
+August         
+September      
+October        
+November       
+December       [1;8H[>5h[0m[24;1H[31mBack at original[1;2H[0m[1;2H[K[12;65H[1m[7m2[>5l[0m[2;1H[30m[45mJanuary        [1;2H[0m [>5ha
+
+[1m[34m~              
+~              
+~              
+~              
+~              
+~              
+~              
+~              
+~              [0m
+[1m[7m[No Name] [+]  [12;65H3[0m[13;1H[K[>5l[1;3H [>5hn[12;65H[1m[7m4[>5l[1;4H[>5h[0m[24;1H[32mmatch 1 of 12[0m[24;14H[K[1;4H[>5l
+[30m[47mJanuary        [1;4H[0m [>5hu[12;65H[1m[7m5[>5l[1;5H[0m[24;1H[K00:03 Executing Test_edit_08()
+[>5h[24;1H:set im[24;1H[K[24;1H=setbufvar(g:bufnr,'&im', 0)00:03 Executing Test_edit_09()
+[24;1H[K[24;1H:set im00:03 Executing Test_edit_11()
+
+00:03 Executing Test_edit_11_indentexpr()
+00:04 Executing Test_edit_12()
+00:04 Executing Test_edit_13()
+00:04 Executing Test_edit_CAR_with_completion()
+[31mBack at original[2;2H[0m[1;1Hhello hero[1;11H[K[2;1Hh[2;2H[K[3;16H[1m[34m                                                                 [4;16H                                                                 [5;1H~                                                                               [6;1H~                                                                               [7;1H~                                                                               [8;1H~                                                                               [9;1H~                                                                               [10;1H~                                                                               [11;1H~                                                                               [0m[12;1H[1m[7m[No Name] [+]                                                 2,2            All[0m[13;1H[K[14;1H[1m[34m~                                                                               [15;1H~                                                                               [16;1H~                                                                               [17;1H~                                                                               [18;1H~                                                                               [19;1H~                                                                               [20;1H~                                                                               [21;1H~                                                                               [22;1H~                                                                               [0m[23;1H[7m[No Name]                                                     0,1            All[0m[24;1H[K[>5l[3;1H[30m[45mhello          
+hero           [2;2H[0m [>5he[12;65H[1m[7m3[>5l[2;3H[>5h[0m[24;1H[31mBack at original[2;2H[0m[2;2H[K[12;65H[1m[7m2[>5l[2;2H[0m[24;1H[K[>5h[24;1H[31mBack at original[2;2H[>5l[>5h[0m[24;1H[32mmatch 1 of 2[0m[24;13H[K[2;6Hhello[12;65H[1m[7m6[>5l[0m[3;1H[30m[47mhello          [2;6H[0m[24;1H[K[>5h[24;1H[31mBack at original[2;2H[0m[2;2H[K[12;65H[1m[7m2[>5l[0m[3;1H[30m[45mhello          [2;2H[>5h[0m[24;1H[32mmatch 1 of 2[0m[24;13H[K[2;6Hhello[12;65H[1m[7m6[>5l[0m[3;1H[30m[47mhello          [2;6H[>5h[0m[24;7H[32m2[2;5H[0mro[2;5H[K[12;65H[1m[7m5[>5l[0m[3;1H[30m[45mhello          [0m
+[30m[47mhero           [2;5H[0m[24;1H[K[>5h[24;1H[31mBack at original[2;2H[0m[2;2H[K[12;65H[1m[7m2[>5l[0m[4;1H[30m[45mhero           [2;2H[>5h[0m[24;1H[32mmatch 1 of 2[0m[24;13H[K[2;6Hhello[12;65H[1m[7m6[>5l[0m[3;1H[30m[47mhello          [2;6H[>5h[0m[24;1H[31mBack at original[2;2H[0m[2;2H[K[12;65H[1m[7m2[>5l[0m[3;1H[30m[45mhello          [2;2H[0m[24;1H[K[>5h[24;1H[31mBack at original[2;2H[>5l[>5h[0m[24;1H[32mmatch 1 of 2[0m[24;13H[K[2;2H[>5l
+[30m[47mhello          [2;2H[0m[24;1H[K[>5h[24;1H[31mBack at original[2;2H[>5l[0m
+[30m[45mhello          [2;2H[>5h[0m[24;1H[32mmatch 1 of 2[0m[24;13H[K[2;2H[>5l
+[30m[47mhello          [2;2H[>5h[0m[24;7H[32m2[2;2H[>5l[0m
+[30m[45mhello          [0m
+[30m[47mhero           [2;2H[0m[24;1H[K[>5h[24;1H[31mBack at original[2;2H[>5l[0m
+
+[30m[45mhero           [2;2H[>5h[0m[24;1H[32mmatch 1 of 2[0m[24;13H[K[2;2H[>5l
+[30m[47mhello          [2;2H[>5h[0m[24;1H[31mBack at original[2;2H[>5l[0m
+[30m[45mhello          [2;2H[0m[24;1H[K[>5h[24;1H[31mBack at original[2;2H[>5l[0m [>5he[12;65H[1m[7m3[>5l[2;3H[0m[24;1H[K[>5h[24;1H[31mBack at original[2;2H[0m[2;2H[K[12;65H[1m[7m2[>5l[2;2H[0m[24;1H[K[>5h[24;1H[31mBack at original[2;2H[>5l[>5h[0m[24;1H[32mmatch 1 of 2[0m[24;13H[K[2;6Hhello[12;65H[1m[7m6[>5l[0m[3;1H[30m[47mhello          [2;6H[0m[24;1H[K[>5h[24;1H[31mBack at original[2;2H[0m[2;2H[K[12;65H[1m[7m2[>5l[0m[3;1H[30m[45mhello          [2;2H[>5h[0m[24;1H[32mmatch 1 of 2[0m[24;13H[K[2;6Hhello[12;65H[1m[7m6[>5l[0m[3;1H[30m[47mhello          [2;6H[>5h[0m[24;7H[32m2[2;5H[0mro[2;5H[K[12;65H[1m[7m5[>5l[0m[3;1H[30m[45mhello          [0m
+[30m[47mhero           [2;5H[0m[24;1H[K[>5h[24;1H[31mBack at original[2;2H[0m[2;2H[K[12;65H[1m[7m2[>5l[0m[4;1H[30m[45mhero           [2;2H[>5h[0m[24;1H[32mmatch 1 of 2[0m[24;13H[K[2;6Hhello[12;65H[1m[7m6[>5l[0m[3;1H[30m[47mhello          [2;6H[>5h[0m[24;1H[31mBack at original[2;2H[0m[2;2H[K[12;65H[1m[7m2[>5l[0m[3;1H[30m[45mhello          [2;2H[0m[24;1H[K[>5h[24;1H[31mBack at original[2;2H[>5l[>5h[0m[24;1H[32mmatch 1 of 2[0m[24;13H[K[2;2H[>5l
+[30m[47mhello          [2;2H[0m[24;1H[K[>5h[24;1H[31mBack at original[2;2H[>5l[0m
+[30m[45mhello          [2;2H[>5h[0m[24;1H[32mmatch 1 of 2[0m[24;13H[K[2;2H[>5l
+[30m[47mhello          [2;2H[>5h[0m[24;7H[32m2[2;2H[>5l[0m
+[30m[45mhello          [0m
+[30m[47mhero           [2;2H[0m[24;1H[K[>5h[24;1H[31mBack at original[2;2H[>5l[0m
+
+[30m[45mhero           [2;2H[>5h[0m[24;1H[32mmatch 1 of 2[0m[24;13H[K[2;2H[>5l
+[30m[47mhello          [2;2H[>5h[0m[24;1H[31mBack at original[2;2H[>5l[0m
+[30m[45mhello          [2;2H[0m[24;1H[K[>5h[24;1H[32mmatch 1 of 2[2;2H[>5l[0m
+[30m[47mhello          [2;2H[0m [>5he[12;65H[1m[7m3[>5l[2;3H[0m[24;1H[K[>5h[24;1H[32mmatch 1 of 2[2;2H[0m[2;2H[K[12;65H[1m[7m2[>5l[2;2H[0m[24;1H[K[>5h[24;1H[32mmatch 1 of 2[2;2H[>5l[>5h[24;7H2[2;2H[>5l[0m
+[30m[45mhello          [0m
+[30m[47mhero           [2;2H[0m[24;1H[K[>5h[24;1H[32mmatch 1 of 2[2;2H[>5l[0m
+[30m[47mhello          [0m
+[30m[45mhero           [2;2H[>5h[0m[24;1H[31mBack at original[2;2H[>5l[0m
+[30m[45mhello          [2;2H[0m[24;1H[K[>5h[24;1H[32mmatch 1 of 2[2;2H[>5l[0m
+[30m[47mhello          [2;2H[>5h[0m[24;7H[32m2[2;5H[0mhero[12;65H[1m[7m5[>5l[0m[3;1H[30m[45mhello          [0m
+[30m[47mhero           [2;5H[0m[24;1H[K[>5h[24;1H[32mmatch 1 of 2[2;2H[0m[2;2H[K[12;65H[1m[7m2[>5l[0m[3;1H[30m[47mhello          [0m
+[30m[45mhero           [2;2H[>5h[0m[24;1H[31mBack at original[2;2H[>5l[0m
+[30m[45mhello          [2;2H[0m[24;1H[K00:05 Executing Test_edit_CR()
+[>5h[24;1H"Xqflist.txt" [unix] 10L, 21B[24;15H10 lines --10%--00:05 Executing Test_edit_CTRL_()
+4 buffers wiped out[24;20H[K00:05 Executing Test_edit_CTRL_EY()
+00:05 Executing Test_edit_CTRL_G()
+00:05 Executing Test_edit_CTRL_I()
+[24;1HThe only match[24;15H[K[1;28H[24;1H[K[24;1H[32mScanning included file: Xinclude.txt[0mmatch in file Xinclude.txt[24;27H[K[24;1H[32mmatch 1 of 3[0m[24;13H[K[2;4H[1;1H#include Xinclude.txt
+one[12;65H[1m[7m4[>5l[0m[3;1H[30m[47mone   Xinclude.txt [0m
+[30m[45mtwo   Xinclude.txt 
+three Xinclude.txt [2;4H[0m[24;1H[K[>5h[24;1H[32mScanning included file: Xinclude.txt[0mmatch in file Xinclude.txt[24;27H[K[24;1H[32mmatch 1 of 3[0m[24;13H[K[2;4H[3;20H                                                             [>5l[2;4H[>5h[24;1Hmatch in file Xinclude.txt[32mmatch 2 of 3[0m[24;13H[K[2;4H[>5l
+[30m[45mone   Xinclude.txt [0m
+[30m[47mtwo   Xinclude.txt [2;4H[0m[24;1H[K[>5h[24;1H[32mScanning included file: Xinclude.txt[0mmatch in file Xinclude.txt[24;27H[K[24;1H[32mmatch 1 of 3[0m[24;13H[K[2;4H[>5l
+[30m[47mone   Xinclude.txt [0m
+[30m[45mtwo   Xinclude.txt [2;4H[>5h[0m[24;1Hmatch in file Xinclude.txt[32mmatch 2 of 3[0m[24;13H[K[2;4H[>5l
+[30m[45mone   Xinclude.txt [0m
+[30m[47mtwo   Xinclude.txt [2;4H[>5h[0m[24;1Hmatch in file Xinclude.txt[32mmatch 3 of 3[0m[24;13H[K[2;4H[>5l
+
+[30m[45mtwo   Xinclude.txt [0m
+[30m[47mthree Xinclude.txt [2;4H[0m[24;1H[K[>5h[24;1H[32mScanning included file: Xinclude.txt[0mmatch in file Xinclude.txt[24;27H[K[24;1H[32mmatch 1 of 3[0m[24;13H[K[2;4H[>5l
+[30m[47mone   Xinclude.txt [0m
+
+[30m[45mthree Xinclude.txt [2;4H[>5h[0m[24;1Hmatch in file Xinclude.txt[32mmatch 2 of 3[0m[24;13H[K[2;4H[>5l
+[30m[45mone   Xinclude.txt [0m
+[30m[47mtwo   Xinclude.txt [2;4H[>5h[0m[24;1Hmatch in file Xinclude.txt[32mmatch 3 of 3[0m[24;13H[K[2;4H[>5l
+
+[30m[45mtwo   Xinclude.txt [0m
+[30m[47mthree Xinclude.txt [2;4H[>5h[0m[24;1H[31mBack at original[2;4H[>5l[0m
+
+
+[30m[45mthree Xinclude.txt [2;4H[0m[24;1H[K00:05 Executing Test_edit_CTRL_K()
+[>5h[24;1H[32mScanning dictionary: Xdictionary.txt[0mmatch in file Xdictionary.txt[24;30H[K[24;1H[32mmatch 1 of 3[0m[24;13H[K[1;3HAA[1;3H[K[2;22H[1m[34m                                                           [3;22H                                                           [5;1H~                  [0m[12;63H[1m[7m1,3[>5l[0m[2;1H[30m[47mAA   Xdictionary.txt [0m
+[30m[45mAAA  Xdictionary.txt 
+AAAA Xdictionary.txt [1;3H[0m[24;1H[K[>5h[24;1H[32mScanning dictionary: Xdictionary.txt[0mmatch in file Xdictionary.txt[24;30H[K[24;1H[32mmatch 1 of 3[0m[24;13H[K[1;3H[>5l[>5h[24;1Hmatch in file Xdictionary.txt[32mmatch 2 of 3[0m[24;13H[K[1;3H[>5l
+[30m[45mAA   Xdictionary.txt [0m
+[30m[47mAAA  Xdictionary.txt [1;3H[0m[24;1H[K[>5h[24;1H[32mScanning dictionary: Xdictionary.txt[0mmatch in file Xdictionary.txt[24;30H[K[24;1H[32mmatch 1 of 3[0m[24;13H[K[1;3H[>5l
+[30m[47mAA   Xdictionary.txt [0m
+[30m[45mAAA  Xdictionary.txt [1;3H[>5h[0m[24;1Hmatch in file Xdictionary.txt[32mmatch 2 of 3[0m[24;13H[K[1;3H[>5l
+[30m[45mAA   Xdictionary.txt [0m
+[30m[47mAAA  Xdictionary.txt [1;3H[>5h[0m[24;1Hmatch in file Xdictionary.txt[32mmatch 3 of 3[0m[24;13H[K[1;3H[>5l
+
+[30m[45mAAA  Xdictionary.txt [0m
+[30m[47mAAAA Xdictionary.txt [1;3H[0m[24;1H[K[>5h[24;1H[32mScanning dictionary: Xdictionary.txt[0mmatch in file Xdictionary.txt[24;30H[K[24;1H[32mmatch 1 of 3[0m[24;13H[K[1;3H[>5l
+[30m[47mAA   Xdictionary.txt [0m
+
+[30m[45mAAAA Xdictionary.txt [1;3H[>5h[0m[24;1Hmatch in file Xdictionary.txt[32mmatch 2 of 3[0m[24;13H[K[1;3H[>5l
+[30m[45mAA   Xdictionary.txt [0m
+[30m[47mAAA  Xdictionary.txt [1;3H[>5h[0m[24;1Hmatch in file Xdictionary.txt[32mmatch 3 of 3[0m[24;13H[K[1;3H[>5l
+
+[30m[45mAAA  Xdictionary.txt [0m
+[30m[47mAAAA Xdictionary.txt [1;3H[>5h[0m[24;1H[31mBack at original[1;3H[>5l[0m
+
+
+[30m[45mAAAA Xdictionary.txt [1;3H[0m[24;1H[K[>5h[24;1H[32mScanning dictionary: Xdictionary.txt[0mmatch in file Xdictionary.txt[24;30H[K[24;1H[32mmatch 1 of 3[0m[24;13H[K[1;3H[>5l
+[30m[47mAA   Xdictionary.txt [1;3H[>5h[0m[24;1Hmatch in file Xdictionary.txt[32mmatch 2 of 3[0m[24;13H[K[1;3H[>5l
+[30m[45mAA   Xdictionary.txt [0m
+[30m[47mAAA  Xdictionary.txt [1;3H[>5h[0m[24;1Hmatch in file Xdictionary.txt[32mmatch 3 of 3[0m[24;13H[K[1;3H[>5l
+
+[30m[45mAAA  Xdictionary.txt [0m
+[30m[47mAAAA Xdictionary.txt [1;3H[>5h[0m[24;1H[31mBack at original[1;3H[>5l[0m
+
+
+[30m[45mAAAA Xdictionary.txt [1;3H[>5h[0m[24;1Hmatch in file Xdictionary.txt[32mmatch 1 of 3[0m[24;13H[K[1;3H[>5l
+[30m[47mAA   Xdictionary.txt [1;3H[0m[24;1H[K[>5h[24;1H[32mScanning dictionary: Xdictionary.txt[0mmatch in file Xdictionary.txt[24;30H[K[24;1H[32mmatch 1 of 3[0m[24;13H[K[1;3H[>5l[24;1H[K[>5h[24;1H[32mScanning dictionary: Xdictionary.txt[0mmatch in file Xdictionary.txt[24;30H[K[24;1H[32mmatch 1 of 3[0m[24;13H[K[1;3H[>5l[24;1H[K[>5h[24;1H[32mScanning dictionary: Xdictionary.txt[0mmatch in file Xdictionary.txt[24;30H[K[24;1H[32mmatch 1 of 3[0m[24;13H[K[1;3H[>5l[24;1H[K[>5h[24;1H[1m[37m[41m'dictionary' option is empty[0m[24;70HA 00:06 Executing Test_edit_CTRL_L()
+[32mmatch 1 of 3[0m[24;13H[K[4;6H[1;1Hone
+two[2;4H[K[3;1Hthree[3;6H[K[4;1Hthree[4;6H[K[5;16H                                                                 [6;16H                                                                 [7;16H                                                                 [12;63H[1m[7m4,6[>5l[0m[5;1H[30m[45mone            
+two            [0m
+[30m[47mthree          [4;6H[0m[24;1H[K[>5h[24;1H[32mmatch 1 of 2[4;6H[0m[7;1H[K[>5l[5;1H[30m[45mtwo[0m
+[30m[47mthree          [4;6H[>5h[0m[24;1H[31mBack at original[4;2H[0m[4;2H[K[12;65H[1m[7m2[>5l[0m[6;1H[30m[45mthree          [4;2H[0m[24;1H[K[>5h[24;1H[32mmatch 1 of 2[4;6H[0mthree[12;65H[1m[7m6[>5l[0m[6;1H[30m[47mthree          [4;6H[>5h[0m[24;1H[31mBack at original[4;2H[0m[4;2H[K[12;65H[1m[7m2[>5l[0m[6;1H[30m[45mthree          [4;2H[>5h[0m[24;1H[32mmatch 2 of 2[0m[24;13H[K[4;4Hwo[12;65H[1m[7m4[>5l[0m[5;1H[30m[47mtwo            [4;4H[0m[24;1H[K[>5h[24;1H[32mmatch 1 of 2[4;6H[0mthree[12;65H[1m[7m6[>5l[0m[5;1H[30m[45mtwo            [0m
+[30m[47mthree          [4;6H[>5h[0m[24;1H[31mBack at original[4;2H[0m[4;2H[K[12;65H[1m[7m2[>5l[0m[6;1H[30m[45mthree          [4;2H[>5h[0m[24;1H[32mmatch 2 of 2[0m[24;13H[K[4;4Hwo[12;65H[1m[7m4[>5l[0m[5;1H[30m[47mtwo            [4;4H[>5h[0m[24;7H[32m1[4;6H[0mthree[12;65H[1m[7m6[>5l[0m[5;1H[30m[45mtwo            [0m
+[30m[47mthree          [4;6H[0m[24;1H[K[>5h[24;1H[32mmatch 1 of 2[4;6H[>5l[>5h[0m[24;1H[31mBack at original[4;2H[0m[4;2H[K[12;65H[1m[7m2[>5l[0m[6;1H[30m[45mthree          [4;2H[>5h[0m[24;1H[32mmatch 2 of 2[0m[24;13H[K[4;4Hwo[12;65H[1m[7m4[>5l[0m[5;1H[30m[47mtwo            [4;4H[>5h[0m[24;7H[32m1[4;6H[0mthree[12;65H[1m[7m6[>5l[0m[5;1H[30m[45mtwo            [0m
+[30m[47mthree          [4;6H[>5h[0m[24;1H[31mBack at original[4;2H[0m[4;2H[K[12;65H[1m[7m2[>5l[0m[6;1H[30m[45mthree          [4;2H[0m[24;1H[K[>5h[24;1H[32mmatch 1 of 2[4;6H[0mthree[12;65H[1m[7m6[>5l[0m[6;1H[30m[47mthree          [4;6H[>5h[0m[24;7H[32m2[4;4H[0mwo[4;4H[K[12;65H[1m[7m4[>5l[0m[5;1H[30m[47mtwo            [0m
+[30m[45mthree          [4;4H[0m[24;1H[K[>5h[24;1H[32mmatch 1 of 2[4;6H[0mthree[12;65H[1m[7m6[>5l[0m[5;1H[30m[45mtwo            [0m
+[30m[47mthree          [4;6H[>5h[0m[24;7H[32m2[4;4H[0mwo[4;4H[K[12;65H[1m[7m4[>5l[0m[5;1H[30m[47mtwo            [0m
+[30m[45mthree          [4;4H[>5h[0m[24;1H[31mBack at original[4;2H[0m[4;2H[K[12;65H[1m[7m2[>5l[0m[5;1H[30m[45mtwo            [4;2H[0m[24;1H[K[>5h[24;1H[32mmatch 1 of 2[4;6H[0mthree[12;65H[1m[7m6[>5l[0m[6;1H[30m[47mthree          [4;6H[>5h[0m[24;7H[32m2[4;4H[0mwo[4;4H[K[12;65H[1m[7m4[>5l[0m[5;1H[30m[47mtwo            [0m
+[30m[45mthree          [4;4H[>5h[0m[24;1H[31mBack at original[4;2H[0m[4;2H[K[12;65H[1m[7m2[>5l[0m[5;1H[30m[45mtwo            [4;2H[>5h[0m[24;1H[32mmatch 1 of 2[0m[24;13H[K[4;6Hthree[12;65H[1m[7m6[>5l[0m[6;1H[30m[47mthree          [4;6H[0m[24;1H[K[24;1H
+00:08 Executing Test_edit_CTRL_N()
+[>5h[1m[37m[41mPattern not found[3;2H[0m[24;1H[K[24;1H[1m[37m[41mPattern not found[4;3H[0m[24;1H[K[24;1HThe only match[3;6H[24;1H[K[24;1HThe only match[4;6H[24;1H[K[24;1HThe only match[3;4H[24;1H[K[24;1HThe only match[3;9H[24;1H[K[24;1H[1m[37m[41mPattern not found[3;2H[0m[24;1H[K[24;1H[1m[37m[41mPattern not found[4;3H[0m[24;1H[K[24;1HThe only match[3;6H[24;1H[K[24;1HThe only match[4;6H[24;1H[K[24;1HThe only match[3;4H[24;1H[K00:08 Executing Test_edit_CTRL_O()
+[24;1HThe only match[3;9H[24;1H[K[24;1H:set nu[24;1H[K[24;1H:let g:a=getpos('.')[24;1H[K[24;1H:let g:a=getpos('.')00:08 Executing Test_edit_CTRL_R()
+[24;1H[K[24;1H=10*500[24;1H[K[24;1H=getreg('=', 1)00:09 Executing Test_edit_CTRL_S()
+[1m[37m[41mPattern not found[1;4H[0m[24;1H[K[24;1H[32mmatch 1 of 100[1;4H[0m[H[2J[1;1HVim[2;17H[1m[34m                                                                [3;17H                                                                [4;17H                                                                [5;17H                                                                [6;17H                                                                [7;17H                                                                [8;17H                                                                [9;17H                                                                [10;17H                                                                [11;17H                                                                [0m[12;17H[1m[7m                                              1,4            All[0m[14;17H[1m[34m                                                                [15;17H                                                                [16;17H                                                                [17;17H                                                                [18;17H                                                                [19;17H                                                                [20;17H                                                                [21;17H                                                                [22;17H                                                                [0m[23;17H[7m                                              0,1            All[>5l[0m[2;1H[30m[47mVim            [0m[40m [0m
+[30m[45mAim            [0m[40m [0m
+[30m[45mDim            [0m[40m [0m
+[30m[45mHim            [0m[40m [0m
+[30m[45mJim            [0m[47m [0m
+[30m[45mKim            [0m[47m [0m
+[30m[45mRim            [0m[47m [0m
+[30m[45mSim            [0m[47m [0m
+[30m[45mTim            [0m[47m [0m
+[30m[45mVic            [0m[47m [0m
+[30m[45mVis            [0m[47m [0m
+[30m[45mViz            [0m[47m [0m
+[30m[45mVia            [0m[47m [0m
+[30m[45mVie            [0m[47m [0m
+[30m[45mVii            [0m[47m [0m
+[30m[45mVi             [0m[47m [0m
+[30m[45mVM             [0m[47m [0m
+[30m[45mVi m           [0m[47m [0m
+[30m[45mSIM            [0m[47m [0m
+[30m[45mVIP            [0m[47m [0m
+[30m[45mVI             [0m[47m [0m
+[30m[45mDeem           [0m[47m [1;4H[>5h[0m[24;1H[32mmatch 1 of 100[1;4H[>5l[>5h[24;7H2[1;4H[>5l[0m
+[30m[45mVim            [0m
+[30m[47mAim            [1;4H[0m[24;1H[K[>5h[24;1H[32mmatch 1 of 100[1;4H[>5l[0m
+[30m[47mVim            [0m
+[30m[45mAim            [1;4H[>5h[0m[24;1H[31mBack at original[1;4H[0mv[>5l
+[30m[45mVim            [1;4H[0m[24;1H[K[>5h[24;1H[1m[37m[41mPattern not found[1;1H[0m[24;1H[K00:20 Executing Test_edit_CTRL_T()
+[24;1H[32mScanning dictionary: Xthesaurus[0mmatch in file Xthesaurus[24;25H[K[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4Hmad[6;1H[1m[34m~               
+~               
+~               
+~               
+~               
+~               [0m
+[1m[7m[No Name] [+]   [0m[13;1H[K[14;1H[1m[34m~               
+~               
+~               
+~               
+~               
+~               
+~               
+~               
+~               [0m
+[7m[No Name]       [>5l[0m[2;1H[30m[47mmad     Xthesaurus [0m
+[30m[45mangry   Xthesaurus 
+furious Xthesaurus 
+enraged Xthesaurus [1;4H[0m[24;1H[K[>5h[24;1H[32mScanning dictionary: Xthesaurus[0mmatch in file Xthesaurus[24;25H[K[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4H[>5l[>5h[24;1Hmatch in file Xthesaurus[32mmatch 2 of 4[0m[24;13H[K[1;6Hangry[12;65H[1m[7m6[>5l[0m[2;1H[30m[45mmad     Xthesaurus [0m
+[30m[47mangry   Xthesaurus [1;6H[0m[24;1H[K[>5h[24;1H[32mScanning dictionary: Xthesaurus[0mmatch in file Xthesaurus[24;25H[K[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4Hmad[1;4H[K[12;65H[1m[7m4[>5l[0m[2;1H[30m[47mmad     Xthesaurus [0m
+[30m[45mangry   Xthesaurus [1;4H[>5h[0m[24;1Hmatch in file Xthesaurus[32mmatch 2 of 4[0m[24;13H[K[1;6Hangry[12;65H[1m[7m6[>5l[0m[2;1H[30m[45mmad     Xthesaurus [0m
+[30m[47mangry   Xthesaurus [1;6H[>5h[0m[24;1Hmatch in file Xthesaurus[32mmatch 3 of 4[0m[24;13H[K[1;8Hfurious[12;65H[1m[7m8[>5l[0m[3;1H[30m[45mangry   Xthesaurus [0m
+[30m[47mfurious Xthesaurus [1;8H[0m[24;1H[K[>5h[24;1H[32mScanning dictionary: Xthesaurus[0mmatch in file Xthesaurus[24;25H[K[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4Hmad[1;4H[K[12;65H[1m[7m4[>5l[0m[2;1H[30m[47mmad     Xthesaurus [0m
+
+[30m[45mfurious Xthesaurus [1;4H[>5h[0m[24;1Hmatch in file Xthesaurus[32mmatch 2 of 4[0m[24;13H[K[1;6Hangry[12;65H[1m[7m6[>5l[0m[2;1H[30m[45mmad     Xthesaurus [0m
+[30m[47mangry   Xthesaurus [1;6H[>5h[0m[24;1Hmatch in file Xthesaurus[32mmatch 3 of 4[0m[24;13H[K[1;8Hfurious[12;65H[1m[7m8[>5l[0m[3;1H[30m[45mangry   Xthesaurus [0m
+[30m[47mfurious Xthesaurus [1;8H[>5h[0m[24;1Hmatch in file Xthesaurus[32mmatch 4 of 4[0m[24;13H[K[1;8Henraged[>5l
+
+
+[30m[45mfurious Xthesaurus [0m
+[30m[47menraged Xthesaurus [1;8H[0m[24;1H[K[>5h[24;1H[32mScanning dictionary: Xthesaurus[0mmatch in file Xthesaurus[24;25H[K[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4Hmad[1;4H[K[12;65H[1m[7m4[>5l[0m[2;1H[30m[47mmad     Xthesaurus [0m
+
+
+[30m[45menraged Xthesaurus [1;4H[>5h[0m[24;1Hmatch in file Xthesaurus[32mmatch 2 of 4[0m[24;13H[K[1;6Hangry[12;65H[1m[7m6[>5l[0m[2;1H[30m[45mmad     Xthesaurus [0m
+[30m[47mangry   Xthesaurus [1;6H[>5h[0m[24;1Hmatch in file Xthesaurus[32mmatch 3 of 4[0m[24;13H[K[1;8Hfurious[12;65H[1m[7m8[>5l[0m[3;1H[30m[45mangry   Xthesaurus [0m
+[30m[47mfurious Xthesaurus [1;8H[>5h[0m[24;1Hmatch in file Xthesaurus[32mmatch 4 of 4[0m[24;13H[K[1;8Henraged[>5l
+
+
+[30m[45mfurious Xthesaurus [0m
+[30m[47menraged Xthesaurus [1;8H[>5h[0m[24;1H[31mBack at original[1;4H[0mmad[1;4H[K[12;65H[1m[7m4[>5l[0m[5;1H[30m[45menraged Xthesaurus [1;4H[0m[24;1H[K[>5h[24;1H[32mScanning dictionary: Xthesaurus[0mmatch in file Xthesaurus[24;25H[K[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4H[>5l
+[30m[47mmad     Xthesaurus [1;4H[>5h[0m[24;1Hmatch in file Xthesaurus[32mmatch 2 of 4[0m[24;13H[K[1;6Hangry[12;65H[1m[7m6[>5l[0m[2;1H[30m[45mmad     Xthesaurus [0m
+[30m[47mangry   Xthesaurus [1;6H[>5h[0m[24;1Hmatch in file Xthesaurus[32mmatch 3 of 4[0m[24;13H[K[1;8Hfurious[12;65H[1m[7m8[>5l[0m[3;1H[30m[45mangry   Xthesaurus [0m
+[30m[47mfurious Xthesaurus [1;8H[>5h[0m[24;1Hmatch in file Xthesaurus[32mmatch 4 of 4[0m[24;13H[K[1;8Henraged[>5l
+
+
+[30m[45mfurious Xthesaurus [0m
+[30m[47menraged Xthesaurus [1;8H[>5h[0m[24;1H[31mBack at original[1;4H[0mmad[1;4H[K[12;65H[1m[7m4[>5l[0m[5;1H[30m[45menraged Xthesaurus [1;4H[>5h[0m[24;1Hmatch in file Xthesaurus[32mmatch 1 of 4[0m[24;13H[K[1;4H[>5l
+[30m[47mmad     Xthesaurus [1;4H[0m[24;1H[K[>5h[24;1H[32mScanning dictionary: Xthesaurus[0mmatch in file Xthesaurus[24;25H[K[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4H[>5l[>5h[24;1Hmatch in file Xthesaurus[32mmatch 2 of 4[0m[24;13H[K[1;6Hangry[12;65H[1m[7m6[>5l[0m[2;1H[30m[45mmad     Xthesaurus [0m
+[30m[47mangry   Xthesaurus [1;6H[0m[24;1H[K[>5h[24;1H[32mScanning dictionary: Xthesaurus[0mmatch in file Xthesaurus[24;25H[K[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4Hmad[1;4H[K[12;65H[1m[7m4[>5l[0m[2;1H[30m[47mmad     Xthesaurus [0m
+[30m[45mangry   Xthesaurus [1;4H[>5h[0m[24;1H[31mBack at original[1;4H[>5l[0m
+[30m[45mmad     Xthesaurus [1;4H[0m[24;1H[K[>5h[24;1H[1m[37m[41m'thesaurus' option is empty[0m[32mScanning dictionary: Xthesaurus[0mmatch in file Xthesaurus[24;25H[K[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4H[>5l
+[30m[47mmad     Xthesaurus [1;4H[0m[24;1H[K[>5h[24;1H[32mScanning dictionary: Xthesaurus[0mmatch in file Xthesaurus[24;25H[K[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4H[>5l[>5h[24;1Hmatch in file Xthesaurus[32mmatch 2 of 4[0m[24;13H[K[1;6Hangry[12;65H[1m[7m6[>5l[0m[2;1H[30m[45mmad     Xthesaurus [0m
+[30m[47mangry   Xthesaurus [1;6H[0m[24;1H[K[>5h[24;1H[32mScanning dictionary: Xthesaurus[0mmatch in file Xthesaurus[24;25H[K[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4Hmad[1;4H[K[12;65H[1m[7m4[>5l[0m[2;1H[30m[47mmad     Xthesaurus [0m
+[30m[45mangry   Xthesaurus [1;4H[>5h[0m[24;1Hmatch in file Xthesaurus[32mmatch 2 of 4[0m[24;13H[K[1;6Hangry[12;65H[1m[7m6[>5l[0m[2;1H[30m[45mmad     Xthesaurus [0m
+[30m[47mangry   Xthesaurus [1;6H[>5h[0m[24;1Hmatch in file Xthesaurus[32mmatch 3 of 4[0m[24;13H[K[1;8Hfurious[12;65H[1m[7m8[>5l[0m[3;1H[30m[45mangry   Xthesaurus [0m
+[30m[47mfurious Xthesaurus [1;8H[0m[24;1H[K[>5h[24;1H[32mScanning dictionary: Xthesaurus[0mmatch in file Xthesaurus[24;25H[K[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4Hmad[1;4H[K[12;65H[1m[7m4[>5l[0m[2;1H[30m[47mmad     Xthesaurus [0m
+
+[30m[45mfurious Xthesaurus [1;4H[>5h[0m[24;1Hmatch in file Xthesaurus[32mmatch 2 of 4[0m[24;13H[K[1;6Hangry[12;65H[1m[7m6[>5l[0m[2;1H[30m[45mmad     Xthesaurus [0m
+[30m[47mangry   Xthesaurus [1;6H[>5h[0m[24;1Hmatch in file Xthesaurus[32mmatch 3 of 4[0m[24;13H[K[1;8Hfurious[12;65H[1m[7m8[>5l[0m[3;1H[30m[45mangry   Xthesaurus [0m
+[30m[47mfurious Xthesaurus [1;8H[>5h[0m[24;1Hmatch in file Xthesaurus[32mmatch 4 of 4[0m[24;13H[K[1;8Henraged[>5l
+
+
+[30m[45mfurious Xthesaurus [0m
+[30m[47menraged Xthesaurus [1;8H[0m[24;1H[K[>5h[24;1H[32mScanning dictionary: Xthesaurus[0mmatch in file Xthesaurus[24;25H[K[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4Hmad[1;4H[K[12;65H[1m[7m4[>5l[0m[2;1H[30m[47mmad     Xthesaurus [0m
+
+
+[30m[45menraged Xthesaurus [1;4H[>5h[0m[24;1Hmatch in file Xthesaurus[32mmatch 2 of 4[0m[24;13H[K[1;6Hangry[12;65H[1m[7m6[>5l[0m[2;1H[30m[45mmad     Xthesaurus [0m
+[30m[47mangry   Xthesaurus [1;6H[>5h[0m[24;1Hmatch in file Xthesaurus[32mmatch 3 of 4[0m[24;13H[K[1;8Hfurious[12;65H[1m[7m8[>5l[0m[3;1H[30m[45mangry   Xthesaurus [0m
+[30m[47mfurious Xthesaurus [1;8H[>5h[0m[24;1Hmatch in file Xthesaurus[32mmatch 4 of 4[0m[24;13H[K[1;8Henraged[>5l
+
+
+[30m[45mfurious Xthesaurus [0m
+[30m[47menraged Xthesaurus [1;8H[>5h[0m[24;1H[31mBack at original[1;4H[0mmad[1;4H[K[12;65H[1m[7m4[>5l[0m[5;1H[30m[45menraged Xthesaurus [1;4H[0m[24;1H[K[>5h[24;1H[32mScanning dictionary: Xthesaurus[0mmatch in file Xthesaurus[24;25H[K[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4H[>5l
+[30m[47mmad     Xthesaurus [1;4H[>5h[0m[24;1Hmatch in file Xthesaurus[32mmatch 2 of 4[0m[24;13H[K[1;6Hangry[12;65H[1m[7m6[>5l[0m[2;1H[30m[45mmad     Xthesaurus [0m
+[30m[47mangry   Xthesaurus [1;6H[>5h[0m[24;1Hmatch in file Xthesaurus[32mmatch 3 of 4[0m[24;13H[K[1;8Hfurious[12;65H[1m[7m8[>5l[0m[3;1H[30m[45mangry   Xthesaurus [0m
+[30m[47mfurious Xthesaurus [1;8H[>5h[0m[24;1Hmatch in file Xthesaurus[32mmatch 4 of 4[0m[24;13H[K[1;8Henraged[>5l
+
+
+[30m[45mfurious Xthesaurus [0m
+[30m[47menraged Xthesaurus [1;8H[>5h[0m[24;1H[31mBack at original[1;4H[0mmad[1;4H[K[12;65H[1m[7m4[>5l[0m[5;1H[30m[45menraged Xthesaurus [1;4H[>5h[0m[24;1Hmatch in file Xthesaurus[32mmatch 1 of 4[0m[24;13H[K[1;4H[>5l
+[30m[47mmad     Xthesaurus [1;4H[0m[24;1H[K[>5h[24;1H[32mScanning dictionary: Xthesaurus[0mmatch in file Xthesaurus[24;25H[K[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4H[>5l[>5h[24;1Hmatch in file Xthesaurus[32mmatch 2 of 4[0m[24;13H[K[1;6Hangry[12;65H[1m[7m6[>5l[0m[2;1H[30m[45mmad     Xthesaurus [0m
+[30m[47mangry   Xthesaurus [1;6H[0m[24;1H[K[>5h[24;1H[32mScanning dictionary: Xthesaurus[0mmatch in file Xthesaurus[24;25H[K[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4Hmad[1;4H[K[12;65H[1m[7m4[>5l[0m[2;1H[30m[47mmad     Xthesaurus [0m
+[30m[45mangry   Xthesaurus [1;4H[>5h[0m[24;1H[31mBack at original[1;4H[>5l[0m
+[30m[45mmad     Xthesaurus [1;4H[0m[24;1H[K[>5h[24;1H[1m[37m[41m'thesaurus' option is empty00:21 Executing Test_edit_CTRL_T_longest()
+[0m[32mScanning dictionary: Xthesaurus[0m[31mBack at original[0m[24;17H[K[1;4H[>5l[5;1H[30m[45mmadder 
+maddest Xthesaurus [1;4H[0m[24;1H[K00:21 Executing Test_edit_CTRL_U()
+[>5h[24;1H[1m[37m[41mPattern not found[1;2H[0m[24;1H[K[24;1H[32mmatch 1 of 12[1;5H[0mXJan[2;17H[1m[34m   [3;17H   [4;17H   [5;17H   [6;17H   [0m[12;65H[1m[7m5[>5l[0m[2;1H[30m[47m Jan Month      [0m
+[30m[45m Feb Month      
+ Mar Month      
+ Apr Month      
+ May Month      
+ Jun Month      
+ Jul Month      
+ Aug Month      
+ Sep Month      
+ Oct Month      
+ Nov Month      
+ Dec Month      [1;5H[0m[24;1H[K[>5h[24;1H[32mmatch 1 of 2[1;4H[0mMar[1;4H[K[2;16H[1m[34m [3;16H 
+~               
+~               
+~               
+~               
+~               
+~               
+~               
+~               [0m
+[1m[7m[No Name] [+]   [12;65H4[0m[13;1H[K[>5l[2;1H[30m[47mMar Month [0m
+[30m[45mMay Month [1;4H[0m[24;1H[K[>5h[24;1H[32mmatch 1 of 2[1;4H[>5l[>5h[24;7H2[1;4H[0my[>5l
+[30m[45mMar Month      [0m
+[30m[47mMay Month      [1;4H[0m[24;1H[K[>5h[24;1H[32mmatch 1 of 2[1;4H[0mr[>5l
+[30m[47mMar Month      [0m
+[30m[45mMay Month      [1;4H[>5h[0m[24;7H[32m2[1;4H[0my[>5l
+[30m[45mMar Month      [0m
+[30m[47mMay Month      [1;4H[>5h[0m[24;1H[31mBack at original[1;2H[0m[1;2H[K[12;65H[1m[7m2[>5l[0m[3;1H[30m[45mMay Month      [1;2H[0m[24;1H[K00:21 Executing Test_edit_CTRL_V()
+[>5h[24;70HA ^V^N    ^V^L    ^V^B    :append
+^Lc^L<C-F2>^π[24;11Hj^π[24;13H<M-F3>
+.00:21 Executing Test_edit_CTRL_Z()
+00:22 Executing Test_edit_CTRL_hat()
+00:22 Executing Test_edit_Ctrl_RSB()
+00:22 Executing Test_edit_DROP()
+00:22 Executing Test_edit_F1()
+[24;1H[K[24;1H:set im"help.txt" [readonly][unix] 259L, 9700B00:23 Executing Test_edit_F21()
+00:23 Executing Test_edit_HOME_END()
+00:23 Executing Test_edit_INS()
+[24;1H[K00:23 Executing Test_edit_InsertLeave()
+00:23 Executing Test_edit_InsertLeave_undo()
+[24;1H"XtestUndo" [New][24;13H[K00:24 Executing Test_edit_LEFT_RIGHT()
+00:24 Executing Test_edit_MOUSE()
+00:24 Executing Test_edit_PAGEUP_PAGEDOWN()
+00:24 Executing Test_edit_allowrevins()
+00:24 Executing Test_edit_alt()
+[24;13H[New] 2L, 7B written2 fewer lines; before #1  0 seconds ago"XAltFile" [24;12H[K[24;12H[New] 3L, 19B written"Xother" [New][24;15H[K[24;3HAltFile" [24;12H[K00:25 Executing Test_edit_backspace_smarttab_breakindent()
+[24;12H3L, 19B
+2 buffers wiped out[0m[H[2J[1;18H[7m|[2;18H|[3;18H|[0m[4;18H[1m[7m [0m[2;1H[1m[34m~                
+~                [0m
+[1m[7m<o Name] 0,0-1   [0m[2;19H[1m[34m~                                                             [3;19H~                                                             [0m[4;19H[7m[No Name]                                   0,0-1          All[0m[6;1H[1m[34m~                                                                               [7;1H~                                                                               [8;1H~                                                                               [9;1H~                                                                               [10;1H~                                                                               [11;1H~                                                                               [12;1H~                                                                               [13;1H~                                                                               [14;1H~                                                                               [15;1H~                                                                               [16;1H~                                                                               [17;1H~                                                                               [18;1H~                                                                               [19;1H~                                                                               [20;1H~                                                                               [21;1H~                                                                               [22;1H~                                                                               [0m[23;1H[7m[No Name]                                                     0,0-1          All[>5l[1;1H[0m[>5h[0m[H[2J[2;1H[1m[34m~                                                                               [3;1H~                                                                               [4;1H~                                                                               [5;1H~                                                                               [6;1H~                                                                               [7;1H~                                                                               [8;1H~                                                                               [9;1H~                                                                               [10;1H~                                                                               [11;1H~                                                                               [12;1H~                                                                               [13;1H~                                                                               [14;1H~                                                                               [15;1H~                                                                               [16;1H~                                                                               [17;1H~                                                                               [18;1H~                                                                               [19;1H~                                                                               [20;1H~                                                                               [21;1H~                                                                               [22;1H~                                                                               [23;1H~                                                                               [0m[24;63H0,0-1[24;77HAll[>5l[1;1H00:25 Executing Test_edit_backspace_smarttab_list()
+[24;63H[K[>5h[0m[H[2J[1;31H[7m|[0m[2;31H[1m[7m [No Name]      0,0-1       All[0m[2;32H[7m[No Name]                      0,0-1          All[0m[4;1H[1m[34m~                                                                               [5;1H~                                                                               [6;1H~                                                                               [7;1H~                                                                               [8;1H~                                                                               [9;1H~                                                                               [10;1H~                                                                               [11;1H~                                                                               [12;1H~                                                                               [13;1H~                                                                               [14;1H~                                                                               [15;1H~                                                                               [16;1H~                                                                               [17;1H~                                                                               [18;1H~                                                                               [19;1H~                                                                               [20;1H~                                                                               [21;1H~                                                                               [22;1H~                                                                               [0m[23;1H[7m[No Name]                                                     0,0-1          All[>5l[1;1H[0m[>5h[0m[H[2J[2;1H[1m[34m~                                                                               [3;1H~                                                                               [4;1H~                                                                               [5;1H~                                                                               [6;1H~                                                                               [7;1H~                                                                               [8;1H~                                                                               [9;1H~                                                                               [10;1H~                                                                               [11;1H~                                                                               [12;1H~                                                                               [13;1H~                                                                               [14;1H~                                                                               [15;1H~                                                                               [16;1H~                                                                               [17;1H~                                                                               [18;1H~                                                                               [19;1H~                                                                               [20;1H~                                                                               [21;1H~                                                                               [22;1H~                                                                               [23;1H~                                                                               [0m[24;63H0,0-1[24;77HAll[>5l[1;1H00:25 Executing Test_edit_backspace_smarttab_mixed()
+[24;63H[K[>5h[0m[H[2J[1;31H[7m|[0m[2;31H[1m[7m [No Name]      0,0-1       All[0m[2;32H[7m[No Name]                      0,0-1          All[0m[4;1H[1m[34m~                                                                               [5;1H~                                                                               [6;1H~                                                                               [7;1H~                                                                               [8;1H~                                                                               [9;1H~                                                                               [10;1H~                                                                               [11;1H~                                                                               [12;1H~                                                                               [13;1H~                                                                               [14;1H~                                                                               [15;1H~                                                                               [16;1H~                                                                               [17;1H~                                                                               [18;1H~                                                                               [19;1H~                                                                               [20;1H~                                                                               [21;1H~                                                                               [22;1H~                                                                               [0m[23;1H[7m[No Name]                                                     0,0-1          All[>5l[1;1H[0m[>5h[0m[H[2J[2;1H[1m[34m~                                                                               [3;1H~                                                                               [4;1H~                                                                               [5;1H~                                                                               [6;1H~                                                                               [7;1H~                                                                               [8;1H~                                                                               [9;1H~                                                                               [10;1H~                                                                               [11;1H~                                                                               [12;1H~                                                                               [13;1H~                                                                               [14;1H~                                                                               [15;1H~                                                                               [16;1H~                                                                               [17;1H~                                                                               [18;1H~                                                                               [19;1H~                                                                               [20;1H~                                                                               [21;1H~                                                                               [22;1H~                                                                               [23;1H~                                                                               [0m[24;63H0,0-1[24;77HAll[>5l[1;1H00:25 Executing Test_edit_backspace_smarttab_varsofttabstop()
+00:25 Executing Test_edit_backspace_smarttab_virtual_text()
+[24;63H[K[>5h[0m[H[2J[1;51H[7m|[0m[2;51H[1m[7m [No Name]                       0,0-1          All[0m[2;52H[7m[No Name]      0,0-1      All[0m[4;1H[1m[34m~                                                                               [5;1H~                                                                               [6;1H~                                                                               [7;1H~                                                                               [8;1H~                                                                               [9;1H~                                                                               [10;1H~                                                                               [11;1H~                                                                               [12;1H~                                                                               [13;1H~                                                                               [14;1H~                                                                               [15;1H~                                                                               [16;1H~                                                                               [17;1H~                                                                               [18;1H~                                                                               [19;1H~                                                                               [20;1H~                                                                               [21;1H~                                                                               [22;1H~                                                                               [0m[23;1H[7m[No Name]                                                     0,0-1          All[>5l[1;1H[0m[>5h[0m[H[2J[2;1H[1m[34m~                                                                               [3;1H~                                                                               [4;1H~                                                                               [5;1H~                                                                               [6;1H~                                                                               [7;1H~                                                                               [8;1H~                                                                               [9;1H~                                                                               [10;1H~                                                                               [11;1H~                                                                               [12;1H~                                                                               [13;1H~                                                                               [14;1H~                                                                               [15;1H~                                                                               [16;1H~                                                                               [17;1H~                                                                               [18;1H~                                                                               [19;1H~                                                                               [20;1H~                                                                               [21;1H~                                                                               [22;1H~                                                                               [23;1H~                                                                               [0m[24;63H0,0-1[24;77HAll[>5l[1;1H00:26 Executing Test_edit_backtick()
+[>5h[24;1H"a`b" [New][24;63H[K[24;2Hc" [New][24;10H[K[24;2Ha`b" [New]00:26 Executing Test_edit_browse()
+00:26 Executing Test_edit_charconvert()
+"Xccfile" [24;11H[K[24;1HConversion with 'charconvert' failed"Xccfile" [NOT converted][unix] 2L, 8B[24;11H[K[24;1Hcan't read output of 'charconvert'"Xccfile" [NOT converted][unix] 2L, 8B[24;11H[K[24;11H[unix] 2L, 8B[24;9H1" [24;12H[K[24;12H[converted][New][unix] 2L, 8B written[24;9H" [24;12H[K[24;1Hcan't read output of 'charconvert'
+[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_edit_charconvert:[0m
+[33mline   57:[0m
+[1m[37m[41mE202: Conversion made file unreadable![0m
+"Xccfile" [converted] 0L, 0B00:27 Executing Test_edit_complete_very_long_name()
+00:27 Executing Test_edit_completefunc_delete()
+
+5 buffers wiped out[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_edit_completefunc_delete[12]..CompleteFunc[0m
+[23;80H[1m[37m[41m:[0m[24;1H
+[33mline    4:[0m
+[1m[37m[41mE565: Not allowed to change text or change window[0m[32mmatch 1 of 2[0m[24;13H[K[2;2H[0m[H[2J[2;1Ha[3;16H[1m[34m                                                                 [4;16H                                                                 [5;1H~                                                                               [6;1H~                                                                               [7;1H~                                                                               [8;1H~                                                                               [9;1H~                                                                               [10;1H~                                                                               [11;1H~                                                                               [0m[12;1H[1m[7m[No Name] [+]                                                 2,2            All[0m[14;1H[1m[34m~                                                                               [15;1H~                                                                               [16;1H~                                                                               [17;1H~                                                                               [18;1H~                                                                               [19;1H~                                                                               [20;1H~                                                                               [21;1H~                                                                               [22;1H~                                                                               [0m[23;1H[7m[No Name]                                                     0,1            All[>5l[0m[3;1H[30m[47ma              [0m
+[30m[45mb              [2;2H00:27 Executing Test_edit_ctrl_o_invalid_cmd()
+[>5h[24;1H[0m:invalid[>5l00:27 Executing Test_edit_ctrl_r_failed()
+00:27 Executing Test_edit_esc_after_CR_autoindent()
+00:28 Executing Test_edit_file_no_read_perm()
+00:28 Executing Test_edit_forbidden()
+
+[>5h[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_edit_forbidden:[0m
+[33mline    5:[0m
+[1m[37m[41mE48: Not allowed in sandbox[0m[33mline    7:[0m[24;11H[K[24;1H
+[1m[37m[41mE48: Not allowed in sandbox[0m
+00:28 Executing Test_edit_hkmap()
+00:28 Executing Test_edit_illegal_filename()
+[1m[37m[41mPattern not found[1;1H[0m[24;1H[K[24;1H<ffffffffffffffffffffffffffffffffffffffffffffffffffIllegal file name00:28 Executing Test_edit_insert_reg()
+
+2 buffers wiped out[24;70Ha[1;1H[24;70H [1;1H[0m[1;1H[K[2;1H[1m[34m~                                                                               [3;1H~                                                                               [4;1H~                                                                               [5;1H~                                                                               [6;1H~                                                                               [7;1H~                                                                               [8;1H~                                                                               [9;1H~                                                                               [10;1H~                                                                               [11;1H~                                                                               [0m[12;1H[1m[7m[No Name]                                                     0,1            All[0m[13;1H[K[14;1H[1m[34m~                                                                               [15;1H~                                                                               [16;1H~                                                                               [17;1H~                                                                               [18;1H~                                                                               [19;1H~                                                                               [20;1H~                                                                               [21;1H~                                                                               [22;1H~                                                                               [0m[23;1H[7m[No Name]                                                     0,1            All[0m[24;1H[K[>5l[1;1H[34m"[>5h[0m[24;70H^R[1;1H[24;70H[K[24;1H=SaveFirstLine()[1;1Hr[12;11H[1m[7m[+][12;63H1,2[>5l[1;2H[>5h[0m[24;70Ha[1;1H[24;70H [1;2H[34m"[0m[24;70H^R[1;2H[24;1H[K[24;1H=test_null_list()[1;2H [24;70Ha[1;1H[24;70H [1;2H[34m"[0m[24;70H^R[1;2H[24;1H[K[24;1H=[][1;2H 00:28 Executing Test_edit_insertmode_ex_edit()
+00:28 Executing Test_edit_invalid_encoding()
+[24;1H"Xinvfile" [NOT converted] 0L, 0B00:29 Executing Test_edit_is_a_directory()
+
+2 buffers wiped out"J:/src1/testdir/Xeditdir" is a directory[24;26H/" is a directory00:29 Executing Test_edit_lastline_scroll()
+[0m[H[2J[1;1Htwo
+three
+vim
+vim
+vim
+vim
+vim
+vim
+vim
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx[11;1H[1m[34m~                                                                               [0m[12;1H[1m[7m[No Name] [+]                                                 11,80          Bot[0m[14;1H[1m[34m~                                                                               [15;1H~                                                                               [16;1H~                                                                               [17;1H~                                                                               [18;1H~                                                                               [19;1H~                                                                               [20;1H~                                                                               [21;1H~                                                                               [22;1H~                                                                               [0m[23;1H[7m[No Name]                                                     0,0-1          All[>5l[10;80H[0m[>5h[0m[H[2J[1;1Hthree
+vim
+vim
+vim
+vim
+vim
+vim
+vim
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx[10;1Hxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx[11;1H[1m[34m~                                                                               [0m[12;1H[1m[7m[No Name] [+]                                                 12,80          Bot[0m[14;1H[1m[34m~                                                                               [15;1H~                                                                               [16;1H~                                                                               [17;1H~                                                                               [18;1H~                                                                               [19;1H~                                                                               [20;1H~                                                                               [21;1H~                                                                               [22;1H~                                                                               [0m[23;1H[7m[No Name]                                                     0,0-1          All[>5l[10;80H[0m00:29 Executing Test_edit_noesckeys()
+00:29 Executing Test_edit_overlong_file_name()
+00:29 Executing Test_edit_put_CTRL_E()
+00:29 Executing Test_edit_quit()
+[>5h[24;1H"foo.txt" [New][0m[H[2J[1;1Hhello
+[1m[34m~                                                                               [3;1H~                                                                               [4;1H~                                                                               [5;1H~                                                                               [6;1H~                                                                               [7;1H~                                                                               [0m[8;1H[7m[No Name] [+]                                                 1,1            All[0m[10;1H[1m[34m~                                                                               [11;1H~                                                                               [12;1H~                                                                               [13;1H~                                                                               [14;1H~                                                                               [15;1H~                                                                               [0m[16;1H[7mfoo.txt                                                       0,0-1          All[0m[18;1H[1m[34m~                                                                               [19;1H~                                                                               [20;1H~                                                                               [21;1H~                                                                               [22;1H~                                                                               [0m[23;1H[1m[7mfoo.txt                                                       0,0-1          All[>5l[17;1H[0m00:30 Executing Test_edit_revins()
+00:30 Executing Test_edit_rightleft()
+00:30 Executing Test_edit_shift_bs()
+00:30 Executing Test_edit_special_chars()
+00:30 Executing Test_edit_startinsert()
+[>5h[24;1H[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_edit_quit:[0m
+[33mline    7:[0m
+[1m[37m[41mE37: No write since last change (add ! to override)[0m
+Already only one window[24;1H[K[24;1H:startinsert!
+[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_edit_startinsert:[0m
+[33mline   13:[0m
+[1m[37m[41mE21: Cannot make changes, 'modifiable' is off[0m
+[33mline   16:[0m
+[1m[37m[41mE21: Cannot make changes, 'modifiable' is off00:30 Executing Test_edit_startinsert_in_terminal()
+00:30 Executing Test_edit_startreplace()
+[0m[24;1H[K[24;1H:startreplace[24;1H[K[24;1H:startreplace![24;1H[K[24;1H:startgreplace[24;1H[K[24;1H=execute('startreplace')
+[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_edit_startreplace:[0m
+[33mline   15:[0m
+[1m[37m[41mE21: Cannot make changes, 'modifiable' is off[0m
+[33mline   16:[0m
+[1m[37m[41mE21: Cannot make changes, 'modifiable' is off[0m
+[33mline   19:[0m
+[1m[37m[41mE21: Cannot make changes, 'modifiable' is off[0m
+[33mline   22:[0m
+[1m[37m[41mE21: Cannot make changes, 'modifiable' is off00:31 Executing Test_edit_vreplace_bs_multibyte()
+00:31 Executing Test_open_square_mark_after_ctrl_r_ctrl_p_paste()
+[0m4 lines yanked[24;15H[K[24;3Hmore lines[24;13H[K00:31 Executing Test_read_invalid()
+[24;1H
+[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_read_invalid:[0m
+[33mline    3:[0m
+[1m[37m[41mE484: Can't open file `=00:31 Executing Test_thesaurus_complete_with_encoding()
+[0m
+2 buffers wiped out[32mScanning dictionary: Xthesaurus[0mmatch in file Xthesaurus[24;25H[K[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4H[0m[H[2J[1;1Hmad[2;20H[1m[34m                                                             [3;20H                                                             [4;20H                                                             [5;20H                                                             [6;1H~                                                                               [7;1H~                                                                               [8;1H~                                                                               [9;1H~                                                                               [10;1H~                                                                               [11;1H~                                                                               [0m[12;1H[1m[7m[No Name] [+]                                                 1,4            All[0m[14;1H[1m[34m~                                                                               [15;1H~                                                                               [16;1H~                                                                               [17;1H~                                                                               [18;1H~                                                                               [19;1H~                                                                               [20;1H~                                                                               [21;1H~                                                                               [22;1H~                                                                               [0m[23;1H[7m[No Name]                                                     0,1            All[>5l[0m[2;1H[30m[47mmad     Xthesaurus [0m
+[30m[45mangry   Xthesaurus 
+furious Xthesaurus 
+enraged Xthesaurus [1;4H[>5h[0m[24;1H[32mScanning dictionary: Xthesaurus[0mmatch in file Xthesaurus[24;25H[K[24;1H[32mmatch 1 of 4[0m[24;13H[K[1;4H[0m[H[2J[1;1Hmad[2;20H[1m[34m                                                             [3;20H                                                             [4;20H                                                             [5;20H                                                             [6;1H~                                                                               [7;1H~                                                                               [8;1H~                                                                               [9;1H~                                                                               [10;1H~                                                                               [11;1H~                                                                               [0m[12;1H[1m[7m[No Name] [+]                                                 1,4            All[0m[14;1H[1m[34m~                                                                               [15;1H~                                                                               [16;1H~                                                                               [17;1H~                                                                               [18;1H~                                                                               [19;1H~                                                                               [20;1H~                                                                               [21;1H~                                                                               [22;1H~                                                                               [0m[23;1H[7m[No Name]                                                     0,1            All[>5l[0m[2;1H[30m[47mmad     Xthesaurus [0m
+[30m[45mangry   Xthesaurus 
+furious Xthesaurus 
+enraged Xthesaurus [1;4H00:31 Executing Test_thesaurus_func()
+[>5h[0m[24;1H[32mmatch 1 of 4[1;8H[0man kind
+[1m[34m~ 
+~ 
+~ 
+~ [0m[12;65H[1m[7m8[>5l[0m[2;3H[30m[47m kind                 [0m[3;3H[30m[45m amiable              [4;3H bleeding-heart       [5;3H heart in right place [1;8H[>5h[0m[24;7H[32m2[1;11H[0man amiable[12;65H[1m[7m11[>5l[0m[2;3H[30m[45m kind                 [0m[3;3H[30m[47m amiable              [1;11H[0m[24;1H[K[>5h[24;1H[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_thesaurus_func:[0m
+[33mline   11:[0m
+[1m[37m[41mE117: Unknown function: NonExistingFunc[0m[24;1H[K[24;1H[33mline   15:00:32 Executing Test_z_edit_insertmode_esc_beeps()
+[0m
+[1m[37m[41mE117: Unknown function: NonExistingFunc[0m[24;1H[K[24;1H
+2 buffers wiped out"test_edit.res" [New][24;17H[K[24;17H[New] 0L, 0B written
+[34m^[[0m[1mExecuted 90 tests[24;47Hin  32.280000 seconds[34m^[[0m[0m"messages" [New][24;18H[K[24;12H[K[24;12H[New] 130L, 8149B written[>5l[0m[0;72;"[A"p[0;75;"[D"p[0;77;"[C"p[0;80;"[B"p[0;72;" H"p[0;75;" K"p[0;77;" M"p[0;80;" P"p

@@ -1,0 +1,53 @@
+
+
+From test_eval_stuff.vim:
+Test_E963() matches $TEST_SKIP_PAT
+Test_catch_return_with_error() matches $TEST_SKIP_PAT
+Test_clipboard_provider_accessed_once() matches $TEST_SKIP_PAT
+Test_clipboard_provider_available() matches $TEST_SKIP_PAT
+Test_clipboard_provider_clipboard_option() matches $TEST_SKIP_PAT
+Test_clipboard_provider_copy() matches $TEST_SKIP_PAT
+Test_clipboard_provider_copy_paste_independent() matches $TEST_SKIP_PAT
+Test_clipboard_provider_no_clipboard() matches $TEST_SKIP_PAT
+Test_clipboard_provider_no_unamedplus() matches $TEST_SKIP_PAT
+Test_clipboard_provider_paste() matches $TEST_SKIP_PAT
+Test_clipboard_provider_recursive() matches $TEST_SKIP_PAT
+Test_clipboard_provider_redir_execute() matches $TEST_SKIP_PAT
+Test_clipboard_provider_sys_clipboard() matches $TEST_SKIP_PAT
+Test_curly_assignment() matches $TEST_SKIP_PAT
+Test_deep_recursion() matches $TEST_SKIP_PAT
+Executed Test_dict_access_scriptversion2()
+Executed Test_eval_pattern_cache()
+Executed Test_eval_string_in_special_key()
+Executed Test_execute_cmd_with_null()
+Executed Test_for_invalid()
+Executed Test_for_invalid_line_count()
+Executed Test_for_over_null_string()
+Executed Test_for_with_modifier()
+Executed Test_let_errmsg()
+Executed Test_let_register()
+Executed Test_line_continuation()
+Executed Test_mkdir_defer_del()
+Executed Test_mkdir_p()
+Executed Test_modified_char_no_escape_special()
+Executed Test_nocatch_restore_silent_emsg()
+Executed Test_number_max_min_size()
+Executed Test_readfile_binary()
+Executed Test_readfile_binary_empty()
+Executed Test_readfile_bom()
+Executed Test_readfile_max()
+Executed Test_scriptversion_fail()
+Executed Test_setreg_basic()
+Executed Test_skip_after_throw()
+Executed Test_string_concat_scriptversion1()
+Executed Test_string_concat_scriptversion2()
+Executed Test_string_concatenation()
+Executed Test_vvar_scriptversion1()
+Executed Test_vvar_scriptversion2()
+Executed Test_vvar_scriptversion3()
+Executed Test_vvar_scriptversion4()
+Filtered 15 tests with $TEST_FILTER and $TEST_SKIP_PAT
+Executed 30 tests
+1 FAILED:
+Found errors in Test_mkdir_defer_del():
+Caught exception in Test_mkdir_defer_del(): Vim(call):E482: Can't create file Xtopdir/tmp/file @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_mkdir_defer_del[14]..DoMkdirDelAddFile, line 3

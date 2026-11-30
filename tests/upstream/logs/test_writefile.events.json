@@ -1,0 +1,98 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_write_file_mtime()",
+      "Test_write_autocmd_unloadbuf_lockmark()",
+      "Test_write_pipe_to_cmd()",
+      "Test_write_defer_delete_chdir()",
+      "Test_write_file_encoding()",
+      "Test_writefile_fails_gently()",
+      "Test_write_quit_split()",
+      "Test_write_acwrite_error()",
+      "Test_backupcopy_auto_restrictive_umask()",
+      "Test_writefile_ignore_regexp_error()",
+      "Test_writefile()",
+      "Test_write_readonly_dir()",
+      "Test_write_readonly()",
+      "Test_patchmode()",
+      "Test_nowrite_quit_split()",
+      "Test_read_write_bin()",
+      "Test_write_invalid_encoding()",
+      "Test_write_BufWritePre_cd_away()",
+      "Test_writefile_sync_dev_stdout()",
+      "Test_write_with_deferred_delete()",
+      "Test_wq_quitpre_autocommand()",
+      "Test_writefile_fails_conversion()",
+      "Test_write_backup_symlink()",
+      "Test_writefile_sync_arg()",
+      "Test_backupcopy()",
+      "Test_writefile_autowrite_nowrite()",
+      "Test_write_errors()",
+      "Test_write_utf16()",
+      "Test_readwrite_file_with_bom()",
+      "Test_write_binary_file()",
+      "Test_write_with_xattr_support()",
+      "Test_saveas()",
+      "Test_writefile_autowrite()",
+      "Test_write_autocmd_add_remove_lines()",
+      "Test_writefile_fails_conversion2()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_backupcopy()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_backupcopy()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_backupcopy line 12: Expected ['2222'] but got ['1111']",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_backupcopy line 13: Expected 'Xbcfile1' but got 'Xbcfile2'",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_backupcopy line 14: Expected 'link' but got 'file'",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_backupcopy line 44: Expected ['2222'] but got ['1111']",
+      "Caught exception in Test_backupcopy(): Vim(write):E302: Could not rename swap file @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_backupcopy, line 89"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_backupcopy_auto_restrictive_umask()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_backupcopy_auto_restrictive_umask()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_backupcopy_auto_restrictive_umask(): Vim(let):E282: Cannot read from \"E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v969157/0\" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_backupcopy_auto_restrictive_umask, line 4"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_nowrite_quit_split()",
+    "event": "begin"
+  },
+  {
+    "fail": 2,
+    "pending_errors": [
+      "E303: Unable to open swap file for \"test_writefile.vim\", recovery impossible",
+      "Test caused Vim to exit: Test_nowrite_quit_split()"
+    ],
+    "done": 2,
+    "skipped": [],
+    "errors": [
+      "Found errors in Test_backupcopy():",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_backupcopy line 12: Expected ['2222'] but got ['1111']",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_backupcopy line 13: Expected 'Xbcfile1' but got 'Xbcfile2'",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_backupcopy line 14: Expected 'link' but got 'file'",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_backupcopy line 44: Expected ['2222'] but got ['1111']",
+      "Caught exception in Test_backupcopy(): Vim(write):E302: Could not rename swap file @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_backupcopy, line 89",
+      "Found errors in Test_backupcopy_auto_restrictive_umask():",
+      "Caught exception in Test_backupcopy_auto_restrictive_umask(): Vim(let):E282: Cannot read from \"E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v969157/0\" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_backupcopy_auto_restrictive_umask, line 4"
+    ],
+    "event": "finish"
+  }
+]

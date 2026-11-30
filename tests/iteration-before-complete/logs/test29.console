@@ -1,0 +1,60 @@
+[0m[H[2J[>5l[31;1H"test29.in" [unix] 14L, 218B[1;1HTest for buffer name completion when 'wildoptions' contains "fuzzy"
+(Confirm that Vim does not crash)
+
+STARTTEST
+:set wildoptions=fuzzy
+:new buf_a
+:b buf_a^D
+:q!
+:set wildoptions&
+:$w! test.out
+:qa!
+ENDTEST
+
+I'm alive!
+[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m[31;79H1,1[31;93HAll[>5h[1;1H[>5l[31;1H[K[31;1H:s[>5het cp[>5l[>5h[1;1H[>5l[31;1H[K[31;1H:[>5hmap dotest /^STARTTEST^^Mj:set ff=unix cpo-=A^^M:.,/ENDTEST/-1w! Xdotest^^M:set ff& cpo+=A^^Mnj0:s
+[30;96Ho[31;1H! Xdotest^^Mdotest[>5l[0m[1;1HTest for buffer name completion when 'wildoptions' contains "fuzzy"[1;68H[K[2;1H(Confirm that Vim does not crash)[2;34H[K[3;1H[K[4;1HSTARTTEST[4;10H[K[5;1H:set wildoptions=fuzzy[5;23H[K[6;1H:new buf_a[6;11H[K[7;1H:b buf_a^D[7;11H[K[8;1H:q![8;4H[K[9;1H:set wildoptions&[9;18H[K[10;1H:$w! test.out[10;14H[K[11;1H:qa![11;5H[K[12;1HENDTEST[12;8H[K[13;1H[K[14;1HI'm alive![14;11H[K[15;2H[K[15;1H[1m~[0m[16;2H[K[16;1H[1m~[0m[17;2H[K[17;1H[1m~[0m[18;2H[K[18;1H[1m~[0m[19;2H[K[19;1H[1m~[0m[20;2H[K[20;1H[1m~[0m[21;2H[K[21;1H[1m~[0m[22;2H[K[22;1H[1m~[0m[23;2H[K[23;1H[1m~[0m[24;2H[K[24;1H[1m~[0m[25;2H[K[25;1H[1m~[0m[26;2H[K[26;1H[1m~[0m[27;2H[K[27;1H[1m~[0m[28;2H[K[28;1H[1m~[0m[29;2H[K[29;1H[1m~[0m[30;2H[K[30;1H[1m~[0m[31;1H[K[>5h[1;1H[>5l[31;1H/^STARTTEST[>5h[4;1H
+[>5l[31;1H[K[31;1H:set ff=unix cpo-=A[>5h[5;1H[>5l[31;1H[K[31;1H:.,/ENDTEST/-1w! Xdotest"Xdotest" [31;11H[K[31;11H[New File][unix format] 7 lines, 85 bytes written[5;1H[>5h[>5l[31;1H[K[31;1H:set ff& cpo+=A[>5h[5;1H[>5l[31;1H/ENDTEST[31;10H[K[31;1H[12;1H[>5h
+[>5l[31;1H[K[31;1H:so! Xdotest[13;1H[>5h[>5l[31;1H[K[31;1H:[>5hset wildoptions=fuzzy[>5l[13;1H[>5h[>5l[31;1H[K[31;1H:[>5hnew buf_a[>5l"buf_a" [New File][1;1H[K[2;2H[K[2;1H[1m~
+~[0m[4;2H[K[4;1H[1m~[0m[5;2H[K[5;1H[1m~[0m[6;2H[K[6;1H[1m~[0m[7;2H[K[7;1H[1m~[0m[8;2H[K[8;1H[1m~[0m[9;2H[K[9;1H[1m~[0m[10;2H[K[10;1H[1m~[0m[11;2H[K[11;1H[1m~[0m[12;2H[K[12;1H[1m~
+~[0m[14;2H[K[14;1H[1m~[0m
+[1m[7mbuf_a                                                                                           [0m[16;1HTest for buffer name completion when 'wildoptions' contains "fuzzy"
+(Confirm that Vim does not crash)[18;1H[K[19;1HSTARTTEST
+:set wildoptions=fuzzy
+:new buf_a
+:b buf_a^D
+:q!
+:set wildoptions&
+:$w! test.out
+:qa!
+ENDTEST[28;1H[K[29;1HI'm alive!
+[7mtest29.in [+]                                                                                   [>5h[1;1H[>5l[0m[31;1H[K[31;1H:[>5hb buf_a[>5l
+buf_a
+:b buf_a[>5h[>5l[0m[1;1H[K[2;2H[K[2;1H[1m~[0m[3;2H[K[3;1H[1m~[0m[4;2H[K[4;1H[1m~[0m[5;2H[K[5;1H[1m~[0m[6;2H[K[6;1H[1m~[0m[7;2H[K[7;1H[1m~[0m[8;2H[K[8;1H[1m~[0m[9;2H[K[9;1H[1m~[0m[10;2H[K[10;1H[1m~[0m[11;2H[K[11;1H[1m~[0m[12;2H[K[12;1H[1m~[0m[13;2H[K[13;1H[1m~[0m[14;2H[K[14;1H[1m~[0m
+[1m[7mbuf_a                                                                                           [0m[16;1HTest for buffer name completion when 'wildoptions' contains "fuzzy"[16;68H[K[17;1H(Confirm that Vim does not crash)[17;34H[K[18;1H[K[19;1HSTARTTEST[19;10H[K[20;1H:set wildoptions=fuzzy[20;23H[K[21;1H:new buf_a[21;11H[K[22;1H:b buf_a^D[22;11H[K[23;1H:q![23;4H[K[24;1H:set wildoptions&[24;18H[K[25;1H:$w! test.out[25;14H[K[26;1H:qa![26;5H[K[27;1HENDTEST[27;8H[K[28;1H[K[29;1HI'm alive![29;11H[K[30;1H[7mtest29.in [+]                                                                                   [0m[31;1H[K[>5h[1;1H[>5l[31;1H:[>5hq![>5l[1;1HTest for buffer name completion when 'wildoptions' contains "fuzzy"
+(Confirm that Vim does not crash)[3;1H[K[4;1HSTARTTEST
+:set wildoptions=fuzzy
+:new buf_a
+:b buf_a^D
+:q!
+:set wildoptions&
+:$w! test.out
+:qa!
+ENDTEST[13;1H[K[14;1HI'm alive![15;2H[K[15;1H[1m~[0m[16;2H[K[16;1H[1m~[0m[17;2H[K[17;1H[1m~
+~[0m[19;2H[K[19;1H[1m~[0m[20;2H[K[20;1H[1m~[0m[21;2H[K[21;1H[1m~[0m[22;2H[K[22;1H[1m~[0m[23;2H[K[23;1H[1m~[0m[24;2H[K[24;1H[1m~[0m[25;2H[K[25;1H[1m~[0m[26;2H[K[26;1H[1m~[0m[27;2H[K[27;1H[1m~
+~[0m[29;2H[K[29;1H[1m~[0m[30;2H[K[30;1H[1m~[>5h[13;1H[>5l[0m[31;1H[K[31;1H:[>5hset wildoptions&[>5l[13;1H[>5h[>5l[31;1H[K[31;1H:[>5h$w! test.out[>5l"test.out" [31;12H[K[31;12H[New File] 1 line, 12 bytes written[13;1H[>5h[>5l[31;1H[K[31;1H:[>5hqa![>5l[>5h[0m

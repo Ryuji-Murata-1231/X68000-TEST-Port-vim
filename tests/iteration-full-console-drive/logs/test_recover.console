@@ -1,0 +1,56 @@
+[0m[H[2J[>5l[31;1H"test_recover.vim" [unix] 549L, 15385B09:54 Executing Test_nocatch_process_still_running()
+"XSetUp" [New]09:54 Executing Test_noname_buffer()
+
+File preserved"XSetUp" [New]
+File preserved
+File preserved
+Using swap file "L:/src5/swap/_.swp"
+Original file "[No Name]"
+09:55 Executing Test_recover_corrupted_swap_file()
+Recovery completed. You should check if everything is OK.
+(You might want to write out this file under another name
+and run diff with the original file to check for changes)
+You may want to delete the .swp file now.
+Note: process STILL RUNNING: 164016
+
+"XSetUp" [New]09:55 Executing Test_recover_corrupted_swap_file1()
+
+File preserved"XSetUp" [New]09:55 Executing Test_recover_empty_swap_file()
+
+File preserved"XSetUp" [New]09:55 Executing Test_recover_encrypted_swap_file()
+
+File preserved"XSetUp" [New]09:55 Executing Test_recover_invalid_cursor_pos()
+
+File preserved"XSetUp" [New]
+File preserved"Xfile1" [31;10H[K09:56 Executing Test_recover_multiple_swap_files()
+[31;10H0L, 0B
+File preserved"XSetUp" [New]09:56 Executing Test_recover_root_dir()
+
+File preserved"XSetUp" [New]
+File preserved"Xtest" [New][31;14H[K[31;1H
+[1m[37m[41mError detected while processing command line..script L:/src5/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_recover_root_dir:[0m
+[33mline    4:[0m
+[1m[37m[41mE305: No swap file found for Xtest[0m
+[33mline   11:[0m
+[1m[37m[41mE303: Unable to open swap file for "Xtest", recovery impossible[0m"Xtest" [New][31;14H[K[31;7HOK" [New]09:56 Executing Test_recover_symbolic_link()
+
+2 buffers wiped out"XSetUp" [New][31;15H[K09:56 Executing Test_recover_unmodified_file()
+[31;1H
+File preserved"XSetUp" [New]09:57 Executing Test_recover_unreadable_swap_file()
+
+File preserved"XSetUp" [New]09:57 Executing Test_swap_file()
+
+File preserved"XSetUp" [New]
+File preserved"Xtest" [New][31;14H[K[31;1H
+File preserved"L:/src5/swap/Xtest.swp" [noeol][unix] 611L, 1224704B"Xswap" [31;9H[K[31;9H[New][noeol][unix] 611L, 1224704B written
+Using swap file "L:/src5/swap/Xtest.swp"
+Original file "L:/src5/testdir/Xtest"
+[30;1H"L:/src5/testdir/Xtest" [New][30;30H[K[31;1HRecovery completed. You should check if everything is OK.
+(You might want to write out this file under another name
+and run diff with the original file to check for changes)
+You may want to delete the .swp file now.
+
+Already only one window"test.log" [New][31;18H[K[31;12H[K[31;12H[New] 5L, 301B written
+[34m^[[0m[1mExecuted 13 tests[31;47Hin 108.390000 seconds[34m^[[0m[0m
+1 FAILED:"messages" [New][31;12H[K[31;12H[New] 38L, 2022B written[>5h[0m

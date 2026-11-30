@@ -1,0 +1,13 @@
+
+
+From test_vim9_class.vim:
+Found errors in Test_classmethod_timer_callback():
+Caught exception in Test_classmethod_timer_callback(): Vim(eval):E117: Unknown function: timer_start @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_classmethod_timer_callback[20]..<SNR>9_CheckSourceSuccess[1]..<SNR>9_CheckSourceScriptSuccess[6]..script :source buffer=224, line 10
+Found errors in Test_compile_many_def_functions_in_funcref_instr():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_compile_many_def_functions_in_funcref_instr line 164: Expected 0 but got -11
+Found errors in Test_object_variable_slice_assign():
+Caught exception in Test_object_variable_slice_assign(): Vim(eval):E1326: Variable "l" not found in object "C" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_object_variable_slice_assign[23]..<SNR>9_CheckSourceSuccess[1]..<SNR>9_CheckSourceScriptSuccess[6]..script :source buffer=541[20]..function <SNR>607_Works[2]..<SNR>607_C.Set, line 2
+Found errors in Test_objmethod_timer_callback():
+Caught exception in Test_objmethod_timer_callback(): Vim(eval):E117: Unknown function: timer_start @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_objmethod_timer_callback[21]..<SNR>9_CheckSourceSuccess[1]..<SNR>9_CheckSourceScriptSuccess[6]..script :source buffer=546, line 11
+Found errors in Test_protected_member_access_outside_class():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_protected_member_access_outside_class[27]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFailure line 6: ['vim9script', 'class A', '  var _val = 10', 'endclass', 'def T()', '  var a = A.new()', '  a._a = 1', 'enddef', 'T()']: Expected 'E1326: Variable "_a" not found in object "A"' but got 'E1034: Cannot use reserved name this': ['vim9script', 'class A', '  var _val = 10', 'endclass', 'def T()', '  var a = A.new()', '  a._a = 1', 'enddef', 'T()']

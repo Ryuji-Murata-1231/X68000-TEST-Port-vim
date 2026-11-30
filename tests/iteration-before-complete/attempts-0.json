@@ -1,0 +1,2734 @@
+[
+  {
+    "file": "test_autocmd.vim",
+    "attempt": 1,
+    "exit_code": "timeout",
+    "elapsed": 136.892,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_autocmd_add_secure()",
+          "Test_VimResized_and_window_width_not_equalized()",
+          "Test_autocmd_TabClosedPre()",
+          "Test_autocmd_closes_window()",
+          "Test_autocmd_SafeState()",
+          "Test_autocmd_closing_cmdwin()",
+          "Test_autocmd_block_multiline_lambda()",
+          "Test_autocmd_nested()",
+          "Test_autocmd_bufwipe_in_SessLoadPost2()",
+          "Test_OptionSet_cmdheight()",
+          "Test_recursive_ModeChanged()",
+          "Test_autocmd_nested_switch_window()",
+          "Test_WinScrolled_close_curwin()",
+          "Test_TabClosedPre_wipe_buffer()",
+          "Test_WinClosed()",
+          "Test_autocmd_shortmess()",
+          "Test_explicit_session_absolute_path()",
+          "Test_TextPutX()",
+          "Test_BufReadCmdHelpJump()",
+          "Test_QuitPre()",
+          "Test_eventignorewin()",
+          "Test_cursorhold_normal_ctrl_w()",
+          "Test_BufReadPre_changebuf()",
+          "Test_autocmd_blast_badd()",
+          "Test_Acmd_BufAll()",
+          "Test_argdelete_in_next()",
+          "Test_WinScrolled_diff()",
+          "Test_autocmd_nested_keeps_cursor_pos()",
+          "Test_cursorhold_insert_ctrl_g_U()",
+          "Test_ChangedP()",
+          "Test_autocmd_add()",
+          "Test_autocmd_block_bar_after_autocmd()",
+          "Test_autocmd_nested_cursor_invalid()",
+          "Test_autocmd_SessLoadPre()",
+          "Test_BufWrite_lockmarks()",
+          "Test_autocmd_user()",
+          "Test_reuse_curbuf_leak()",
+          "Test_win_tabclose_autocmd()",
+          "Test_win_tab_autocmd()",
+          "Test_autocmd_FileReadCmd()",
+          "Test_mode_changes()",
+          "Test_BufLeave_Wipe()",
+          "Test_BufEnter_botline()",
+          "Test_interrupt_after_WinNew()",
+          "Test_WinClosed_throws()",
+          "Test_autocmd_creates_new_window_on_bufleave()",
+          "Test_autocmd_once()",
+          "Test_BufUnload_tabonly()",
+          "Test_close_autocmd_window()",
+          "Test_cursorhold_insert()",
+          "Test_v_event_nested_garbagecollect()",
+          "Test_get_Visual_selection_in_curbuf_autocmd()",
+          "Test_buflocal_autocmd()",
+          "Test_noname_autocmd()",
+          "Test_autocmd_in_try_block()",
+          "Test_TextChanged_with_norm()",
+          "Test_autocmd_CmdlineLeave_unlet()",
+          "Test_WinClosed_switch_tab()",
+          "Test_reuse_curbuf_switch()",
+          "Test_throw_in_BufWritePre()",
+          "Test_SwapExists_set_other_buf_filetype()",
+          "Test_KeyInputPre()",
+          "Test_autocmd_invalidates_undo_on_textchanged()",
+          "Test_BufWritePre()",
+          "Test_BufWriteCmd()",
+          "Test_autocmd_nested_block_legacy_script()",
+          "Test_augroup_warning()",
+          "Test_WinScrolled_mouse()",
+          "Test_Visual_doautoall_redraw()",
+          "Test_cursorhold_insert_with_timer_interrupt()",
+          "Test_autocmd_window()",
+          "Test_autocmd_with_block()",
+          "Test_BufReadCmdNofile()",
+          "Test_dirchanged_local()",
+          "Test_CursorHold_autocmd()",
+          "Test_BufReadCmdHelp()",
+          "Test_vim_did_enter()",
+          "Test_Cmd_Autocmds()",
+          "Test_BufDelete_changebuf()",
+          "Test_eventignore_changed_while_triggering()",
+          "Test_WinScrolled()",
+          "Test_ModeChanged_starts_visual()",
+          "Test_autocmd_invalid_args()",
+          "Test_WinResized()",
+          "Test_augroup_deleted()",
+          "Test_autocmd_BufWinLeave_with_vsp()",
+          "Test_SwapExists_set_other_buf_modified()",
+          "Test_autocmd_split_dummy()",
+          "Test_closing_autocmd_window()",
+          "Test_autocmd_prevent_buf_wipe()",
+          "Test_Filter_noshelltemp()",
+          "Test_OptionSet_diffmode_close()",
+          "Test_Acmd_BufEnter()",
+          "Test_TabClosedPre_mouse()",
+          "Test_OptionSet_modeline()",
+          "Test_autocmd_bufwinleave_with_tabfirst()",
+          "Test_autocmd_deep_nesting()",
+          "Test_autocmd_window_cwd()",
+          "Test_FileChangedRO_winclose()",
+          "Test_close_autocmd_tab()",
+          "Test_WinScrolled_not_when_defined()",
+          "Test_FileType_spell()",
+          "Test_autocmd_vimgrep()",
+          "Test_WinResized_on_shell_resize()",
+          "Test_bufunload()",
+          "Test_ReadWrite_Autocmds()",
+          "Test_switch_window_in_autocmd_window()",
+          "Test_GuiEnter_Turkish_locale()",
+          "Test_buffer_b_nwindows()",
+          "Test_autocmd_bufunload_with_tabnext()",
+          "Test_WinScrolled_long_wrapped()",
+          "Test_CmdlineLeavePre_cabbr()",
+          "Test_autocmd_line_continuation()",
+          "Test_change_mark_in_autocmds()",
+          "Test_autocmd_CmdWinEnter()",
+          "Test_TextChangedI_with_setline()",
+          "Test_autocmd_dummy_wipeout()",
+          "Test_autocmd_BufWinLeave_with_vsp2()",
+          "Test_WinScrolled_Resized_eiw()",
+          "Test_WinClosed_throws_with_tabs()",
+          "Test_autocmd_nested_block()",
+          "Test_eventignore_cursormoved()",
+          "Test_autocmd_bufwipe_in_SessLoadPost()",
+          "Test_autocmd_dup_arg()",
+          "Test_BufEnter()",
+          "Test_WinScrolled_once_only()",
+          "Test_TermChanged()",
+          "Test_autocmd_nested_setbufvar()",
+          "Test_WinNewPre()",
+          "Test_v_event_readonly()",
+          "Test_Changed_ChangedI()",
+          "Test_eventignorewin_window_not_closed_while_triggering()",
+          "Test_TextYankPost()",
+          "Test_autocmd_bufunload_avoiding_SEGV_01()",
+          "Test_autocmd_bufunload_avoiding_SEGV_02()",
+          "Test_three_windows()",
+          "Test_BufNew_arglocal()",
+          "Test_Changed_FirstTime()",
+          "Test_BufUnload_tabonly_nested()",
+          "Test_OptionSet()",
+          "Test_eventignorewin_non_current()",
+          "Test_eventignore_subtract()",
+          "Test_autocmd_bufreadpre()",
+          "Test_Cmdline_Trigger()",
+          "Test_early_bar()",
+          "Test_autocmd_get()",
+          "Test_explicit_session_relative_path()",
+          "Test_autocmd_delete()",
+          "Test_v_event_nested()",
+          "Test_eventignore_cursormoved_python()",
+          "Test_cursorhold_insert_ctrl_x()",
+          "Test_bufunload_all()",
+          "Test_autocmd_normal_mess()",
+          "Test_dirchanged_global()",
+          "Test_WinNewPre_crash()",
+          "Test_autocmd_sigusr1()",
+          "Test_SpellFileMissing_bwipe()",
+          "Test_implicit_session()",
+          "Test_autocmd_was_using_freed_memory()",
+          "Test_autocmd_trailing_curly_no_block()",
+          "Test_autocmd_quit_psearch()",
+          "Test_BufUnload_close_other()",
+          "Test_autocmd_user_clear_group()",
+          "Test_empty_doau()",
+          "Test_BufReadCmd()",
+          "Test_bufwipeout_changes_window()",
+          "Test_Cmdline()",
+          "Test_TextPutPost_term_norm()",
+          "Test_BufleaveWithDelete()",
+          "Test_SwapExists_b_nwindows()",
+          "Test_BufReadPre_delfile()",
+          "Test_dirchanged_auto()",
+          "Test_eventignore_deferred_events()",
+          "Test_autocmd_nested_block_twice()",
+          "Test_ai_CTRL_O()",
+          "Test_autocommand_all_events()",
+          "Test_setfname_wipe_in_autocmd()",
+          "Test_OptionSet_diffmode()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_Acmd_BufAll()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_Acmd_BufAll()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_Acmd_BufEnter()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_Acmd_BufEnter()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_BufDelete_changebuf()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_BufDelete_changebuf()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_BufEnter()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_BufEnter()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_BufEnter_botline()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_BufEnter_botline()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_BufLeave_Wipe()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_BufLeave_Wipe()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_BufNew_arglocal()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_BufNew_arglocal()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_BufReadCmd()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_BufReadCmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_BufReadCmdHelp()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_BufReadCmdHelp()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_BufReadCmdHelpJump()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_BufReadCmdHelpJump()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_BufReadCmdNofile()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_BufReadCmdNofile()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_BufReadPre_changebuf()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_BufReadPre_changebuf()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_BufReadPre_delfile()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_BufReadPre_delfile()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_BufUnload_close_other()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_BufUnload_close_other()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_BufUnload_tabonly()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_BufUnload_tabonly()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_BufUnload_tabonly_nested()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_BufUnload_tabonly_nested()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_BufWriteCmd()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_BufWriteCmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_BufWritePre()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_BufWritePre()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_BufWrite_lockmarks()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_BufWrite_lockmarks()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_BufleaveWithDelete()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_BufleaveWithDelete()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_ChangedP()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_ChangedP()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_Changed_ChangedI()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_Changed_ChangedI(): terminal feature missing",
+        "test": "Test_Changed_ChangedI()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_Changed_FirstTime()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_Changed_FirstTime(): terminal feature missing",
+        "test": "Test_Changed_FirstTime()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_Cmd_Autocmds()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_Cmd_Autocmds()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_Cmdline()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_Cmdline()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_CmdlineLeavePre_cabbr()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_CmdlineLeavePre_cabbr(): terminal feature missing",
+        "test": "Test_CmdlineLeavePre_cabbr()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_Cmdline_Trigger()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_Cmdline_Trigger()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_CursorHold_autocmd()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_CursorHold_autocmd(): cannot run Vim in a terminal window",
+        "test": "Test_CursorHold_autocmd()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_FileChangedRO_winclose()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_FileChangedRO_winclose()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_FileType_spell()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_FileType_spell(): requires /tmp directory",
+        "test": "Test_FileType_spell()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_Filter_noshelltemp()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_Filter_noshelltemp(): cat program not executable",
+        "test": "Test_Filter_noshelltemp()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_GuiEnter_Turkish_locale()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_GuiEnter_Turkish_locale(): Turkish locale not available",
+        "test": "Test_GuiEnter_Turkish_locale()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_KeyInputPre()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_KeyInputPre()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_ModeChanged_starts_visual()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_ModeChanged_starts_visual()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_OptionSet()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_OptionSet()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_OptionSet_cmdheight()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_OptionSet_cmdheight()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_OptionSet_diffmode()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_OptionSet_diffmode()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_OptionSet_diffmode_close()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_OptionSet_diffmode_close()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_OptionSet_modeline()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_OptionSet_modeline()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_QuitPre()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_QuitPre()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_ReadWrite_Autocmds()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_ReadWrite_Autocmds(): only works on Unix",
+        "test": "Test_ReadWrite_Autocmds()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_SpellFileMissing_bwipe()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_SpellFileMissing_bwipe()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_SwapExists_b_nwindows()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_SwapExists_b_nwindows()",
+        "skipped": false,
+        "errors": [
+          "Caught exception in Test_SwapExists_b_nwindows(): Vim(call):E482: Can't create file XnwindowsSwapExists.vim @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_SwapExists_b_nwindows, line 23"
+        ],
+        "event": "end"
+      },
+      {
+        "test": "Test_SwapExists_set_other_buf_filetype()",
+        "event": "begin"
+      }
+    ],
+    "res": false
+  },
+  {
+    "file": "test_autocmd.vim",
+    "attempt": 2,
+    "exit_code": "timeout",
+    "elapsed": 139.326,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_autocmd_add_secure()",
+          "Test_VimResized_and_window_width_not_equalized()",
+          "Test_autocmd_TabClosedPre()",
+          "Test_autocmd_closes_window()",
+          "Test_autocmd_SafeState()",
+          "Test_autocmd_closing_cmdwin()",
+          "Test_autocmd_block_multiline_lambda()",
+          "Test_autocmd_nested()",
+          "Test_autocmd_bufwipe_in_SessLoadPost2()",
+          "Test_OptionSet_cmdheight()",
+          "Test_recursive_ModeChanged()",
+          "Test_autocmd_nested_switch_window()",
+          "Test_WinScrolled_close_curwin()",
+          "Test_TabClosedPre_wipe_buffer()",
+          "Test_WinClosed()",
+          "Test_autocmd_shortmess()",
+          "Test_explicit_session_absolute_path()",
+          "Test_TextPutX()",
+          "Test_BufReadCmdHelpJump()",
+          "Test_QuitPre()",
+          "Test_eventignorewin()",
+          "Test_cursorhold_normal_ctrl_w()",
+          "Test_BufReadPre_changebuf()",
+          "Test_autocmd_blast_badd()",
+          "Test_Acmd_BufAll()",
+          "Test_argdelete_in_next()",
+          "Test_WinScrolled_diff()",
+          "Test_autocmd_nested_keeps_cursor_pos()",
+          "Test_cursorhold_insert_ctrl_g_U()",
+          "Test_ChangedP()",
+          "Test_autocmd_add()",
+          "Test_autocmd_block_bar_after_autocmd()",
+          "Test_autocmd_nested_cursor_invalid()",
+          "Test_autocmd_SessLoadPre()",
+          "Test_BufWrite_lockmarks()",
+          "Test_autocmd_user()",
+          "Test_reuse_curbuf_leak()",
+          "Test_win_tabclose_autocmd()",
+          "Test_win_tab_autocmd()",
+          "Test_autocmd_FileReadCmd()",
+          "Test_mode_changes()",
+          "Test_BufLeave_Wipe()",
+          "Test_BufEnter_botline()",
+          "Test_interrupt_after_WinNew()",
+          "Test_WinClosed_throws()",
+          "Test_autocmd_creates_new_window_on_bufleave()",
+          "Test_autocmd_once()",
+          "Test_BufUnload_tabonly()",
+          "Test_close_autocmd_window()",
+          "Test_cursorhold_insert()",
+          "Test_v_event_nested_garbagecollect()",
+          "Test_get_Visual_selection_in_curbuf_autocmd()",
+          "Test_buflocal_autocmd()",
+          "Test_noname_autocmd()",
+          "Test_autocmd_in_try_block()",
+          "Test_TextChanged_with_norm()",
+          "Test_autocmd_CmdlineLeave_unlet()",
+          "Test_WinClosed_switch_tab()",
+          "Test_reuse_curbuf_switch()",
+          "Test_throw_in_BufWritePre()",
+          "Test_SwapExists_set_other_buf_filetype()",
+          "Test_KeyInputPre()",
+          "Test_autocmd_invalidates_undo_on_textchanged()",
+          "Test_BufWritePre()",
+          "Test_BufWriteCmd()",
+          "Test_autocmd_nested_block_legacy_script()",
+          "Test_augroup_warning()",
+          "Test_WinScrolled_mouse()",
+          "Test_Visual_doautoall_redraw()",
+          "Test_cursorhold_insert_with_timer_interrupt()",
+          "Test_autocmd_window()",
+          "Test_autocmd_with_block()",
+          "Test_BufReadCmdNofile()",
+          "Test_dirchanged_local()",
+          "Test_CursorHold_autocmd()",
+          "Test_BufReadCmdHelp()",
+          "Test_vim_did_enter()",
+          "Test_Cmd_Autocmds()",
+          "Test_BufDelete_changebuf()",
+          "Test_eventignore_changed_while_triggering()",
+          "Test_WinScrolled()",
+          "Test_ModeChanged_starts_visual()",
+          "Test_autocmd_invalid_args()",
+          "Test_WinResized()",
+          "Test_augroup_deleted()",
+          "Test_autocmd_BufWinLeave_with_vsp()",
+          "Test_SwapExists_set_other_buf_modified()",
+          "Test_autocmd_split_dummy()",
+          "Test_closing_autocmd_window()",
+          "Test_autocmd_prevent_buf_wipe()",
+          "Test_Filter_noshelltemp()",
+          "Test_OptionSet_diffmode_close()",
+          "Test_Acmd_BufEnter()",
+          "Test_TabClosedPre_mouse()",
+          "Test_OptionSet_modeline()",
+          "Test_autocmd_bufwinleave_with_tabfirst()",
+          "Test_autocmd_deep_nesting()",
+          "Test_autocmd_window_cwd()",
+          "Test_FileChangedRO_winclose()",
+          "Test_close_autocmd_tab()",
+          "Test_WinScrolled_not_when_defined()",
+          "Test_FileType_spell()",
+          "Test_autocmd_vimgrep()",
+          "Test_WinResized_on_shell_resize()",
+          "Test_bufunload()",
+          "Test_ReadWrite_Autocmds()",
+          "Test_switch_window_in_autocmd_window()",
+          "Test_GuiEnter_Turkish_locale()",
+          "Test_buffer_b_nwindows()",
+          "Test_autocmd_bufunload_with_tabnext()",
+          "Test_WinScrolled_long_wrapped()",
+          "Test_CmdlineLeavePre_cabbr()",
+          "Test_autocmd_line_continuation()",
+          "Test_change_mark_in_autocmds()",
+          "Test_autocmd_CmdWinEnter()",
+          "Test_TextChangedI_with_setline()",
+          "Test_autocmd_dummy_wipeout()",
+          "Test_autocmd_BufWinLeave_with_vsp2()",
+          "Test_WinScrolled_Resized_eiw()",
+          "Test_WinClosed_throws_with_tabs()",
+          "Test_autocmd_nested_block()",
+          "Test_eventignore_cursormoved()",
+          "Test_autocmd_bufwipe_in_SessLoadPost()",
+          "Test_autocmd_dup_arg()",
+          "Test_BufEnter()",
+          "Test_WinScrolled_once_only()",
+          "Test_TermChanged()",
+          "Test_autocmd_nested_setbufvar()",
+          "Test_WinNewPre()",
+          "Test_v_event_readonly()",
+          "Test_Changed_ChangedI()",
+          "Test_eventignorewin_window_not_closed_while_triggering()",
+          "Test_TextYankPost()",
+          "Test_autocmd_bufunload_avoiding_SEGV_01()",
+          "Test_autocmd_bufunload_avoiding_SEGV_02()",
+          "Test_three_windows()",
+          "Test_BufNew_arglocal()",
+          "Test_Changed_FirstTime()",
+          "Test_BufUnload_tabonly_nested()",
+          "Test_OptionSet()",
+          "Test_eventignorewin_non_current()",
+          "Test_eventignore_subtract()",
+          "Test_autocmd_bufreadpre()",
+          "Test_Cmdline_Trigger()",
+          "Test_early_bar()",
+          "Test_autocmd_get()",
+          "Test_explicit_session_relative_path()",
+          "Test_autocmd_delete()",
+          "Test_v_event_nested()",
+          "Test_eventignore_cursormoved_python()",
+          "Test_cursorhold_insert_ctrl_x()",
+          "Test_bufunload_all()",
+          "Test_autocmd_normal_mess()",
+          "Test_dirchanged_global()",
+          "Test_WinNewPre_crash()",
+          "Test_autocmd_sigusr1()",
+          "Test_SpellFileMissing_bwipe()",
+          "Test_implicit_session()",
+          "Test_autocmd_was_using_freed_memory()",
+          "Test_autocmd_trailing_curly_no_block()",
+          "Test_autocmd_quit_psearch()",
+          "Test_BufUnload_close_other()",
+          "Test_autocmd_user_clear_group()",
+          "Test_empty_doau()",
+          "Test_BufReadCmd()",
+          "Test_bufwipeout_changes_window()",
+          "Test_Cmdline()",
+          "Test_TextPutPost_term_norm()",
+          "Test_BufleaveWithDelete()",
+          "Test_SwapExists_b_nwindows()",
+          "Test_BufReadPre_delfile()",
+          "Test_dirchanged_auto()",
+          "Test_eventignore_deferred_events()",
+          "Test_autocmd_nested_block_twice()",
+          "Test_ai_CTRL_O()",
+          "Test_autocommand_all_events()",
+          "Test_setfname_wipe_in_autocmd()",
+          "Test_OptionSet_diffmode()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_SwapExists_set_other_buf_modified()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_SwapExists_set_other_buf_modified()",
+        "skipped": false,
+        "errors": [
+          "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_SwapExists_set_other_buf_modified line 27: Expected ['', '  readonly', 'nomodified'] but got ['', 'noreadonly', 'nomodified']"
+        ],
+        "event": "end"
+      },
+      {
+        "test": "Test_TabClosedPre_mouse()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_TabClosedPre_mouse()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_TabClosedPre_wipe_buffer()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_TabClosedPre_wipe_buffer()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_TermChanged()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_TermChanged()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_TextChangedI_with_setline()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_TextChangedI_with_setline()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_TextChanged_with_norm()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_TextChanged_with_norm(): terminal feature missing",
+        "test": "Test_TextChanged_with_norm()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_TextPutPost_term_norm()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_TextPutPost_term_norm(): terminal feature missing",
+        "test": "Test_TextPutPost_term_norm()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_TextPutX()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_TextPutX()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_TextYankPost()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_TextYankPost()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_VimResized_and_window_width_not_equalized()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_VimResized_and_window_width_not_equalized(): cannot run Vim in a terminal window",
+        "test": "Test_VimResized_and_window_width_not_equalized()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_Visual_doautoall_redraw()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_Visual_doautoall_redraw()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_WinClosed()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_WinClosed()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_WinClosed_switch_tab()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_WinClosed_switch_tab()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_WinClosed_throws()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_WinClosed_throws()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_WinClosed_throws_with_tabs()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_WinClosed_throws_with_tabs()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_WinNewPre()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_WinNewPre()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_WinNewPre_crash()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_WinNewPre_crash()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_WinResized()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_WinResized(): cannot run Vim in a terminal window",
+        "test": "Test_WinResized()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_WinResized_on_shell_resize()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_WinResized_on_shell_resize(): cannot run Vim in a terminal window",
+        "test": "Test_WinResized_on_shell_resize()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_WinScrolled()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_WinScrolled(): cannot run Vim in a terminal window",
+        "test": "Test_WinScrolled()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_WinScrolled_Resized_eiw()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_WinScrolled_Resized_eiw(): cannot run Vim in a terminal window",
+        "test": "Test_WinScrolled_Resized_eiw()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_WinScrolled_close_curwin()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_WinScrolled_close_curwin(): cannot run Vim in a terminal window",
+        "test": "Test_WinScrolled_close_curwin()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_WinScrolled_diff()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_WinScrolled_diff(): cannot run Vim in a terminal window",
+        "test": "Test_WinScrolled_diff()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_WinScrolled_long_wrapped()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_WinScrolled_long_wrapped(): cannot run Vim in a terminal window",
+        "test": "Test_WinScrolled_long_wrapped()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_WinScrolled_mouse()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_WinScrolled_mouse(): cannot run Vim in a terminal window",
+        "test": "Test_WinScrolled_mouse()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_WinScrolled_not_when_defined()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_WinScrolled_not_when_defined(): cannot make screendumps",
+        "test": "Test_WinScrolled_not_when_defined()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_WinScrolled_once_only()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_WinScrolled_once_only(): cannot make screendumps",
+        "test": "Test_WinScrolled_once_only()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_ai_CTRL_O()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_ai_CTRL_O()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_argdelete_in_next()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_argdelete_in_next()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_augroup_deleted()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_augroup_deleted()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_augroup_warning()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_augroup_warning()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_BufWinLeave_with_vsp()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_BufWinLeave_with_vsp()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_BufWinLeave_with_vsp2()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_BufWinLeave_with_vsp2()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_CmdWinEnter()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_autocmd_CmdWinEnter(): cannot run Vim in a terminal window",
+        "test": "Test_autocmd_CmdWinEnter()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_CmdlineLeave_unlet()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_autocmd_CmdlineLeave_unlet(): cannot run Vim in a terminal window",
+        "test": "Test_autocmd_CmdlineLeave_unlet()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_FileReadCmd()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_FileReadCmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_SafeState()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_autocmd_SafeState(): cannot run Vim in a terminal window",
+        "test": "Test_autocmd_SafeState()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_SessLoadPre()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_SessLoadPre()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_TabClosedPre()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_TabClosedPre()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_add()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_add()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_add_secure()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_add_secure()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_blast_badd()",
+        "event": "begin"
+      }
+    ],
+    "res": false
+  },
+  {
+    "file": "test_autocmd.vim",
+    "attempt": 3,
+    "exit_code": "timeout",
+    "elapsed": 141.589,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_autocmd_add_secure()",
+          "Test_VimResized_and_window_width_not_equalized()",
+          "Test_autocmd_TabClosedPre()",
+          "Test_autocmd_closes_window()",
+          "Test_autocmd_SafeState()",
+          "Test_autocmd_closing_cmdwin()",
+          "Test_autocmd_block_multiline_lambda()",
+          "Test_autocmd_nested()",
+          "Test_autocmd_bufwipe_in_SessLoadPost2()",
+          "Test_OptionSet_cmdheight()",
+          "Test_recursive_ModeChanged()",
+          "Test_autocmd_nested_switch_window()",
+          "Test_WinScrolled_close_curwin()",
+          "Test_TabClosedPre_wipe_buffer()",
+          "Test_WinClosed()",
+          "Test_autocmd_shortmess()",
+          "Test_explicit_session_absolute_path()",
+          "Test_TextPutX()",
+          "Test_BufReadCmdHelpJump()",
+          "Test_QuitPre()",
+          "Test_eventignorewin()",
+          "Test_cursorhold_normal_ctrl_w()",
+          "Test_BufReadPre_changebuf()",
+          "Test_autocmd_blast_badd()",
+          "Test_Acmd_BufAll()",
+          "Test_argdelete_in_next()",
+          "Test_WinScrolled_diff()",
+          "Test_autocmd_nested_keeps_cursor_pos()",
+          "Test_cursorhold_insert_ctrl_g_U()",
+          "Test_ChangedP()",
+          "Test_autocmd_add()",
+          "Test_autocmd_block_bar_after_autocmd()",
+          "Test_autocmd_nested_cursor_invalid()",
+          "Test_autocmd_SessLoadPre()",
+          "Test_BufWrite_lockmarks()",
+          "Test_autocmd_user()",
+          "Test_reuse_curbuf_leak()",
+          "Test_win_tabclose_autocmd()",
+          "Test_win_tab_autocmd()",
+          "Test_autocmd_FileReadCmd()",
+          "Test_mode_changes()",
+          "Test_BufLeave_Wipe()",
+          "Test_BufEnter_botline()",
+          "Test_interrupt_after_WinNew()",
+          "Test_WinClosed_throws()",
+          "Test_autocmd_creates_new_window_on_bufleave()",
+          "Test_autocmd_once()",
+          "Test_BufUnload_tabonly()",
+          "Test_close_autocmd_window()",
+          "Test_cursorhold_insert()",
+          "Test_v_event_nested_garbagecollect()",
+          "Test_get_Visual_selection_in_curbuf_autocmd()",
+          "Test_buflocal_autocmd()",
+          "Test_noname_autocmd()",
+          "Test_autocmd_in_try_block()",
+          "Test_TextChanged_with_norm()",
+          "Test_autocmd_CmdlineLeave_unlet()",
+          "Test_WinClosed_switch_tab()",
+          "Test_reuse_curbuf_switch()",
+          "Test_throw_in_BufWritePre()",
+          "Test_SwapExists_set_other_buf_filetype()",
+          "Test_KeyInputPre()",
+          "Test_autocmd_invalidates_undo_on_textchanged()",
+          "Test_BufWritePre()",
+          "Test_BufWriteCmd()",
+          "Test_autocmd_nested_block_legacy_script()",
+          "Test_augroup_warning()",
+          "Test_WinScrolled_mouse()",
+          "Test_Visual_doautoall_redraw()",
+          "Test_cursorhold_insert_with_timer_interrupt()",
+          "Test_autocmd_window()",
+          "Test_autocmd_with_block()",
+          "Test_BufReadCmdNofile()",
+          "Test_dirchanged_local()",
+          "Test_CursorHold_autocmd()",
+          "Test_BufReadCmdHelp()",
+          "Test_vim_did_enter()",
+          "Test_Cmd_Autocmds()",
+          "Test_BufDelete_changebuf()",
+          "Test_eventignore_changed_while_triggering()",
+          "Test_WinScrolled()",
+          "Test_ModeChanged_starts_visual()",
+          "Test_autocmd_invalid_args()",
+          "Test_WinResized()",
+          "Test_augroup_deleted()",
+          "Test_autocmd_BufWinLeave_with_vsp()",
+          "Test_SwapExists_set_other_buf_modified()",
+          "Test_autocmd_split_dummy()",
+          "Test_closing_autocmd_window()",
+          "Test_autocmd_prevent_buf_wipe()",
+          "Test_Filter_noshelltemp()",
+          "Test_OptionSet_diffmode_close()",
+          "Test_Acmd_BufEnter()",
+          "Test_TabClosedPre_mouse()",
+          "Test_OptionSet_modeline()",
+          "Test_autocmd_bufwinleave_with_tabfirst()",
+          "Test_autocmd_deep_nesting()",
+          "Test_autocmd_window_cwd()",
+          "Test_FileChangedRO_winclose()",
+          "Test_close_autocmd_tab()",
+          "Test_WinScrolled_not_when_defined()",
+          "Test_FileType_spell()",
+          "Test_autocmd_vimgrep()",
+          "Test_WinResized_on_shell_resize()",
+          "Test_bufunload()",
+          "Test_ReadWrite_Autocmds()",
+          "Test_switch_window_in_autocmd_window()",
+          "Test_GuiEnter_Turkish_locale()",
+          "Test_buffer_b_nwindows()",
+          "Test_autocmd_bufunload_with_tabnext()",
+          "Test_WinScrolled_long_wrapped()",
+          "Test_CmdlineLeavePre_cabbr()",
+          "Test_autocmd_line_continuation()",
+          "Test_change_mark_in_autocmds()",
+          "Test_autocmd_CmdWinEnter()",
+          "Test_TextChangedI_with_setline()",
+          "Test_autocmd_dummy_wipeout()",
+          "Test_autocmd_BufWinLeave_with_vsp2()",
+          "Test_WinScrolled_Resized_eiw()",
+          "Test_WinClosed_throws_with_tabs()",
+          "Test_autocmd_nested_block()",
+          "Test_eventignore_cursormoved()",
+          "Test_autocmd_bufwipe_in_SessLoadPost()",
+          "Test_autocmd_dup_arg()",
+          "Test_BufEnter()",
+          "Test_WinScrolled_once_only()",
+          "Test_TermChanged()",
+          "Test_autocmd_nested_setbufvar()",
+          "Test_WinNewPre()",
+          "Test_v_event_readonly()",
+          "Test_Changed_ChangedI()",
+          "Test_eventignorewin_window_not_closed_while_triggering()",
+          "Test_TextYankPost()",
+          "Test_autocmd_bufunload_avoiding_SEGV_01()",
+          "Test_autocmd_bufunload_avoiding_SEGV_02()",
+          "Test_three_windows()",
+          "Test_BufNew_arglocal()",
+          "Test_Changed_FirstTime()",
+          "Test_BufUnload_tabonly_nested()",
+          "Test_OptionSet()",
+          "Test_eventignorewin_non_current()",
+          "Test_eventignore_subtract()",
+          "Test_autocmd_bufreadpre()",
+          "Test_Cmdline_Trigger()",
+          "Test_early_bar()",
+          "Test_autocmd_get()",
+          "Test_explicit_session_relative_path()",
+          "Test_autocmd_delete()",
+          "Test_v_event_nested()",
+          "Test_eventignore_cursormoved_python()",
+          "Test_cursorhold_insert_ctrl_x()",
+          "Test_bufunload_all()",
+          "Test_autocmd_normal_mess()",
+          "Test_dirchanged_global()",
+          "Test_WinNewPre_crash()",
+          "Test_autocmd_sigusr1()",
+          "Test_SpellFileMissing_bwipe()",
+          "Test_implicit_session()",
+          "Test_autocmd_was_using_freed_memory()",
+          "Test_autocmd_trailing_curly_no_block()",
+          "Test_autocmd_quit_psearch()",
+          "Test_BufUnload_close_other()",
+          "Test_autocmd_user_clear_group()",
+          "Test_empty_doau()",
+          "Test_BufReadCmd()",
+          "Test_bufwipeout_changes_window()",
+          "Test_Cmdline()",
+          "Test_TextPutPost_term_norm()",
+          "Test_BufleaveWithDelete()",
+          "Test_SwapExists_b_nwindows()",
+          "Test_BufReadPre_delfile()",
+          "Test_dirchanged_auto()",
+          "Test_eventignore_deferred_events()",
+          "Test_autocmd_nested_block_twice()",
+          "Test_ai_CTRL_O()",
+          "Test_autocommand_all_events()",
+          "Test_setfname_wipe_in_autocmd()",
+          "Test_OptionSet_diffmode()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_autocmd_block_bar_after_autocmd()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_block_bar_after_autocmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_block_multiline_lambda()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_block_multiline_lambda()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_bufreadpre()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_bufreadpre()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_bufunload_avoiding_SEGV_01()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_bufunload_avoiding_SEGV_01()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_bufunload_avoiding_SEGV_02()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_bufunload_avoiding_SEGV_02()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_bufunload_with_tabnext()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_bufunload_with_tabnext()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_bufwinleave_with_tabfirst()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_bufwinleave_with_tabfirst()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_bufwipe_in_SessLoadPost()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_bufwipe_in_SessLoadPost()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_bufwipe_in_SessLoadPost2()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_bufwipe_in_SessLoadPost2()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_closes_window()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_closes_window()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_closing_cmdwin()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_closing_cmdwin()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_creates_new_window_on_bufleave()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_creates_new_window_on_bufleave()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_deep_nesting()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_deep_nesting()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_delete()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_delete()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_dummy_wipeout()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_dummy_wipeout()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_dup_arg()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_dup_arg()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_get()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_get()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_in_try_block()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_in_try_block()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_invalid_args()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_invalid_args()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_invalidates_undo_on_textchanged()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_autocmd_invalidates_undo_on_textchanged(): cannot run Vim in a terminal window",
+        "test": "Test_autocmd_invalidates_undo_on_textchanged()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_line_continuation()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_line_continuation()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_nested()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_nested()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_nested_block()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_nested_block()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_nested_block_legacy_script()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_nested_block_legacy_script()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_nested_block_twice()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_nested_block_twice()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_nested_cursor_invalid()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_nested_cursor_invalid()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_nested_keeps_cursor_pos()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_nested_keeps_cursor_pos()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_nested_setbufvar()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_autocmd_nested_setbufvar(): python3 feature missing",
+        "test": "Test_autocmd_nested_setbufvar()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_nested_switch_window()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_autocmd_nested_switch_window(): cannot run Vim in a terminal window",
+        "test": "Test_autocmd_nested_switch_window()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_normal_mess()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_normal_mess()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_once()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_once()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_prevent_buf_wipe()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_prevent_buf_wipe()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_quit_psearch()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_quit_psearch()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_shortmess()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_shortmess()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_sigusr1()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_autocmd_sigusr1(): only works on Unix",
+        "test": "Test_autocmd_sigusr1()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_split_dummy()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_split_dummy()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_trailing_curly_no_block()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_trailing_curly_no_block()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_user()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_user()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_user_clear_group()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_autocmd_user_clear_group(): cannot run Vim in a terminal window",
+        "test": "Test_autocmd_user_clear_group()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_vimgrep()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_vimgrep()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_was_using_freed_memory()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_was_using_freed_memory()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_window()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_window()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_window_cwd()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_window_cwd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocmd_with_block()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocmd_with_block()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_autocommand_all_events()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocommand_all_events()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_buffer_b_nwindows()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_buffer_b_nwindows()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_buflocal_autocmd()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_buflocal_autocmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_bufunload()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_bufunload()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_bufunload_all()",
+        "event": "begin"
+      }
+    ],
+    "res": false
+  },
+  {
+    "file": "test_autocmd.vim",
+    "attempt": 4,
+    "exit_code": 0,
+    "elapsed": 13.843,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_autocmd_add_secure()",
+          "Test_VimResized_and_window_width_not_equalized()",
+          "Test_autocmd_TabClosedPre()",
+          "Test_autocmd_closes_window()",
+          "Test_autocmd_SafeState()",
+          "Test_autocmd_closing_cmdwin()",
+          "Test_autocmd_block_multiline_lambda()",
+          "Test_autocmd_nested()",
+          "Test_autocmd_bufwipe_in_SessLoadPost2()",
+          "Test_OptionSet_cmdheight()",
+          "Test_recursive_ModeChanged()",
+          "Test_autocmd_nested_switch_window()",
+          "Test_WinScrolled_close_curwin()",
+          "Test_TabClosedPre_wipe_buffer()",
+          "Test_WinClosed()",
+          "Test_autocmd_shortmess()",
+          "Test_explicit_session_absolute_path()",
+          "Test_TextPutX()",
+          "Test_BufReadCmdHelpJump()",
+          "Test_QuitPre()",
+          "Test_eventignorewin()",
+          "Test_cursorhold_normal_ctrl_w()",
+          "Test_BufReadPre_changebuf()",
+          "Test_autocmd_blast_badd()",
+          "Test_Acmd_BufAll()",
+          "Test_argdelete_in_next()",
+          "Test_WinScrolled_diff()",
+          "Test_autocmd_nested_keeps_cursor_pos()",
+          "Test_cursorhold_insert_ctrl_g_U()",
+          "Test_ChangedP()",
+          "Test_autocmd_add()",
+          "Test_autocmd_block_bar_after_autocmd()",
+          "Test_autocmd_nested_cursor_invalid()",
+          "Test_autocmd_SessLoadPre()",
+          "Test_BufWrite_lockmarks()",
+          "Test_autocmd_user()",
+          "Test_reuse_curbuf_leak()",
+          "Test_win_tabclose_autocmd()",
+          "Test_win_tab_autocmd()",
+          "Test_autocmd_FileReadCmd()",
+          "Test_mode_changes()",
+          "Test_BufLeave_Wipe()",
+          "Test_BufEnter_botline()",
+          "Test_interrupt_after_WinNew()",
+          "Test_WinClosed_throws()",
+          "Test_autocmd_creates_new_window_on_bufleave()",
+          "Test_autocmd_once()",
+          "Test_BufUnload_tabonly()",
+          "Test_close_autocmd_window()",
+          "Test_cursorhold_insert()",
+          "Test_v_event_nested_garbagecollect()",
+          "Test_get_Visual_selection_in_curbuf_autocmd()",
+          "Test_buflocal_autocmd()",
+          "Test_noname_autocmd()",
+          "Test_autocmd_in_try_block()",
+          "Test_TextChanged_with_norm()",
+          "Test_autocmd_CmdlineLeave_unlet()",
+          "Test_WinClosed_switch_tab()",
+          "Test_reuse_curbuf_switch()",
+          "Test_throw_in_BufWritePre()",
+          "Test_SwapExists_set_other_buf_filetype()",
+          "Test_KeyInputPre()",
+          "Test_autocmd_invalidates_undo_on_textchanged()",
+          "Test_BufWritePre()",
+          "Test_BufWriteCmd()",
+          "Test_autocmd_nested_block_legacy_script()",
+          "Test_augroup_warning()",
+          "Test_WinScrolled_mouse()",
+          "Test_Visual_doautoall_redraw()",
+          "Test_cursorhold_insert_with_timer_interrupt()",
+          "Test_autocmd_window()",
+          "Test_autocmd_with_block()",
+          "Test_BufReadCmdNofile()",
+          "Test_dirchanged_local()",
+          "Test_CursorHold_autocmd()",
+          "Test_BufReadCmdHelp()",
+          "Test_vim_did_enter()",
+          "Test_Cmd_Autocmds()",
+          "Test_BufDelete_changebuf()",
+          "Test_eventignore_changed_while_triggering()",
+          "Test_WinScrolled()",
+          "Test_ModeChanged_starts_visual()",
+          "Test_autocmd_invalid_args()",
+          "Test_WinResized()",
+          "Test_augroup_deleted()",
+          "Test_autocmd_BufWinLeave_with_vsp()",
+          "Test_SwapExists_set_other_buf_modified()",
+          "Test_autocmd_split_dummy()",
+          "Test_closing_autocmd_window()",
+          "Test_autocmd_prevent_buf_wipe()",
+          "Test_Filter_noshelltemp()",
+          "Test_OptionSet_diffmode_close()",
+          "Test_Acmd_BufEnter()",
+          "Test_TabClosedPre_mouse()",
+          "Test_OptionSet_modeline()",
+          "Test_autocmd_bufwinleave_with_tabfirst()",
+          "Test_autocmd_deep_nesting()",
+          "Test_autocmd_window_cwd()",
+          "Test_FileChangedRO_winclose()",
+          "Test_close_autocmd_tab()",
+          "Test_WinScrolled_not_when_defined()",
+          "Test_FileType_spell()",
+          "Test_autocmd_vimgrep()",
+          "Test_WinResized_on_shell_resize()",
+          "Test_bufunload()",
+          "Test_ReadWrite_Autocmds()",
+          "Test_switch_window_in_autocmd_window()",
+          "Test_GuiEnter_Turkish_locale()",
+          "Test_buffer_b_nwindows()",
+          "Test_autocmd_bufunload_with_tabnext()",
+          "Test_WinScrolled_long_wrapped()",
+          "Test_CmdlineLeavePre_cabbr()",
+          "Test_autocmd_line_continuation()",
+          "Test_change_mark_in_autocmds()",
+          "Test_autocmd_CmdWinEnter()",
+          "Test_TextChangedI_with_setline()",
+          "Test_autocmd_dummy_wipeout()",
+          "Test_autocmd_BufWinLeave_with_vsp2()",
+          "Test_WinScrolled_Resized_eiw()",
+          "Test_WinClosed_throws_with_tabs()",
+          "Test_autocmd_nested_block()",
+          "Test_eventignore_cursormoved()",
+          "Test_autocmd_bufwipe_in_SessLoadPost()",
+          "Test_autocmd_dup_arg()",
+          "Test_BufEnter()",
+          "Test_WinScrolled_once_only()",
+          "Test_TermChanged()",
+          "Test_autocmd_nested_setbufvar()",
+          "Test_WinNewPre()",
+          "Test_v_event_readonly()",
+          "Test_Changed_ChangedI()",
+          "Test_eventignorewin_window_not_closed_while_triggering()",
+          "Test_TextYankPost()",
+          "Test_autocmd_bufunload_avoiding_SEGV_01()",
+          "Test_autocmd_bufunload_avoiding_SEGV_02()",
+          "Test_three_windows()",
+          "Test_BufNew_arglocal()",
+          "Test_Changed_FirstTime()",
+          "Test_BufUnload_tabonly_nested()",
+          "Test_OptionSet()",
+          "Test_eventignorewin_non_current()",
+          "Test_eventignore_subtract()",
+          "Test_autocmd_bufreadpre()",
+          "Test_Cmdline_Trigger()",
+          "Test_early_bar()",
+          "Test_autocmd_get()",
+          "Test_explicit_session_relative_path()",
+          "Test_autocmd_delete()",
+          "Test_v_event_nested()",
+          "Test_eventignore_cursormoved_python()",
+          "Test_cursorhold_insert_ctrl_x()",
+          "Test_bufunload_all()",
+          "Test_autocmd_normal_mess()",
+          "Test_dirchanged_global()",
+          "Test_WinNewPre_crash()",
+          "Test_autocmd_sigusr1()",
+          "Test_SpellFileMissing_bwipe()",
+          "Test_implicit_session()",
+          "Test_autocmd_was_using_freed_memory()",
+          "Test_autocmd_trailing_curly_no_block()",
+          "Test_autocmd_quit_psearch()",
+          "Test_BufUnload_close_other()",
+          "Test_autocmd_user_clear_group()",
+          "Test_empty_doau()",
+          "Test_BufReadCmd()",
+          "Test_bufwipeout_changes_window()",
+          "Test_Cmdline()",
+          "Test_TextPutPost_term_norm()",
+          "Test_BufleaveWithDelete()",
+          "Test_SwapExists_b_nwindows()",
+          "Test_BufReadPre_delfile()",
+          "Test_dirchanged_auto()",
+          "Test_eventignore_deferred_events()",
+          "Test_autocmd_nested_block_twice()",
+          "Test_ai_CTRL_O()",
+          "Test_autocommand_all_events()",
+          "Test_setfname_wipe_in_autocmd()",
+          "Test_OptionSet_diffmode()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_bufwipeout_changes_window()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_bufwipeout_changes_window()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_change_mark_in_autocmds()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_change_mark_in_autocmds()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_close_autocmd_tab()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_close_autocmd_tab()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_close_autocmd_window()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_close_autocmd_window()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_closing_autocmd_window()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_closing_autocmd_window()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_cursorhold_insert()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_cursorhold_insert()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_cursorhold_insert_ctrl_g_U()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_cursorhold_insert_ctrl_g_U()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_cursorhold_insert_ctrl_x()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_cursorhold_insert_ctrl_x()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_cursorhold_insert_with_timer_interrupt()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_cursorhold_insert_with_timer_interrupt(): job feature missing",
+        "test": "Test_cursorhold_insert_with_timer_interrupt()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_cursorhold_normal_ctrl_w()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_cursorhold_normal_ctrl_w()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_dirchanged_auto()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_dirchanged_auto()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_dirchanged_global()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_dirchanged_global()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_dirchanged_local()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_dirchanged_local()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_early_bar()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_early_bar()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_empty_doau()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_empty_doau()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_eventignore_changed_while_triggering()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_eventignore_changed_while_triggering()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_eventignore_cursormoved()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_eventignore_cursormoved(): cannot run Vim in a terminal window",
+        "test": "Test_eventignore_cursormoved()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_eventignore_cursormoved_python()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_eventignore_cursormoved_python(): python3 feature missing",
+        "test": "Test_eventignore_cursormoved_python()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_eventignore_deferred_events()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_eventignore_deferred_events(): cannot run Vim in a terminal window",
+        "test": "Test_eventignore_deferred_events()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_eventignore_subtract()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_eventignore_subtract()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_eventignorewin()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_eventignorewin()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_eventignorewin_non_current()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_eventignorewin_non_current()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_eventignorewin_window_not_closed_while_triggering()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_eventignorewin_window_not_closed_while_triggering()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_explicit_session_absolute_path()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_explicit_session_absolute_path()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_explicit_session_relative_path()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_explicit_session_relative_path()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_get_Visual_selection_in_curbuf_autocmd()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_get_Visual_selection_in_curbuf_autocmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_implicit_session()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_implicit_session()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_interrupt_after_WinNew()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_interrupt_after_WinNew(): cannot run Vim in a terminal window",
+        "test": "Test_interrupt_after_WinNew()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_mode_changes()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_mode_changes()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_noname_autocmd()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_noname_autocmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_recursive_ModeChanged()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_recursive_ModeChanged()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_reuse_curbuf_leak()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_reuse_curbuf_leak()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_reuse_curbuf_switch()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_reuse_curbuf_switch()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_setfname_wipe_in_autocmd()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_setfname_wipe_in_autocmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_switch_window_in_autocmd_window()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_switch_window_in_autocmd_window()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_three_windows()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_three_windows()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_throw_in_BufWritePre()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_throw_in_BufWritePre()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_v_event_nested()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_v_event_nested()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_v_event_nested_garbagecollect()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_v_event_nested_garbagecollect()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_v_event_readonly()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_v_event_readonly()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_vim_did_enter()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_vim_did_enter()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_win_tab_autocmd()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_win_tab_autocmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_win_tabclose_autocmd()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_win_tabclose_autocmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 43,
+        "skipped": [
+          "SKIPPED Test_cursorhold_insert_with_timer_interrupt(): job feature missing",
+          "SKIPPED Test_eventignore_cursormoved(): cannot run Vim in a terminal window",
+          "SKIPPED Test_eventignore_cursormoved_python(): python3 feature missing",
+          "SKIPPED Test_eventignore_deferred_events(): cannot run Vim in a terminal window",
+          "SKIPPED Test_interrupt_after_WinNew(): cannot run Vim in a terminal window"
+        ],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": true,
+    "messages": "\r\n\r\nFrom test_autocmd.vim:\r\nTest_Acmd_BufAll() matches $TEST_SKIP_PAT\r\nTest_Acmd_BufEnter() matches $TEST_SKIP_PAT\r\nTest_BufDelete_changebuf() matches $TEST_SKIP_PAT\r\nTest_BufEnter() matches $TEST_SKIP_PAT\r\nTest_BufEnter_botline() matches $TEST_SKIP_PAT\r\nTest_BufLeave_Wipe() matches $TEST_SKIP_PAT\r\nTest_BufNew_arglocal() matches $TEST_SKIP_PAT\r\nTest_BufReadCmd() matches $TEST_SKIP_PAT\r\nTest_BufReadCmdHelp() matches $TEST_SKIP_PAT\r\nTest_BufReadCmdHelpJump() matches $TEST_SKIP_PAT\r\nTest_BufReadCmdNofile() matches $TEST_SKIP_PAT\r\nTest_BufReadPre_changebuf() matches $TEST_SKIP_PAT\r\nTest_BufReadPre_delfile() matches $TEST_SKIP_PAT\r\nTest_BufUnload_close_other() matches $TEST_SKIP_PAT\r\nTest_BufUnload_tabonly() matches $TEST_SKIP_PAT\r\nTest_BufUnload_tabonly_nested() matches $TEST_SKIP_PAT\r\nTest_BufWriteCmd() matches $TEST_SKIP_PAT\r\nTest_BufWritePre() matches $TEST_SKIP_PAT\r\nTest_BufWrite_lockmarks() matches $TEST_SKIP_PAT\r\nTest_BufleaveWithDelete() matches $TEST_SKIP_PAT\r\nTest_ChangedP() matches $TEST_SKIP_PAT\r\nTest_Changed_ChangedI() matches $TEST_SKIP_PAT\r\nTest_Changed_FirstTime() matches $TEST_SKIP_PAT\r\nTest_Cmd_Autocmds() matches $TEST_SKIP_PAT\r\nTest_Cmdline() matches $TEST_SKIP_PAT\r\nTest_CmdlineLeavePre_cabbr() matches $TEST_SKIP_PAT\r\nTest_Cmdline_Trigger() matches $TEST_SKIP_PAT\r\nTest_CursorHold_autocmd() matches $TEST_SKIP_PAT\r\nTest_FileChangedRO_winclose() matches $TEST_SKIP_PAT\r\nTest_FileType_spell() matches $TEST_SKIP_PAT\r\nTest_Filter_noshelltemp() matches $TEST_SKIP_PAT\r\nTest_GuiEnter_Turkish_locale() matches $TEST_SKIP_PAT\r\nTest_KeyInputPre() matches $TEST_SKIP_PAT\r\nTest_ModeChanged_starts_visual() matches $TEST_SKIP_PAT\r\nTest_OptionSet() matches $TEST_SKIP_PAT\r\nTest_OptionSet_cmdheight() matches $TEST_SKIP_PAT\r\nTest_OptionSet_diffmode() matches $TEST_SKIP_PAT\r\nTest_OptionSet_diffmode_close() matches $TEST_SKIP_PAT\r\nTest_OptionSet_modeline() matches $TEST_SKIP_PAT\r\nTest_QuitPre() matches $TEST_SKIP_PAT\r\nTest_ReadWrite_Autocmds() matches $TEST_SKIP_PAT\r\nTest_SpellFileMissing_bwipe() matches $TEST_SKIP_PAT\r\nTest_SwapExists_b_nwindows() matches $TEST_SKIP_PAT\r\nTest_SwapExists_set_other_buf_filetype() matches $TEST_SKIP_PAT\r\nTest_SwapExists_set_other_buf_modified() matches $TEST_SKIP_PAT\r\nTest_TabClosedPre_mouse() matches $TEST_SKIP_PAT\r\nTest_TabClosedPre_wipe_buffer() matches $TEST_SKIP_PAT\r\nTest_TermChanged() matches $TEST_SKIP_PAT\r\nTest_TextChangedI_with_setline() matches $TEST_SKIP_PAT\r\nTest_TextChanged_with_norm() matches $TEST_SKIP_PAT\r\nTest_TextPutPost_term_norm() matches $TEST_SKIP_PAT\r\nTest_TextPutX() matches $TEST_SKIP_PAT\r\nTest_TextYankPost() matches $TEST_SKIP_PAT\r\nTest_VimResized_and_window_width_not_equalized() matches $TEST_SKIP_PAT\r\nTest_Visual_doautoall_redraw() matches $TEST_SKIP_PAT\r\nTest_WinClosed() matches $TEST_SKIP_PAT\r\nTest_WinClosed_switch_tab() matches $TEST_SKIP_PAT\r\nTest_WinClosed_throws() matches $TEST_SKIP_PAT\r\nTest_WinClosed_throws_with_tabs() matches $TEST_SKIP_PAT\r\nTest_WinNewPre() matches $TEST_SKIP_PAT\r\nTest_WinNewPre_crash() matches $TEST_SKIP_PAT\r\nTest_WinResized() matches $TEST_SKIP_PAT\r\nTest_WinResized_on_shell_resize() matches $TEST_SKIP_PAT\r\nTest_WinScrolled() matches $TEST_SKIP_PAT\r\nTest_WinScrolled_Resized_eiw() matches $TEST_SKIP_PAT\r\nTest_WinScrolled_close_curwin() matches $TEST_SKIP_PAT\r\nTest_WinScrolled_diff() matches $TEST_SKIP_PAT\r\nTest_WinScrolled_long_wrapped() matches $TEST_SKIP_PAT\r\nTest_WinScrolled_mouse() matches $TEST_SKIP_PAT\r\nTest_WinScrolled_not_when_defined() matches $TEST_SKIP_PAT\r\nTest_WinScrolled_once_only() matches $TEST_SKIP_PAT\r\nTest_ai_CTRL_O() matches $TEST_SKIP_PAT\r\nTest_argdelete_in_next() matches $TEST_SKIP_PAT\r\nTest_augroup_deleted() matches $TEST_SKIP_PAT\r\nTest_augroup_warning() matches $TEST_SKIP_PAT\r\nTest_autocmd_BufWinLeave_with_vsp() matches $TEST_SKIP_PAT\r\nTest_autocmd_BufWinLeave_with_vsp2() matches $TEST_SKIP_PAT\r\nTest_autocmd_CmdWinEnter() matches $TEST_SKIP_PAT\r\nTest_autocmd_CmdlineLeave_unlet() matches $TEST_SKIP_PAT\r\nTest_autocmd_FileReadCmd() matches $TEST_SKIP_PAT\r\nTest_autocmd_SafeState() matches $TEST_SKIP_PAT\r\nTest_autocmd_SessLoadPre() matches $TEST_SKIP_PAT\r\nTest_autocmd_TabClosedPre() matches $TEST_SKIP_PAT\r\nTest_autocmd_add() matches $TEST_SKIP_PAT\r\nTest_autocmd_add_secure() matches $TEST_SKIP_PAT\r\nTest_autocmd_blast_badd() matches $TEST_SKIP_PAT\r\nTest_autocmd_block_bar_after_autocmd() matches $TEST_SKIP_PAT\r\nTest_autocmd_block_multiline_lambda() matches $TEST_SKIP_PAT\r\nTest_autocmd_bufreadpre() matches $TEST_SKIP_PAT\r\nTest_autocmd_bufunload_avoiding_SEGV_01() matches $TEST_SKIP_PAT\r\nTest_autocmd_bufunload_avoiding_SEGV_02() matches $TEST_SKIP_PAT\r\nTest_autocmd_bufunload_with_tabnext() matches $TEST_SKIP_PAT\r\nTest_autocmd_bufwinleave_with_tabfirst() matches $TEST_SKIP_PAT\r\nTest_autocmd_bufwipe_in_SessLoadPost() matches $TEST_SKIP_PAT\r\nTest_autocmd_bufwipe_in_SessLoadPost2() matches $TEST_SKIP_PAT\r\nTest_autocmd_closes_window() matches $TEST_SKIP_PAT\r\nTest_autocmd_closing_cmdwin() matches $TEST_SKIP_PAT\r\nTest_autocmd_creates_new_window_on_bufleave() matches $TEST_SKIP_PAT\r\nTest_autocmd_deep_nesting() matches $TEST_SKIP_PAT\r\nTest_autocmd_delete() matches $TEST_SKIP_PAT\r\nTest_autocmd_dummy_wipeout() matches $TEST_SKIP_PAT\r\nTest_autocmd_dup_arg() matches $TEST_SKIP_PAT\r\nTest_autocmd_get() matches $TEST_SKIP_PAT\r\nTest_autocmd_in_try_block() matches $TEST_SKIP_PAT\r\nTest_autocmd_invalid_args() matches $TEST_SKIP_PAT\r\nTest_autocmd_invalidates_undo_on_textchanged() matches $TEST_SKIP_PAT\r\nTest_autocmd_line_continuation() matches $TEST_SKIP_PAT\r\nTest_autocmd_nested() matches $TEST_SKIP_PAT\r\nTest_autocmd_nested_block() matches $TEST_SKIP_PAT\r\nTest_autocmd_nested_block_legacy_script() matches $TEST_SKIP_PAT\r\nTest_autocmd_nested_block_twice() matches $TEST_SKIP_PAT\r\nTest_autocmd_nested_cursor_invalid() matches $TEST_SKIP_PAT\r\nTest_autocmd_nested_keeps_cursor_pos() matches $TEST_SKIP_PAT\r\nTest_autocmd_nested_setbufvar() matches $TEST_SKIP_PAT\r\nTest_autocmd_nested_switch_window() matches $TEST_SKIP_PAT\r\nTest_autocmd_normal_mess() matches $TEST_SKIP_PAT\r\nTest_autocmd_once() matches $TEST_SKIP_PAT\r\nTest_autocmd_prevent_buf_wipe() matches $TEST_SKIP_PAT\r\nTest_autocmd_quit_psearch() matches $TEST_SKIP_PAT\r\nTest_autocmd_shortmess() matches $TEST_SKIP_PAT\r\nTest_autocmd_sigusr1() matches $TEST_SKIP_PAT\r\nTest_autocmd_split_dummy() matches $TEST_SKIP_PAT\r\nTest_autocmd_trailing_curly_no_block() matches $TEST_SKIP_PAT\r\nTest_autocmd_user() matches $TEST_SKIP_PAT\r\nTest_autocmd_user_clear_group() matches $TEST_SKIP_PAT\r\nTest_autocmd_vimgrep() matches $TEST_SKIP_PAT\r\nTest_autocmd_was_using_freed_memory() matches $TEST_SKIP_PAT\r\nTest_autocmd_window() matches $TEST_SKIP_PAT\r\nTest_autocmd_window_cwd() matches $TEST_SKIP_PAT\r\nTest_autocmd_with_block() matches $TEST_SKIP_PAT\r\nTest_autocommand_all_events() matches $TEST_SKIP_PAT\r\nTest_buffer_b_nwindows() matches $TEST_SKIP_PAT\r\nTest_buflocal_autocmd() matches $TEST_SKIP_PAT\r\nTest_bufunload() matches $TEST_SKIP_PAT\r\nTest_bufunload_all() matches $TEST_SKIP_PAT\r\nExecuted Test_bufwipeout_changes_window()          in   0.080000 seconds\r\nExecuted Test_change_mark_in_autocmds()            in   0.140000 seconds\r\nExecuted Test_close_autocmd_tab()                  in   0.090000 seconds\r\nExecuted Test_close_autocmd_window()               in   0.080000 seconds\r\nExecuted Test_closing_autocmd_window()             in   0.090000 seconds\r\nExecuted Test_cursorhold_insert()                  in   0.280000 seconds\r\nExecuted Test_cursorhold_insert_ctrl_g_U()         in   1.400000 seconds\r\nExecuted Test_cursorhold_insert_ctrl_x()           in   0.150000 seconds\r\n    Skipped\r\nExecuted Test_cursorhold_insert_with_timer_interrupt() in   0.050000 seconds\r\nExecuted Test_cursorhold_normal_ctrl_w()           in   0.660000 seconds\r\nExecuted Test_dirchanged_auto()                    in   0.060000 seconds\r\nExecuted Test_dirchanged_global()                  in   0.060000 seconds\r\nExecuted Test_dirchanged_local()                   in   0.070000 seconds\r\nExecuted Test_early_bar()                          in   0.060000 seconds\r\nExecuted Test_empty_doau()                         in   0.040000 seconds\r\nExecuted Test_eventignore_changed_while_triggering() in   0.060000 seconds\r\n    Skipped\r\nExecuted Test_eventignore_cursormoved()            in   0.040000 seconds\r\n    Skipped\r\nExecuted Test_eventignore_cursormoved_python()     in   0.030000 seconds\r\n    Skipped\r\nExecuted Test_eventignore_deferred_events()        in   0.040000 seconds\r\nExecuted Test_eventignore_subtract()               in   0.060000 seconds\r\nExecuted Test_eventignorewin()                     in   0.060000 seconds\r\nExecuted Test_eventignorewin_non_current()         in   0.070000 seconds\r\nExecuted Test_eventignorewin_window_not_closed_while_triggering() in   0.080000 seconds\r\nExecuted Test_explicit_session_absolute_path()     in   0.060000 seconds\r\nExecuted Test_explicit_session_relative_path()     in   0.070000 seconds\r\nExecuted Test_get_Visual_selection_in_curbuf_autocmd() in   0.050000 seconds\r\nExecuted Test_implicit_session()                   in   0.060000 seconds\r\n    Skipped\r\nExecuted Test_interrupt_after_WinNew()             in   0.040000 seconds\r\nExecuted Test_mode_changes()                       in   0.250000 seconds\r\nExecuted Test_noname_autocmd()                     in   0.060000 seconds\r\nExecuted Test_recursive_ModeChanged()              in   0.040000 seconds\r\nExecuted Test_reuse_curbuf_leak()                  in   0.080000 seconds\r\nExecuted Test_reuse_curbuf_switch()                in   0.070000 seconds\r\nExecuted Test_setfname_wipe_in_autocmd()           in   0.080000 seconds\r\nExecuted Test_switch_window_in_autocmd_window()    in   0.060000 seconds\r\nExecuted Test_three_windows()                      in   0.780000 seconds\r\nExecuted Test_throw_in_BufWritePre()               in   0.070000 seconds\r\nExecuted Test_v_event_nested()                     in   0.060000 seconds\r\nExecuted Test_v_event_nested_garbagecollect()      in   0.060000 seconds\r\nExecuted Test_v_event_readonly()                   in   0.180000 seconds\r\nExecuted Test_vim_did_enter()                      in   0.050000 seconds\r\nExecuted Test_win_tab_autocmd()                    in   0.750000 seconds\r\nExecuted Test_win_tabclose_autocmd()               in   0.080000 seconds\r\nFiltered 135 tests with $TEST_FILTER and $TEST_SKIP_PAT\r\nExecuted 43 tests                        in  13.200000 seconds\r\nSKIPPED Test_cursorhold_insert_with_timer_interrupt(): job feature missing\r\nSKIPPED Test_eventignore_cursormoved(): cannot run Vim in a terminal window\r\nSKIPPED Test_eventignore_cursormoved_python(): python3 feature missing\r\nSKIPPED Test_eventignore_deferred_events(): cannot run Vim in a terminal window\r\nSKIPPED Test_interrupt_after_WinNew(): cannot run Vim in a terminal window\r\n"
+  }
+]

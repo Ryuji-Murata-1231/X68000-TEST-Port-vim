@@ -1,0 +1,28 @@
+
+
+From test_indent.vim:
+Executed Test_copyindent()                         in   0.060000 seconds
+Executed Test_formatting_keeps_first_line_indent() in   0.050000 seconds
+Executed Test_indent_func()                        in   0.070000 seconds
+Executed Test_indent_func_with_gq()                in   0.220000 seconds
+Executed Test_indent_operator_undo()               in   0.120000 seconds
+Executed Test_indent_overflow_count()              in  40.750000 seconds
+    Skipped
+Executed Test_indent_overflow_count2()             in   0.060000 seconds
+Executed Test_lisp_indent()                        in   0.080000 seconds
+Executed Test_lisp_indent_change_multiline()       in   0.050000 seconds
+Executed Test_lisp_indent_quoted()                 in   0.040000 seconds
+Executed Test_modeline_indent_expr()               in   0.060000 seconds
+    Skipped
+Executed Test_mouse_shape_indent_norm_with_gq()    in   0.050000 seconds
+Executed Test_preproc_indent()                     in   0.060000 seconds
+Executed Test_preserveindent()                     in   0.060000 seconds
+Executed Test_reindent()                           in   0.070000 seconds
+Executed Test_struct_indent()                      in   0.100000 seconds
+Executed Test_userlabel_indent()                   in   0.050000 seconds
+Executed 17 tests                        in  43.640000 seconds
+1 FAILED:
+Found errors in Test_indent_overflow_count():
+Caught exception in Test_indent_overflow_count(): Vim(normal):E342: Out of memory!  (allocating 268435466 bytes) @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_indent_overflow_count, line 4
+SKIPPED Test_indent_overflow_count2(): value negative on this platform
+SKIPPED Test_mouse_shape_indent_norm_with_gq(): mouseshape feature missing

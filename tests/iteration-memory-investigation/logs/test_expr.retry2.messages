@@ -1,0 +1,54 @@
+
+
+From test_expr.vim:
+Test_bitwise_shift() matches $TEST_SKIP_PAT
+Test_broken_number() matches $TEST_SKIP_PAT
+Test_compare_chained() matches $TEST_SKIP_PAT
+Test_compare_chained_pi_spigot() matches $TEST_SKIP_PAT
+Executed Test_compare_with_null()                  in   0.290000 seconds
+Executed Test_dict()                               in   0.770000 seconds
+Executed Test_divide_by_zero()                     in   0.050000 seconds
+Executed Test_empty_concatenate()                  in   0.070000 seconds
+Executed Test_equal()                              in   0.060000 seconds
+Executed Test_eval_after_if()                      in   0.050000 seconds
+Executed Test_expr_completion()                    in   0.940000 seconds
+Executed Test_expr_eval_error()                    in   0.390000 seconds
+Executed Test_float_compare()                      in   0.220000 seconds
+Executed Test_funcref()                            in   0.060000 seconds
+Executed Test_function_outside_script()            in   0.220000 seconds
+Executed Test_function_with_funcref()              in   0.100000 seconds
+Executed Test_getreg_empty_list()                  in   0.220000 seconds
+Executed Test_loop_over_null_list()                in   0.180000 seconds
+Executed Test_max_min_errors()                     in   0.350000 seconds
+Executed Test_method_with_prefix()                 in   0.210000 seconds
+Executed Test_missing_closing_paren()              in   0.470000 seconds
+Executed Test_op_falsy()                           in   0.370000 seconds
+Executed Test_op_ternary()                         in   0.340000 seconds
+Executed Test_option_value()                       in   0.260000 seconds
+Executed Test_printf_64bit()                       in   0.140000 seconds
+Executed Test_printf_errors()                      in   1.450000 seconds
+Executed Test_printf_float()                       in   1.650000 seconds
+Executed Test_printf_misc()                        in   2.150000 seconds
+Executed Test_printf_spec_b()                      in   0.250000 seconds
+Executed Test_printf_spec_s()                      in   0.330000 seconds
+Executed Test_setmatches()                         in   0.360000 seconds
+Executed Test_setreg_null_list()                   in   0.120000 seconds
+Executed Test_special_char()                       in   0.180000 seconds
+Executed Test_strcharpart()                        in   0.280000 seconds
+Executed Test_strgetchar()                         in   0.450000 seconds
+Executed Test_string_interp()                      in   0.800000 seconds
+Executed Test_version()                            in   0.050000 seconds
+Executed Test_white_in_function_call()             in   0.200000 seconds
+Filtered 4 tests with $TEST_FILTER and $TEST_SKIP_PAT
+Executed 34 tests                        in  18.130000 seconds
+1 FAILED:
+Found errors in Test_printf_float():
+command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_printf_float[106]..<SNR>9_CheckLegacyAndVim9Success[1]..<SNR>9_CheckTransLegacySuccess[1]..<SNR>9_CheckLegacySuccess[7]..Func line 36: Expected '-0.000000' but got '0.000000'
+command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_printf_float[106]..<SNR>9_CheckLegacyAndVim9Success[1]..<SNR>9_CheckTransLegacySuccess[1]..<SNR>9_CheckLegacySuccess[7]..Func line 38: Expected '-0.0' but got '0.0'
+command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_printf_float[106]..<SNR>9_CheckLegacyAndVim9Success[1]..<SNR>9_CheckTransLegacySuccess[1]..<SNR>9_CheckLegacySuccess[7]..Func line 40: Expected '-0.0' but got '0.0'
+command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_printf_float[106]..<SNR>9_CheckLegacyAndVim9Success[2]..<SNR>9_CheckTransDefSuccess[1]..<SNR>9_CheckDefSuccess[7]..Func line 36: Expected '-0.000000' but got '0.000000'
+command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_printf_float[106]..<SNR>9_CheckLegacyAndVim9Success[2]..<SNR>9_CheckTransDefSuccess[1]..<SNR>9_CheckDefSuccess[7]..Func line 38: Expected '-0.0' but got '0.0'
+command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_printf_float[106]..<SNR>9_CheckLegacyAndVim9Success[2]..<SNR>9_CheckTransDefSuccess[1]..<SNR>9_CheckDefSuccess[7]..Func line 40: Expected '-0.0' but got '0.0'
+command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_printf_float[106]..<SNR>9_CheckLegacyAndVim9Success[3]..<SNR>9_CheckTransVim9Success[1]..<SNR>9_CheckScriptSuccess[6]..script E:/X68_DEV/projects/vim/t/src2/testdir/XScriptSuccess115 line 37: Expected '-0.000000' but got '0.000000'
+command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_printf_float[106]..<SNR>9_CheckLegacyAndVim9Success[3]..<SNR>9_CheckTransVim9Success[1]..<SNR>9_CheckScriptSuccess[6]..script E:/X68_DEV/projects/vim/t/src2/testdir/XScriptSuccess115 line 39: Expected '-0.0' but got '0.0'
+command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_printf_float[106]..<SNR>9_CheckLegacyAndVim9Success[3]..<SNR>9_CheckTransVim9Success[1]..<SNR>9_CheckScriptSuccess[6]..script E:/X68_DEV/projects/vim/t/src2/testdir/XScriptSuccess115 line 41: Expected '-0.0' but got '0.0'

@@ -1,0 +1,188 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_deletebufline()",
+      "Test_change_bufline_with_textlock()",
+      "Test_setbufline_startup_nofile()",
+      "Test_appendbufline_redraw()",
+      "Test_deletebufline_select_mode()",
+      "Test_appendbufline()",
+      "Test_setbufline_getbufline_fold()",
+      "Test_deletebufline_popup_window()",
+      "Test_setline_startup()",
+      "Test_setbufline_getbufline_fold_tab()",
+      "Test_setbufline_getbufline()",
+      "Test_setbufline_select_mode()",
+      "Test_appendbufline_no_E315()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_appendbufline()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_appendbufline()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_appendbufline_no_E315()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_appendbufline_no_E315()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_appendbufline_no_E315(): Vim(call):E484: Can't open file Xerror @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_appendbufline_no_E315, line 22"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_appendbufline_redraw()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_appendbufline_redraw(): cannot make screendumps",
+    "test": "Test_appendbufline_redraw()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_change_bufline_with_textlock()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_change_bufline_with_textlock()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_deletebufline()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_deletebufline()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_deletebufline_popup_window()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_deletebufline_popup_window()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_deletebufline_select_mode()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_deletebufline_select_mode()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_setbufline_getbufline()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_setbufline_getbufline()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_setbufline_getbufline_fold()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_setbufline_getbufline_fold()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_setbufline_getbufline_fold_tab()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_setbufline_getbufline_fold_tab()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_setbufline_select_mode()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_setbufline_select_mode()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_setbufline_startup_nofile()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_setbufline_startup_nofile()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_setbufline_startup_nofile(): Vim(call):E484: Can't open file Xresult @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_setbufline_startup_nofile, line 16"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_setline_startup()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_setline_startup()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_setline_startup(): Vim(call):E282: Cannot read from \"E:/X68_DEV/projects/vim/t/src2/testdir/v974510/0\" @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_setline_startup, line 6"
+    ],
+    "event": "end"
+  },
+  {
+    "fail": 3,
+    "pending_errors": [],
+    "done": 13,
+    "skipped": [
+      "SKIPPED Test_appendbufline_redraw(): cannot make screendumps"
+    ],
+    "errors": [
+      "Found errors in Test_appendbufline_no_E315():",
+      "Caught exception in Test_appendbufline_no_E315(): Vim(call):E484: Can't open file Xerror @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_appendbufline_no_E315, line 22",
+      "Found errors in Test_setbufline_startup_nofile():",
+      "Caught exception in Test_setbufline_startup_nofile(): Vim(call):E484: Can't open file Xresult @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_setbufline_startup_nofile, line 16",
+      "Found errors in Test_setline_startup():",
+      "Caught exception in Test_setline_startup(): Vim(call):E282: Cannot read from \"E:/X68_DEV/projects/vim/t/src2/testdir/v974510/0\" @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_setline_startup, line 6"
+    ],
+    "event": "finish"
+  }
+]

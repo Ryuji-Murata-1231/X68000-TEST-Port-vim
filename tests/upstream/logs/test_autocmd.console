@@ -1,0 +1,52 @@
+[0m[H[2J[>5l[31;1H"test_autocmd.vim" [unix] 6718L, 201815BExecuting Test_Acmd_BufAll()
+"Xxx1" [unix] 1L, 15B"Xxx2[31;8H[K[31;8H[unix] 1L, 15B"Xxx3[31;8H[K[31;8H[unix] 1L, 15B"Xxx1[31;8H[K[31;8H[unix] 1L, 15B"Xxx2[31;8H[K[31;8H[unix] 1L, 15BExecuting Test_Acmd_BufEnter()
+
+3 buffers wiped out
+Already only one window"Xxx1" [31;9H[K[31;8H[unix] 3L, 62B"Xxx2[31;8H[K[31;8H[unix] 4L, 78B"Xxx1[31;8H[K[31;8H[unix] 3L, 62B[31;1H[K[31;1H?this is a"Xxx2" [31;8H[K[31;8H[unix] 4L, 78B[31;1H[K[31;1H?this is aExecuting Test_BufDelete_changebuf()
+
+2 buffers wiped out"somefile" [New][31;17H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_BufDelete_changebuf:[0m
+line    8:
+[7mE812: Autocommands changed buffer or buffer name[0m
+[7mE484: Can't open file XchangebufExecuting Test_BufEnter()
+[0m
+4 buffers wiped out"NewFile" [New][31;17H[K[31;2HXbufenterdir" is a directory"somefile" [New][31;17H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_BufEnter[42]..BufEnter Autocomman[0m
+[30;96H[7md[31;1Hs for "*":[0m
+[7mE1312: Not allowed to change the window layout in this autocmdExecuting Test_BufEnter_botline()
+[0m
+3 buffers wiped out"Xxx1" [31;8H[K[31;8H[unix] 10L, 20B"Xxx2[31;8H[KExecuting Test_BufLeave_Wipe()
+[31;8H[unix] 20L, 50B"Xxx1" 10 lines --10%--[31;8H[K[31;8H[unix] 3L, 59B"Xxx2[31;8H[K[31;8H[unix] 3L, 59B"test.out" [31;12H[KExecuting Test_BufNew_arglocal()
+[31;12H[unix] 3L, 59B written
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_BufNew_arglocal[3]..BufNew Autoco[0m
+[30;96H[7mm[31;1Hmands for "*":[0m
+[7mE1156: Cannot change the argument list recursively[0m"xx" [New][31;11H[KExecuting Test_BufReadCmd()
+[31;1H</X68_DEV/projects/vim/tests/upstream/work/src/testdir3/Xcmd.test"<cts/vim/tests/upstream/work/src/testdir3/Xcmd.test" [unix] 3L, 14B
+<ork/src/testdir3/Xcmd.test" [Modified][Not edited] 3 lines --33%--</X68_DEV/projects/vim/tests/upstream/work/src/testdir3/Xcmd.test" Executing Test_BufReadCmdHelp()
+Executing Test_BufReadCmdHelpJump()
+<ts/vim/tests/upstream/work/src/testdir3/Xcmd.test" 4L, 23B written
+Sorry, help file "$VIMRUNTIME/doc/help.txt" not found
+Sorry, help file "$VIMRUNTIME/doc/help.txt" not foundExecuting Test_BufReadCmdNofile()
+"somefile" [New][31;18H[Krun68 exec error: ƒƒCƒ“ƒƒ‚ƒŠ(ƒX[ƒp[ƒoƒCƒU—Ìˆæ)($00000018)‚©‚ç‚Ì“Ç‚Ýž‚Ý‚ÅƒoƒXƒGƒ‰[‚ª”­¶‚µ‚Ü‚µ‚½B PC=21D2AC
+** EXECUTED INSTRUCTION HISTORY **
+ADDRESS OPCODE                    MNEMONIC
+-------------------------------------------------------
+$0021d28c 508f                    addq.l  #8,a7
+$0021d28e 4a80                    tst.l   d0
+$0021d290 6700 0286               beq.w   $21D518
+$0021d294 5284                    addq.l  #1,d4
+$0021d296 4bed 000c               lea.l   12(a5),a5
+$0021d29a b883                    cmp.l   d3,d4
+$0021d29c 66d0                    bne.b   $21D26E
+$0021d29e 2079 002e 4cf0          movea.l $2e4cf0,a0
+$0021d2a4 2268 0b86               movea.l 2950(a0),a1
+$0021d2a8 26a9 0018               move.l  24(a1),(a3)
+ƒAƒhƒŒƒXF$0021d2ac
+D0-D7=00000001,FFFFFFFF,00000000,00000001,00000001,00000001,0021B2CA,00000010
+A0-A7=00352DD0,00000000,002E0A0C,003D73F0,0012AC34,0000000C,00000001,00326B90
+  PC=0021D2AC    SR=0004
+$0021d2ac 234b 0018               move.l  a3,24(a1)
+(run68)quit

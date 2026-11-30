@@ -1,0 +1,95 @@
+
+
+From test_filetype.vim:
+Executed Test_al_file()                            in   5.290000 seconds
+Executed Test_app_file()                           in   2.740000 seconds
+Executed Test_as_file()                            in   2.430000 seconds
+Executed Test_autoconf_file()                      in   3.170000 seconds
+    Skipped
+Executed Test_backup_strip()                       in   0.110000 seconds
+Executed Test_bas_file()                           in   5.250000 seconds
+Executed Test_cfg_file()                           in  10.120000 seconds
+Executed Test_cl_file()                            in   2.320000 seconds
+Executed Test_cls_file()                           in   7.480000 seconds
+Executed Test_cmd_file()                           in   2.770000 seconds
+Executed Test_conf_type()                          in   2.330000 seconds
+    Skipped
+Executed Test_cucumber_code_injection()            in   0.080000 seconds
+Executed Test_d_file()                             in   3.990000 seconds
+Executed Test_dat_file()                           in   3.640000 seconds
+Executed Test_def_file()                           in   3.360000 seconds
+Executed Test_dep3patch_file()                     in   4.460000 seconds
+Executed Test_detection()                          in   0.770000 seconds
+Executed Test_diff_format()                        in   1.940000 seconds
+Executed Test_dsl_file()                           in   2.270000 seconds
+Executed Test_dsp_file()                           in   2.660000 seconds
+Executed Test_emptybuf_ftdetect()                  in   1.610000 seconds
+Executed Test_ex_file()                            in   2.410000 seconds
+Executed Test_f_file()                             in   4.060000 seconds
+Executed Test_filetype_detection()                 in 1089.020000 seconds
+Executed Test_filetype_indent_off()                in   1.460000 seconds
+Executed Test_foam_file()                          in   3.860000 seconds
+Executed Test_frm_file()                           in   2.420000 seconds
+Executed Test_fs_file()                            in   3.380000 seconds
+Executed Test_git_file()                           in   2.930000 seconds
+Executed Test_grc_file()                           in   2.060000 seconds
+Executed Test_haredoc_file()                       in  21.580000 seconds
+Executed Test_help_file()                          in   5.380000 seconds
+Executed Test_hook_file()                          in   1.730000 seconds
+Executed Test_html_file()                          in   3.730000 seconds
+Executed Test_i_file()                             in   2.330000 seconds
+Executed Test_inc_file()                           in   6.730000 seconds
+Executed Test_info_file()                          in   1.520000 seconds
+Executed Test_int_file()                           in   2.390000 seconds
+Executed Test_ll_file()                            in   1.650000 seconds
+Executed Test_lsl_file()                           in   2.030000 seconds
+Executed Test_m4_file()                            in   1.520000 seconds
+Executed Test_m4_format()                          in   1.480000 seconds
+Executed Test_m_file()                             in   5.700000 seconds
+Executed Test_mac_file()                           in   1.720000 seconds
+Executed Test_mail_file()                          in   1.240000 seconds
+Executed Test_make_file()                          in   3.510000 seconds
+Executed Test_map_file()                           in   1.470000 seconds
+Executed Test_mm_file()                            in   2.000000 seconds
+Executed Test_mod_file()                           in   4.330000 seconds
+Executed Test_nroff_file()                         in   1.970000 seconds
+Executed Test_org_file()                           in   0.310000 seconds
+Executed Test_other_type()                         in   1.410000 seconds
+Executed Test_pacmanlog()                          in   1.930000 seconds
+    Skipped
+Executed Test_pacmanlog_long_extension()           in   0.050000 seconds
+Executed Test_patch_file()                         in   1.990000 seconds
+Executed Test_perl_file()                          in   1.240000 seconds
+Executed Test_pl_file()                            in   2.280000 seconds
+Executed Test_pp_file()                            in   2.000000 seconds
+Executed Test_prg_file()                           in   2.330000 seconds
+Executed Test_pro_file()                           in   2.340000 seconds
+Executed Test_sa_file()                            in   1.710000 seconds
+Executed Test_sc_file()                            in   1.810000 seconds
+Executed Test_scd_file()                           in   1.420000 seconds
+Executed Test_script_detection()                   in  21.090000 seconds
+Executed Test_setfiletype_completion()             in   0.120000 seconds
+Executed Test_sig_file()                           in   2.610000 seconds
+Executed Test_sil_file()                           in   1.700000 seconds
+Executed Test_src_file()                           in   2.200000 seconds
+Executed Test_sys_file()                           in   1.950000 seconds
+Executed Test_terminfo_file()                      in   1.060000 seconds
+Executed Test_tex_file()                           in   2.380000 seconds
+Executed Test_tf_file()                            in   1.350000 seconds
+Executed Test_tf_file_v2()                         in   1.700000 seconds
+Executed Test_ts_file()                            in   1.320000 seconds
+Executed Test_ttl_file()                           in   1.630000 seconds
+Executed Test_typ_file()                           in   1.800000 seconds
+Executed Test_uci_file()                           in   2.010000 seconds
+Executed Test_undo_ftplugin_on_buffer_reuse()      in   1.760000 seconds
+Executed Test_v_file()                             in   1.500000 seconds
+Executed Test_vba_file()                           in   1.310000 seconds
+Executed Test_xpm_file()                           in   1.310000 seconds
+Executed 81 tests                        in 1336.960000 seconds
+1 FAILED:
+Found errors in Test_filetype_detection():
+command line..script J:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_filetype_detection[8]..<SNR>8_CheckItems line 19: with file name: ~/.xinitrc: Expected 'sh' but got ''
+command line..script J:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_filetype_detection[8]..<SNR>8_CheckItems line 19: with file name: ~/.config/notmuch/myprofile/config: Expected 'dosini' but got ''
+SKIPPED Test_backup_strip(): This test writes an extension with eleven trailing tildes, exceeding the Human68k three-byte extension limit
+SKIPPED Test_cucumber_code_injection(): ruby feature missing
+SKIPPED Test_pacmanlog_long_extension(): Human68k cannot create the eleven-byte extension log-20250123; supported pacman.log forms are tested separately

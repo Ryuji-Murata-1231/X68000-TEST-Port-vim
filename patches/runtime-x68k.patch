@@ -1,0 +1,869 @@
+--- upstream/runtime/autoload/getscript.vim
++++ human68k/runtime/autoload/getscript.vim
+@@ -164,7 +164,7 @@
+ " ---------------------------------------------------------------------
+ " GetLatestVimScripts: this function gets the latest versions of {{{1
+ "                      scripts based on the list in
+-"   (first dir in runtimepath)/GetLatest/GetLatestVimScripts.dat
++"   (first dir in runtimepath)/GetLatest/GetLatestVimScr.dat
+ fun! getscript#GetLatestVimScripts()
+ 
+   if executable(g:GetLatestVimScripts_wget) != 1
+@@ -178,7 +178,7 @@
+     let datadir= datadir . "/GetLatest"
+     break
+    endif
+-   if filereadable(datadir."GetLatestVimScripts.dat")
++   if filereadable(datadir."GetLatestVimScr.dat")
+     break
+    endif
+   endfor
+@@ -192,7 +192,7 @@
+    echoerr "(getLatestVimScripts) Your ".datadir." isn't writable"
+    return
+   endif
+-  let datafile= datadir."/GetLatestVimScripts.dat"
++  let datafile= datadir."/GetLatestVimScr.dat"
+   if !filereadable(datafile)
+    echoerr "Your data file<".datafile."> isn't readable"
+    return
+@@ -211,7 +211,7 @@
+   let acdkeep = &acd
+   set ei=all hls&vim noacd
+ 
+-  " Edit the datafile (ie. GetLatestVimScripts.dat):
++  " Edit the datafile (ie. GetLatestVimScr.dat):
+   " 1. record current directory (origdir),
+   " 2. change directory to datadir,
+   " 3. split window
+@@ -237,10 +237,10 @@
+   let plugins     += split(globpath(firstdir,"pack/*/opt/*/ftplugin/**/*.vim"),'\n')
+   let foundscript = 0
+ 
+-  " this loop updates the GetLatestVimScripts.dat file
++  " this loop updates the GetLatestVimScr.dat file
+   " with dependencies explicitly mentioned in the plugins
+   " via   GetLatestVimScripts: ... lines
+-  " It reads the plugin script at the end of the GetLatestVimScripts.dat
++  " It reads the plugin script at the end of the GetLatestVimScr.dat
+   " file, examines it, and then removes it.
+   for plugin in plugins
+ 
+@@ -257,7 +257,7 @@
+ 
+     " found a "GetLatestVimScripts: # #" line in the script;
+     " check if it's already in the datafile by searching backwards from llp1,
+-    " the (prior to reading in the plugin script) last line plus one of the GetLatestVimScripts.dat file,
++    " the (prior to reading in the plugin script) last line plus one of the GetLatestVimScr.dat file,
+     " for the script-id with no wrapping allowed.
+     let curline     = line(".")
+     let noai_script = substitute(depscript,'\s*:AutoInstall:\s*','','e')
+@@ -294,7 +294,7 @@
+   endif
+ 
+   " --------------------------------------------------------------------
+-  " Check on out-of-date scripts using GetLatest/GetLatestVimScripts.dat
++  " Check on out-of-date scripts using GetLatest/GetLatestVimScr.dat
+   " --------------------------------------------------------------------
+   setlocal lz
+   1
+@@ -602,7 +602,7 @@
+     let modline=scriptid." ".latestsrcid." ".fname.cmmnt
+    endif
+ 
+-   " update the data in the <GetLatestVimScripts.dat> file
++   " update the data in the <GetLatestVimScr.dat> file
+    call setline(line("."),modline)
+   endif
+ endfun
+--- upstream/runtime/syntax/2html.vim
++++ human68k/runtime/syntax/2html.vim
+@@ -778,12 +778,12 @@
+ var origwin_stl = &l:stl
+ if expand("%") == ""
+   if exists('g:html_diff_win_num')
+-    execute 'new Untitled_win' .. g:html_diff_win_num .. '.' .. (settings.use_xhtml ? 'xhtml' : 'html')
++    execute 'new Untitled_win' .. g:html_diff_win_num .. '.' .. (has('human68k') ? 'htm' : (settings.use_xhtml ? 'xhtml' : 'html'))
+   else
+-    execute 'new Untitled.' .. (settings.use_xhtml ? 'xhtml' : 'html')
+-  endif
+-else
+-  execute 'new %.' .. (settings.use_xhtml ? 'xhtml' : 'html')
++    execute 'new Untitled.' .. (has('human68k') ? 'htm' : (settings.use_xhtml ? 'xhtml' : 'html'))
++  endif
++else
++  execute 'new %.' .. (has('human68k') ? 'htm' : (settings.use_xhtml ? 'xhtml' : 'html'))
+ endif
+ 
+ # Resize the new window to very small in order to make it draw faster
+--- upstream/runtime/pack/dist/opt/netrw/autoload/netrw.vim
++++ human68k/runtime/pack/dist/opt/netrw/autoload/netrw.vim
+@@ -125,7 +125,7 @@
+ call s:NetrwInit("g:netrw_sftp_cmd" , "sftp")
+ call s:NetrwInit("g:netrw_ssh_cmd"  , "ssh")
+ 
+-if has("win32")
++if (has("win32") || has("human68k"))
+       \ && exists("g:netrw_use_nt_rcp")
+       \ && g:netrw_use_nt_rcp
+       \ && executable( $SystemRoot .'/system32/rcp.exe')
+@@ -163,7 +163,7 @@
+ call s:NetrwInit("s:didstarstar",0)
+ call s:NetrwInit("g:netrw_dirhistcnt"      , 0)
+ let s:xz_opt = has('unix') ? "XZ_OPT=-T0" :
+-      \ (has("win32") && &shell =~? '\vcmd(\.exe)?$' ?
++      \ ((has("win32") || has("human68k")) && &shell =~? '\vcmd(\.exe)?$' ?
+       \ "setx XZ_OPT=-T0 &&" : "")
+ call s:NetrwInit("g:netrw_decompress", {
+             \ '.lz4': 'lz4 -d',
+@@ -285,7 +285,7 @@
+       let g:netrw_localmovecmd = $COMSPEC
+       let g:netrw_localmovecmdopt= " /c move"
+     endif
+-  elseif has("unix") || has("macunix")
++  elseif has("unix") || has("macunix") || has("human68k")
+     let g:netrw_localmovecmd= "mv"
+   else
+     let g:netrw_localmovecmd= ""
+@@ -309,7 +309,7 @@
+ call s:NetrwInit("g:netrw_retmap"        , 0)
+ if has("unix") || g:netrw_cygwin
+   call s:NetrwInit("g:netrw_chgperm"       , "chmod PERM FILENAME")
+-elseif has("win32")
++elseif (has("win32") || has("human68k"))
+   call s:NetrwInit("g:netrw_chgperm"       , "cacls FILENAME /e /p PERM")
+ else
+   call s:NetrwInit("g:netrw_chgperm"       , "chmod PERM FILENAME")
+@@ -370,7 +370,7 @@
+ if g:netrw_winsize > 100|let g:netrw_winsize= 100|endif
+ " Default values for netrw's script variables: {{{2
+ call s:NetrwInit("g:netrw_fname_escape",' ?&;%')
+-if has("win32")
++if (has("win32") || has("human68k"))
+   call s:NetrwInit("g:netrw_glob_escape",'*?`{[]$')
+ else
+   call s:NetrwInit("g:netrw_glob_escape",'*[]?`{~$\')
+@@ -428,7 +428,7 @@
+ 
+   " record current directory
+   let curdir     = simplify(b:netrw_curdir)
+-  if !g:netrw_cygwin && has("win32")
++  if !g:netrw_cygwin && (has("win32") || has("human68k"))
+     let curdir= substitute(curdir,'\','/','g')
+   endif
+   let curfiledir = substitute(expand("%:p"),'^\(.*[/\\]\)[^/\\]*$','\1','e')
+@@ -506,7 +506,7 @@
+   NetrwKeepj norm! 0
+ 
+   if a:0 > 0
+-    if a:1 =~ '^\~' && (has("unix") || has("win32") || g:netrw_cygwin)
++    if a:1 =~ '^\~' && (has("unix") || (has("win32") || has("human68k")) || g:netrw_cygwin)
+       let dirname= simplify(substitute(a:1,'^\~',escape(expand("$HOME"),'\&~'),''))
+     elseif a:1 == '.'
+       let dirname= simplify(exists("b:netrw_curdir")? b:netrw_curdir : getcwd())
+@@ -526,7 +526,7 @@
+     return
+   endif
+   " Win32: Use forward slashes
+-  if !g:netrw_cygwin && has("win32")
++  if !g:netrw_cygwin && (has("win32") || has("human68k"))
+     let dirname= substitute(dirname,'\','/','g')
+   endif
+ 
+@@ -550,7 +550,7 @@
+   elseif dirname =~ '/\*\*/'
+     " handle .../**/.../filepat
+     let prefixdir= substitute(dirname,'^\(.\{-}\)\*\*.*$','\1','')
+-    if prefixdir =~ '^/' || (prefixdir =~ '^\a:/' && has("win32"))
++    if prefixdir =~ '^/' || (prefixdir =~ '^\a:/' && (has("win32") || has("human68k")))
+       let b:netrw_curdir = prefixdir
+     else
+       let b:netrw_curdir= getcwd().'/'.prefixdir
+@@ -580,7 +580,7 @@
+     else
+       if dirname == ""
+         let dirname= netrw#fs#Cwd(0)
+-      elseif has("win32") && !g:netrw_cygwin
++      elseif (has("win32") || has("human68k")) && !g:netrw_cygwin
+         " Windows : check for a drive specifier, or else for a remote share name ('\\Foo' or '//Foo',
+         " depending on whether backslashes have been converted to forward slashes by earlier code).
+         if dirname !~ '^[a-zA-Z]:' && dirname !~ '^\\\\\w\+' && dirname !~ '^//\w\+'
+@@ -970,7 +970,7 @@
+       let topath = netrw#fs#ComposePath(tgtdir,"")
+       " names in the listing are relative to b:netrw_curdir, not to vim's current directory
+       let fnamelist = map(copy(fnamelist), {_, fname -> isabsolutepath(fname) ? fname : netrw#fs#ComposePath(b:netrw_curdir, fname)})
+-      if has("win32") && !g:netrw_cygwin
++      if (has("win32") || has("human68k")) && !g:netrw_cygwin
+         " transfer files one at time; "copy" in cmd.exe does not handle the
+         " composed paths reliably, use filecopy() as s:NetrwMarkFileCopy() does
+         for fname in fnamelist
+@@ -1698,7 +1698,7 @@
+             endif
+             " Using UNC notation in windows to get a unix like path.
+             " This is workaround to avoid mis-handle windows local-path:
+-            if g:netrw_scp_cmd =~ '^scp' && has("win32")
++            if g:netrw_scp_cmd =~ '^scp' && (has("win32") || has("human68k"))
+                 let tmpfile_get = substitute(tr(tmpfile, '\', '/'), '^\(\a\):[/\\]\(.*\)$', '//' .. $COMPUTERNAME .. '/\1$/\2', '')
+             else
+                 let tmpfile_get = tmpfile
+@@ -2491,7 +2491,7 @@
+             if exists("s:netrw_hup[host]")
+                 call netrw#NetUserPass("ftp:".host)
+ 
+-            elseif has("win32") && s:netrw_ftp_cmd =~# '-[sS]:'
++            elseif (has("win32") || has("human68k")) && s:netrw_ftp_cmd =~# '-[sS]:'
+                 if g:netrw_ftp_cmd =~# '-[sS]:\S*MACHINE\>'
+                     let s:netrw_ftp_cmd= substitute(g:netrw_ftp_cmd,'\<MACHINE\>',g:netrw_machine,'')
+                 endif
+@@ -3169,7 +3169,7 @@
+     if b:netrw_curdir =~ '[/\\]$'
+         let b:netrw_curdir= substitute(b:netrw_curdir,'[/\\]$','','e')
+     endif
+-    if b:netrw_curdir =~ '\a:$' && has("win32")
++    if b:netrw_curdir =~ '\a:$' && (has("win32") || has("human68k"))
+         let b:netrw_curdir= b:netrw_curdir."/"
+     endif
+     if b:netrw_curdir == ''
+@@ -3287,7 +3287,7 @@
+             let b:netrw_curdir= getcwd()
+         endif
+ 
+-        if !g:netrw_cygwin && has("win32")
++        if !g:netrw_cygwin && (has("win32") || has("human68k"))
+             if isabsolutepath(fname)
+                 " windows, but full path given
+                 let ret= fname
+@@ -3849,7 +3849,7 @@
+         endif
+     endif
+ 
+-    if has("win32")
++    if (has("win32") || has("human68k"))
+         let dirname = substitute(dirname, '\\', '/', 'ge')
+     endif
+ 
+@@ -3870,7 +3870,7 @@
+     endif
+ 
+     " set up o/s-dependent directory recognition pattern
+-    let dirpat = has("amiga") || has('win32') ? '[\/:]$' : '/$'
++    let dirpat = has("amiga") || (has('win32') || has('human68k')) ? '[\/:]$' : '/$'
+ 
+     if newdir !~ dirpat && !(a:islocal && isdirectory(s:NetrwFile(netrw#fs#ComposePath(dirname, newdir))))
+         " ------------------------------
+@@ -4030,7 +4030,7 @@
+                 let dirname= substitute(dirname,'^\(.*[/:]\)\([^/]\+/$\)','\1','')
+             endif
+ 
+-        elseif !g:netrw_cygwin && has("win32")
++        elseif !g:netrw_cygwin && (has("win32") || has("human68k"))
+             " windows
+             if a:islocal
+                 let dirname= substitute(dirname,'^\(.*\)/\([^/]\+\)/$','\1','')
+@@ -4493,7 +4493,7 @@
+     endif
+ 
+     " Normalize directory if on Windows
+-    if has("win32")
++    if (has("win32") || has("human68k"))
+         let home = substitute(home, '/', '\\', 'g')
+     endif
+ 
+@@ -4596,7 +4596,7 @@
+                     call s:NetrwBrowseChgDir(islocal,a:fname,0)
+                     return
+ 
+-                elseif has("win32") && executable("start")
++                elseif (has("win32") || has("human68k")) && executable("start")
+                     " start up remote netrw server under windows
+                     call system("start gvim --servername ".srvrname)
+ 
+@@ -4622,7 +4622,7 @@
+                     return
+ 
+                 else
+-                    if has("win32") && executable("start")
++                    if (has("win32") || has("human68k")) && executable("start")
+                         " start up remote netrw server under windows
+                         call system("start gvim --servername ".g:netrw_servername)
+                     else
+@@ -5444,7 +5444,7 @@
+ 
+         " on Windows, no builtin command supports copying multiple files at once
+         " (powershell's Copy-Item cmdlet does but requires , as file separator)
+-        if len(s:netrwmarkfilelist_{curbufnr}) > 1 && has("win32") && !g:netrw_cygwin
++        if len(s:netrwmarkfilelist_{curbufnr}) > 1 && (has("win32") || has("human68k")) && !g:netrw_cygwin
+             " copy multiple marked files
+             for file in args
+                 let dest = netrw#fs#ComposePath(tgt, fnamemodify(file, ':t'))
+@@ -5462,7 +5462,7 @@
+         if len(args) == 1 && isdirectory(s:NetrwFile(args[0]))
+             let copycmd = g:netrw_localcopydircmd
+             let copycmdopt = g:netrw_localcopydircmdopt
+-            if has('win32') && g:netrw_localcopydircmd == "xcopy"
++            if (has('win32') || has('human68k')) && g:netrw_localcopydircmd == "xcopy"
+                 " window's xcopy doesn't copy a directory to a target properly.  Instead, it copies a directory's
+                 " contents to a target.  One must append the source directory name to the target to get xcopy to
+                 " do the right thing.
+@@ -5918,7 +5918,7 @@
+         endif
+ 
+         let tgt = netrw#os#Escape(s:netrwmftgt)
+-        if has("win32") && !g:netrw_cygwin && g:netrw_localmovecmd =~ '\s' && g:netrw_localmovecmdopt == ""
++        if (has("win32") || has("human68k")) && !g:netrw_cygwin && g:netrw_localmovecmd =~ '\s' && g:netrw_localmovecmdopt == ""
+             let movecmd     = substitute(g:netrw_localmovecmd,'\s.*$','','')
+             let movecmdargs = substitute(g:netrw_localmovecmd,'^.\{-}\(\s.*\)$','\1','')
+         else
+@@ -7886,7 +7886,7 @@
+     endif
+ 
+     " cleanup for Windows " {{{3
+-    if has("win32")
++    if (has("win32") || has("human68k"))
+         sil! NetrwKeepj %s/\r$//e
+         NetrwKeepj call histdel("/",-1)
+     endif
+@@ -8306,7 +8306,7 @@
+     if fname =~ '^file://localhost/'
+         let fname= substitute(fname,'^file://localhost/','file:///','')
+     endif
+-    if has("win32")
++    if (has("win32") || has("human68k"))
+         if fname  =~ '^file:///\=\a[|:]/'
+             let fname = substitute(fname,'^file:///\=\(\a\)[|:]/','file://\1:/','')
+         endif
+@@ -8314,7 +8314,7 @@
+     let fname2396 = netrw#RFC2396(fname)
+     let fname2396e= fnameescape(fname2396)
+     let plainfname= substitute(fname2396,'file://\(.*\)','\1',"")
+-    if has("win32")
++    if (has("win32") || has("human68k"))
+         if plainfname =~ '^/\+\a:'
+             let plainfname= substitute(plainfname,'^/\+\(\a:\)','\1','')
+         endif
+@@ -8475,7 +8475,7 @@
+         let s:netrw_events= 1
+         augroup AuNetrwEvent
+             au!
+-            if has("win32")
++            if (has("win32") || has("human68k"))
+                 au ShellCmdPost                    *       call s:LocalBrowseRefresh()
+             else
+                 au ShellCmdPost,FocusGained        *       call s:LocalBrowseRefresh()
+@@ -8499,7 +8499,7 @@
+     let dirnamelen = strlen(dirname)
+     let filelist   = map(['.', '..'] + readdir(dirname), 'netrw#fs#PathJoin(dirname, v:val)')
+ 
+-    if g:netrw_cygwin == 0 && has("win32")
++    if g:netrw_cygwin == 0 && (has("win32") || has("human68k"))
+     elseif index(filelist,'..') == -1 && dirname !~ '/'
+         " include ../ in the glob() entry if its missing
+         let filelist= filelist+[netrw#fs#ComposePath(dirname,"../")]
+@@ -8531,7 +8531,7 @@
+             let pfile= filename."/"
+ 
+         elseif exists("b:netrw_curdir") && b:netrw_curdir !~ '^.*://' && !isdirectory(s:NetrwFile(filename))
+-            if has("win32")
++            if (has("win32") || has("human68k"))
+                 if filename =~ '\.[eE][xX][eE]$' || filename =~ '\.[cC][oO][mM]$' || filename =~ '\.[bB][aA][tT]$'
+                     " indicate an executable
+                     let pfile= filename."*"
+@@ -8991,7 +8991,7 @@
+         " o/s dependencies
+         if g:netrw_cygwin != 0
+             let tmpfile = substitute(tmpfile,'^\(\a\):',g:netrw_cygdrive.'/\1','e')
+-        elseif has("win32")
++        elseif (has("win32") || has("human68k"))
+             if !exists("+shellslash") || !&ssl
+                 let tmpfile = substitute(tmpfile,'/','\','g')
+             endif
+@@ -9055,7 +9055,7 @@
+     " Normalize path to prevent duplicate entries
+     let bookmark_path = netrw#fs#AbsPath(s:NetrwFile(a:fname))
+     let ignore_case = 0
+-    if has('win32')
++    if (has('win32') || has('human68k'))
+         let bookmark_path = substitute(bookmark_path, '\\', '/', 'ge')
+         let ignore_case = 1
+     endif
+@@ -9291,7 +9291,7 @@
+         " 'root' (ie. '\').  The share name may start with either backslashes ('\\Foo') or
+         " forward slashes ('//Foo'), depending on whether backslashes have been converted to
+         " forward slashes by earlier code; so check for both.
+-        if has("win32") && !g:netrw_cygwin
++        if (has("win32") || has("human68k")) && !g:netrw_cygwin
+             if a:newdir =~ '^\\\\\w\+' || a:newdir =~ '^//\w\+'
+                 let dirname = '\'
+                 exe 'NetrwKeepj sil lcd '.fnameescape(dirname)
+--- upstream/runtime/pack/dist/opt/netrw/autoload/netrw/fs.vim
++++ human68k/runtime/pack/dist/opt/netrw/autoload/netrw/fs.vim
+@@ -34,10 +34,10 @@
+         endif
+ 
+         " COMBAK: test on windows with changing to root directory: :e C:/
+-    elseif a:subdir =~ '^\a:[/\\]\([^/\\]\|$\)' && has('win32')
++    elseif a:subdir =~ '^\a:[/\\]\([^/\\]\|$\)' && (has('win32') || has('human68k'))
+         let ret = a:subdir
+ 
+-    elseif a:base =~ '^\a:[/\\]\([^/\\]\|$\)' && has('win32')
++    elseif a:base =~ '^\a:[/\\]\([^/\\]\|$\)' && (has('win32') || has('human68k'))
+         if a:base =~ '[/\\]$'
+             let ret = a:base . a:subdir
+         else
+@@ -127,7 +127,7 @@
+         let w:netrw_liststyle = keep_liststyle
+     else
+         let path= netrw#fs#ComposePath(fnameescape(a:direntry), a:expr)
+-        if has("win32")
++        if (has("win32") || has("human68k"))
+             " escape [ so it is not detected as wildcard character, see :h wildcard
+             let path = substitute(path, '[', '[[]', 'g')
+         endif
+@@ -144,7 +144,7 @@
+ " netrw#fs#WinPath: tries to insure that the path is windows-acceptable, whether cygwin is used or not {{{
+ 
+ function! netrw#fs#WinPath(path)
+-    if (!g:netrw_cygwin || &shell !~ '\%(\<bash\>\|\<zsh\>\)\%(\.exe\)\=$') && has("win32")
++    if (!g:netrw_cygwin || &shell !~ '\%(\<bash\>\|\<zsh\>\)\%(\.exe\)\=$') && (has("win32") || has("human68k"))
+         " remove cygdrive prefix, if present
+         let path = substitute(a:path, g:netrw_cygdrive . '/\(.\)', '\1:', '')
+         " remove trailing slash (Win95)
+@@ -168,7 +168,7 @@
+ function! netrw#fs#Remove(path)
+     let path = netrw#fs#WinPath(a:path)
+ 
+-    if !g:netrw_cygwin && has("win32") && exists("+shellslash")
++    if !g:netrw_cygwin && (has("win32") || has("human68k")) && exists("+shellslash")
+         let sskeep = &shellslash
+         setl noshellslash
+         let result = delete(path)
+--- upstream/runtime/pack/dist/opt/netrw/autoload/netrw/os.vim
++++ human68k/runtime/pack/dist/opt/netrw/autoload/netrw/os.vim
+@@ -5,7 +5,7 @@
+ " netrw#os#Execute: executes a string using "!" {{{
+ 
+ function! netrw#os#Execute(cmd)
+-    if has("win32") && exepath(&shell) !~? '\v[\/]?(cmd|pwsh|powershell)(\.exe)?$' && !g:netrw_cygwin
++    if (has("win32") || has("human68k")) && exepath(&shell) !~? '\v[\/]?(cmd|pwsh|powershell)(\.exe)?$' && !g:netrw_cygwin
+         let savedShell=[&shell,&shellcmdflag,&shellxquote,&shellxescape,&shellquote,&shellpipe,&shellredir,&shellslash]
+         set shell& shellcmdflag& shellxquote& shellxescape&
+         set shellquote& shellpipe& shellredir& shellslash&
+@@ -27,7 +27,7 @@
+ " netrw#os#Escape: shellescape(), or special windows handling {{{
+ 
+ function! netrw#os#Escape(string, ...)
+-    return has('win32') && empty($SHELL) && &shellslash
++    return (has('win32') || has('human68k')) && empty($SHELL) && &shellslash
+         \ ? printf('"%s"', substitute(a:string, '"', '""', 'g'))
+         \ : shellescape(a:string, a:0 > 0 ? a:1 : 0)
+ endfunction
+--- upstream/runtime/syntax/help.vim
++++ human68k/runtime/syntax/help.vim
+@@ -1,326 +1,49 @@
+-" Vim syntax file
+-" Language:		Vim help file
+-" Maintainer:		Doug Kearns <dougkearns@gmail.com>
+-" Former Maintainer:	Bram Moolenaar <Bram@vim.org>
+-" Last Change:		2026 Nov 10
+-
+-" Quit when a (custom) syntax file was already loaded
+-if exists("b:current_syntax")
++" Vim help syntax for Human68k's MC68000 text console.
++" The upstream help grammar exceeds the 2 s redraw budget on 10 MHz CPUs.
++if exists('b:current_syntax')
+   finish
+ endif
+-
+-let s:cpo_save = &cpo
++let s:cpo_save=&cpo
+ set cpo&vim
+-
+ syn iskeyword @,48-57,_,192-255
+-
+-if !exists('g:help_example_languages')
+-  let g:help_example_languages = #{ vim: 'vim', vim9: 'vim', vim9mix: 'vim' }
+-endif
+-
+-syn match helpHeadline		"^[A-Z.][-A-Z0-9 .,()_']*?\=\ze\(\s\+\*\|$\)"
+-syn match helpSectionDelim	"^===.*===$"
+-syn match helpSectionDelim	"^---.*--$"
+-
+-if has("conceal")
+-  syn region helpExample	matchgroup=helpIgnore
+-        \ start="\%(^\| \)>[a-z0-9]*$" end="^[^ \t]"me=e-1 end="^<" concealends
+- else
+-   syn region helpExample	matchgroup=helpIgnore
+-         \ start="\%(^\| \)>[a-z0-9]*$" end="^[^ \t]"me=e-1 end="^<"
+-endif
+-
+-let b:vimsyn_force_no_comment_strings = v:true
+-
+-for [s:lang, s:syntax] in g:help_example_languages->items()
+-  unlet! b:current_syntax
+-
+-  if s:lang ==# 'vim9'
+-    let b:vimsyn_force_vim9script = v:true
+-  endif
+-
+-  " vim9mix also uses the vim9 cluster
+-  if s:lang !=# 'vim9mix'
+-    " silent! to prevent E403
+-    execute 'silent! syn include' $'@helpExampleHighlight_{s:lang}'
+-	  \ $'syntax/{s:syntax}.vim'
+-  endif
+-
+-  unlet! b:vimsyn_force_vim9script
+-
+-  execute $'syn region helpExampleHighlight_{s:lang} matchgroup=helpIgnore'
+-        \ $'start=/\%(^\| \)>{s:lang}$/'
+-        \ 'end=/^[^ \t]/me=e-1 end=/^</'
+-        \ (has("conceal") ? 'concealends' : '')
+-        \ $'contains=@helpExampleHighlight_{s:lang} keepend'
+-endfor
+-
+-unlet! s:lang s:syntax b:vimsyn_force_no_comment_strings
+-
+-if has_key(g:help_example_languages, "vim9mix")
+-  " for examples at :help vim9-mix and :help vim9-comments
+-  syn region vim9LegacyHeader_HelpExample contained
+-	\ start="\%(\%(^\| \)>vim9mix\n\)\@<=\_."
+-	\ end="^\ze\s*vim9s\%[cript]\>"
+-	\ contains=@vimLegacyTop,vimComment,vimLineComment,vimLineStart
+-  syn cluster helpExampleHighlight_vim9mix
+-	\ contains=@helpExampleHighlight_vim9,vim9LegacyHeader_HelpExample
+-endif
+-
+-if has("ebcdic")
+-  syn match helpHyperTextJump	"\\\@<!|[^"*|]\+|" contains=helpBar
+-  syn match helpHyperTextEntry	"\*[^"*|]\+\*\s"he=e-1 contains=helpStar
+-  syn match helpHyperTextEntry	"\*[^"*|]\+\*$" contains=helpStar
+-else
+-  syn match helpHyperTextJump	"\\\@<!|[#-)!+-~]\+|" contains=helpBar
+-  syn match helpHyperTextEntry	"\*[#-)!+-~]\+\*\s"he=e-1 contains=helpStar
+-  syn match helpHyperTextEntry	"\*[#-)!+-~]\+\*$" contains=helpStar
+-endif
+-if has("conceal")
+-  syn match helpBar		contained "|" conceal
+-  syn match helpBacktick	contained "`" conceal
+-  syn match helpStar		contained "\*" conceal
+-else
+-  syn match helpBar		contained "|"
+-  syn match helpBacktick	contained "`"
+-  syn match helpStar		contained "\*"
+-endif
+-syn match helpNormal		"|.*====*|"
+-syn match helpNormal		"|||"
+-syn match helpNormal		":|vim:|"	" for :help modeline
+-syn match helpVim		"\<Vim version [0-9][0-9.a-z]*"
+-syn match helpVim		"^\s\+\zsVIM - main help file$"
+-syn region helpVim		start="^\s\+VIM REFERENCE" end="^$"
+-syn region helpVim		start="^\s\+VIM USER MANUAL" end="^$"
+-syn match helpOption		"'[a-z]\{2,\}'"
+-syn match helpOption		"'t_..'"
+-syn match helpNormal		"'ab'"
+-syn match helpCommand		"`[^` \t]\+`"hs=s+1,he=e-1 contains=helpBacktick
+-" doesn't allow a . directly after an ending backtick. See :helpgrep `[^`,]\+ [^`,]\+`\.
+-syn match helpCommand		"\(^\|[^a-z"[]\)\zs`[^`]\+`\ze\([^a-z\t."']\|[.?!]\?$\)"hs=s+1,he=e-1 contains=helpBacktick
+-syn match helpHeader		"\s*\zs.\{-}\ze\s\=\~$" nextgroup=helpIgnore
+-syn match helpGraphic		".* \ze`$" nextgroup=helpIgnore
+-if has("conceal")
+-  syn match helpIgnore		"." contained conceal
+-else
+-  syn match helpIgnore		"." contained
+-endif
+-
+-" match 'iskeyword' word boundaries, '!-~,^*,^|,^",192-255'
+-let s:iskeyword =  '!#-)+-{}~\d192-\d255'
+-let s:start_word = $'\%(^\|[^{s:iskeyword}]\)\@1<='
+-let s:end_word =      $'\%([^{s:iskeyword}]\|$\)\@='
+-
+-exec $'syn match helpNote	"{s:start_word}\%(note\|Note\|NOTE\|Notes\):\={s:end_word}"'
+-exec $'syn match helpNote       "\c[[(]note\%(:\|{s:end_word}\)"ms=s+1'
+-exec $'syn match helpWarning	"{s:start_word}\%(WARNING:\=\|Warning:\){s:end_word}"'
+-exec $'syn match helpDeprecated	"{s:start_word}\%(DEPRECATED:\=\|Deprecated:\){s:end_word}"'
+-exec $'syn match helpSpecial	"{s:start_word}N{s:end_word}"'
+-exec $'syn match helpSpecial	"{s:start_word}N\.$"me=e-1'
+-exec $'syn match helpSpecial	"{s:start_word}N\.\s"me=e-2'
+-exec $'syn match helpSpecial	"(N{s:end_word}"ms=s+1'
+-syn match helpSpecial		"\[N]"
+-" avoid highlighting N  N in quickref.txt
+-syn match helpSpecial		"N  N"he=s+1
+-syn match helpSpecial		"Nth"me=e-2
+-syn match helpSpecial		"N-1"me=e-2
+-" highlighting N for :resize in windows.txt
+-exec $'syn match helpSpecial	"] -N{s:end_word}"ms=s+3'
+-exec $'syn match helpSpecial	"+N{s:end_word}"ms=s+1'
+-exec $'syn match helpSpecial	"\[+-]N{s:end_word}"ms=s+4'
+-
+-unlet s:iskeyword s:start_word s:end_word
+-
+-" highlighting N of cinoptions-values in indent.txt
+-syn match helpSpecial		"^\t-\?\zsNs\?\s"me=s+1
+-" highlighting N of cinoptions-values in indent.txt
+-syn match helpSpecial		"^\t[>enf{}^L:=lbghNEpti+cC/(uUwWkmMjJ)*#P]N\s"ms=s+2,me=e-1
+-syn match helpSpecial		"{[-a-zA-Z0-9'"*+/:%#=[\]<>.,]\+}"
+-syn match helpSpecial		"\s\[[-a-z^A-Z0-9_]\{2,}]"ms=s+1
+-syn match helpSpecial		"<[-a-zA-Z0-9_]\+>"
+-syn match helpSpecial		"<buffer=\w\+>"
+-syn match helpSpecial		"<[SCM]-.>"
+-syn match helpNormal		"<---*>"
+-syn match helpSpecial		"\[range]"
+-syn match helpSpecial		"\[line]"
+-syn match helpSpecial		"\[count]"
+-syn match helpSpecial		"\[offset]"
+-syn match helpSpecial		"\[cmd]"
+-syn match helpNormal		"vim9\[cmd]"
+-syn match helpSpecial		"\[num]"
+-syn match helpSpecial		"\[+num]"
+-syn match helpSpecial		"\[-num]"
+-syn match helpSpecial		"\[+cmd]"
+-syn match helpSpecial		"\[++opt]"
+-syn match helpSpecial		"\[++once]"
+-syn match helpSpecial		"\[++nested]"
+-syn match helpSpecial		"\[++t]"
+-syn match helpSpecial		"\[arg]"
+-syn match helpSpecial		"\[arguments]"
+-syn match helpSpecial		"\[ident]"
+-syn match helpSpecial		"\[addr]"
+-syn match helpSpecial		"\[group]"
+-" Don't highlight [converted] and others that do not have a tag
+-syn match helpNormal		"\[\(readonly\|fifo\|socket\|converted\|crypted\)]"
+-
+-syn match helpSpecial		"CTRL-."
+-syn match helpSpecial		"CTRL-<\a\+>"
+-syn match helpSpecial		"CTRL-SHIFT-."
+-syn match helpSpecial		"CTRL-Break"
+-syn match helpSpecial		"CTRL-PageUp"
+-syn match helpSpecial		"CTRL-PageDown"
+-syn match helpSpecial		"CTRL-Insert"
+-syn match helpSpecial		"CTRL-Del"
+-syn match helpSpecial		"CTRL-{char}"
+-syn region helpNotVi		start="{Vi[: ]" start="{not" start="{only" end="}" contains=helpLeadBlank,helpHyperTextJump
+-syn match helpLeadBlank		"^\s\+" contained
+-
+-" Highlight group items in their own color.
+-syn match helpComment		"\t[* ]Comment\t\+[a-z].*"
+-syn match helpConstant		"\t[* ]Constant\t\+[a-z].*"
+-syn match helpString		"\t[* ]String\t\+[a-z].*"
+-syn match helpCharacter		"\t[* ]Character\t\+[a-z].*"
+-syn match helpNumber		"\t[* ]Number\t\+[a-z].*"
+-syn match helpBoolean		"\t[* ]Boolean\t\+[a-z].*"
+-syn match helpRegexp		"\t[* ]Regexp\t\+[a-z].*"
+-syn match helpFloat		"\t[* ]Float\t\+[a-z].*"
+-syn match helpIdentifier	"\t[* ]Identifier\t\+[a-z].*"
+-syn match helpFunction		"\t[* ]Function\t\+[a-z].*"
+-syn match helpStatement		"\t[* ]Statement\t\+[a-z].*"
+-syn match helpConditional	"\t[* ]Conditional\t\+[a-z].*"
+-syn match helpRepeat		"\t[* ]Repeat\t\+[a-z].*"
+-syn match helpLabel		"\t[* ]Label\t\+[a-z].*"
+-syn match helpOperator		"\t[* ]Operator\t\+["a-z].*"
+-syn match helpKeyword		"\t[* ]Keyword\t\+[a-z].*"
+-syn match helpException		"\t[* ]Exception\t\+[a-z].*"
+-syn match helpPreProc		"\t[* ]PreProc\t\+[a-z].*"
+-syn match helpInclude		"\t[* ]Include\t\+[a-z].*"
+-syn match helpDefine		"\t[* ]Define\t\+[a-z].*"
+-syn match helpMacro		"\t[* ]Macro\t\+[a-z].*"
+-syn match helpPreCondit		"\t[* ]PreCondit\t\+[a-z].*"
+-syn match helpType		"\t[* ]Type\t\+[a-z].*"
+-syn match helpStorageClass	"\t[* ]StorageClass\t\+[a-z].*"
+-syn match helpStructure		"\t[* ]Structure\t\+[a-z].*"
+-syn match helpTypedef		"\t[* ]Typedef\t\+[Aa-z].*"
+-syn match helpSpecial		"\t[* ]Special\t\+[a-z].*"
+-syn match helpSpecialChar	"\t[* ]SpecialChar\t\+[a-z].*"
+-syn match helpTag		"\t[* ]Tag\t\+[a-z].*"
+-syn match helpDelimiter		"\t[* ]Delimiter\t\+[a-z].*"
+-syn match helpSpecialComment	"\t[* ]SpecialComment\t\+[a-z].*"
+-syn match helpDebug		"\t[* ]Debug\t\+[a-z].*"
+-syn match helpUnderlined	"\t[* ]Underlined\t\+[a-z].*"
+-syn match helpBold		"\t[* ]Bold\t\+[a-z].*"
+-syn match helpItalic		"\t[* ]Italic\t\+[a-z].*"
+-syn match helpBoldItalic	"\t[* ]BoldItalic\t\+[a-z].*"
+-syn match helpError		"\t[* ]Error\t\+[a-z].*"
+-syn match helpTodo		"\t[* ]Todo\t\+[a-z].*"
+-
+-syn match helpURL `\v<(((https?|ftp|gopher)://|(mailto|file|news):)[^'" \t<>{}]+|(www|web|w3)[a-z0-9_-]*\.[a-z0-9._-]+\.[^'" \t<>{}]+)[a-zA-Z0-9/]`
+-
+-syn match helpDiffAdded		"\t[* ]Added\t\+[a-z].*"
+-syn match helpDiffChanged	"\t[* ]Changed\t\+[a-z].*"
+-syn match helpDiffRemoved	"\t[* ]Removed\t\+[a-z].*"
+-
+-" builtin.txt
+-syn region helpReturnType
+-      \ start="^\t\tReturn type: "
+-      \ end="^$"
+-      \ contains=@vimType,helpHyperTextJump,helpSpecial
+-      \ transparent
+-syn match helpSpecial		contained "{type}" containedin=vimCompoundType
+-
+-" digraph.txt
+-syn region helpDigraphTable
+-      \ start="*digraph-table\%(-mbyte\)\=\*"
+-      \ end="^$"
+-      \ contains=helpHyperTextEntry,helpHeader
+-
+-" various.txt
+-syn region helpExCommand_Version
+-      \ start="^:ve\[rsion]\t\t"
+-      \ end="\n\ze\n:ve\[rsion] {nr}"
+-      \ contains=helpHyperTextEntry,helpHyperTextJump,helpOption
+-
+-" Additionally load a language-specific syntax file "help_ab.vim".
+-let s:i = match(expand("%"), '\.\a\ax$')
+-if s:i > 0
+-  exe "runtime syntax/help_" . strpart(expand("%"), s:i + 1, 2) . ".vim"
+-endif
+-unlet s:i
+-
+-syn sync minlines=40
+-
+-" Define the default highlighting.
+-" Only used when an item doesn't have highlighting yet
+-hi def link helpIgnore		Ignore
+-hi def link helpHyperTextJump	Identifier
+-hi def link helpBar		Ignore
+-hi def link helpBacktick	Ignore
+-hi def link helpStar		Ignore
+-hi def link helpHyperTextEntry	String
+-hi def link helpHeadline	Statement
+-hi def link helpHeader		PreProc
+-hi def link helpSectionDelim	PreProc
+-hi def link helpVim		Identifier
+-hi def link helpCommand		Comment
+-hi def link helpExample		Comment
+-hi def link helpOption		Type
+-hi def link helpNotVi		Special
+-hi def link helpSpecial		Special
+-hi def link helpNote		Todo
+-hi def link helpWarning		Todo
+-hi def link helpDeprecated	Todo
+-
+-hi def link helpComment		Comment
+-hi def link helpConstant	Constant
+-hi def link helpString		String
+-hi def link helpCharacter	Character
+-hi def link helpNumber		Number
+-hi def link helpBoolean		Boolean
+-hi def link helpRegexp		Regexp
+-hi def link helpFloat		Float
+-hi def link helpIdentifier	Identifier
+-hi def link helpFunction	Function
+-hi def link helpStatement	Statement
+-hi def link helpConditional	Conditional
+-hi def link helpRepeat		Repeat
+-hi def link helpLabel		Label
+-hi def link helpOperator	Operator
+-hi def link helpKeyword		Keyword
+-hi def link helpException	Exception
+-hi def link helpPreProc		PreProc
+-hi def link helpInclude		Include
+-hi def link helpDefine		Define
+-hi def link helpMacro		Macro
+-hi def link helpPreCondit	PreCondit
+-hi def link helpType		Type
+-hi def link helpStorageClass	StorageClass
+-hi def link helpStructure	Structure
+-hi def link helpTypedef		Typedef
+-hi def link helpSpecialChar	SpecialChar
+-hi def link helpTag		Tag
+-hi def link helpDelimiter	Delimiter
+-hi def link helpSpecialComment	SpecialComment
+-hi def link helpDebug		Debug
+-hi def link helpUnderlined	Underlined
+-hi def link helpBold		Bold
+-hi def link helpItalic		Italic
+-hi def link helpBoldItalic	BoldItalic
+-hi def link helpError		Error
+-hi def link helpTodo		Todo
+-hi def link helpURL		String
+-hi def link helpDiffAdded	Added
+-hi def link helpDiffChanged	Changed
+-hi def link helpDiffRemoved	Removed
+-
+-if has('textprop') && expand('%:p') =~? '[/\\]doc[/\\]syntax.\(txt\|\a\ax\)$'
+-  " highlight groups with their respective color
+-  import 'dist/vimhelp.vim'
+-  call vimhelp.HighlightGroups()
+-endif
+-
+-let b:current_syntax = "help"
+-
+-let &cpo = s:cpo_save
++syn sync minlines=1 maxlines=500
++" Plain prose resets state. A marker overrides that reset for its example.
++syn include @x68HelpCode syntax/helpcode.vim
++unlet! b:current_syntax
++syn region helpExample matchgroup=helpIgnore start=/>\%(\%(^\| \)>\)\@2<=[a-z0-9]*$/ end=/^[^ \t]/me=e-1 end=/^</ contains=@x68HelpCode keepend
++syn sync match x68HelpEnd grouphere NONE "^[^ \t]"
++syn sync match x68HelpStart grouphere helpExample ">\%(\%(^\| \)>\)\@2<=[a-z0-9]*$"
++syn match helpHyperTextJump "|\%(\\|\)\@2<![#-)!+-~]\+|" contains=helpBar
++syn match helpHyperTextEntry "\*[#-)!+-~]\+\*\ze\%(\s\|$\)" contains=helpStar
++syn match helpBar contained "|"
++syn match helpStar contained "\*"
++syn match helpOption "'[a-z][a-z0-9_]\+'"
++syn match helpCommand "`[^`]\+`"
++syn match helpHeader "^.*\ze\~$"
++" A global keyword table makes the engine tokenize every word in prose,
++" even for contained example keywords. Use bounded matches instead.
++syn case ignore
++syn match helpNote "\<notes\=\>"
++syn match helpWarning "\<warning:\="
++syn match helpWarning "\<deprecated:\="
++syn case match
++" The native default text palette makes ANSI blue (Comment) invisible.
++" Use the visible header color for examples, commands and example comments.
++hi def link helpHeadline Statement
++hi def link helpSectionDelim PreProc
++hi def link helpExample PreProc
++hi def link helpIgnore Ignore
++hi def link helpHyperTextJump Identifier
++hi def link helpHyperTextEntry String
++hi def link helpBar Ignore
++hi def link helpStar Ignore
++hi def link helpOption Type
++hi def link helpCommand PreProc
++hi def link helpHeader PreProc
++hi def link helpNote Todo
++hi def link helpWarning Todo
++hi def link helpSpecial Special
++hi def link helpURL String
++let b:current_syntax='help'
++let &cpo=s:cpo_save
+ unlet s:cpo_save
+-" vim: ts=8 sw=2
+--- /dev/null
++++ human68k/runtime/syntax/helpcode.vim
+@@ -0,0 +1,14 @@
++" Human68k help examples: bounded, highlighting for 10 MHz MC68000.
++if exists('b:current_syntax')
++  finish
++endif
++syn match x68HelpStatement "^\s*\zs[a-zA-Z_]\w*"
++syn match x68HelpNumber "\<\d\+\>"
++syn region x68HelpString start=+'+ skip=+''+ end=+'+ oneline
++syn region x68HelpString start=+"+ skip=+\\[\\"]+ end=+"+ oneline
++syn match x68HelpComment +^\s*["#].*$+
++hi def link x68HelpStatement Statement
++hi def link x68HelpNumber Number
++hi def link x68HelpString String
++hi def link x68HelpComment PreProc
++let b:current_syntax='helpcode'
+--- upstream/runtime/filetype.vim
++++ human68k/runtime/filetype.vim
+@@ -62,7 +62,7 @@
+ 	\| endif
+ 
+ " Detect by name
+-au BufNewFile,BufRead *				call dist#ft#DetectFromName()
++au BufNewFile,BufRead *				if !did_filetype() | call dist#ft#DetectFromName() | endif
+ 
+ " Abaqus or Trasys
+ au BufNewFile,BufRead *.inp			call dist#ft#Check_inp()
+@@ -1269,7 +1269,7 @@
+ au BufNewFile,BufRead *.zsql			call dist#ft#SQL()
+ 
+ " Detect by extension
+-au BufNewFile,BufRead *				call dist#ft#DetectFromExt()
++au BufNewFile,BufRead *				if !did_filetype() | call dist#ft#DetectFromExt() | endif
+ augroup END
+ 
+ 

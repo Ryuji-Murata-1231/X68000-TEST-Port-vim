@@ -1,0 +1,70 @@
+[0m[H[2J[>5l[24;1H"test_lambda.vim" [unix] 397L, 8898B10:33 Executing Test_closure_counter()
+10:34 Executing Test_closure_error()
+10:34 Executing Test_closure_refcount()
+10:34 Executing Test_closure_unlet()
+10:34 Executing Test_lamba_compiled_linebreak()
+10:35 Executing Test_lambda_call_lambda_from_lambda()
+10:35 Executing Test_lambda_capture_by_reference()
+10:35 Executing Test_lambda_circular_reference()
+10:35 Executing Test_lambda_circular_reference_within_ram()
+10:39 Executing Test_lambda_closure_counter()
+10:39 Executing Test_lambda_combination()
+10:39 Executing Test_lambda_delfunc()
+
+[1m[37m[41mError detected while processing command line..script J:/src6/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[681]..function RunTheTest[65]..Test_lambda_delfunc:[0m
+[33mline   10:[0m
+[1m[37m[41mE933: Function was deleted: <lambda>104110:40 Executing Test_lambda_do_not_share_local_variable()
+10:40 Executing Test_lambda_error()
+[0m[24;1H[K[24;1H
+[1m[37m[41mError detected while processing command line..script J:/src6/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[681]..function RunTheTest[65]..Test_lambda_error:[0m
+[33mline    2:[0m
+[1m[37m[41mE451: Expected }: [0m
+[1m[37m[41mE451: Expected }: 10:40 Executing Test_lambda_fails()
+[0m[24;1H[K[24;1H
+[1m[37m[41mError detected while processing command line..script J:/src6/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[681]..function RunTheTest[65]..Test_lambda_fails:[0m
+[33mline    2:[0m
+[1m[37m[41mE853: Duplicate argument name: a[0m
+[1m[37m[41mE15: Invalid expression: ", a"[0m
+[1m[37m[41mE15: Invalid expression: ", a"[0m[24;1H[K[24;1H
+[33mline    3:[0m
+[1m[37m[41mE451: Expected }: )}(1, 2)[0m[24;1H[K[24;1H
+[33mline    4:[0m
+[1m[37m[41mE107: Missing parentheses: lambda[0m
+0
+[33mline    6:[0m
+[1m[37m[41mE110: Missing ')'[0m
+[33mline    7:[0m
+[1m[37m[41mE1275: String or function required for ->(expr)[0m
+[33mline    8:[0m
+[1m[37m[41mE1275: String or function required for ->(expr)[0m
+[33mline    9:[0m
+[1m[37m[41mE1275: String or function required for ->(expr)[0m
+[33mline   10:[0m
+[1m[37m[41mE121: Undefined variable: xxx[0m
+[1m[37m[41mE1275: String or function required for ->(expr)10:40 Executing Test_lambda_feature()
+10:40 Executing Test_lambda_refer_local_variable_from_other_scope()
+10:41 Executing Test_lambda_scope()
+[0m
+[1m[37m[41mError detected while processing command line..script J:/src6/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[681]..function RunTheTest[65]..Test_lambda_scope[14]..<lambda>1048:[0m
+[33mline    1:[0m
+[1m[37m[41mE121: Undefined variable: c[0m
+[1m[37m[41mE121: Undefined variable: c10:41 Executing Test_lambda_share_scope()
+10:41 Executing Test_lambda_side_effect()
+10:41 Executing Test_lambda_vim9cmd_linebreak()
+[>5h10:42 Executing Test_lambda_with_a_var()
+10:42 Executing Test_lambda_with_filter()
+10:42 Executing Test_lambda_with_index()
+10:42 Executing Test_lambda_with_map()
+10:42 Executing Test_lambda_with_partial()
+10:43 Executing Test_lambda_with_sort()
+10:43 Executing Test_lambda_with_timer()
+[0m
+[>5l1[>5h
+[>5l2[>5h10:43 Executing Test_named_function_closure()
+10:43 Executing Test_not_lamda()
+[>5l"test_lambda.res" [New][24;19H[K[24;19H[New] 0L, 0B written
+[34m^[[0m[1mExecuted 30 tests[24;47Hin  11.080000 seconds[34m^[[0m[0m"messages" [New][24;18H[K[24;12H[K[24;12H[New] 36L, 2529B written[>5h[0m

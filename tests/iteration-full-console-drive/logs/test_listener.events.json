@@ -1,0 +1,418 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_redraw_remove_in_callback()",
+      "Test_listening()",
+      "Test_no_change_for_empty_undo()",
+      "Test_listener_undo_line_number()",
+      "Test_listener_blockwise_paste()",
+      "Test_listening_other_buf()",
+      "Test_a_callback_may_not_add_a_listener()",
+      "Test_new_listener_does_not_receive_ood_changes()",
+      "Test_listener_cleared_newbuf()",
+      "Test_listener_garbage_collect()",
+      "Test_listener_args()",
+      "Test_listener_caches_buffer_line()",
+      "Test_change_list_is_locked()",
+      "Test_redraw_listening()",
+      "Test_remove_one_listener_in_callback()",
+      "Test_callbacks_do_not_recurse()",
+      "Test_listener_text_unbuffered()",
+      "Test_remove_listener_in_callback()",
+      "Test_redraw_listener_partial()",
+      "Test_listener_text_join()",
+      "Test_clean_up_after_last_listener_removed()",
+      "Test_col_after_deletion_moved_cur()",
+      "Test_listener_add_one_arg_vim9()",
+      "Test_changes_can_be_unbuffered()",
+      "Test_listener_options_argument()",
+      "Test_redraw_no_redraw()",
+      "Test_listener_text()",
+      "Test_listener_text_size_limit()",
+      "Test_listener_text_whole_buffer()",
+      "Test_listener_no_text_by_default()",
+      "Test_listener_add_in_sandbox()",
+      "Test_listener_undo_delete_all()",
+      "Test_change_list_is_locked_unbuffered()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_a_callback_may_not_add_a_listener()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_a_callback_may_not_add_a_listener()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_callbacks_do_not_recurse()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_callbacks_do_not_recurse()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_change_list_is_locked()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_change_list_is_locked()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_change_list_is_locked_unbuffered()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_change_list_is_locked_unbuffered()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_changes_can_be_unbuffered()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_changes_can_be_unbuffered()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_clean_up_after_last_listener_removed()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_clean_up_after_last_listener_removed()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_col_after_deletion_moved_cur()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_col_after_deletion_moved_cur()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_listener_add_in_sandbox()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_listener_add_in_sandbox()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_listener_add_one_arg_vim9()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_listener_add_one_arg_vim9()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_listener_args()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_listener_args()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_listener_blockwise_paste()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_listener_blockwise_paste()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_listener_caches_buffer_line()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_listener_caches_buffer_line()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_listener_cleared_newbuf()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_listener_cleared_newbuf()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_listener_garbage_collect()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_listener_garbage_collect()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_listener_no_text_by_default()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_listener_no_text_by_default()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_listener_options_argument()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_listener_options_argument()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_listener_text()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_listener_text()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_listener_text_join()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_listener_text_join()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_listener_text_size_limit()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_listener_text_size_limit(): The test simultaneously holds a 5 MiB input, buffer/undo and listener text copies in addition to Vim; this exceeds the supported 12 MiB machine",
+    "test": "Test_listener_text_size_limit()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_listener_text_unbuffered()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_listener_text_unbuffered()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_listener_text_whole_buffer()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_listener_text_whole_buffer()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_listener_undo_delete_all()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_listener_undo_delete_all()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_listener_undo_line_number()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_listener_undo_line_number()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_listening()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_listening()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_listening_other_buf()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_listening_other_buf()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_new_listener_does_not_receive_ood_changes()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_new_listener_does_not_receive_ood_changes()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_no_change_for_empty_undo()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_no_change_for_empty_undo()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_redraw_listener_partial()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_redraw_listener_partial()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_redraw_listening()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_redraw_listening(): cannot run Vim in a terminal window",
+    "test": "Test_redraw_listening()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_redraw_no_redraw()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_redraw_no_redraw(): cannot run Vim in a terminal window",
+    "test": "Test_redraw_no_redraw()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_redraw_remove_in_callback()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_redraw_remove_in_callback(): cannot run Vim in a terminal window",
+    "test": "Test_redraw_remove_in_callback()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_remove_listener_in_callback()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_remove_listener_in_callback()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_remove_one_listener_in_callback()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_remove_one_listener_in_callback()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 0,
+    "pending_errors": [],
+    "done": 33,
+    "skipped": [
+      "SKIPPED Test_listener_text_size_limit(): The test simultaneously holds a 5 MiB input, buffer/undo and listener text copies in addition to Vim; this exceeds the supported 12 MiB machine",
+      "SKIPPED Test_redraw_listening(): cannot run Vim in a terminal window",
+      "SKIPPED Test_redraw_no_redraw(): cannot run Vim in a terminal window",
+      "SKIPPED Test_redraw_remove_in_callback(): cannot run Vim in a terminal window"
+    ],
+    "errors": [],
+    "event": "finish"
+  }
+]

@@ -1,0 +1,220 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_netrw_parse_regular_usernames()",
+      "Test_netrw_a_empty_buffer_fastpath_wipe()",
+      "Test_netrw_FileUrlEdit_pipe_injection()",
+      "Test_netrw_open_no_dir_arg()",
+      "Test_netrw_forward_slashes()",
+      "Test_netrw_mkdir_powershell()",
+      "Test_netrw_dircopy_rename_default()",
+      "Test_netrw_parse_ssh_config_entries()",
+      "Test_netrw_RFC2396()",
+      "Test_netrw_mkdir_default()",
+      "Test_netrw_unmark_all()",
+      "Test_netrw_dircopy_default()",
+      "Test_netrw_NetrwMaps_CR_dirname()",
+      "Test_netrw_dircopy_pwsh()",
+      "Test_netrw_bookmark_marked_file()",
+      "Test_netrw_tempfile_suffix_injection()",
+      "Test_netrw_injection()",
+      "Test_netrw_markings_match_pattern_rebuild()",
+      "Test_netrw_filecopy_pwsh()",
+      "Test_netrw_filemove_powershell()",
+      "Test_netrw_check_UNC_paths()",
+      "Test_netrw_Home_tilde()",
+      "Test_netrw_hostname()",
+      "Test_netrw_filecopy_powershell()",
+      "Test_netrw_obtain_local()",
+      "Test_netrw_dircopy_rename_powershell()",
+      "Test_netrw_filemove_pwsh()",
+      "Test_netrw_bookmark_goto_delete_prompt()",
+      "Test_netrw_dircopy_rename_pwsh()",
+      "Test_netrw_mf_command_injection()",
+      "Test_netrw_home_setting()",
+      "Test_netrw_local_rm_injection()",
+      "Test_netrw_dircopy_powershell()",
+      "Test_netrw_mkdir_pwsh()",
+      "Test_netrw_obtain_reject_evil_hostname()",
+      "Test_netrw_lcd_failure()",
+      "Test_netrw_filemove_default()",
+      "Test_netrw_reject_evil_hostname()",
+      "Test_netrw_filecopy_default()",
+      "Test_netrw_parse_special_char_user()",
+      "Test_netrw_parse_remote_simple()",
+      "Test_netrw_open_backslash_file()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_netrw_mkdir_powershell()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_netrw_mkdir_powershell(): powershell desktop is missing",
+    "test": "Test_netrw_mkdir_powershell()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_mkdir_pwsh()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_netrw_mkdir_pwsh(): powershell core is missing",
+    "test": "Test_netrw_mkdir_pwsh()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_obtain_local()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_netrw_obtain_local()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_netrw_obtain_local(): Vim(call):E484: Can't open file Xobtainfile @ command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_netrw_obtain_local, line 10"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_obtain_reject_evil_hostname()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_netrw_obtain_reject_evil_hostname()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_open_backslash_file()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_netrw_open_backslash_file(): only works on Unix",
+    "test": "Test_netrw_open_backslash_file()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_open_no_dir_arg()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_netrw_open_no_dir_arg()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_netrw_open_no_dir_arg line 6: Expected 'E:/X68_DEV/projects/vim/t/src3/testdir/v982050/0/' but got 'E:/X68_DEV/projects/vim/t/src3/testdir/'"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_parse_regular_usernames()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_netrw_parse_regular_usernames()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_parse_remote_simple()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_netrw_parse_remote_simple()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_parse_special_char_user()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_netrw_parse_special_char_user()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_parse_ssh_config_entries()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_netrw_parse_ssh_config_entries()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_reject_evil_hostname()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_netrw_reject_evil_hostname()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_netrw_reject_evil_hostname line 3: Pattern 'Rejecting invalid hostname' does not match 'No matching autocommands: BufReadPost scp://x;touch\\\\ RCE;x/dir/'"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_tempfile_suffix_injection()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_netrw_tempfile_suffix_injection(): only works on Unix",
+    "test": "Test_netrw_tempfile_suffix_injection()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_unmark_all()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_netrw_unmark_all()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 3,
+    "pending_errors": [],
+    "done": 13,
+    "skipped": [
+      "SKIPPED Test_netrw_mkdir_powershell(): powershell desktop is missing",
+      "SKIPPED Test_netrw_mkdir_pwsh(): powershell core is missing",
+      "SKIPPED Test_netrw_open_backslash_file(): only works on Unix",
+      "SKIPPED Test_netrw_tempfile_suffix_injection(): only works on Unix"
+    ],
+    "errors": [
+      "Found errors in Test_netrw_obtain_local():",
+      "Caught exception in Test_netrw_obtain_local(): Vim(call):E484: Can't open file Xobtainfile @ command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_netrw_obtain_local, line 10",
+      "Found errors in Test_netrw_open_no_dir_arg():",
+      "command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_netrw_open_no_dir_arg line 6: Expected 'E:/X68_DEV/projects/vim/t/src3/testdir/v982050/0/' but got 'E:/X68_DEV/projects/vim/t/src3/testdir/'",
+      "Found errors in Test_netrw_reject_evil_hostname():",
+      "command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_netrw_reject_evil_hostname line 3: Pattern 'Rejecting invalid hostname' does not match 'No matching autocommands: BufReadPost scp://x;touch\\\\ RCE;x/dir/'"
+    ],
+    "event": "finish"
+  }
+]

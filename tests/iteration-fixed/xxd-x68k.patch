@@ -1,0 +1,24 @@
+--- upstream/xxd.c
++++ x68k/xxd.c
+@@ -164,7 +164,20 @@
+ char osver[] = "";
+ #endif
+ 
+-#if defined(WIN32)
++#if defined(X68K)
++# include <fcntl.h>
++struct x68_fdent { char *name; unsigned int flags; };
++extern struct x68_fdent __fd_list[];
++static FILE *x68_binary(FILE *fp) {
++  __fd_list[fileno(fp)].flags |= O_BINARY;
++  return fp;
++}
++# define BIN_READ(dummy) "rb"
++# define BIN_WRITE(dummy) "wb"
++# define BIN_CREAT(dummy) (O_CREAT|O_BINARY)
++# define BIN_ASSIGN(fp, dummy) x68_binary(fp)
++# define PATH_SEP '/'
++#elif defined(WIN32)
+ # define BIN_READ(yes)  ((yes) ? "rb" : "rt")
+ # define BIN_WRITE(yes) ((yes) ? "wb" : "wt")
+ # define BIN_CREAT(yes) ((yes) ? (O_CREAT|O_BINARY) : O_CREAT)

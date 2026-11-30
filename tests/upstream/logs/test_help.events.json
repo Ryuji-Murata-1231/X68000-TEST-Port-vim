@@ -1,0 +1,258 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_helptag_cmd()",
+      "Test_helpfile_overflow()",
+      "Test_help_restore_snapshot()",
+      "Test_helpclose_errors()",
+      "Test_help_expr()",
+      "Test_help_local_additions()",
+      "Test_help_completion()",
+      "Test_helptag_cmd_readonly()",
+      "Test_help_keyword()",
+      "Test_helptag_navigation()",
+      "Test_help_command_termination()",
+      "Test_help_long_argument()",
+      "Test_help_window_height()",
+      "Test_help_using_visual_match()",
+      "Test_help_errors()",
+      "Test_help_restore_snapshot_split()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_help_command_termination()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_help_command_termination()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_help_command_termination line 3: Pattern '*bar\\\\*' does not match ''",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_help_command_termination line 7: Pattern '*expr-barbar\\\\*' does not match ''",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_help_command_termination line 11: Pattern '*help.txt\\\\*' does not match ''",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_help_command_termination line 15: Pattern '*bar\\\\*' does not match ''",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_help_command_termination line 21: Pattern '*expr-barbar\\\\*' does not match ''"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_help_completion()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_help_completion()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_help_errors()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_help_errors()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_help_expr()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_help_expr()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_help_expr line 2: Expected 'eval.txt' but got ''",
+      "Caught exception in Test_help_expr(): Vim(close):E444: Cannot close last window @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_help_expr, line 3"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_help_keyword()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_help_keyword()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_help_keyword line 5: Pattern '^Visual mode' does not match '  Visual '",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_help_keyword line 6: Expected 'help' but got ''",
+      "Caught exception in Test_help_keyword(): Vim(close):E37: No write since last change (add ! to override) @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_help_keyword, line 7"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_help_local_additions()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_help_local_additions()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_help_local_additions(): Vim(call):E482: Can't create file Xruntime/doc/mydoc.txt @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_help_local_additions, line 2"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_help_long_argument()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_help_long_argument()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_help_restore_snapshot()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_help_restore_snapshot()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_help_restore_snapshot_split()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_help_restore_snapshot_split()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_help_using_visual_match()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_help_using_visual_match()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_help_window_height()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_help_window_height()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_help_window_height line 5: Expected 14 but got 23",
+      "Caught exception in Test_help_window_height(): Vim(close):E444: Cannot close last window @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_help_window_height, line 7"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_helpclose_errors()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_helpclose_errors()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_helpfile_overflow()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_helpfile_overflow()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_helptag_cmd()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_helptag_cmd()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_helptag_cmd(): Vim(call):E482: Can't create file Xtagdir/a/doc/sample.txt @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_helptag_cmd, line 6"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_helptag_cmd_readonly()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_helptag_cmd_readonly()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_helptag_cmd_readonly(): Vim(elseif):E282: Cannot read from \"E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/v968528/0\" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_helptag_cmd_readonly[2]..CheckNotRoot[1]..IsRoot, line 3"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_helptag_navigation()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_helptag_navigation()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_helptag_navigation(): Vim(call):E482: Can't create file E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/v968528/1/test.txt @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_helptag_navigation, line 4"
+    ],
+    "event": "end"
+  },
+  {
+    "fail": 8,
+    "pending_errors": [],
+    "done": 16,
+    "skipped": [],
+    "errors": [
+      "Found errors in Test_help_command_termination():",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_help_command_termination line 3: Pattern '*bar\\\\*' does not match ''",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_help_command_termination line 7: Pattern '*expr-barbar\\\\*' does not match ''",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_help_command_termination line 11: Pattern '*help.txt\\\\*' does not match ''",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_help_command_termination line 15: Pattern '*bar\\\\*' does not match ''",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_help_command_termination line 21: Pattern '*expr-barbar\\\\*' does not match ''",
+      "Found errors in Test_help_expr():",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_help_expr line 2: Expected 'eval.txt' but got ''",
+      "Caught exception in Test_help_expr(): Vim(close):E444: Cannot close last window @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_help_expr, line 3",
+      "Found errors in Test_help_keyword():",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_help_keyword line 5: Pattern '^Visual mode' does not match '  Visual '",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_help_keyword line 6: Expected 'help' but got ''",
+      "Caught exception in Test_help_keyword(): Vim(close):E37: No write since last change (add ! to override) @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_help_keyword, line 7",
+      "Found errors in Test_help_local_additions():",
+      "Caught exception in Test_help_local_additions(): Vim(call):E482: Can't create file Xruntime/doc/mydoc.txt @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_help_local_additions, line 2",
+      "Found errors in Test_help_window_height():",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_help_window_height line 5: Expected 14 but got 23",
+      "Caught exception in Test_help_window_height(): Vim(close):E444: Cannot close last window @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_help_window_height, line 7",
+      "Found errors in Test_helptag_cmd():",
+      "Caught exception in Test_helptag_cmd(): Vim(call):E482: Can't create file Xtagdir/a/doc/sample.txt @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_helptag_cmd, line 6",
+      "Found errors in Test_helptag_cmd_readonly():",
+      "Caught exception in Test_helptag_cmd_readonly(): Vim(elseif):E282: Cannot read from \"E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/v968528/0\" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_helptag_cmd_readonly[2]..CheckNotRoot[1]..IsRoot, line 3",
+      "Found errors in Test_helptag_navigation():",
+      "Caught exception in Test_helptag_navigation(): Vim(call):E482: Can't create file E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/v968528/1/test.txt @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_helptag_navigation, line 4"
+    ],
+    "event": "finish"
+  }
+]

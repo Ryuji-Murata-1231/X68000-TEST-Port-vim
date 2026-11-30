@@ -1,0 +1,608 @@
+
+
+From test_vim9_builtin.vim:
+Test_InternalFuncRetType() matches $TEST_SKIP_PAT
+Test_abs() matches $TEST_SKIP_PAT
+Test_add() matches $TEST_SKIP_PAT
+Test_add_blob() matches $TEST_SKIP_PAT
+Test_add_const() matches $TEST_SKIP_PAT
+Test_add_list() matches $TEST_SKIP_PAT
+Test_and() matches $TEST_SKIP_PAT
+Test_append() matches $TEST_SKIP_PAT
+Test_appendbufline() matches $TEST_SKIP_PAT
+Test_argc() matches $TEST_SKIP_PAT
+Test_arglistid() matches $TEST_SKIP_PAT
+Test_argv() matches $TEST_SKIP_PAT
+Test_assert_beeps() matches $TEST_SKIP_PAT
+Test_assert_equalfile() matches $TEST_SKIP_PAT
+Test_assert_exception() matches $TEST_SKIP_PAT
+Test_assert_fails() matches $TEST_SKIP_PAT
+Test_assert_inrange() matches $TEST_SKIP_PAT
+Test_assert_match() matches $TEST_SKIP_PAT
+Test_assert_nobeep() matches $TEST_SKIP_PAT
+Test_assert_notmatch() matches $TEST_SKIP_PAT
+Test_assert_report() matches $TEST_SKIP_PAT
+Test_autocmd_add() matches $TEST_SKIP_PAT
+Test_autocmd_delete() matches $TEST_SKIP_PAT
+Test_autocmd_get() matches $TEST_SKIP_PAT
+Test_balloon_show() matches $TEST_SKIP_PAT
+Test_balloon_split() matches $TEST_SKIP_PAT
+Test_blob2list() matches $TEST_SKIP_PAT
+Test_blob2str() matches $TEST_SKIP_PAT
+Test_browse() matches $TEST_SKIP_PAT
+Test_browsedir() matches $TEST_SKIP_PAT
+Test_bufadd() matches $TEST_SKIP_PAT
+Test_bufexists() matches $TEST_SKIP_PAT
+Test_buflisted() matches $TEST_SKIP_PAT
+Test_bufload() matches $TEST_SKIP_PAT
+Test_bufloaded() matches $TEST_SKIP_PAT
+Test_bufname() matches $TEST_SKIP_PAT
+Test_bufnr() matches $TEST_SKIP_PAT
+Test_bufwinid() matches $TEST_SKIP_PAT
+Test_bufwinnr() matches $TEST_SKIP_PAT
+Test_byte2line() matches $TEST_SKIP_PAT
+Test_byteidx() matches $TEST_SKIP_PAT
+Test_byteidxcomp() matches $TEST_SKIP_PAT
+Test_call_call() matches $TEST_SKIP_PAT
+Test_call_imports() matches $TEST_SKIP_PAT
+Test_ch_canread() matches $TEST_SKIP_PAT
+Test_ch_close() matches $TEST_SKIP_PAT
+Test_ch_close_in() matches $TEST_SKIP_PAT
+Test_ch_evalexpr() matches $TEST_SKIP_PAT
+Test_ch_evalraw() matches $TEST_SKIP_PAT
+Test_ch_getbufnr() matches $TEST_SKIP_PAT
+Test_ch_getjob() matches $TEST_SKIP_PAT
+Test_ch_info() matches $TEST_SKIP_PAT
+Test_ch_log() matches $TEST_SKIP_PAT
+Test_ch_logfile() matches $TEST_SKIP_PAT
+Test_ch_open() matches $TEST_SKIP_PAT
+Test_ch_read() matches $TEST_SKIP_PAT
+Test_ch_readblob() matches $TEST_SKIP_PAT
+Test_ch_readraw() matches $TEST_SKIP_PAT
+Test_ch_sendexpr() matches $TEST_SKIP_PAT
+Test_ch_sendraw() matches $TEST_SKIP_PAT
+Test_ch_setoptions() matches $TEST_SKIP_PAT
+Test_ch_status() matches $TEST_SKIP_PAT
+Test_char2nr() matches $TEST_SKIP_PAT
+Test_charclass() matches $TEST_SKIP_PAT
+Test_charcol() matches $TEST_SKIP_PAT
+Test_charidx() matches $TEST_SKIP_PAT
+Test_chdir() matches $TEST_SKIP_PAT
+Test_cindent() matches $TEST_SKIP_PAT
+Test_clearmatches() matches $TEST_SKIP_PAT
+Test_col() matches $TEST_SKIP_PAT
+Test_complete() matches $TEST_SKIP_PAT
+Test_complete_add() matches $TEST_SKIP_PAT
+Test_complete_info() matches $TEST_SKIP_PAT
+Test_confirm() matches $TEST_SKIP_PAT
+Test_copy_return_type() matches $TEST_SKIP_PAT
+Test_count() matches $TEST_SKIP_PAT
+Test_cscope_connection() matches $TEST_SKIP_PAT
+Test_cursor() matches $TEST_SKIP_PAT
+Test_debugbreak() matches $TEST_SKIP_PAT
+Test_deepcopy() matches $TEST_SKIP_PAT
+Test_delete() matches $TEST_SKIP_PAT
+Test_deletebufline() matches $TEST_SKIP_PAT
+Test_diff() matches $TEST_SKIP_PAT
+Test_diff_filler() matches $TEST_SKIP_PAT
+Test_diff_hlID() matches $TEST_SKIP_PAT
+Test_digraph_get() matches $TEST_SKIP_PAT
+Test_digraph_getlist() matches $TEST_SKIP_PAT
+Test_digraph_set() matches $TEST_SKIP_PAT
+Test_digraph_setlist() matches $TEST_SKIP_PAT
+Test_echoraw() matches $TEST_SKIP_PAT
+Test_escape() matches $TEST_SKIP_PAT
+Test_eval() matches $TEST_SKIP_PAT
+Test_executable() matches $TEST_SKIP_PAT
+Test_execute() matches $TEST_SKIP_PAT
+Test_exepath() matches $TEST_SKIP_PAT
+Test_exists() matches $TEST_SKIP_PAT
+Test_exists_compiled() matches $TEST_SKIP_PAT
+Test_expand() matches $TEST_SKIP_PAT
+Test_expandcmd() matches $TEST_SKIP_PAT
+Test_extend_arg_types() matches $TEST_SKIP_PAT
+Test_extend_const() matches $TEST_SKIP_PAT
+Test_extend_dict_item_type() matches $TEST_SKIP_PAT
+Test_extend_dict_type_error_unchanged() matches $TEST_SKIP_PAT
+Test_extend_list_item_type() matches $TEST_SKIP_PAT
+Test_extend_return_type() matches $TEST_SKIP_PAT
+Test_extend_with_error_function() matches $TEST_SKIP_PAT
+Test_extendnew() matches $TEST_SKIP_PAT
+Test_feedkeys() matches $TEST_SKIP_PAT
+Test_filereadable() matches $TEST_SKIP_PAT
+Test_filewritable() matches $TEST_SKIP_PAT
+Test_filter() matches $TEST_SKIP_PAT
+Test_filter_const() matches $TEST_SKIP_PAT
+Test_filter_missing_argument() matches $TEST_SKIP_PAT
+Test_filter_return_type() matches $TEST_SKIP_PAT
+Test_filter_wrong_dict_key_type() matches $TEST_SKIP_PAT
+Test_finddir() matches $TEST_SKIP_PAT
+Test_findfile() matches $TEST_SKIP_PAT
+Test_flatten() matches $TEST_SKIP_PAT
+Test_flattennew() matches $TEST_SKIP_PAT
+Test_float_funcs_args() matches $TEST_SKIP_PAT
+Test_fnameescape() matches $TEST_SKIP_PAT
+Test_fnamemodify() matches $TEST_SKIP_PAT
+Test_foldclosed() matches $TEST_SKIP_PAT
+Test_foldclosedend() matches $TEST_SKIP_PAT
+Test_foldlevel() matches $TEST_SKIP_PAT
+Test_foldtextresult() matches $TEST_SKIP_PAT
+Test_foreach() matches $TEST_SKIP_PAT
+Test_fullcommand() matches $TEST_SKIP_PAT
+Test_funcref() matches $TEST_SKIP_PAT
+Test_function() matches $TEST_SKIP_PAT
+Test_garbagecollect() matches $TEST_SKIP_PAT
+Test_get() matches $TEST_SKIP_PAT
+Test_getbufinfo() matches $TEST_SKIP_PAT
+Test_getbufline() matches $TEST_SKIP_PAT
+Test_getbufvar() matches $TEST_SKIP_PAT
+Test_getchangelist() matches $TEST_SKIP_PAT
+Test_getchar() matches $TEST_SKIP_PAT
+Test_getcharpos() matches $TEST_SKIP_PAT
+Test_getcharstr() matches $TEST_SKIP_PAT
+Test_getcompletion() matches $TEST_SKIP_PAT
+Test_getcurpos() matches $TEST_SKIP_PAT
+Test_getcursorcharpos() matches $TEST_SKIP_PAT
+Test_getcwd() matches $TEST_SKIP_PAT
+Test_getenv() matches $TEST_SKIP_PAT
+Test_getfontname() matches $TEST_SKIP_PAT
+Test_getfperm() matches $TEST_SKIP_PAT
+Test_getfsize() matches $TEST_SKIP_PAT
+Test_getftime() matches $TEST_SKIP_PAT
+Test_getftype() matches $TEST_SKIP_PAT
+Test_getjumplist() matches $TEST_SKIP_PAT
+Test_getline() matches $TEST_SKIP_PAT
+Test_getloclist() matches $TEST_SKIP_PAT
+Test_getloclist_return_type() matches $TEST_SKIP_PAT
+Test_getmarklist() matches $TEST_SKIP_PAT
+Test_getmatches() matches $TEST_SKIP_PAT
+Test_getpos() matches $TEST_SKIP_PAT
+Test_getqflist() matches $TEST_SKIP_PAT
+Test_getqflist_return_type() matches $TEST_SKIP_PAT
+Test_getreg() matches $TEST_SKIP_PAT
+Test_getreg_return_type() matches $TEST_SKIP_PAT
+Test_getreginfo() matches $TEST_SKIP_PAT
+Test_getregion() matches $TEST_SKIP_PAT
+Test_getregionpos() matches $TEST_SKIP_PAT
+Test_getregtype() matches $TEST_SKIP_PAT
+Test_getscriptinfo() matches $TEST_SKIP_PAT
+Test_gettabinfo() matches $TEST_SKIP_PAT
+Test_gettabvar() matches $TEST_SKIP_PAT
+Test_gettabwinvar() matches $TEST_SKIP_PAT
+Test_gettagstack() matches $TEST_SKIP_PAT
+Test_gettext() matches $TEST_SKIP_PAT
+Test_getwininfo() matches $TEST_SKIP_PAT
+Test_getwinpos() matches $TEST_SKIP_PAT
+Test_getwinvar() matches $TEST_SKIP_PAT
+Test_glob() matches $TEST_SKIP_PAT
+Test_glob2regpat() matches $TEST_SKIP_PAT
+Test_globpath() matches $TEST_SKIP_PAT
+Test_has() matches $TEST_SKIP_PAT
+Test_has_key() matches $TEST_SKIP_PAT
+Test_haslocaldir() matches $TEST_SKIP_PAT
+Test_hasmapto() matches $TEST_SKIP_PAT
+Test_histadd() matches $TEST_SKIP_PAT
+Test_histdel() matches $TEST_SKIP_PAT
+Test_histget() matches $TEST_SKIP_PAT
+Test_histnr() matches $TEST_SKIP_PAT
+Test_hlID() matches $TEST_SKIP_PAT
+Test_hlexists() matches $TEST_SKIP_PAT
+Test_hlget() matches $TEST_SKIP_PAT
+Test_hlset() matches $TEST_SKIP_PAT
+Test_iconv() matches $TEST_SKIP_PAT
+Test_indent() matches $TEST_SKIP_PAT
+Test_index() matches $TEST_SKIP_PAT
+Test_indexof() matches $TEST_SKIP_PAT
+Test_input() matches $TEST_SKIP_PAT
+Test_inputdialog() matches $TEST_SKIP_PAT
+Test_inputlist() matches $TEST_SKIP_PAT
+Test_inputsecret() matches $TEST_SKIP_PAT
+Test_insert() matches $TEST_SKIP_PAT
+Test_instanceof() matches $TEST_SKIP_PAT
+Test_internalfunc_arg_error() matches $TEST_SKIP_PAT
+Test_invert() matches $TEST_SKIP_PAT
+Test_isdirectory() matches $TEST_SKIP_PAT
+Test_islocked() matches $TEST_SKIP_PAT
+Test_items() matches $TEST_SKIP_PAT
+Test_job_getchannel() matches $TEST_SKIP_PAT
+Test_job_info() matches $TEST_SKIP_PAT
+Test_job_setoptions() matches $TEST_SKIP_PAT
+Test_job_status() matches $TEST_SKIP_PAT
+Test_job_stop() matches $TEST_SKIP_PAT
+Test_join() matches $TEST_SKIP_PAT
+Test_js_decode() matches $TEST_SKIP_PAT
+Test_json_decode() matches $TEST_SKIP_PAT
+Test_keys() matches $TEST_SKIP_PAT
+Test_keys_return_type() matches $TEST_SKIP_PAT
+Test_len() matches $TEST_SKIP_PAT
+Test_libcall() matches $TEST_SKIP_PAT
+Test_libcallnr() matches $TEST_SKIP_PAT
+Test_line() matches $TEST_SKIP_PAT
+Test_line2byte() matches $TEST_SKIP_PAT
+Test_lispindent() matches $TEST_SKIP_PAT
+Test_list2blob() matches $TEST_SKIP_PAT
+Test_list2str() matches $TEST_SKIP_PAT
+Test_list2str_str2list_utf8() matches $TEST_SKIP_PAT
+Test_listener_add() matches $TEST_SKIP_PAT
+Test_listener_flush() matches $TEST_SKIP_PAT
+Test_listener_remove() matches $TEST_SKIP_PAT
+Test_luaeval() matches $TEST_SKIP_PAT
+Test_map() matches $TEST_SKIP_PAT
+Test_map_const() matches $TEST_SKIP_PAT
+Test_map_failure() matches $TEST_SKIP_PAT
+Test_map_function_arg() matches $TEST_SKIP_PAT
+Test_map_item_type() matches $TEST_SKIP_PAT
+Test_map_silent_errmsg() matches $TEST_SKIP_PAT
+Test_maparg() matches $TEST_SKIP_PAT
+Test_maparg_mapset() matches $TEST_SKIP_PAT
+Test_mapcheck() matches $TEST_SKIP_PAT
+Test_mapnew() matches $TEST_SKIP_PAT
+Test_mapset() matches $TEST_SKIP_PAT
+Test_match() matches $TEST_SKIP_PAT
+Test_matchadd() matches $TEST_SKIP_PAT
+Test_matchaddpos() matches $TEST_SKIP_PAT
+Test_matcharg() matches $TEST_SKIP_PAT
+Test_matchdelete() matches $TEST_SKIP_PAT
+Test_matchend() matches $TEST_SKIP_PAT
+Test_matchfuzzy() matches $TEST_SKIP_PAT
+Test_matchfuzzypos() matches $TEST_SKIP_PAT
+Test_matchlist() matches $TEST_SKIP_PAT
+Test_matchstr() matches $TEST_SKIP_PAT
+Test_matchstrpos() matches $TEST_SKIP_PAT
+Test_max() matches $TEST_SKIP_PAT
+Test_menu_info() matches $TEST_SKIP_PAT
+Test_min() matches $TEST_SKIP_PAT
+Test_mkdir() matches $TEST_SKIP_PAT
+Test_mode() matches $TEST_SKIP_PAT
+Test_mzeval() matches $TEST_SKIP_PAT
+Test_nextnonblank() matches $TEST_SKIP_PAT
+Test_nr2char() matches $TEST_SKIP_PAT
+Test_or() matches $TEST_SKIP_PAT
+Test_passing_type_to_builtin() matches $TEST_SKIP_PAT
+Test_pathshorten() matches $TEST_SKIP_PAT
+Test_perleval() matches $TEST_SKIP_PAT
+Test_popup_atcursor() matches $TEST_SKIP_PAT
+Test_popup_beval() matches $TEST_SKIP_PAT
+Test_popup_clear() matches $TEST_SKIP_PAT
+Test_popup_close() matches $TEST_SKIP_PAT
+Test_popup_create() matches $TEST_SKIP_PAT
+Test_popup_dialog() matches $TEST_SKIP_PAT
+Test_popup_filter_menu() matches $TEST_SKIP_PAT
+Test_popup_filter_yesno() matches $TEST_SKIP_PAT
+Test_popup_getoptions() matches $TEST_SKIP_PAT
+Test_popup_getpos() matches $TEST_SKIP_PAT
+Test_popup_hide() matches $TEST_SKIP_PAT
+Test_popup_locate() matches $TEST_SKIP_PAT
+Test_popup_menu() matches $TEST_SKIP_PAT
+Test_popup_move() matches $TEST_SKIP_PAT
+Test_popup_notification() matches $TEST_SKIP_PAT
+Test_popup_setbuf() matches $TEST_SKIP_PAT
+Test_popup_setoptions() matches $TEST_SKIP_PAT
+Test_popup_settext() matches $TEST_SKIP_PAT
+Test_popup_show() matches $TEST_SKIP_PAT
+Test_prevnonblank() matches $TEST_SKIP_PAT
+Test_printf() matches $TEST_SKIP_PAT
+Test_prompt_getprompt() matches $TEST_SKIP_PAT
+Test_prompt_setcallback() matches $TEST_SKIP_PAT
+Test_prompt_setinterrupt() matches $TEST_SKIP_PAT
+Test_prompt_setprompt() matches $TEST_SKIP_PAT
+Test_prop_add() matches $TEST_SKIP_PAT
+Test_prop_add_list() matches $TEST_SKIP_PAT
+Test_prop_clear() matches $TEST_SKIP_PAT
+Test_prop_find() matches $TEST_SKIP_PAT
+Test_prop_list() matches $TEST_SKIP_PAT
+Test_prop_remove() matches $TEST_SKIP_PAT
+Test_prop_type_add() matches $TEST_SKIP_PAT
+Test_prop_type_change() matches $TEST_SKIP_PAT
+Test_prop_type_delete() matches $TEST_SKIP_PAT
+Test_prop_type_get() matches $TEST_SKIP_PAT
+Test_prop_type_list() matches $TEST_SKIP_PAT
+Test_py3eval() matches $TEST_SKIP_PAT
+Test_pyeval() matches $TEST_SKIP_PAT
+Test_pyxeval() matches $TEST_SKIP_PAT
+Test_rand() matches $TEST_SKIP_PAT
+Test_range() matches $TEST_SKIP_PAT
+Test_readblob() matches $TEST_SKIP_PAT
+Test_readdir() matches $TEST_SKIP_PAT
+Test_readdirex() matches $TEST_SKIP_PAT
+Executed Test_readfile()
+Executed Test_redraw_listener_add()
+Executed Test_redraw_listener_remove()
+Executed Test_reduce()
+    Skipped
+Executed Test_reltime()
+    Skipped
+Executed Test_reltimefloat()
+    Skipped
+Executed Test_reltimestr()
+    Skipped
+Executed Test_remote_expr()
+    Skipped
+Executed Test_remote_foreground()
+    Skipped
+Executed Test_remote_peek()
+    Skipped
+Executed Test_remote_read()
+    Skipped
+Executed Test_remote_send()
+    Skipped
+Executed Test_remote_serverlist()
+    Skipped
+Executed Test_remote_startserver()
+Executed Test_remove()
+Executed Test_remove_const()
+Executed Test_remove_literal_list()
+Executed Test_remove_return_type()
+Executed Test_rename()
+Executed Test_repeat()
+Executed Test_resolve()
+Executed Test_reverse()
+Executed Test_reverse_const()
+Executed Test_reverse_return_type()
+    Skipped
+Executed Test_rubyeval()
+Executed Test_screenattr()
+Executed Test_screenchar()
+Executed Test_screenchars()
+Executed Test_screenpos()
+Executed Test_screenstring()
+Executed Test_search()
+Executed Test_searchcount()
+Executed Test_searchdecl()
+Executed Test_searchpair()
+Executed Test_searchpos()
+    Skipped
+Executed Test_server2client()
+Executed Test_set_get_bufline()
+Executed Test_setbufline()
+Executed Test_setbufvar()
+Executed Test_setcellwidths()
+Executed Test_setcharpos()
+Executed Test_setcharsearch()
+Executed Test_setcmdline()
+Executed Test_setcmdpos()
+Executed Test_setcursorcharpos()
+Executed Test_setenv()
+Executed Test_setfperm()
+Executed Test_setline()
+Executed Test_setloclist()
+Executed Test_setmatches()
+Executed Test_setpos()
+Executed Test_setqflist()
+Executed Test_setreg()
+Executed Test_settabvar()
+Executed Test_settabwinvar()
+Executed Test_settagstack()
+Executed Test_setwinvar()
+Executed Test_sha256()
+Executed Test_shellescape()
+Executed Test_shiftwidth()
+Executed Test_sign_define()
+Executed Test_sign_getdefined()
+Executed Test_sign_getplaced()
+Executed Test_sign_jump()
+Executed Test_sign_place()
+Executed Test_sign_placelist()
+Executed Test_sign_undefine()
+Executed Test_sign_unplace()
+Executed Test_sign_unplacelist()
+Executed Test_simplify()
+Executed Test_slice()
+Executed Test_sort_argument()
+Executed Test_sort_compare_func_fails()
+Executed Test_sort_const()
+Executed Test_sort_return_type()
+    Skipped
+Executed Test_sound_playevent()
+    Skipped
+Executed Test_sound_playfile()
+    Skipped
+Executed Test_sound_stop()
+Executed Test_soundfold()
+Executed Test_spellbadword()
+Executed Test_spellsuggest()
+Executed Test_split()
+Executed Test_srand()
+Executed Test_state()
+Executed Test_str2blob()
+Executed Test_str2float()
+Executed Test_str2list()
+Executed Test_str2nr()
+Executed Test_strcharlen()
+Executed Test_strcharpart()
+Executed Test_strchars()
+Executed Test_strdisplaywidth()
+Executed Test_strftime()
+Executed Test_strgetchar()
+Executed Test_stridx()
+Executed Test_strlen()
+Executed Test_strpart()
+    Skipped
+Executed Test_strptime()
+Executed Test_strridx()
+Executed Test_strtrans()
+Executed Test_strutf16len()
+Executed Test_strwidth()
+Executed Test_submatch()
+Executed Test_substitute()
+Executed Test_swapinfo()
+Executed Test_swapname()
+Executed Test_synID()
+Executed Test_synIDattr()
+Executed Test_synIDtrans()
+Executed Test_synconcealed()
+Executed Test_synstack()
+Executed Test_system()
+Executed Test_systemlist()
+Executed Test_tabpagebuflist()
+Executed Test_tabpagenr()
+Executed Test_tabpagewinnr()
+Executed Test_taglist()
+    Skipped
+Executed Test_term_dumpdiff()
+    Skipped
+Executed Test_term_dumpload()
+    Skipped
+Executed Test_term_dumpwrite()
+    Skipped
+Executed Test_term_getaltscreen()
+    Skipped
+Executed Test_term_getansicolors()
+    Skipped
+Executed Test_term_getattr()
+    Skipped
+Executed Test_term_getcursor()
+    Skipped
+Executed Test_term_getjob()
+    Skipped
+Executed Test_term_getline()
+    Skipped
+Executed Test_term_getscrolled()
+    Skipped
+Executed Test_term_getsize()
+    Skipped
+Executed Test_term_getstatus()
+    Skipped
+Executed Test_term_gettitle()
+    Skipped
+Executed Test_term_gettty()
+    Skipped
+Executed Test_term_scrape()
+    Skipped
+Executed Test_term_sendkeys()
+    Skipped
+Executed Test_term_setansicolors()
+    Skipped
+Executed Test_term_setapi()
+    Skipped
+Executed Test_term_setkill()
+    Skipped
+Executed Test_term_setrestore()
+    Skipped
+Executed Test_term_setsize()
+    Skipped
+Executed Test_term_start()
+    Skipped
+Executed Test_term_wait()
+Executed Test_test_alloc_fail()
+Executed Test_test_feedinput()
+Executed Test_test_getvalue()
+    Skipped
+Executed Test_test_gui_event()
+Executed Test_test_ignore_error()
+Executed Test_test_option_not_set()
+Executed Test_test_override()
+Executed Test_test_setmouse()
+Executed Test_test_settime()
+Executed Test_test_srand_seed()
+Executed Test_timer_info()
+Executed Test_timer_pause()
+Executed Test_timer_paused()
+Executed Test_timer_start()
+Executed Test_timer_stop()
+Executed Test_tolower()
+Executed Test_toupper()
+Executed Test_tr()
+Executed Test_trim()
+Executed Test_typed_dict_changed_in_legacy()
+Executed Test_typename()
+Executed Test_undofile()
+Executed Test_uniq()
+Executed Test_uniq_const()
+Executed Test_utf16idx()
+Executed Test_values()
+Executed Test_virtcol()
+Executed Test_visualmode()
+Executed Test_win_execute()
+Executed Test_win_findbuf()
+Executed Test_win_getid()
+Executed Test_win_gettype()
+Executed Test_win_gotoid()
+    Skipped
+Executed Test_win_gotoid_in_mapping()
+Executed Test_win_id2tabwin()
+Executed Test_win_id2win()
+Executed Test_win_screenpos()
+Executed Test_win_splitmove()
+Executed Test_winbufnr()
+Executed Test_winheight()
+Executed Test_winlayout()
+Executed Test_winnr()
+Executed Test_winrestcmd()
+Executed Test_winrestview()
+Executed Test_winsaveview()
+Executed Test_winwidth()
+Executed Test_writefile()
+Executed Test_xor()
+Filtered 304 tests with $TEST_FILTER and $TEST_SKIP_PAT
+Executed 188 tests
+9 FAILED:
+Found errors in Test_spellbadword():
+Caught exception in Test_spellbadword(): Vim(call):E759: Format error in spell file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir7/runtest.vim[646]..function RunTheTest[64]..Test_spellbadword[2]..E:/X68_DEV/projects/vim/t/runtime/spell/en.utf-8.spl
+Found errors in Test_spellsuggest():
+Caught exception in Test_spellsuggest(): Vim(call):E759: Format error in spell file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir7/runtest.vim[646]..function RunTheTest[64]..Test_spellsuggest[4]..E:/X68_DEV/projects/vim/t/runtime/spell/en.utf-8.spl
+Found errors in Test_system():
+Caught exception in Test_system(): Vim(call):E282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir7/v971536/0" @ command line..script E:/X68_DEV/projects/vim/t/src/testdir7/runtest.vim[646]..function RunTheTest[64]..Test_system, line 3
+Found errors in Test_systemlist():
+Caught exception in Test_systemlist(): Vim(call):E282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir7/v971536/1" @ command line..script E:/X68_DEV/projects/vim/t/src/testdir7/runtest.vim[646]..function RunTheTest[64]..Test_systemlist, line 6
+Found errors in Test_timer_info():
+Caught exception in Test_timer_info(): Vim(call):E117: Unknown function: timer_info @ command line..script E:/X68_DEV/projects/vim/t/src/testdir7/runtest.vim[646]..function RunTheTest[64]..Test_timer_info, line 2
+Found errors in Test_timer_pause():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir7/runtest.vim[646]..function RunTheTest[64]..Test_timer_pause[1]..<SNR>10_CheckSourceDefAndScriptFailure[13]..<SNR>10_CheckSourceDefFailure line 6: ['timer_pause("x", 1)']: Expected 'E1013: Argument 1: type mismatch, expected number but got string' but got 'E117: Unknown function: timer_pause': ['timer_pause("x", 1)']
+command line..script E:/X68_DEV/projects/vim/t/src/testdir7/runtest.vim[646]..function RunTheTest[64]..Test_timer_pause[1]..<SNR>10_CheckSourceDefAndScriptFailure[14]..<SNR>10_CheckSourceScriptFailure line 6: ['vim9script', 'timer_pause("x", 1)']: Expected 'E1210: Number required for argument 1' but got 'E117: Unknown function: timer_pause': ['vim9script', 'timer_pause("x", 1)']
+command line..script E:/X68_DEV/projects/vim/t/src/testdir7/runtest.vim[646]..function RunTheTest[64]..Test_timer_pause[2]..<SNR>10_CheckSourceDefAndScriptFailure[13]..<SNR>10_CheckSourceDefFailure line 6: ['timer_pause(1, "a")']: Expected 'E1013: Argument 2: type mismatch, expected bool but got string' but got 'E117: Unknown function: timer_pause': ['timer_pause(1, "a")']
+command line..script E:/X68_DEV/projects/vim/t/src/testdir7/runtest.vim[646]..function RunTheTest[64]..Test_timer_pause[2]..<SNR>10_CheckSourceDefAndScriptFailure[14]..<SNR>10_CheckSourceScriptFailure line 6: ['vim9script', 'timer_pause(1, "a")']: Expected 'E1212: Bool required for argument 2' but got 'E117: Unknown function: timer_pause': ['vim9script', 'timer_pause(1, "a")']
+Found errors in Test_timer_paused():
+Caught exception in Test_timer_paused(): Vim(call):E117: Unknown function: timer_start @ command line..script E:/X68_DEV/projects/vim/t/src/testdir7/runtest.vim[646]..function RunTheTest[64]..Test_timer_paused, line 1
+Found errors in Test_timer_start():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir7/runtest.vim[646]..function RunTheTest[64]..Test_timer_start[1]..<SNR>10_CheckSourceDefAndScriptFailure[13]..<SNR>10_CheckSourceDefFailure line 6: ['timer_start("a", "1")']: Expected 'E1013: Argument 1: type mismatch, expected number but got string' but got 'E117: Unknown function: timer_start': ['timer_start("a", "1")']
+command line..script E:/X68_DEV/projects/vim/t/src/testdir7/runtest.vim[646]..function RunTheTest[64]..Test_timer_start[1]..<SNR>10_CheckSourceDefAndScriptFailure[14]..<SNR>10_CheckSourceScriptFailure line 6: ['vim9script', 'timer_start("a", "1")']: Expected 'E1210: Number required for argument 1' but got 'E117: Unknown function: timer_start': ['vim9script', 'timer_start("a", "1")']
+command line..script E:/X68_DEV/projects/vim/t/src/testdir7/runtest.vim[646]..function RunTheTest[64]..Test_timer_start[2]..<SNR>10_CheckSourceDefAndScriptFailure[13]..<SNR>10_CheckSourceDefFailure line 6: ['timer_start(1, "1", [1])']: Expected 'E1013: Argument 3: type mismatch, expected dict<any> but got list<number>' but got 'E117: Unknown function: timer_start': ['timer_start(1, "1", [1])']
+command line..script E:/X68_DEV/projects/vim/t/src/testdir7/runtest.vim[646]..function RunTheTest[64]..Test_timer_start[2]..<SNR>10_CheckSourceDefAndScriptFailure[14]..<SNR>10_CheckSourceScriptFailure line 6: ['vim9script', 'timer_start(1, "1", [1])']: Expected 'E1206: Dictionary required for argument 3' but got 'E117: Unknown function: timer_start': ['vim9script', 'timer_start(1, "1", [1])']
+command line..script E:/X68_DEV/projects/vim/t/src/testdir7/runtest.vim[646]..function RunTheTest[64]..Test_timer_start[3]..<SNR>10_CheckSourceDefExecAndScriptFailure[13]..<SNR>10_CheckSourceDefExecFailure line 7: ['timer_start(100, 0)']: Expected 'E921:' but got 'E117: Unknown function: timer_start': ['timer_start(100, 0)']
+command line..script E:/X68_DEV/projects/vim/t/src/testdir7/runtest.vim[646]..function RunTheTest[64]..Test_timer_start[3]..<SNR>10_CheckSourceDefExecAndScriptFailure[14]..<SNR>10_CheckSourceScriptFailure line 6: ['vim9script', 'timer_start(100, 0)']: Expected 'E921:' but got 'E117: Unknown function: timer_start': ['vim9script', 'timer_start(100, 0)']
+command line..script E:/X68_DEV/projects/vim/t/src/testdir7/runtest.vim[646]..function RunTheTest[64]..Test_timer_start[4]..<SNR>10_CheckSourceDefExecAndScriptFailure[13]..<SNR>10_CheckSourceDefExecFailure line 7: ['timer_start(100, "")']: Expected 'E921:' but got 'E117: Unknown function: timer_start': ['timer_start(100, "")']
+command line..script E:/X68_DEV/projects/vim/t/src/testdir7/runtest.vim[646]..function RunTheTest[64]..Test_timer_start[4]..<SNR>10_CheckSourceDefExecAndScriptFailure[14]..<SNR>10_CheckSourceScriptFailure line 6: ['vim9script', 'timer_start(100, "")']: Expected 'E921:' but got 'E117: Unknown function: timer_start': ['vim9script', 'timer_start(100, "")']
+Found errors in Test_timer_stop():
+Caught exception in Test_timer_stop(): Vim(call):E117: Unknown function: timer_stop @ command line..script E:/X68_DEV/projects/vim/t/src/testdir7/runtest.vim[646]..function RunTheTest[64]..Test_timer_stop, line 2
+SKIPPED Test_reltime(): reltime feature missing
+SKIPPED Test_reltimefloat(): reltime feature missing
+SKIPPED Test_reltimestr(): reltime feature missing
+SKIPPED Test_remote_expr(): clientserver feature missing
+SKIPPED Test_remote_foreground(): clientserver feature missing
+SKIPPED Test_remote_peek(): clientserver feature missing
+SKIPPED Test_remote_read(): clientserver feature missing
+SKIPPED Test_remote_send(): clientserver feature missing
+SKIPPED Test_remote_serverlist(): clientserver feature missing
+SKIPPED Test_remote_startserver(): clientserver feature missing
+SKIPPED Test_rubyeval(): ruby feature missing
+SKIPPED Test_server2client(): clientserver feature missing
+SKIPPED Test_sound_playevent(): sound feature missing
+SKIPPED Test_sound_playfile(): sound feature missing
+SKIPPED Test_sound_stop(): sound feature missing
+SKIPPED Test_strptime(): strptime function missing
+SKIPPED Test_term_dumpdiff(): cannot run Vim in a terminal window
+SKIPPED Test_term_dumpload(): cannot run Vim in a terminal window
+SKIPPED Test_term_dumpwrite(): cannot run Vim in a terminal window
+SKIPPED Test_term_getaltscreen(): cannot run Vim in a terminal window
+SKIPPED Test_term_getansicolors(): cannot run Vim in a terminal window
+SKIPPED Test_term_getattr(): cannot run Vim in a terminal window
+SKIPPED Test_term_getcursor(): cannot run Vim in a terminal window
+SKIPPED Test_term_getjob(): cannot run Vim in a terminal window
+SKIPPED Test_term_getline(): cannot run Vim in a terminal window
+SKIPPED Test_term_getscrolled(): cannot run Vim in a terminal window
+SKIPPED Test_term_getsize(): cannot run Vim in a terminal window
+SKIPPED Test_term_getstatus(): cannot run Vim in a terminal window
+SKIPPED Test_term_gettitle(): cannot run Vim in a terminal window
+SKIPPED Test_term_gettty(): terminal feature missing
+SKIPPED Test_term_scrape(): cannot run Vim in a terminal window
+SKIPPED Test_term_sendkeys(): cannot run Vim in a terminal window
+SKIPPED Test_term_setansicolors(): cannot run Vim in a terminal window
+SKIPPED Test_term_setapi(): cannot run Vim in a terminal window
+SKIPPED Test_term_setkill(): cannot run Vim in a terminal window
+SKIPPED Test_term_setrestore(): cannot run Vim in a terminal window
+SKIPPED Test_term_setsize(): cannot run Vim in a terminal window
+SKIPPED Test_term_start(): terminal feature missing
+SKIPPED Test_term_wait(): cannot run Vim in a terminal window
+SKIPPED Test_test_gui_event(): only works in the GUI
+SKIPPED Test_win_gotoid_in_mapping(): cannot make screendumps

@@ -1,0 +1,53 @@
+[0m[H[2J[>5l[31;1H"test_regexp_latin.vim" [unix] 1259L, 50574BExecuting Test_get_equi_class()
+Executing Test_lookbehind_across_line()
+Executing Test_lookbehind_large_limit()
+Executing Test_matching_curpos()
+Executing Test_matching_marks()
+
+4 substitutions on 4 lines
+4 substitutions on 4 lines
+4 substitutions on 4 lines[31;1H[K[31;1H:.-4,.+6s/.\%>'s.*\%<'e../here/[31;1H[K[31;1H:.-4,.+6s/.\%>'s\_.*\%<'e../again/[31;1H[K[31;1H:.-4,.+6s/\v.%>'s.*%<'e../here/[31;1H[K[31;1H:.-4,.+6s/\v.%>'s\_.*%<'e../again/[31;1H[K[31;1H:.-4,.+6s/.\%>'s.*\%<'e../here/[31;1H[K[31;1H:.-4,.+6s/.\%>'s\_.*\%<'e../again/[31;1H[K[31;1H:.-4,.+6s/\v.%>'s.*%<'e../here/[31;1H[K[31;1H:.-4,.+6s/\v.%>'s\_.*%<'e../again/Executing Test_matching_pos()
+
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_matching_pos[4]..<SNR>8_curpos_te[0m
+[30;96H[7ms[31;1Ht2:[0m
+line   22:
+[7mE1204: No Number allowed after .: '\%1'[0m
+line   23:
+[7mE1204: No Number allowed after .: '\%1'[0m
+line   24:
+[7mE1204: No Number allowed after .: '\%1'[0m
+3 substitutions on 3 lines
+line   22:
+[7mE1204: No Number allowed after .: '\%l'[0m
+line   23:
+[7mE1204: No Number allowed after .: '\%c'[0m
+line   24:
+[7mE1204: No Number allowed after .: '\%v'[0m
+3 substitutions on 3 lines
+line   22:
+[7mE1204: No Number allowed after .: '\%1'[0m
+line   23:
+[7mE1204: No Number allowed after .: '\%1'[0m
+line   24:
+[7mE1204: No Number allowed after .: '\%1'Executing Test_matching_visual_area()
+[0m
+3 substitutions on 3 lines[31;1H[K[31;1H:'<,'>s/\%Ve/E/g[31;1H[K[31;1H:'<,'>s/\%Va/A/g[31;1H[K[31;1H:'<,'>s/\%Vo/O/g8 substitutions on 2 lines[31;1H[K[31;1H:'<,'>s/\%Ve/E/g[31;1H[K[31;1H:'<,'>s/\%Va/A/g[31;1H[K[31;1H:'<,'>s/\%Vo/O/gExecuting Test_matchstr_with_ze()
+Executing Test_multi_failure()
+8 substitutions on 2 lines
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_multi_failure:[0m
+line    2:
+[7mE61: Nested *[0m
+line    3:
+[7mE62: Nested \+[0m
+line    4:
+[7mE554: Syntax error in \{...}[0m
+line    6:
+[7mE871: (NFA regexp) Can't have a multi follow a multi[0m
+line    7:
+[7mE871: (NFA regexp) Can't have a multi follow a multi[0m
+line    8:
+[7mE554: Syntax error in \{...}[0m
+[7mE870: (NFA regexp) Error reading repetition limitsExecuting Test_nested_backrefs()
+Executing Test_out_of_memory()

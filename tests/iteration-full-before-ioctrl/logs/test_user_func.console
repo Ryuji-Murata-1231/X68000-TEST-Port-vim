@@ -1,0 +1,272 @@
+[0m[H[2J[>5l[31;1H"test_user_func.vim" [unix] 1140L, 29496B30:11 Executing Test_add_funcref_to_global_scope()
+30:11 Executing Test_default_arg()
+
+[1m[37m[41mError detected while processing command line..script W:/src2/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_default_arg:[0m
+[33mline    3:[0m
+[1m[37m[41mE118: Too many arguments for function: Log[0m
+[1m[37m[41mError detected while processing command line..script W:/src2/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_default_arg[20]..MakeBadFunc:[0m
+[33mline    1:[0m
+[1m[37m[41mE989: Non-default argument follows default argument[0m
+[33mline    2:[0m
+[1m[37m[41mE193: :endfunction not inside a function[0m
+[1m[37m[41mError detected while processing command line..script W:/src2/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_default_arg:[0m
+[33mline   21:[0m
+[1m[37m[41mE1068: No white space allowed before ',':  ,) | endf[0m[31;1H[K[31;1H
+[33mline   36:[0m
+[1m[37m[41mE121: Undefined variable: s:undefined[0m
+[1m[37m[41mError detected while processing command line..script W:/src2/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_default_arg[36]..<SNR>8_f:[0m
+[33mline    1:[0m
+[1m[37m[41mE121: Undefined variable: a:x[0m
+0[31;1H[K[31;1H
+[1m[37m[41mError detected while processing command line..script W:/src2/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_default_arg:[0m
+[33mline   45:[0m
+[1m[37m[41mE121: Undefined variable: s:undefined30:11 Executing Test_default_argument_expression_error_while_inside_of_a_try_block()
+30:12 Executing Test_defer()
+[0m
+[1m[37m[41mError detected while processing command line..script W:/src2/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_defer:[0m
+[33mline    9:[0m
+[1m[37m[41mE488: Trailing characters: ->Another()[0m
+[33mline   10:[0m
+[1m[37m[41mE488: Trailing characters: .member[0m
+[33mline   18:[0m
+[1m[37m[41mE1300: Cannot use a partial with dictionary for :defer30:12 Executing Test_defer_after_exception()
+30:12 Executing Test_defer_alloc_fail()
+[0m"W:/src2/alloc.h" [31;19H[K[31;19H[unix] 52L, 1245B
+[1m[37m[41mError detected while processing command line..script W:/src2/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_defer_alloc_fail[10]..CallWithDefer:[0m
+[33mline    1:[0m
+[1m[37m[41mE342: Out of memory!  (allocating 62 bytes)30:12 Executing Test_defer_garbagecollect()
+30:12 Executing Test_defer_in_funcref()
+30:12 Executing Test_defer_quitall_autocmd()
+30:13 Executing Test_defer_quitall_def()
+[0m
+2 buffers wiped out30:13 Executing Test_defer_quitall_func()
+30:13 Executing Test_defer_quitall_in_expr_func()
+30:13 Executing Test_defer_throw()
+30:13 Executing Test_defer_wrong_arguments()
+
+[1m[37m[41mError detected while processing command line..script W:/src2/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_defer_wrong_arguments:[0m
+[33mline    1:[0m
+[1m[37m[41mE119: Not enough arguments for function: delete[0m
+[33mline    2:[0m
+[1m[37m[41mE119: Not enough arguments for function: FuncIndex[0m
+[33mline    3:[0m
+[1m[37m[41mE118: Too many arguments for function: delete[0m
+[33mline    4:[0m
+[1m[37m[41mE118: Too many arguments for function: FuncIndex[0m
+[1m[37m[41mError detected while compiling command line..script W:/src2/testdir/runtest.vim[646]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[64]..Test_defer_wrong_arguments[12]..<SNR>9_CheckScriptFailure[6]..script W:/src2/tes[0m
+[30;96H[1m[37m[41mt[31;1Hdir/XScriptFailure1[4]..function DeferFunc0:[0m
+[33mline    1:[0m
+[1m[37m[41mE119: Not enough arguments for function: delete[0m
+[1m[37m[41mError detected while compiling command line..script W:/src2/testdir/runtest.vim[646]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[64]..Test_defer_wrong_arguments[19]..<SNR>9_CheckScriptFailure[6]..script W:/src2/tes[0m
+[30;96H[1m[37m[41mt[31;1Hdir/XScriptFailure2[4]..function DeferFunc3:[0m
+[33mline    1:[0m
+[1m[37m[41mE118: Too many arguments for function: delete[0m
+[1m[37m[41mError detected while compiling command line..script W:/src2/testdir/runtest.vim[646]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[64]..Test_defer_wrong_arguments[26]..<SNR>9_CheckScriptFailure[6]..script W:/src2/tes[0m
+[30;96H[1m[37m[41mt[31;1Hdir/XScriptFailure3[4]..function DeferFunc2:[0m
+[33mline    1:[0m
+[1m[37m[41mE1013: Argument 1: type mismatch, expected string but got number[0m
+[1m[37m[41mError detected while compiling command line..script W:/src2/testdir/runtest.vim[646]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[64]..Test_defer_wrong_arguments[38]..<SNR>9_CheckScriptFailure[6]..script W:/src2/tes[0m
+[30;96H[1m[37m[41mt[31;1Hdir/XScriptFailure4[4]..function DeferUserFunc0:[0m
+[33mline    1:[0m
+[1m[37m[41mE119: Not enough arguments for function: g:FuncOneArg()[0m
+[1m[37m[41mError detected while compiling command line..script W:/src2/testdir/runtest.vim[646]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[64]..Test_defer_wrong_arguments[45]..<SNR>9_CheckScriptFailure[6]..script W:/src2/tes[0m
+[30;96H[1m[37m[41mt[31;1Hdir/XScriptFailure5[4]..function DeferUserFunc2:[0m
+[33mline    1:[0m
+[1m[37m[41mE118: Too many arguments for function: g:FuncOneArg(1, 2)[0m
+[1m[37m[41mError detected while compiling command line..script W:/src2/testdir/runtest.vim[646]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[64]..Test_defer_wrong_arguments[52]..<SNR>9_CheckScriptFailure[6]..script W:/src2/tes[0m
+[30;96H[1m[37m[41mt[31;1Hdir/XScriptFailure6[4]..function DeferUserFunc1:[0m
+[33mline    1:[0m
+[1m[37m[41mE1013: Argument 1: type mismatch, expected string but got number30:14 Executing Test_del_func()
+[0m
+[1m[37m[41mError detected while processing command line..script W:/src2/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_del_func:[0m
+[33mline    1:[0m
+[1m[37m[41mE117: Unknown function: Xabc[0m
+[33mline    3:[0m
+[1m[37m[41mE718: Funcref required[0m
+[1m[37m[41mE718: Funcref required[0m
+[33mline   10:[0m
+[1m[37m[41mE475: Invalid argument: g:130:14 Executing Test_delfunction_force()
+[0m
+[1m[37m[41mError detected while processing command line..script W:/src2/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_delfunction_force:[0m
+[33mline   10:[0m
+[1m[37m[41mE131: Cannot delete function Test_delfunction_force: It is in use30:14 Executing Test_endfunction_trailing()
+30:14 Executing Test_failed_call_in_try()
+30:14 Executing Test_func_arg_error()
+[0m
+[31mW22: Text found after :endfunction: garbage[0mline 36:   redir @a[31;20H[K[31;1H
+line 37:   call Xtest(123, repeat('x', 100))
+calling Xtest(123, 'xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+[30;96Hx[31;1Hxx')
+line 1:     echo a:a1 .. a:a2
+123xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+[30;96Hx[31;1Hxxxxxxx
+Xtest returning #0
+continuing in Test_endfunction_trailing
+line 38:   redir END
+line 39:   call assert_match('calling Xtest(123, ''xxxxxxx.*x\.\.\.x.*xxxx'')', getreg('a'))
+line 40:   delfunc Xtest
+line 41:   set verbose=0
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+[1m[37m[41mError detected while processing command line..script W:/src2/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_func_arg_error:[0m
+[33mline    2:[0m
+[1m[37m[41mE118: Too many arguments for function: min[0m
+[33mline    3:[0m
+[1m[37m[41mE699: Too many arguments[0m[31;1H[K[31;1H
+[33mline    4:[0m
+[1m[37m[41mE740: Too many arguments for function min(0,1,2,3,4,5,6,7,8,9,1,2,3,4,5,6,7,8,9,0,1)[0m
+[33mline   11:[0m
+[1m[37m[41mE725: Calling dict function without Dictionary: Xfunc30:14 Executing Test_func_curly_brace_invalid_name()
+[0m
+[1m[37m[41mError detected while processing command line..script W:/src2/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_func_curly_brace_invalid_name[6]..Fail:[0m
+[33mline    1:[0m
+[1m[37m[41mE475: Invalid argument: Foo()bar[0m
+[33mline    2:[0m
+[1m[37m[41mE193: :endfunction not inside a function30:15 Executing Test_func_def_error()
+[0m
+[1m[37m[41mError detected while processing command line..script W:/src2/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_func_def_error:[0m
+[33mline    1:[0m
+[1m[37m[41mE124: Missing '(': Xfunc abc ()[0m
+[33mline    2:[0m
+[1m[37m[41mE125: Illegal argument: [0m
+[33mline    3:[0m
+[1m[37m[41mE128: Function name must start with a capital or "s:": xfunc()[0m
+[33mline   24:[0m
+[1m[37m[41mE717: Dictionary entry already exists[0m[31;1H[K[31;1H:func d.F1()
+[33mline   25:[0m
+[1m[37m[41mE717: Dictionary entry already exists[0m
+[1m[37m[41mError detected while processing command line..script W:/src2/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_func_def_error[29]..script W:/src2/testdir/Xscript:[0m
+[33mline    1:[0m
+[1m[37m[41mE746: Function name does not match script file name: foo#Bar[0m
+[1m[37m[41mError detected while processing command line..script W:/src2/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_func_def_error:[0m
+[33mline   32:[0m
+[1m[37m[41mE53: Unmatched \%([0m
+30:15 Executing Test_func_dict()
+[1m[37m[41mError detected while processing command line..script W:/src2/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_func_dict:[0m
+[33mline   11:[0m
+[1m[37m[41mE716: Key not present in Dictionary: "nonexist"30:15 Executing Test_func_dict_bracket_key()
+30:15 Executing Test_func_range()
+30:15 Executing Test_func_return_in_try_verbose()
+30:16 Executing Test_funccall_garbage_collect()
+30:16 Executing Test_funcdef_alloc_failure()
+[0m"W:/src2/alloc.h" [31;19H[K[31;19H[unix] 52L, 1245B
+[1m[37m[41mError detected while processing command line..script W:/src2/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_funcdef_alloc_failure[9]..script :source buffer=6:[0m
+[33mline    2:[0m
+[1m[37m[41mE342: Out of memory!  (allocating 62 bytes)[0m
+[33mline    3:[0m
+[1m[37m[41mE193: :endfunction not inside a function[0m
+[1m[37m[41mError detected while processing command line..script W:/src2/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_funcdef_alloc_failure:[0m
+[33mline   11:[0m
+[1m[37m[41mE117: Unknown function: Xtestfunc[0m"W:/src2/alloc.h" [31;19H[K[31;19H[unix] 52L, 1245B
+[1m[37m[41mError detected while processing command line..script W:/src2/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_funcdef_alloc_failure[20]..script :source buffer=6:[0m
+[33mline    2:[0m
+[1m[37m[41mE342: Out of memory!  (allocating 62 bytes)[0m
+[33mline    3:[0m
+[1m[37m[41mE193: :enddef not inside a function30:16 Executing Test_function_defined_line()
+[0m
+2 buffers wiped out   function F1()
+	Last set from W:\src2\testdir\Xtest.vim line 2
+1    " F2
+2    func F2()
+3      "
+4      "
+5      "
+6      return
+7    endfunc
+8    " F3
+9    execute "func F3()\n\n\n\nreturn\nendfunc"
+10   " F4
+11   execute "func F4()\n\n\n\nreturn\nendfunc"
+   endfunction
+   function F2()
+	Last set from W:\src2\testdir\Xtest.vim line 4
+1      "
+2      "
+3      "
+4      return
+   endfunction
+   function F3()
+	Last set from W:\src2\testdir\Xtest.vim line 11
+1   
+2   
+3   
+4  return
+   endfunction
+   function F4()
+	Last set from W:\src2\testdir\Xtest.vim line 13
+1   
+2   
+3   
+4  return
+   endfunction
+   function F5()
+	Last set from W:\src2\testdir\Xtest.vim line 21
+1   
+2   
+3   
+4  return
+   endfunction
+   function F6()
+	Last set from W:\src2\testdir\Xtest.vim line 23
+6   
+12  
+18  
+24 return
+   endfunction30:17 Executing Test_function_list()
+
+[1m[37m[41mError detected while processing command line..script W:/src2/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_function_list:[0m
+[33mline    1:[0m
+[1m[37m[41mE123: Undefined function: Xabc30:17 Executing Test_method_with_linebreaks()
+30:17 Executing Test_multidefer_with_exception()
+30:17 Executing Test_return_outside_func()
+[0m
+[1m[37m[41mError detected while processing command line..script W:/src2/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_multidefer_with_exception[35]..Foo[5]..SecondDeferWithExcept[2]..Except[2][0m
+[30;96H[1m[37m[41m.[31;1H.command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_multidefe[0m
+[30;96H[1m[37m[41mr[31;1H_with_exception[35]..Foo[5]..SecondDeferWithExcept[2]..Except:[0m
+[33mline    2:[0m
+[1m[37m[41mE605: Exception not caught: InnerException[0m
+[1m[37m[41mError detected while processing command line..script W:/src2/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_return_outside_func[2]..script W:/src2/testdir/Xscript:[0m
+[33mline    1:[0m
+[1m[37m[41mE133: :return not inside a function30:18 Executing Test_script_local_func()
+[0m[31;1H[K[31;1H:call <SNR>8_DoNothing()|call <SNR>8_DoLast()|delfunc <SNR>8_DoNothing|delfunc <SNR>8_DoLast[31;93H[>5h[31;93H[0m[H[2J[>5l[2;1H[1m[34m~                                                                                               [3;1H~                                                                                               [4;1H~                                                                                               [5;1H~                                                                                               [6;1H~                                                                                               [7;1H~                                                                                               [8;1H~                                                                                               [9;1H~                                                                                               [10;1H~                                                                                               [11;1H~                                                                                               [12;1H~                                                                                               [13;1H~                                                                                               [14;1H~                                                                                               [15;1H~                                                                                               [16;1H~                                                                                               [17;1H~                                                                                               [18;1H~                                                                                               [19;1H~                                                                                               [20;1H~                                                                                               [21;1H~                                                                                               [22;1H~                                                                                               [23;1H~                                                                                               [24;1H~                                                                                               [25;1H~                                                                                               [26;1H~                                                                                               [27;1H~                                                                                               [28;1H~                                                                                               [29;1H~                                                                                               [30;1H~                                                                                               [0m[8;40HVIM - Vi IMproved[10;41Hversion 9.2.1428[11;37Hby Bram Moolenaar et al.[12;27HVim is open source and freely distributable[14;37HSponsor Vim development![15;26Htype  :help sponsor[34m<Enter>[0m    for information [17;26Htype  :q[34m<Enter>[0m               to exit         [18;26Htype  :help[34m<Enter>[0m  or  [34m<F1>[0m  for on-line help[19;26Htype  :help version9[34m<Enter>[0m   for version info[21;34HRunning in Vi compatible mode[22;26Htype  :set nocp[34m<Enter>[0m        for Vim defaults[23;26Htype  :help cp-default[34m<Enter>[0m for info on this[>5h[1;1H[>5l[31;1H:[>5hcall assert_fails('call s:Xfunc()', 'E81:')[>5l[1m[37m[41mE81: Using <SID> not in a script context[0m[31;41H[K[1;1H[>5h[>5l[31;1H[K[31;1H:[>5hcall assert_fails('let x = call("<SID>Xfunc", [])', ['E81:', 'E117:'])[>5l[1m[37m[41mE81: Using <SID> not in a script context[0m[31;41H[K[31;1H
+[1m[37m[41mE117: Unknown function: <SID>Xfunc[>5h[1;1H[>5l[0m[31;1H[K[31;1H:[>5hcall writefile(v:errors, 'Xresult')[>5l[1;1H[>5h[>5l[31;1H[K[31;1H:[>5hqall[>5l[>5h[0m30:18 Executing Test_sfile_in_function()
+30:18 Executing Test_user_func()
+[31;1H
+[>5l2 buffers wiped out
+[1m[37m[41mError detected while processing command line..script W:/src2/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_user_func:[0m
+[33mline   39:[0m
+[1m[37m[41mE704: Funcref variable name must start with a capital: max[0m
+[33mline   43:[0m
+[1m[37m[41mE705: Variable name conflicts with existing function: Expr130:18 Executing Test_user_method()
+[0m
+2 buffers wiped out"test.log" [New][31;17H[K[31;12H[K[31;12H[New] 12L, 1276B written
+[34m^[[0m[1mExecuted 36 tests[31;47Hin   7.880000 seconds[34m^[[0m[0m
+2 FAILED:"messages" [New][31;12H[K[31;12H[New] 50L, 4042B written[>5h[0m

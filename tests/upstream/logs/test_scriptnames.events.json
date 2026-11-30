@@ -1,0 +1,58 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_scriptnames()",
+      "Test_getscriptinfo_null_var()",
+      "Test_getscriptinfo()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_getscriptinfo()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_getscriptinfo()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_getscriptinfo line 56: Expected 'E866:' but got 'E64: \\\\@ follows nothing': echo getscriptinfo({'name': '\\@'})"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_getscriptinfo_null_var()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_getscriptinfo_null_var()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_scriptnames()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_scriptnames()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 1,
+    "pending_errors": [],
+    "done": 3,
+    "skipped": [],
+    "errors": [
+      "Found errors in Test_getscriptinfo():",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_getscriptinfo line 56: Expected 'E866:' but got 'E64: \\\\@ follows nothing': echo getscriptinfo({'name': '\\@'})"
+    ],
+    "event": "finish"
+  }
+]

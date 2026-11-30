@@ -1,0 +1,114 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_printf_pos_float()",
+      "Test_printf_pos_errors()",
+      "Test_printf_pos_misc()",
+      "Test_printf_pos_64bit()",
+      "Test_printf_pos_spec_b()",
+      "Test_printf_pos_spec_s()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_printf_pos_64bit()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_printf_pos_64bit()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_printf_pos_errors()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_printf_pos_errors()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_printf_pos_float()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_printf_pos_float()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_printf_pos_float[118]..<SNR>9_CheckLegacyAndVim9Success[1]..<SNR>9_CheckTransLegacySuccess[1]..<SNR>9_CheckLegacySuccess[7]..Func line 23: Expected '-0.000000' but got '0.000000'",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_printf_pos_float[118]..<SNR>9_CheckLegacyAndVim9Success[1]..<SNR>9_CheckTransLegacySuccess[1]..<SNR>9_CheckLegacySuccess[7]..Func line 25: Expected '-0.0' but got '0.0'",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_printf_pos_float[118]..<SNR>9_CheckLegacyAndVim9Success[1]..<SNR>9_CheckTransLegacySuccess[1]..<SNR>9_CheckLegacySuccess[7]..Func line 27: Expected '-0.0' but got '0.0'",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_printf_pos_float[118]..<SNR>9_CheckLegacyAndVim9Success[2]..<SNR>9_CheckTransDefSuccess[1]..<SNR>9_CheckDefSuccess[7]..Func line 23: Expected '-0.000000' but got '0.000000'",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_printf_pos_float[118]..<SNR>9_CheckLegacyAndVim9Success[2]..<SNR>9_CheckTransDefSuccess[1]..<SNR>9_CheckDefSuccess[7]..Func line 25: Expected '-0.0' but got '0.0'",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_printf_pos_float[118]..<SNR>9_CheckLegacyAndVim9Success[2]..<SNR>9_CheckTransDefSuccess[1]..<SNR>9_CheckDefSuccess[7]..Func line 27: Expected '-0.0' but got '0.0'",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_printf_pos_float[118]..<SNR>9_CheckLegacyAndVim9Success[3]..<SNR>9_CheckTransVim9Success[1]..<SNR>9_CheckScriptSuccess[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScriptSuccess303 line 24: Expected '-0.000000' but got '0.000000'",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_printf_pos_float[118]..<SNR>9_CheckLegacyAndVim9Success[3]..<SNR>9_CheckTransVim9Success[1]..<SNR>9_CheckScriptSuccess[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScriptSuccess303 line 26: Expected '-0.0' but got '0.0'",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_printf_pos_float[118]..<SNR>9_CheckLegacyAndVim9Success[3]..<SNR>9_CheckTransVim9Success[1]..<SNR>9_CheckScriptSuccess[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScriptSuccess303 line 28: Expected '-0.0' but got '0.0'"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_printf_pos_misc()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_printf_pos_misc()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_printf_pos_misc(): Vim(def):E1057: Missing :enddef @ command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_printf_pos_misc[100]..<SNR>9_CheckLegacyAndVim9Success[2]..<SNR>9_CheckTransDefSuccess[1]..<SNR>9_CheckDefSuccess[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XdefSuccess305, line 1"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_printf_pos_spec_b()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_printf_pos_spec_b()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_printf_pos_spec_s()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_printf_pos_spec_s()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 2,
+    "pending_errors": [],
+    "done": 6,
+    "skipped": [],
+    "errors": [
+      "Found errors in Test_printf_pos_float():",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_printf_pos_float[118]..<SNR>9_CheckLegacyAndVim9Success[1]..<SNR>9_CheckTransLegacySuccess[1]..<SNR>9_CheckLegacySuccess[7]..Func line 23: Expected '-0.000000' but got '0.000000'",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_printf_pos_float[118]..<SNR>9_CheckLegacyAndVim9Success[1]..<SNR>9_CheckTransLegacySuccess[1]..<SNR>9_CheckLegacySuccess[7]..Func line 25: Expected '-0.0' but got '0.0'",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_printf_pos_float[118]..<SNR>9_CheckLegacyAndVim9Success[1]..<SNR>9_CheckTransLegacySuccess[1]..<SNR>9_CheckLegacySuccess[7]..Func line 27: Expected '-0.0' but got '0.0'",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_printf_pos_float[118]..<SNR>9_CheckLegacyAndVim9Success[2]..<SNR>9_CheckTransDefSuccess[1]..<SNR>9_CheckDefSuccess[7]..Func line 23: Expected '-0.000000' but got '0.000000'",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_printf_pos_float[118]..<SNR>9_CheckLegacyAndVim9Success[2]..<SNR>9_CheckTransDefSuccess[1]..<SNR>9_CheckDefSuccess[7]..Func line 25: Expected '-0.0' but got '0.0'",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_printf_pos_float[118]..<SNR>9_CheckLegacyAndVim9Success[2]..<SNR>9_CheckTransDefSuccess[1]..<SNR>9_CheckDefSuccess[7]..Func line 27: Expected '-0.0' but got '0.0'",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_printf_pos_float[118]..<SNR>9_CheckLegacyAndVim9Success[3]..<SNR>9_CheckTransVim9Success[1]..<SNR>9_CheckScriptSuccess[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScriptSuccess303 line 24: Expected '-0.000000' but got '0.000000'",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_printf_pos_float[118]..<SNR>9_CheckLegacyAndVim9Success[3]..<SNR>9_CheckTransVim9Success[1]..<SNR>9_CheckScriptSuccess[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScriptSuccess303 line 26: Expected '-0.0' but got '0.0'",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_printf_pos_float[118]..<SNR>9_CheckLegacyAndVim9Success[3]..<SNR>9_CheckTransVim9Success[1]..<SNR>9_CheckScriptSuccess[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScriptSuccess303 line 28: Expected '-0.0' but got '0.0'",
+      "Found errors in Test_printf_pos_misc():",
+      "Caught exception in Test_printf_pos_misc(): Vim(def):E1057: Missing :enddef @ command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_printf_pos_misc[100]..<SNR>9_CheckLegacyAndVim9Success[2]..<SNR>9_CheckTransDefSuccess[1]..<SNR>9_CheckDefSuccess[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XdefSuccess305, line 1"
+    ],
+    "event": "finish"
+  }
+]

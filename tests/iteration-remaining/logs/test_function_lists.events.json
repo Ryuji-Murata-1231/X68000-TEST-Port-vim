@@ -1,0 +1,46 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_function_arguments()",
+      "Test_function_lists()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_function_arguments()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_function_arguments()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_function_lists()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_function_lists()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_function_lists(): Vim(write):E212: Can't open file for writing (Xsorted_global_functions) @ command line..script V:/src16/testdir/runtest.vim[664]..function RunTheTest[65]..Test_function_lists, line 20"
+    ],
+    "event": "end"
+  },
+  {
+    "fail": 1,
+    "pending_errors": [],
+    "done": 2,
+    "skipped": [],
+    "errors": [
+      "Found errors in Test_function_lists():",
+      "Caught exception in Test_function_lists(): Vim(write):E212: Can't open file for writing (Xsorted_global_functions) @ command line..script V:/src16/testdir/runtest.vim[664]..function RunTheTest[65]..Test_function_lists, line 20"
+    ],
+    "event": "finish"
+  }
+]

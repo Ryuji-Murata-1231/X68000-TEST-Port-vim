@@ -1,0 +1,5 @@
+
+
+From test_vim9_assign.vim:
+Found errors in Test_type_nested_too_deep():
+command line..script W:/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_type_nested_too_deep[31]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFailure line 6: ['vim9script', 'type T0 = number', 'execute range(1, 100000)', '      ->mapnew((_, i) => $''type T{i} = list<T{i - 1}>'')', '      ->join("\n")', 'var x: T100000 = []', 'echo typename(x)']: Expected 'E1439: Type nested too deep' but got 'E1010: Type not recognized: T100000': ['vim9script', 'type T0 = number', 'execute range(1, 100000)', '      ->mapnew((_, i) => $''type T{i} = list<T{i - 1}>'')', '      ->join("\n")', 'var x: T100000 = []', 'echo typename(x)']

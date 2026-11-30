@@ -1,0 +1,96 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_mac_locale()",
+      "Test_setenv()",
+      "Test_getenv()",
+      "Test_environ()",
+      "Test_special_env()",
+      "Test_external_env()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_environ()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_environ()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_external_env()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_external_env()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_external_env line 8: Expected 'HelloWorld' but got '$FOO'"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_getenv()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_getenv()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_mac_locale()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_mac_locale(): osxdarwin feature missing",
+    "test": "Test_mac_locale()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_setenv()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_setenv()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_special_env()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_special_env()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 1,
+    "pending_errors": [],
+    "done": 6,
+    "skipped": [
+      "SKIPPED Test_mac_locale(): osxdarwin feature missing"
+    ],
+    "errors": [
+      "Found errors in Test_external_env():",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_external_env line 8: Expected 'HelloWorld' but got '$FOO'"
+    ],
+    "event": "finish"
+  }
+]

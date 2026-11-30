@@ -1,0 +1,51 @@
+
+
+From test_modeline.vim:
+Executed Test_modeline_colon()                     in   0.060000 seconds
+Executed Test_modeline_complete_uses_sandbox()     in   0.040000 seconds
+Executed Test_modeline_default()                   in   0.080000 seconds
+Executed Test_modeline_diff_buffer()               in   0.060000 seconds
+Executed Test_modeline_disable()                   in   0.060000 seconds
+Executed Test_modeline_fails_always()              in   0.030000 seconds
+Executed Test_modeline_fails_modelineexpr()        in   0.050000 seconds
+Executed Test_modeline_filetype()                  in   1.730000 seconds
+Executed Test_modeline_filetype_fails()            in   0.050000 seconds
+Executed Test_modeline_invalid()                   in   1.390000 seconds
+    Skipped
+Executed Test_modeline_keymap()                    in   0.050000 seconds
+Executed Test_modeline_keymap_fails()              in   0.050000 seconds
+Executed Test_modeline_nomodeline_skips_trailing_modelines() in   0.070000 seconds
+Executed Test_modeline_nomodeline_with_modelinestrict() in   0.220000 seconds
+Executed Test_modeline_nowrap_lcs_extends()        in   8.350000 seconds
+Executed Test_modeline_setoption_verbose()         in   0.620000 seconds
+Executed Test_modeline_strict_allowed()            in   2.660000 seconds
+Executed Test_modeline_strict_blocked()            in   0.040000 seconds
+Executed Test_modeline_strict_cannot_be_set_from_modeline() in   0.050000 seconds
+Executed Test_modeline_strict_off()                in   0.040000 seconds
+Executed Test_modeline_syntax()                    in   0.610000 seconds
+Executed Test_modeline_syntax_fails()              in   0.050000 seconds
+Executed Test_modeline_version()                   in   3.130000 seconds
+Executed 23 tests                        in  22.250000 seconds
+10 FAILED:
+Found errors in Test_modeline_complete_uses_sandbox():
+Caught exception in Test_modeline_complete_uses_sandbox(): Vim(call):E482: Can't create file Xmodeline_complete_attack @ command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_modeline_complete_uses_sandbox, line 24
+Found errors in Test_modeline_default():
+command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_modeline_default line 4: Expected 1 but got 0
+command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_modeline_default line 8: Expected 1 but got 0
+Found errors in Test_modeline_fails_always():
+Caught exception in Test_modeline_fails_always(): Vim(call):E482: Can't create file Xmodeline_fails_backupdir @ command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_modeline_fails_always[1]..<SNR>8_modeline_fails, line 7
+Found errors in Test_modeline_fails_modelineexpr():
+Caught exception in Test_modeline_fails_modelineexpr(): Vim(call):E482: Can't create file Xmodeline_fails_complete @ command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_modeline_fails_modelineexpr[2]..<SNR>8_modeline_fails, line 7
+Found errors in Test_modeline_filetype_fails():
+Caught exception in Test_modeline_filetype_fails(): Vim(call):E482: Can't create file Xmodeline_fails_filetype @ command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_modeline_filetype_fails[1]..<SNR>8_modeline_fails, line 7
+Found errors in Test_modeline_nomodeline_skips_trailing_modelines():
+Caught exception in Test_modeline_nomodeline_skips_trailing_modelines(): Vim(call):E482: Can't create file Xmodeline_disable_top @ command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_modeline_nomodeline_skips_trailing_modelines, line 8
+Found errors in Test_modeline_strict_blocked():
+Caught exception in Test_modeline_strict_blocked(): Vim(call):E482: Can't create file Xmodeline_strict_fail @ command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_modeline_strict_blocked, line 6
+Found errors in Test_modeline_strict_cannot_be_set_from_modeline():
+Caught exception in Test_modeline_strict_cannot_be_set_from_modeline(): Vim(call):E482: Can't create file Xmodeline_strict_ml @ command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_modeline_strict_cannot_be_set_from_modeline, line 5
+Found errors in Test_modeline_strict_off():
+Caught exception in Test_modeline_strict_off(): Vim(call):E482: Can't create file Xmodeline_strict_off @ command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_modeline_strict_off, line 5
+Found errors in Test_modeline_syntax_fails():
+Caught exception in Test_modeline_syntax_fails(): Vim(call):E482: Can't create file Xmodeline_fails_syntax @ command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_modeline_syntax_fails[1]..<SNR>8_modeline_fails, line 7
+SKIPPED Test_modeline_keymap(): keymap feature missing

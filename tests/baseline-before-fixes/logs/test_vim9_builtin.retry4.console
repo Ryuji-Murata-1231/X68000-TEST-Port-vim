@@ -1,0 +1,20 @@
+[0m[H[2J[>5l[31;1H"test_vim9_builtin.vim" [unix] 5620L, 277739Brun68 exec error: ÉÅÉCÉìÉÅÉÇÉä(ÉXÅ[ÉpÅ[ÉoÉCÉUóÃàÊ)($00000008)Ç©ÇÁÇÃì«Ç›çûÇ›Ç≈ÉoÉXÉGÉâÅ[Ç™î≠ê∂ÇµÇ‹ÇµÇΩÅB PC=0FCD78
+** EXECUTED INSTRUCTION HISTORY **
+ADDRESS OPCODE                    MNEMONIC
+-------------------------------------------------------
+$000fcbfa 2a79 002e 4394          movea.l $2e4394,a5
+$000fcc00 4aad 000c               tst.l   12(a5)
+$000fcc04 6600 0124               bne.w   $0FCD2A
+$000fcc08 4aad 0010               tst.l   16(a5)
+$000fcc0c 6600 00cc               bne.w   $0FCCDA
+$000fcc10 4aad 0008               tst.l   8(a5)
+$000fcc14 6700 0158               beq.w   $0FCD6E
+$000fcd6e 7207                    moveq.l #7,d1
+$000fcd70 226e ff66               movea.l -154(a6),a1
+$000fcd74 b2a9 0008               cmp.l   8(a1),d1
+ÉAÉhÉåÉXÅF$000fcd78
+D0-D7=00000008,00000007,00000000,00000010,00443080,0044A2F0,00000000,0044BA00
+A0-A7=00443078,00000000,00000000,0044BA00,0044A2E0,0032A362,0032A294,0032A1DC
+  PC=000FCD78    SR=0000
+$000fcd78 663a                    bne.b   $0FCDB4
+(run68)quit

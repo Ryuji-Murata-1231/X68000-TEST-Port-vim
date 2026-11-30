@@ -1,0 +1,33 @@
+[0m[H[2J[>5l[31;1H"test_filter_cmd.vim" [unix] 199L, 6362B00:00 Executing Test_filter()
+"Xdoesnotmatch" [New]"Xwillmatch" [New][31;19H[K00:00 Executing Test_filter_cmd_completion()
+[31;1H[K[31;1H:filter [34m^I[0m"[31;1H[K[31;1H=execute('let cmdline = getcmdline()'):filter [34m^I[0m[31;11H[K[31;11H[31;1H[K[31;1H:filter pat[34m^I[0m"[31;1H[K[31;1H=execute('let cmdline = getcmdline()'):filter pat[34m^I[0m[31;15H[K[31;14H[31;1H[K[31;1H:filter /pat[34m^I[0m"[31;1H[K[31;1H=execute('let cmdline = getcmdline()'):filter /pat[34m^I[0m[31;15H[K[31;15H[31;1H[K[31;1H:filter /pat/[34m^I[0m"[31;1H[K[31;1H=execute('let cmdline = getcmdline()'):filter /pat/[34m^I[0m[31;16H[K[31;16H[31;1H[K[31;1H:filter pat pri...nt[31;18H[K[31;18H"[31;1H[K[31;1H=execute('let cmdline = getcmdline()'):filter pat print[31;18H[K[31;18H[31;1H[K[31;1H:filter /pat/ pri...nt[31;20H[K[31;20H"[31;1H[K[31;1H=execute('let cmdline = getcmdline()'):filter /pat/ print[31;20H[K[31;20H[31;1H[K[31;1H:filter #pat# pri...nt[31;20H[K[31;20H"[31;1H[K[31;1H=execute('let cmdline = getcmdline()'):filter #pat# print[31;20H[K[31;20H[31;1H[K00:00 Executing Test_filter_cmd_with_filter()
+[31;1H[>5h00:00 Executing Test_filter_commands()
+[>5l[0m"file.c" [New][31;7Hhs" [New][31;7Hc" [New][31;15H[K[31;7Hhs" [New]00:01 Executing Test_filter_display()
+
+3 buffers wiped out"Xdoesnotmatch" [New][31;1H[K[31;1H:echo '!!doesnotmatch:'!!doesnotmatch:[31;16H[K00:01 Executing Test_filter_fails()
+[31;1H
+[1m[37m[41mError detected while processing command line..script J:/src17/testdir/runtest.vim[666]..functio[0m
+[30;96H[1m[37m[41mn[31;1H RunTheTest[65]..Test_filter_fails:[0m
+[33mline    1:[0m
+[1m[37m[41mE471: Argument required: filter[0m
+[33mline    2:[0m
+[1m[37m[41mE476: Invalid command: filter pat: filter pat[0m
+[33mline    3:[0m
+[1m[37m[41mE476: Invalid command: filter /pat: filter /pat[0m
+[33mline    4:[0m
+[1m[37m[41mE476: Invalid command: filter /pat: filter /pat[0m
+[33mline    5:[0m
+[1m[37m[41mE492: Not an editor command: filter /pat/ asdf[0m
+[33mline   15:[0m
+[1m[37m[41mE471: Argument required: filter![0m
+[33mline   16:[0m
+[1m[37m[41mE476: Invalid command: filter! pat: filter! pat[0m
+[33mline   17:[0m
+[1m[37m[41mE476: Invalid command: filter! /pat: filter! /pat[0m
+[33mline   18:[0m
+[1m[37m[41mE476: Invalid command: filter! /pat: filter! /pat[0m
+[33mline   19:[0m
+[1m[37m[41mE492: Not an editor command: filter! /pat/ asdf00:01 Executing Test_filter_scriptnames()
+[0m"test.log" [New][31;17H[K[31;12H[K[31;12H[New] 5L, 247B written
+[34m^[[0m[1mExecuted 7 tests[31;47Hin   1.540000 seconds[34m^[[0m[0m
+1 FAILED:"messages" [New][31;12H[K[31;12H[New] 14L, 840B written[>5h[0m

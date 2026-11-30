@@ -1,0 +1,186 @@
+{
+  "date": "2026-11-30",
+  "status": "PASS",
+  "native_input": true,
+  "no_paste": true,
+  "no_input_replay": true,
+  "no_validation_mappings": true,
+  "binary_unchanged": true,
+  "vim_x_sha256": "28376e4927d5dff1790288fbc02603a605f860841e6195ca2e2fa5f89c69d256",
+  "saved_stages": [
+    {
+      "stage": "01-input",
+      "lines": [
+        "日本語a1ｶﾅ",
+        "ｶﾅb2漢字"
+      ],
+      "size": 22,
+      "sha256": "d67de8cca75d193f0222b7cff4ab4c8060c599861ca262662d1e52ae03d0abe6",
+      "hex": "93 fa 96 7b 8c ea 61 31 b6 c5 0d 0a b6 c5 62 32 8a bf 8e 9a 0d 0a",
+      "newline": "CRLF"
+    },
+    {
+      "stage": "02-delete-wide",
+      "lines": [
+        "日本語a1ｶﾅ",
+        "ｶﾅb2字"
+      ],
+      "size": 20,
+      "sha256": "6436cab378212939dbf8d876a3456cf293d1eae45c49979cf32dd84253fad743",
+      "hex": "93 fa 96 7b 8c ea 61 31 b6 c5 0d 0a b6 c5 62 32 8e 9a 0d 0a",
+      "newline": "CRLF"
+    },
+    {
+      "stage": "03-delete-kana",
+      "lines": [
+        "日本語a1ｶﾅ",
+        "ｶb2字"
+      ],
+      "size": 19,
+      "sha256": "2159bea9883ee36f1b5ec28ffb9c8e0d5d0c423e01b32ab2b047d405acfb5886",
+      "hex": "93 fa 96 7b 8c ea 61 31 b6 c5 0d 0a b6 62 32 8e 9a 0d 0a",
+      "newline": "CRLF"
+    },
+    {
+      "stage": "04-delete-ascii",
+      "lines": [
+        "日本語a1ｶﾅ",
+        "ｶ2字"
+      ],
+      "size": 18,
+      "sha256": "1a442e4225acd0a410315bef6a07d2014dd2615292502d6a38fb550648167071",
+      "hex": "93 fa 96 7b 8c ea 61 31 b6 c5 0d 0a b6 32 8e 9a 0d 0a",
+      "newline": "CRLF"
+    },
+    {
+      "stage": "05-split-kana",
+      "lines": [
+        "日本語a1ｶﾅ",
+        "ｶ",
+        "2字"
+      ],
+      "size": 20,
+      "sha256": "bad79e3fe5c11e2d256d0005278107963d89c1bba680ec73a19b05feb896cc3b",
+      "hex": "93 fa 96 7b 8c ea 61 31 b6 c5 0d 0a b6 0d 0a 32 8e 9a 0d 0a",
+      "newline": "CRLF"
+    },
+    {
+      "stage": "06-split-wide",
+      "lines": [
+        "日本語",
+        "a1ｶﾅ",
+        "ｶ",
+        "2字"
+      ],
+      "size": 22,
+      "sha256": "628ebb5019aefa90012c72821d70294b8bd7d260ce8e8c99237f70ea26187614",
+      "hex": "93 fa 96 7b 8c ea 0d 0a 61 31 b6 c5 0d 0a b6 0d 0a 32 8e 9a 0d 0a",
+      "newline": "CRLF"
+    },
+    {
+      "stage": "07-reopened",
+      "lines": [
+        "日本語",
+        "a1ｶﾅ",
+        "ｶ",
+        "2字"
+      ],
+      "size": 22,
+      "sha256": "628ebb5019aefa90012c72821d70294b8bd7d260ce8e8c99237f70ea26187614",
+      "hex": "93 fa 96 7b 8c ea 0d 0a 61 31 b6 c5 0d 0a b6 0d 0a 32 8e 9a 0d 0a",
+      "newline": "CRLF"
+    }
+  ],
+  "final_state": {
+    "term": "x68k",
+    "virtcol": 3,
+    "fileformat": "dos",
+    "bytecol": 3,
+    "vi": [
+      27,
+      91,
+      62,
+      53,
+      104
+    ],
+    "line": 2,
+    "modified": 0,
+    "warning": "",
+    "lines": [
+      "日本語",
+      "a1ｶﾅ",
+      "ｶ",
+      "2字"
+    ],
+    "fileencoding": "",
+    "ve": [
+      27,
+      91,
+      62,
+      53,
+      108
+    ],
+    "error": "",
+    "encoding": "cp932"
+  },
+  "observed_cursor_positions": [
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      2,
+      7
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      2,
+      5
+    ]
+  ],
+  "visual_checks": {
+    "fullwidth_cursor_on_and_off": [
+      "xm6-mixed-move-wide-blink-1.jpg",
+      "xm6-mixed-move-wide-blink-0.jpg"
+    ],
+    "halfwidth_kana_cursor_on_and_off": [
+      "xm6-mixed-move-kana-blink-1.jpg",
+      "xm6-mixed-move-kana-blink-0.jpg"
+    ],
+    "digit_cursor_on_and_off": [
+      "xm6-mixed-move-digit-blink-1.jpg",
+      "xm6-mixed-move-digit-blink-0.jpg"
+    ],
+    "split_after_kana": "xm6-mixed-split-kana-insert.jpg",
+    "split_after_fullwidth": "xm6-mixed-split-wide-insert.jpg",
+    "reopened_saved": "xm6-mixed-reopened-saved.jpg",
+    "normal_exit": "xm6-mixed-finished.jpg"
+  },
+  "keylog_bytes": 92,
+  "screenshot_count": 45,
+  "build_and_make_check_rerun": false,
+  "full_upstream_suite_rerun": false
+}

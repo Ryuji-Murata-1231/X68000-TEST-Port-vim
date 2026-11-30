@@ -1,0 +1,680 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_viminfo_file_marks()",
+      "Test_viminfo_error()",
+      "Test_viminfo_lastsub()",
+      "Test_viminfo_removable_media()",
+      "Test_viminfo_global_var()",
+      "Test_viminfo_bufferlist()",
+      "Test_viminfo_jumplist()",
+      "Test_viminfo_oldfiles_filter()",
+      "Test_viminfo_last_spat_offset()",
+      "Test_cmdline_history()",
+      "Test_viminfo_option_error()",
+      "Test_viminfo_bad_syntax()",
+      "Test_viminfo_with_Ctrl_V()",
+      "Test_viminfo_last_exec_reg()",
+      "Test_viminfo_file_mark_zero_time()",
+      "Test_viminfo_len_one()",
+      "Test_viminfo_marks()",
+      "Test_viminfofile_none()",
+      "Test_viminfo_encoding()",
+      "Test_viminfo_hlsearch()",
+      "Test_viminfo_file_mark_unloaded_buf()",
+      "Test_global_vars_string_method_adds_vars()",
+      "Test_viminfo_len_overflow()",
+      "Test_viminfo_registers_old()",
+      "Test_viminfo_file_mark_tabclose()",
+      "Test_viminfo_oldfiles_newfile()",
+      "Test_viminfo_clear_search_pattern()",
+      "Test_viminfo_last_spat_magic()",
+      "Test_viminfo_merge_old_jumplist()",
+      "Test_viminfo_large_register()",
+      "Test_cmdline_history_order()",
+      "Test_viminfo_oldfiles()",
+      "Test_viminfo_merge_old_filemarks()",
+      "Test_viminfo_registers()",
+      "Test_viminfo_perm()",
+      "Test_viminfo_last_spat_smartcase()",
+      "Test_viminfo_bad_syntax2()",
+      "Test_viminfo_bad_syntax3()",
+      "Test_global_vars_with_circular_reference()",
+      "Test_global_vars()",
+      "Test_viminfo_read_and_write()",
+      "Test_viminfo_merge_file_marks()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_cmdline_history()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_cmdline_history()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_cmdline_history(): Vim(let):E484: Can't open file Xviminfo @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_cmdline_history, line 13"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_cmdline_history_order()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_cmdline_history_order()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_cmdline_history_order(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_cmdline_history_order, line 17"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_global_vars()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_global_vars()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_global_vars(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_global_vars, line 36"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_global_vars_string_method_adds_vars()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_global_vars_string_method_adds_vars()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_global_vars_string_method_adds_vars line 26: Expected ['E1313'] but got []",
+      "Caught exception in Test_global_vars_string_method_adds_vars(): Vim(call):E484: Can't open file Xviminfo @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_global_vars_string_method_adds_vars, line 28"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_global_vars_with_circular_reference()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_global_vars_with_circular_reference()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_global_vars_with_circular_reference(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_global_vars_with_circular_reference, line 13"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_viminfo_bad_syntax()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_viminfo_bad_syntax()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_viminfo_bad_syntax(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_bad_syntax, line 13"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_viminfo_bad_syntax2()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_viminfo_bad_syntax2()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_viminfo_bad_syntax2(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_bad_syntax2, line 25"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_viminfo_bad_syntax3()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_viminfo_bad_syntax3()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_bad_syntax3 line 14: Expected True but got 0"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_viminfo_bufferlist()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_viminfo_bufferlist()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_viminfo_bufferlist(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_bufferlist, line 11"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_viminfo_clear_search_pattern()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_viminfo_clear_search_pattern()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_viminfo_clear_search_pattern(): Vim(call):E484: Can't open file Xviminfo @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_clear_search_pattern, line 5"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_viminfo_encoding()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_viminfo_encoding()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_encoding line 9: Expected 'latin1' but got ''",
+      "Caught exception in Test_viminfo_encoding(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_encoding, line 13"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_viminfo_error()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_viminfo_error()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_error line 6: Expected 'E575:' but got 'E195: Cannot open viminfo file for reading': rv Xviminfo",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_error line 10: Expected 'E577:' but got 'E195: Cannot open viminfo file for reading': rv Xviminfo",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_error line 14: Expected 'E576:' but got 'E195: Cannot open viminfo file for reading': rv Xviminfo",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_error line 18: Expected 'E575:' but got 'E195: Cannot open viminfo file for reading': rv Xviminfo",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_error line 21: Expected 'E576:' but got 'E195: Cannot open viminfo file for reading': rv Xviminfo",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_error line 24: Expected 'E577:' but got 'E195: Cannot open viminfo file for reading': rv Xviminfo"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_viminfo_file_mark_tabclose()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_viminfo_file_mark_tabclose()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_viminfo_file_mark_tabclose(): Vim:E486: Pattern not found: ^> .*Xtestfileintab @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_file_mark_tabclose, line 7"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_viminfo_file_mark_unloaded_buf()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_viminfo_file_mark_unloaded_buf()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_viminfo_file_mark_unloaded_buf(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_file_mark_unloaded_buf, line 12"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_viminfo_file_mark_zero_time()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_viminfo_file_mark_zero_time()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_viminfo_file_mark_zero_time(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_file_mark_zero_time, line 14"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_viminfo_file_marks()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_viminfo_file_marks()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_viminfo_file_marks(): Vim:E486: Pattern not found: ^> @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_file_marks, line 23"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_viminfo_global_var()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_viminfo_global_var()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_viminfo_hlsearch()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_viminfo_hlsearch()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_viminfo_hlsearch(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_hlsearch, line 17"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_viminfo_jumplist()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_viminfo_jumplist()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_viminfo_jumplist(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_jumplist, line 21"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_viminfo_large_register()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_viminfo_large_register()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_viminfo_large_register(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_large_register, line 9"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_viminfo_last_exec_reg()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_viminfo_last_exec_reg()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_viminfo_last_exec_reg(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_last_exec_reg, line 7"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_viminfo_last_spat_magic()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_viminfo_last_spat_magic()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_viminfo_last_spat_magic(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_last_spat_magic, line 11"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_viminfo_last_spat_offset()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_viminfo_last_spat_offset()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_viminfo_last_spat_offset(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_last_spat_offset, line 7"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_viminfo_last_spat_smartcase()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_viminfo_last_spat_smartcase()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_viminfo_last_spat_smartcase(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_last_spat_smartcase, line 9"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_viminfo_lastsub()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_viminfo_lastsub()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_viminfo_lastsub(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_lastsub, line 7"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_viminfo_len_one()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_viminfo_len_one()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_viminfo_len_overflow()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_viminfo_len_overflow()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_viminfo_marks()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_viminfo_marks()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_marks line 22: Expected [23, 1, 1, 0] but got [22, 11, 1, 0]",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_marks line 23: Expected [22, 11, 1, 0] but got [23, 12, 1, 0]",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_marks line 24: Expected [23, 12, 1, 0] but got [0, 0, 0, 0]",
+      "Caught exception in Test_viminfo_marks(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_marks, line 38"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_viminfo_merge_file_marks()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_viminfo_merge_file_marks()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_viminfo_merge_file_marks(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_merge_file_marks, line 12"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_viminfo_merge_old_filemarks()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_viminfo_merge_old_filemarks()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_viminfo_merge_old_filemarks(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_merge_old_filemarks, line 12"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_viminfo_merge_old_jumplist()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_viminfo_merge_old_jumplist()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_viminfo_merge_old_jumplist(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_merge_old_jumplist, line 8"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_viminfo_oldfiles()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_viminfo_oldfiles()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_viminfo_oldfiles(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_oldfiles, line 27"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_viminfo_oldfiles_filter()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_viminfo_oldfiles_filter()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_viminfo_oldfiles_newfile()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_viminfo_oldfiles_newfile(): cannot run Vim in a terminal window",
+    "test": "Test_viminfo_oldfiles_newfile()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_viminfo_option_error()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_viminfo_option_error()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_viminfo_perm()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_viminfo_perm()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_viminfo_perm(): Vim(elseif):E282: Cannot read from \"E:/X68_DEV/projects/vim/t/src/testdir3/v970122/2\" @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_perm[2]..CheckNotRoot[1]..IsRoot, line 3"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_viminfo_read_and_write()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_viminfo_read_and_write()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_viminfo_read_and_write(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_read_and_write, line 17"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_viminfo_registers()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_viminfo_registers()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_viminfo_registers(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_registers, line 25"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_viminfo_registers_old()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_viminfo_registers_old()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_viminfo_registers_old(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_registers_old, line 29"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_viminfo_removable_media()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_viminfo_removable_media()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_viminfo_with_Ctrl_V()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_viminfo_with_Ctrl_V()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_viminfo_with_Ctrl_V(): Vim(call):E484: Can't open file Xviminfo @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_with_Ctrl_V, line 3"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_viminfofile_none()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_viminfofile_none()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 34,
+    "pending_errors": [],
+    "done": 42,
+    "skipped": [
+      "SKIPPED Test_viminfo_oldfiles_newfile(): cannot run Vim in a terminal window"
+    ],
+    "errors": [
+      "Found errors in Test_cmdline_history():",
+      "Caught exception in Test_cmdline_history(): Vim(let):E484: Can't open file Xviminfo @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_cmdline_history, line 13",
+      "Found errors in Test_cmdline_history_order():",
+      "Caught exception in Test_cmdline_history_order(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_cmdline_history_order, line 17",
+      "Found errors in Test_global_vars():",
+      "Caught exception in Test_global_vars(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_global_vars, line 36",
+      "Found errors in Test_global_vars_string_method_adds_vars():",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_global_vars_string_method_adds_vars line 26: Expected ['E1313'] but got []",
+      "Caught exception in Test_global_vars_string_method_adds_vars(): Vim(call):E484: Can't open file Xviminfo @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_global_vars_string_method_adds_vars, line 28",
+      "Found errors in Test_global_vars_with_circular_reference():",
+      "Caught exception in Test_global_vars_with_circular_reference(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_global_vars_with_circular_reference, line 13",
+      "Found errors in Test_viminfo_bad_syntax():",
+      "Caught exception in Test_viminfo_bad_syntax(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_bad_syntax, line 13",
+      "Found errors in Test_viminfo_bad_syntax2():",
+      "Caught exception in Test_viminfo_bad_syntax2(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_bad_syntax2, line 25",
+      "Found errors in Test_viminfo_bad_syntax3():",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_bad_syntax3 line 14: Expected True but got 0",
+      "Found errors in Test_viminfo_bufferlist():",
+      "Caught exception in Test_viminfo_bufferlist(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_bufferlist, line 11",
+      "Found errors in Test_viminfo_clear_search_pattern():",
+      "Caught exception in Test_viminfo_clear_search_pattern(): Vim(call):E484: Can't open file Xviminfo @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_clear_search_pattern, line 5",
+      "Found errors in Test_viminfo_encoding():",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_encoding line 9: Expected 'latin1' but got ''",
+      "Caught exception in Test_viminfo_encoding(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_encoding, line 13",
+      "Found errors in Test_viminfo_error():",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_error line 6: Expected 'E575:' but got 'E195: Cannot open viminfo file for reading': rv Xviminfo",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_error line 10: Expected 'E577:' but got 'E195: Cannot open viminfo file for reading': rv Xviminfo",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_error line 14: Expected 'E576:' but got 'E195: Cannot open viminfo file for reading': rv Xviminfo",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_error line 18: Expected 'E575:' but got 'E195: Cannot open viminfo file for reading': rv Xviminfo",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_error line 21: Expected 'E576:' but got 'E195: Cannot open viminfo file for reading': rv Xviminfo",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_error line 24: Expected 'E577:' but got 'E195: Cannot open viminfo file for reading': rv Xviminfo",
+      "Found errors in Test_viminfo_file_mark_tabclose():",
+      "Caught exception in Test_viminfo_file_mark_tabclose(): Vim:E486: Pattern not found: ^> .*Xtestfileintab @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_file_mark_tabclose, line 7",
+      "Found errors in Test_viminfo_file_mark_unloaded_buf():",
+      "Caught exception in Test_viminfo_file_mark_unloaded_buf(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_file_mark_unloaded_buf, line 12",
+      "Found errors in Test_viminfo_file_mark_zero_time():",
+      "Caught exception in Test_viminfo_file_mark_zero_time(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_file_mark_zero_time, line 14",
+      "Found errors in Test_viminfo_file_marks():",
+      "Caught exception in Test_viminfo_file_marks(): Vim:E486: Pattern not found: ^> @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_file_marks, line 23",
+      "Found errors in Test_viminfo_hlsearch():",
+      "Caught exception in Test_viminfo_hlsearch(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_hlsearch, line 17",
+      "Found errors in Test_viminfo_jumplist():",
+      "Caught exception in Test_viminfo_jumplist(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_jumplist, line 21",
+      "Found errors in Test_viminfo_large_register():",
+      "Caught exception in Test_viminfo_large_register(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_large_register, line 9",
+      "Found errors in Test_viminfo_last_exec_reg():",
+      "Caught exception in Test_viminfo_last_exec_reg(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_last_exec_reg, line 7",
+      "Found errors in Test_viminfo_last_spat_magic():",
+      "Caught exception in Test_viminfo_last_spat_magic(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_last_spat_magic, line 11",
+      "Found errors in Test_viminfo_last_spat_offset():",
+      "Caught exception in Test_viminfo_last_spat_offset(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_last_spat_offset, line 7",
+      "Found errors in Test_viminfo_last_spat_smartcase():",
+      "Caught exception in Test_viminfo_last_spat_smartcase(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_last_spat_smartcase, line 9",
+      "Found errors in Test_viminfo_lastsub():",
+      "Caught exception in Test_viminfo_lastsub(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_lastsub, line 7",
+      "Found errors in Test_viminfo_marks():",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_marks line 22: Expected [23, 1, 1, 0] but got [22, 11, 1, 0]",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_marks line 23: Expected [22, 11, 1, 0] but got [23, 12, 1, 0]",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_marks line 24: Expected [23, 12, 1, 0] but got [0, 0, 0, 0]",
+      "Caught exception in Test_viminfo_marks(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_marks, line 38",
+      "Found errors in Test_viminfo_merge_file_marks():",
+      "Caught exception in Test_viminfo_merge_file_marks(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_merge_file_marks, line 12",
+      "Found errors in Test_viminfo_merge_old_filemarks():",
+      "Caught exception in Test_viminfo_merge_old_filemarks(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_merge_old_filemarks, line 12",
+      "Found errors in Test_viminfo_merge_old_jumplist():",
+      "Caught exception in Test_viminfo_merge_old_jumplist(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_merge_old_jumplist, line 8",
+      "Found errors in Test_viminfo_oldfiles():",
+      "Caught exception in Test_viminfo_oldfiles(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_oldfiles, line 27",
+      "Found errors in Test_viminfo_perm():",
+      "Caught exception in Test_viminfo_perm(): Vim(elseif):E282: Cannot read from \"E:/X68_DEV/projects/vim/t/src/testdir3/v970122/2\" @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_perm[2]..CheckNotRoot[1]..IsRoot, line 3",
+      "Found errors in Test_viminfo_read_and_write():",
+      "Caught exception in Test_viminfo_read_and_write(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_read_and_write, line 17",
+      "Found errors in Test_viminfo_registers():",
+      "Caught exception in Test_viminfo_registers(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_registers, line 25",
+      "Found errors in Test_viminfo_registers_old():",
+      "Caught exception in Test_viminfo_registers_old(): Vim(rviminfo):E195: Cannot open viminfo file for reading @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_registers_old, line 29",
+      "Found errors in Test_viminfo_with_Ctrl_V():",
+      "Caught exception in Test_viminfo_with_Ctrl_V(): Vim(call):E484: Can't open file Xviminfo @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_viminfo_with_Ctrl_V, line 3"
+    ],
+    "event": "finish"
+  }
+]

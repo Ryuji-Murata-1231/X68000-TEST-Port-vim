@@ -1,0 +1,23 @@
+
+
+From test_signals.vim:
+Executed Test_deadly_signal_TERM()
+    Skipped
+Executed Test_signal_INT()
+Executed Test_signal_PWR()
+    Skipped
+Executed Test_signal_TSTP()
+Executed Test_signal_WINCH()
+    Skipped
+Executed Test_signal_WINCH_during_startup()
+Executed 6 tests
+3 FAILED:
+Found errors in Test_deadly_signal_TERM():
+Caught exception in Test_deadly_signal_TERM(): Vim(let):E282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968779/0" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_deadly_signal_TERM[1]..HasSignal, line 1
+Found errors in Test_signal_PWR():
+Caught exception in Test_signal_PWR(): Vim(let):E282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968779/1" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_signal_PWR[1]..HasSignal, line 1
+Found errors in Test_signal_WINCH():
+Caught exception in Test_signal_WINCH(): Vim(let):E282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968779/2" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_signal_WINCH[2]..HasSignal, line 1
+SKIPPED Test_signal_INT(): cannot run Vim in a terminal window
+SKIPPED Test_signal_TSTP(): cannot run Vim in a terminal window
+SKIPPED Test_signal_WINCH_during_startup(): cannot run Vim in a terminal window

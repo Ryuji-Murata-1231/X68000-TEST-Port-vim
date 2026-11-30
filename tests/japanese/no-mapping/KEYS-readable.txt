@@ -1,0 +1,14 @@
+:map<Return>
+:map!<Return>
+i日本語<Return>
+日本語<Esc><K_IGNORE>:w<Return>
+/日本語<Return>
+n:%s/日本語/国語/g<Return>
+:w<Return>
+:set bex=.bak<Return>
+:w<Return>
+u:w<Return>
+<Ctrl-R>:w<Return>
+:e<Return>
+:w<Return>
+:q<Return>

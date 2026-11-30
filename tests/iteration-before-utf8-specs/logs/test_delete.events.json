@@ -1,0 +1,134 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_delete_errors()",
+      "Test_recursive_delete()",
+      "Test_symlink_recursive_delete()",
+      "Test_delete_ml_get_errors()",
+      "Test_symlink_delete()",
+      "Test_file_delete()",
+      "Test_symlink_dir_delete()",
+      "Test_dir_delete()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_delete_errors()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_delete_errors()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_delete_ml_get_errors()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_delete_ml_get_errors(): cannot make screendumps",
+    "test": "Test_delete_ml_get_errors()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_dir_delete()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_dir_delete()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_file_delete()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_file_delete()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_recursive_delete()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_recursive_delete()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_symlink_delete()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_symlink_delete(): only works on Unix",
+    "test": "Test_symlink_delete()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_symlink_dir_delete()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_symlink_dir_delete(): only works on Unix",
+    "test": "Test_symlink_dir_delete()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_symlink_recursive_delete()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_symlink_recursive_delete(): only works on Unix",
+    "test": "Test_symlink_recursive_delete()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 0,
+    "pending_errors": [],
+    "done": 8,
+    "skipped": [
+      "SKIPPED Test_delete_ml_get_errors(): cannot make screendumps",
+      "SKIPPED Test_symlink_delete(): only works on Unix",
+      "SKIPPED Test_symlink_dir_delete(): only works on Unix",
+      "SKIPPED Test_symlink_recursive_delete(): only works on Unix"
+    ],
+    "errors": [],
+    "event": "finish"
+  }
+]

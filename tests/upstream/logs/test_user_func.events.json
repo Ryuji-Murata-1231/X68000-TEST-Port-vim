@@ -1,0 +1,474 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_defer_after_exception()",
+      "Test_default_argument_expression_error_while_inside_of_a_try_block()",
+      "Test_func_range()",
+      "Test_user_func()",
+      "Test_func_def_error()",
+      "Test_add_funcref_to_global_scope()",
+      "Test_func_curly_brace_invalid_name()",
+      "Test_func_arg_error()",
+      "Test_sfile_in_function()",
+      "Test_defer_in_funcref()",
+      "Test_funcdef_alloc_failure()",
+      "Test_defer_throw()",
+      "Test_func_return_in_try_verbose()",
+      "Test_defer_alloc_fail()",
+      "Test_defer_quitall_func()",
+      "Test_script_local_func()",
+      "Test_defer_quitall_in_expr_func()",
+      "Test_defer_wrong_arguments()",
+      "Test_function_list()",
+      "Test_function_defined_line()",
+      "Test_defer_quitall_def()",
+      "Test_func_dict()",
+      "Test_multidefer_with_exception()",
+      "Test_failed_call_in_try()",
+      "Test_default_arg()",
+      "Test_defer_garbagecollect()",
+      "Test_user_method()",
+      "Test_func_dict_bracket_key()",
+      "Test_del_func()",
+      "Test_endfunction_trailing()",
+      "Test_delfunction_force()",
+      "Test_defer()",
+      "Test_method_with_linebreaks()",
+      "Test_return_outside_func()",
+      "Test_funccall_garbage_collect()",
+      "Test_defer_quitall_autocmd()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_add_funcref_to_global_scope()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_add_funcref_to_global_scope()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_default_arg()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_default_arg()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_default_argument_expression_error_while_inside_of_a_try_block()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_default_argument_expression_error_while_inside_of_a_try_block()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_defer()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_defer()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_defer_after_exception()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_defer_after_exception()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_defer_alloc_fail()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_defer_alloc_fail()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_defer_garbagecollect()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_defer_garbagecollect()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_defer_in_funcref()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_defer_in_funcref()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_defer_quitall_autocmd()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_defer_quitall_autocmd()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_defer_quitall_autocmd(): Vim(call):E482: Can't create file XdeferQuitallAutocmd @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_defer_quitall_autocmd, line 35"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_defer_quitall_def()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_defer_quitall_def()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_defer_quitall_def(): Vim(call):E282: Cannot read from \"E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/v969283/0\" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_defer_quitall_def, line 17"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_defer_quitall_func()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_defer_quitall_func()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_defer_quitall_func(): Vim(call):E282: Cannot read from \"E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/v969283/1\" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_defer_quitall_func, line 16"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_defer_quitall_in_expr_func()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_defer_quitall_in_expr_func()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_defer_quitall_in_expr_func(): Vim(call):E282: Cannot read from \"E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/v969283/2\" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_defer_quitall_in_expr_func, line 16"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_defer_throw()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_defer_throw()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_defer_wrong_arguments()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_defer_wrong_arguments()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_del_func()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_del_func()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_delfunction_force()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_delfunction_force()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_endfunction_trailing()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_endfunction_trailing()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_failed_call_in_try()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_failed_call_in_try()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_func_arg_error()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_func_arg_error()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_func_curly_brace_invalid_name()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_func_curly_brace_invalid_name()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_func_def_error()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_func_def_error()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_func_dict()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_func_dict()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_func_dict_bracket_key()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_func_dict_bracket_key()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_func_range()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_func_range()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_func_return_in_try_verbose()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_func_return_in_try_verbose()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_funccall_garbage_collect()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_funccall_garbage_collect()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_funcdef_alloc_failure()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_funcdef_alloc_failure()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_function_defined_line()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_function_defined_line()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_function_defined_line(): Vim(let):E282: Cannot read from \"E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/v969283/3\" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_function_defined_line, line 43"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_function_list()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_function_list()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_method_with_linebreaks()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_method_with_linebreaks()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_multidefer_with_exception()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_multidefer_with_exception()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_return_outside_func()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_return_outside_func()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_script_local_func()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_script_local_func()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_script_local_func(): Vim(call):E484: Can't open file Xresult @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_script_local_func, line 20"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_sfile_in_function()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_sfile_in_function()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_user_func()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_user_func()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_user_method()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_user_method()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 6,
+    "pending_errors": [],
+    "done": 36,
+    "skipped": [],
+    "errors": [
+      "Found errors in Test_defer_quitall_autocmd():",
+      "Caught exception in Test_defer_quitall_autocmd(): Vim(call):E482: Can't create file XdeferQuitallAutocmd @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_defer_quitall_autocmd, line 35",
+      "Found errors in Test_defer_quitall_def():",
+      "Caught exception in Test_defer_quitall_def(): Vim(call):E282: Cannot read from \"E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/v969283/0\" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_defer_quitall_def, line 17",
+      "Found errors in Test_defer_quitall_func():",
+      "Caught exception in Test_defer_quitall_func(): Vim(call):E282: Cannot read from \"E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/v969283/1\" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_defer_quitall_func, line 16",
+      "Found errors in Test_defer_quitall_in_expr_func():",
+      "Caught exception in Test_defer_quitall_in_expr_func(): Vim(call):E282: Cannot read from \"E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/v969283/2\" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_defer_quitall_in_expr_func, line 16",
+      "Found errors in Test_function_defined_line():",
+      "Caught exception in Test_function_defined_line(): Vim(let):E282: Cannot read from \"E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/v969283/3\" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_function_defined_line, line 43",
+      "Found errors in Test_script_local_func():",
+      "Caught exception in Test_script_local_func(): Vim(call):E484: Can't open file Xresult @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_script_local_func, line 20"
+    ],
+    "event": "finish"
+  }
+]

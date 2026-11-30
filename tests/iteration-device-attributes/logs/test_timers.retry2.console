@@ -1,0 +1,46 @@
+[0m[H[2J[>5l[31;1H"test_timers.vim" [unix] 576L, 15069B00:01 Executing Test_timer_catch_error()
+[>5h[1;1H00:01 Executing Test_timer_changing_function_list()
+00:01 Executing Test_timer_delete_myself()
+00:01 Executing Test_timer_error_in_timer_callback()
+00:01 Executing Test_timer_errors()
+[31;1H
+[>5l[1m[37m[41mError detected while processing command line..script J:/src17/testdir/runtest.vim[666]..functio[0m
+[30;96H[1m[37m[41mn[31;1H RunTheTest[65]..Test_timer_errors[4]..WaitForAssert[2]..<SNR>4_WaitForCommon[27]..FuncWithErro[0m
+[30;96H[1m[37m[41mr[31;1H:[0m
+[33mline    5:[0m
+[1m[37m[41mE492: Not an editor command:   doesnotexist[>5h[0m
+[>5l[1m[37m[41mE492: Not an editor command:   doesnotexist[>5h[0m
+[>5l[1m[37m[41mE492: Not an editor command:   doesnotexist[>5h[0m
+[>5l[1m[37m[41mError detected while processing command line..script J:/src17/testdir/runtest.vim[666]..functio[0m
+[30;96H[1m[37m[41mn[31;1H RunTheTest[65]..Test_timer_errors:[0m
+[33mline    8:[0m
+[1m[37m[41mE1206: Dictionary required for argument 3[0m
+[33mline    9:[0m
+[1m[37m[41mE921: Invalid callback argument[0m
+[33mline   10:[0m
+[1m[37m[41mE1210: Number required for argument 100:02 Executing Test_timer_errors_are_independent()
+[>5h[0m
+[>5l[1m[37m[41mError detected while processing command line..script J:/src17/testdir/runtest.vim[666]..functio[0m
+[30;96H[1m[37m[41mn[31;1H RunTheTest[65]..Test_timer_errors_are_independent[9]..WaitForAssert[2]..<SNR>4_WaitForCommon[2[0m
+[30;96H[1m[37m[41m7[31;1H]..FuncWithErrorPattern:[0m
+[33mline    3:[0m
+[1m[37m[41mE492: Not an editor command:     doesnotexist[>5h[0m
+[>5l[1m[37m[41mE492: Not an editor command:     doesnotexist[>5h[0m
+[>5l[1m[37m[41mE492: Not an editor command:     doesnotexist[>5h00:02 Executing Test_timer_ex_mode()
+[>5l[0mEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:sleep 100m
+:vi
+00:02 Executing Test_timer_garbage_collect()
+00:02 Executing Test_timer_getchar_zero()
+00:02 Executing Test_timer_info()
+
+[>5l[1m[37m[41mError detected while processing command line..script J:/src17/testdir/runtest.vim[666]..functio[0m
+[30;96H[1m[37m[41mn[31;1H RunTheTest[65]..Test_timer_info:[0m
+[33mline   21:[0m
+[1m[37m[41mE1210: Number required for argument 1[>5h[1;1H00:03 Executing Test_timer_input_in_timer()
+[31;1H[0m
+[>5l?[>5hVim: Error reading input, exiting...
+Vim: Finished.
+[>5l[31;1H"test.log" [New]
+"test.log" [New] 6L, 129B written[34m^[[0m[1mExecuted 10 tests           [31;47Hin   2.110000 seconds[34m^[[0m[0m1 FAILED:[31;10H[K[31;1H"messages" [New]
+"messages" [New] 24L, 1251B written[>5h[0m

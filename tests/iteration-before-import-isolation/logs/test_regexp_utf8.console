@@ -1,0 +1,67 @@
+[0m[H[2J[>5l[24;1H"test_regexp_utf8.vim" [unix] 879L, 33349B26:19 Executing Test_ascii_collection_unicode_casefold()
+26:19 Executing Test_classes_re1()
+26:25 Executing Test_classes_re2()
+26:29 Executing Test_combining_chars_in_collection()
+26:29 Executing Test_composing_after_literal_ignorecase()
+26:29 Executing Test_equivalence_re1()
+28:13 Executing Test_equivalence_re2()
+29:18 Executing Test_large_class()
+
+4 more lines
+[1m[37m[41mError detected while processing command line..script J:/src3/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[681]..function RunTheTest[65]..Test_large_class:[0m
+[33mline    2:[0m
+[1m[37m[41mE945: Range too large in character class29:18 Executing Test_lookbehind_submatch_on_second_line()
+29:19 Executing Test_match_char_class_upper()
+[0m
+12 substitutions on 2 lines
+7 substitutions on 2 lines
+12 substitutions on 2 lines
+7 substitutions on 2 lines
+12 substitutions on 2 lines
+7 substitutions on 2 lines[24;1H[K[24;1H/\<[[:upper:]]\{2,\}\>[24;1H[K[24;1H/\<[[:upper:]]\{2,\}\>[24;1H[K[24;1H/\<[[:upper:]]\{2,\}\>[24;1H[K[24;1H/\<[[:upper:]].\+\>[31msearch hit BOTTOM, continuing at TOP[0m[24;1H[K[24;1H/\<[[:upper:]].\+\>[24;1H[K[24;1H/\<[[:upper:]].\+\>[31msearch hit BOTTOM, continuing at TOP[0m[24;1H[K[24;1H/\<[[:lower:]]\+\>[24;1H[K[24;1H/\<[[:lower:]]\+\>[24;1H[K[24;1H/\<[[:lower:]]\+\>29:19 Executing Test_match_illegal_byte()
+29:19 Executing Test_match_invalid_byte()
+29:19 Executing Test_match_start_of_line_combining()
+
+Pattern found in every line: 0ª[24;1H[K[24;1H/^29:19 Executing Test_match_too_complicated()
+"[34m<eb>[0mۙ" [New][24;13H[K29:19 Executing Test_matchstr_multibyte()
+29:20 Executing Test_multibyte_chars()
+29:24 Executing Test_optmatch_toolong()
+[24;1H
+[1m[37m[41mError detected while processing command line..script J:/src3/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[681]..function RunTheTest[65]..Test_optmatch_toolong:[0m
+[33mline    4:[0m
+[1m[37m[41mE339: Pattern too long29:24 Executing Test_recognize_char_class_multibyte_old_engine()
+29:24 Executing Test_regex_collection_range_with_composing_crash()
+[0m
+[31msearch hit BOTTOM, continuing at TOP[0m[1m[37m[41mError detected while processing command line..script J:/src3/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[681]..function RunTheTest[65]..Test_regex_collection_range_with_composing_cras[0m
+[23;80H[1m[37m[41mh[24;1H:[0m
+[33mline   11:[0m
+[1m[37m[41mE486: Pattern not found: \%#=00[0-0ֻ]\@<!^M[0m
+[31msearch hit BOTTOM, continuing at TOP[0m[1m[37m[41mE486: Pattern not found: \%#=10[0-0ֻ]\@<!^M[0m
+[31msearch hit BOTTOM, continuing at TOP[0m[1m[37m[41mE486: Pattern not found: \%#=20[0-0ֻ]\@<!^M[0m
+[31msearch hit BOTTOM, continuing at TOP[0m[1m[37m[41mE486: Pattern not found: \%#=00[0ֻ]\@<!^M[0m
+[31msearch hit BOTTOM, continuing at TOP[0m[1m[37m[41mE486: Pattern not found: \%#=10[0ֻ]\@<!^M[0m
+[31msearch hit BOTTOM, continuing at TOP[0m[1m[37m[41mE486: Pattern not found: \%#=20[0ֻ]\@<!^M29:24 Executing Test_regexp_ambiwidth()
+29:24 Executing Test_regexp_casefold_match_length()
+29:25 Executing Test_regexp_ignore_case()
+29:25 Executing Test_regexp_literal_byte_search()
+29:25 Executing Test_regexp_multibyte_magic()
+[0m[24;1H[K[24;1H/a*b\{2}c\+/e[24;1H[K[24;1H/\Md\*e\{2}f\+/e[24;1H[K[24;1H/g\*h\{2}i\+/e[24;1H[K[24;1H/\mj*k\{2}l\+/e[24;1H[K[24;1H/\vm*n{2}o+/e[24;1H[K[24;1H/\V^aa$/[24;8H [24;1H[K[24;1H/\v(a)(b)\2\1\1/e[24;1H[K[24;1H/\V[ab]\(\[xy]\)\1[24;1H[K[24;1H/ม[24;1H[K[24;1H/มม่[24;1H[K[24;1H/ち\<カヨ\>は[24;1H[K[24;1H/\%u20ac[24;1H[K[24;1H/[\u4f7f\u5929]\+[24;1H[K[24;1H/\%U12345678[24;1H[K[24;1H/[\U1234abcd\u1234\uabcd][24;1H[K[24;1H/\%d21879b[24;1H[K[24;1H/x[24;1H[K[24;1H?.[24;1H[K[24;1H/a*b\{2}c\+/e[24;1H[K[24;1H/\Md\*e\{2}f\+/e[24;1H[K[24;1H/g\*h\{2}i\+/e[24;1H[K[24;1H/\mj*k\{2}l\+/e[24;1H[K[24;1H/\vm*n{2}o+/e[24;1H[K[24;1H/\V^aa$/[24;8H [24;1H[K[24;1H/\v(a)(b)\2\1\1/e[24;1H[K[24;1H/\V[ab]\(\[xy]\)\1[24;1H[K[24;1H/ม[24;1H[K[24;1H/มม่[24;1H[K[24;1H/ち\<カヨ\>は[24;1H[K[24;1H/\%u20ac[24;1H[K[24;1H/[\u4f7f\u5929]\+[24;1H[K[24;1H/\%U12345678[24;1H[K[24;1H/[\U1234abcd\u1234\uabcd][24;1H[K[24;1H/\%d21879b[24;1H[K[24;1H/x[24;1H[K[24;1H?.29:25 Executing Test_replace_multibyte_match_in_multi_lines()
+29:25 Executing Test_reversed_range()
+
+4 substitutions on 4 lines
+4 substitutions on 4 lines
+4 substitutions on 4 lines
+[1m[37m[41mError detected while processing command line..script J:/src3/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[681]..function RunTheTest[65]..Test_reversed_range:[0m
+[33mline    3:[0m
+[1m[37m[41mE944: Reverse range in character class[0m
+[1m[37m[41mE944: Reverse range in character class[0m
+[1m[37m[41mE944: Reverse range in character class29:26 Executing Test_search_literal_casefold_width()
+29:26 Executing Test_search_multibyte_match_ascii()
+29:26 Executing Test_search_with_end_offset()
+[0m[24;1H[K[24;1H/(/e+/(/e+1[31msearch hit BOTTOM, continuing at TOP29:26 Executing Test_split_multibyte_to_bytes()
+[0m"test_regexp_utf8.res" [New][24;29H[K[24;24H[K[24;24H[New] 0L, 0B written
+[34m^[[0m[1mExecuted 30 tests[24;47Hin 187.770000 seconds[34m^[[0m[0m"messages" [New][24;18H[K[24;12H[K[24;12H[New] 34L, 2336B written[>5h[0m

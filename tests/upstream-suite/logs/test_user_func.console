@@ -1,0 +1,234 @@
+[0m[H[2J[>5l[24;1H"test_user_func.vim" [unix] 1140L, 29482B33:16 Executing Test_add_funcref_to_global_scope()
+33:16 Executing Test_default_arg()
+
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_default_arg:[0m
+[33mline    3:[0m
+[1m[37m[41mE118: Too many arguments for function: Log[0m
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_default_arg[20]..MakeBadFunc:[0m
+[33mline    1:[0m
+[1m[37m[41mE989: Non-default argument follows default argument[0m
+[33mline    2:[0m
+[1m[37m[41mE193: :endfunction not inside a function[0m
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_default_arg:[0m
+[33mline   21:[0m
+[1m[37m[41mE1068: No white space allowed before ',':  ,) | endf[0m[24;1H[K[24;1H
+[33mline   36:[0m
+[1m[37m[41mE121: Undefined variable: s:undefined[0m
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_default_arg[36]..<SNR>8_f:[0m
+[33mline    1:[0m
+[1m[37m[41mE121: Undefined variable: a:x[0m
+0[24;1H[K[24;1H
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_default_arg:[0m
+[33mline   45:[0m
+[1m[37m[41mE121: Undefined variable: s:undefined33:16 Executing Test_default_argument_expression_error_while_inside_of_a_try_block()
+33:17 Executing Test_defer()
+[0m
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_defer:[0m
+[33mline    9:[0m
+[1m[37m[41mE488: Trailing characters: ->Another()[0m
+[33mline   10:[0m
+[1m[37m[41mE488: Trailing characters: .member[0m
+[33mline   18:[0m
+[1m[37m[41mE1300: Cannot use a partial with dictionary for :defer33:17 Executing Test_defer_after_exception()
+33:17 Executing Test_defer_alloc_fail()
+[0m[24;53H[K[24;1H"J:/src0/alloc.h" [24;19H[K[24;19H[unix] 52L, 1245B
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_defer_alloc_fail[10]..CallWithDefer:[0m
+[33mline    1:[0m
+[1m[37m[41mE342: Out of memory!  (allocating 62 bytes)33:17 Executing Test_defer_garbagecollect()
+33:17 Executing Test_defer_in_funcref()
+33:17 Executing Test_defer_quitall_autocmd()
+[0m
+2 buffers wiped out33:17 Executing Test_defer_quitall_def()
+33:18 Executing Test_defer_quitall_func()
+33:18 Executing Test_defer_quitall_in_expr_func()
+33:18 Executing Test_defer_throw()
+33:18 Executing Test_defer_wrong_arguments()
+
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_defer_wrong_arguments:[0m
+[33mline    1:[0m
+[1m[37m[41mE119: Not enough arguments for function: delete[0m
+[33mline    2:[0m
+[1m[37m[41mE119: Not enough arguments for function: FuncIndex[0m
+[33mline    3:[0m
+[1m[37m[41mE118: Too many arguments for function: delete[0m
+[33mline    4:[0m
+[1m[37m[41mE118: Too many arguments for function: FuncIndex[0m
+[1m[37m[41mError detected while compiling command line..script J:/src0/testdir/runtest.vim[0m
+[23;80H[1m[37m[41m[[24;1H696]..function RunTheTest[65]..Test_defer_wrong_arguments[12]..<SNR>9_CheckScri[0m
+[23;80H[1m[37m[41mp[24;1HtFailure[6]..script J:/src0/testdir/XScriptFailure1[4]..function DeferFunc0:[0m
+[33mline    1:[0m
+[1m[37m[41mE119: Not enough arguments for function: delete[0m
+[1m[37m[41mError detected while compiling command line..script J:/src0/testdir/runtest.vim[0m
+[23;80H[1m[37m[41m[[24;1H696]..function RunTheTest[65]..Test_defer_wrong_arguments[19]..<SNR>9_CheckScri[0m
+[23;80H[1m[37m[41mp[24;1HtFailure[6]..script J:/src0/testdir/XScriptFailure2[4]..function DeferFunc3:[0m
+[33mline    1:[0m
+[1m[37m[41mE118: Too many arguments for function: delete[0m
+[1m[37m[41mError detected while compiling command line..script J:/src0/testdir/runtest.vim[0m
+[23;80H[1m[37m[41m[[24;1H696]..function RunTheTest[65]..Test_defer_wrong_arguments[26]..<SNR>9_CheckScri[0m
+[23;80H[1m[37m[41mp[24;1HtFailure[6]..script J:/src0/testdir/XScriptFailure3[4]..function DeferFunc2:[0m
+[33mline    1:[0m
+[1m[37m[41mE1013: Argument 1: type mismatch, expected string but got number[0m
+[1m[37m[41mError detected while compiling command line..script J:/src0/testdir/runtest.vim[0m
+[23;80H[1m[37m[41m[[24;1H696]..function RunTheTest[65]..Test_defer_wrong_arguments[38]..<SNR>9_CheckScri[0m
+[23;80H[1m[37m[41mp[24;1HtFailure[6]..script J:/src0/testdir/XScriptFailure4[4]..function DeferUserFunc0[0m
+[23;80H[1m[37m[41m:[0m[24;1H
+[33mline    1:[0m
+[1m[37m[41mE119: Not enough arguments for function: g:FuncOneArg()[0m
+[1m[37m[41mError detected while compiling command line..script J:/src0/testdir/runtest.vim[0m
+[23;80H[1m[37m[41m[[24;1H696]..function RunTheTest[65]..Test_defer_wrong_arguments[45]..<SNR>9_CheckScri[0m
+[23;80H[1m[37m[41mp[24;1HtFailure[6]..script J:/src0/testdir/XScriptFailure5[4]..function DeferUserFunc2[0m
+[23;80H[1m[37m[41m:[0m[24;1H
+[33mline    1:[0m
+[1m[37m[41mE118: Too many arguments for function: g:FuncOneArg(1, 2)[0m
+[1m[37m[41mError detected while compiling command line..script J:/src0/testdir/runtest.vim[0m
+[23;80H[1m[37m[41m[[24;1H696]..function RunTheTest[65]..Test_defer_wrong_arguments[52]..<SNR>9_CheckScri[0m
+[23;80H[1m[37m[41mp[24;1HtFailure[6]..script J:/src0/testdir/XScriptFailure6[4]..function DeferUserFunc1[0m
+[23;80H[1m[37m[41m:[0m[24;1H
+[33mline    1:[0m
+[1m[37m[41mE1013: Argument 1: type mismatch, expected string but got number33:18 Executing Test_del_func()
+[0m
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_del_func:[0m
+[33mline    1:[0m
+[1m[37m[41mE117: Unknown function: Xabc[0m
+[33mline    3:[0m
+[1m[37m[41mE718: Funcref required[0m
+[1m[37m[41mE718: Funcref required[0m
+[33mline   10:[0m
+[1m[37m[41mE475: Invalid argument: g:133:19 Executing Test_delfunction_force()
+[0m
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_delfunction_force:[0m
+[33mline   10:[0m
+[1m[37m[41mE131: Cannot delete function Test_delfunction_force: It is in use33:19 Executing Test_endfunction_trailing()
+33:19 Executing Test_failed_call_in_try()
+33:19 Executing Test_func_arg_error()
+[0m
+[31mW22: Text found after :endfunction: garbage[0mline 36:   redir @a[24;20H[K[24;1H
+line 37:   call Xtest(123, repeat('x', 100))
+calling Xtest(123, 'xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxx
+[23;80Hx[24;1Hxxxxxxxxxxxxxxxxxx')
+line 1:     echo a:a1 .. a:a2
+123xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+[23;80Hx[24;1Hxxxxxxxxxxxxxxxxxxxxxxx
+Xtest returning #0
+continuing in Test_endfunction_trailing
+line 38:   redir END
+line 39:   call assert_match('calling Xtest(123, ''xxxxxxx.*x\.\.\.x.*xxxx'')',
+getreg('a'))
+line 40:   delfunc Xtest
+line 41:   set verbose=0
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_func_arg_error:[0m
+[33mline    2:[0m
+[1m[37m[41mE118: Too many arguments for function: min[0m
+[33mline    3:[0m
+[1m[37m[41mE699: Too many arguments[0m[24;1H[K[24;1H
+[33mline    4:[0m
+[1m[37m[41mE740: Too many arguments for function min(0,1,2,3,4,5,6,7,8,9,1,2,3,4,5,6,7,8,9[0m
+[23;80H[1m[37m[41m,[24;1H0,1)[0m
+[33mline   11:[0m
+[1m[37m[41mE725: Calling dict function without Dictionary: Xfunc33:19 Executing Test_func_curly_brace_invalid_name()
+[0m
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_func_curly_brace_invalid_name[6]..Fail:[0m
+[33mline    1:[0m
+[1m[37m[41mE475: Invalid argument: Foo()bar[0m
+[33mline    2:[0m
+[1m[37m[41mE193: :endfunction not inside a function33:19 Executing Test_func_def_error()
+[0m
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_func_def_error:[0m
+[33mline    1:[0m
+[1m[37m[41mE124: Missing '(': Xfunc abc ()[0m
+[33mline    2:[0m
+[1m[37m[41mE125: Illegal argument: [0m
+[33mline    3:[0m
+[1m[37m[41mE128: Function name must start with a capital or "s:": xfunc()[0m
+[33mline   24:[0m
+[1m[37m[41mE717: Dictionary entry already exists[0m[24;1H[K[24;1H:func d.F1()
+[33mline   25:[0m
+[1m[37m[41mE717: Dictionary entry already exists[0m
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_func_def_error[29]..script J:/src0/testdir[0m
+[23;80H[1m[37m[41m/[24;1HXscript:[0m
+[33mline    1:[0m
+[1m[37m[41mE746: Function name does not match script file name: foo#Bar[0m
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_func_def_error:[0m
+[33mline   32:[0m
+[1m[37m[41mE53: Unmatched \%([0m
+33:19 Executing Test_func_dict()
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_func_dict:[0m
+[33mline   11:[0m
+[1m[37m[41mE716: Key not present in Dictionary: "nonexist"33:20 Executing Test_func_dict_bracket_key()
+33:20 Executing Test_func_range()
+33:20 Executing Test_func_return_in_try_verbose()
+33:20 Executing Test_funccall_garbage_collect()
+33:20 Executing Test_funcdef_alloc_failure()
+[0m"J:/src0/alloc.h" [24;19H[K[24;19H[unix] 52L, 1245B
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_funcdef_alloc_failure[9]..script :source b[0m
+[23;80H[1m[37m[41mu[24;1Hffer=6:[0m
+[33mline    2:[0m
+[1m[37m[41mE342: Out of memory!  (allocating 62 bytes)[0m
+[33mline    3:[0m
+[1m[37m[41mE193: :endfunction not inside a function[0m
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_funcdef_alloc_failure:[0m
+[33mline   11:[0m
+[1m[37m[41mE117: Unknown function: Xtestfunc[0m"J:/src0/alloc.h" [24;19H[K[24;19H[unix] 52L, 1245B
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_funcdef_alloc_failure[20]..script :source [0m
+[23;80H[1m[37m[41mb[24;1Huffer=6:[0m
+[33mline    2:[0m
+[1m[37m[41mE342: Out of memory!  (allocating 62 bytes)[0m
+[33mline    3:[0m
+[1m[37m[41mE193: :enddef not inside a function33:20 Executing Test_function_defined_line()
+[0m
+2 buffers wiped out33:21 Executing Test_function_list()
+
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_function_list:[0m
+[33mline    1:[0m
+[1m[37m[41mE123: Undefined function: Xabc33:21 Executing Test_method_with_linebreaks()
+33:21 Executing Test_multidefer_with_exception()
+33:22 Executing Test_return_outside_func()
+[0m
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_multidefer_with_exception[35]..Foo[5]..Sec[0m
+[23;80H[1m[37m[41mo[24;1HndDeferWithExcept[2]..Except[2]..command line..script J:/src0/testdir/runtest.v[0m
+[23;80H[1m[37m[41mi[24;1Hm[696]..function RunTheTest[65]..Test_multidefer_with_exception[35]..Foo[5]..Se[0m
+[23;80H[1m[37m[41mc[24;1HondDeferWithExcept[2]..Except:[0m
+[33mline    2:[0m
+[1m[37m[41mE605: Exception not caught: InnerException[0m
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_return_outside_func[2]..script J:/src0/tes[0m
+[23;80H[1m[37m[41mt[24;1Hdir/Xscript:[0m
+[33mline    1:[0m
+[1m[37m[41mE133: :return not inside a function33:22 Executing Test_script_local_func()
+[0m[24;1H[K[24;1H:call <SNR>8_DoNothing()|call <SNR>8_DoLast()|delfunc <SNR>8_DoNothing|delfunc 
+[23;80H<[24;1HSNR>8_DoLast[24;13H[>5h[24;13H[0m[H[2J[>5l[2;1H[1m[34m~                                                                                               [3;1H~                                                                                               [4;1H~                                                                                               [5;1H~                                                                                               [6;1H~                                                                                               [7;1H~                                                                                               [8;1H~                                                                                               [9;1H~                                                                                               [10;1H~                                                                                               [11;1H~                                                                                               [12;1H~                                                                                               [13;1H~                                                                                               [14;1H~                                                                                               [15;1H~                                                                                               [16;1H~                                                                                               [17;1H~                                                                                               [18;1H~                                                                                               [19;1H~                                                                                               [20;1H~                                                                                               [21;1H~                                                                                               [22;1H~                                                                                               [23;1H~                                                                                               [24;1H~                                                                                               [25;1H~                                                                                               [26;1H~                                                                                               [27;1H~                                                                                               [28;1H~                                                                                               [29;1H~                                                                                               [30;1H~                                                                                               [0m[8;40HVIM - Vi IMproved[10;41Hversion 9.2.1428[11;37Hby Bram Moolenaar et al.[12;27HVim is open source and freely distributable[14;37HSponsor Vim development![15;26Htype  :help sponsor[34m<Enter>[0m    for information [17;26Htype  :q[34m<Enter>[0m               to exit         [18;26Htype  :help[34m<Enter>[0m  or  [34m<F1>[0m  for on-line help[19;26Htype  :help version9[34m<Enter>[0m   for version info[21;34HRunning in Vi compatible mode[22;26Htype  :set nocp[34m<Enter>[0m        for Vim defaults[23;26Htype  :help cp-default[34m<Enter>[0m for info on this[>5h[1;1H[>5l[31;1H:[>5hcall assert_fails('call s:Xfunc()', 'E81:')[>5l[1m[37m[41mE81: Using <SID> not in a script context[0m[31;41H[K[1;1H[>5h[>5l[31;1H[K[31;1H:[>5hcall assert_fails('let x = call("<SID>Xfunc", [])', ['E81:', 'E117:'])[>5l[1m[37m[41mE81: Using <SID> not in a script context[0m[31;41H[K[31;1H
+[1m[37m[41mE117: Unknown function: <SID>Xfunc[>5h[1;1H[>5l[0m[31;1H[K[31;1H:[>5hcall writefile(v:errors, 'Xresult')[>5l[1;1H[>5h[>5l[31;1H[K[31;1H:[>5hqall[>5l[>5h[0m33:22 Executing Test_sfile_in_function()
+33:22 Executing Test_user_func()
+[24;1H
+[>5l2 buffers wiped out
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_user_func:[0m
+[33mline   39:[0m
+[1m[37m[41mE704: Funcref variable name must start with a capital: max[0m
+[33mline   43:[0m
+[1m[37m[41mE705: Variable name conflicts with existing function: Expr133:22 Executing Test_user_method()
+[0m
+2 buffers wiped out"test_user_func.res" [New][24;22H[K[24;22H[New] 0L, 0B written
+[34m^[[0m[1mExecuted 36 tests[24;47Hin   6.940000 seconds[34m^[[0m[0m"messages" [New][24;18H[K[24;12H[K[24;12H[New] 40L, 2785B written[>5h[0m

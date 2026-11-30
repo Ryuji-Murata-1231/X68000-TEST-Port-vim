@@ -1,0 +1,281 @@
+[0m[H[2J[>5l[31;1H"test_let.vim" [unix] 868L, 21349B02:52 Executing Test_let()
+
+[1m[37m[41mError detected while processing command line..script J:/src3/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_let:[0m
+[33mline   59:[0m
+[1m[37m[41mE684: List index out of range: 1[0m
+[33mline  112:[0m
+[1m[37m[41mE745: Using a List as a Number[0m
+[33mline  113:[0m
+[1m[37m[41mE121: Undefined variable: :[0m
+[33mline  114:[0m
+[1m[37m[41mE15: Invalid expression: "1 ? 0 : 5+"[0m
+[33mline  119:[0m
+[1m[37m[41mE745: Using a List as a Number[0m[31;1H[K[31;1H:let val = 0 || []
+[33mline  120:[0m
+[1m[37m[41mE745: Using a List as a Number[0m
+[33mline  121:[0m
+[1m[37m[41mE745: Using a List as a Number[0m
+[33mline  122:[0m
+[1m[37m[41mE745: Using a List as a Number02:52 Executing Test_let_arg_fail()
+[0m
+[1m[37m[41mError detected while processing command line..script J:/src3/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_let_arg_fail[1]..<SNR>8_set_arg1:[0m
+[33mline    1:[0m
+[1m[37m[41mE46: Cannot change read-only variable "a:a"[0m
+[1m[37m[41mError detected while processing command line..script J:/src3/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_let_arg_fail[2]..<SNR>8_set_arg2:[0m
+[33mline    1:[0m
+[1m[37m[41mE461: Illegal variable name: a:b[0m
+[1m[37m[41mError detected while processing command line..script J:/src3/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_let_arg_fail[3]..<SNR>8_set_arg3:[0m
+[33mline    2:[0m
+[1m[37m[41mE46: Cannot change read-only variable "b['a'] = 1"[0m
+[1m[37m[41mError detected while processing command line..script J:/src3/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_let_arg_fail[4]..<SNR>8_set_arg4:[0m
+[33mline    2:[0m
+[1m[37m[41mE46: Cannot change read-only variable "b['a'] = 1"[0m
+[1m[37m[41mError detected while processing command line..script J:/src3/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_let_arg_fail[5]..<SNR>8_set_arg5:[0m
+[33mline    2:[0m
+[1m[37m[41mE46: Cannot change read-only variable "b['a'][0] = 1"[0m
+[1m[37m[41mError detected while processing command line..script J:/src3/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_let_arg_fail[7]..<SNR>8_set_arg7:[0m
+[33mline    1:[0m
+[1m[37m[41mE742: Cannot change value of extend() argument[0m
+[1m[37m[41mError detected while processing command line..script J:/src3/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_let_arg_fail[8]..<SNR>8_set_arg8:[0m
+[33mline    1:[0m
+[1m[37m[41mE742: Cannot change value of extend() argument[0m
+[1m[37m[41mError detected while processing command line..script J:/src3/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_let_arg_fail[9]..<SNR>8_set_arg9:[0m
+[33mline    1:[0m
+[1m[37m[41mE461: Illegal variable name: a:['b'] = 1[0m
+[1m[37m[41mError detected while processing command line..script J:/src3/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_let_arg_fail[10]..<SNR>8_set_arg10:[0m
+[33mline    2:[0m
+[1m[37m[41mE742: Cannot change value of extend() argument[0m
+[1m[37m[41mError detected while processing command line..script J:/src3/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_let_arg_fail[11]..<SNR>8_set_arg11:[0m
+[33mline    2:[0m
+[1m[37m[41mE742: Cannot change value of extend() argument[0m
+[1m[37m[41mError detected while processing command line..script J:/src3/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_let_arg_fail[12]..<SNR>8_set_arg12:[0m
+[33mline    2:[0m
+[1m[37m[41mE461: Illegal variable name: b['b'] = 102:52 Executing Test_let_errors()
+[0m
+[1m[37m[41mError detected while processing command line..script J:/src3/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_let_errors:[0m
+[33mline    2:[0m
+[1m[37m[41mE689: Index not allowed after a string: s[1] = 5[0m
+[33mline    5:[0m
+[1m[37m[41mE709: [:] requires a List or Blob value[0m
+[33mline    7:[0m
+[1m[37m[41mE121: Undefined variable: x[0m
+[33mline    8:[0m
+[1m[37m[41mE461: Illegal variable name: v:[0m
+[33mline    9:[0m
+[1m[37m[41mE474: Invalid argument[0m
+[33mline   10:[0m
+[1m[37m[41mE697: Missing end of List ']': [0m
+[33mline   11:[0m
+[1m[37m[41mE696: Missing comma in List: [0m
+[33mline   12:[0m
+[1m[37m[41mE1535: List or Tuple required[0m
+[33mline   13:[0m
+[1m[37m[41mE475: Invalid argument: , b] = [10, 20][0m
+[33mline   14:[0m
+[1m[37m[41mE475: Invalid argument: &] = [10, 20][0m
+[33mline   15:[0m
+[1m[37m[41mE475: Invalid argument: $ = 10[0m
+[33mline   16:[0m
+[1m[37m[41mE18: Unexpected characters in :let[0m
+[33mline   17:[0m
+[1m[37m[41mE18: Unexpected characters in :let[0m
+[33mline   20:[0m
+[1m[37m[41mE734: Wrong variable type for +=[0m
+[33mline   21:[0m
+[1m[37m[41mE1203: Dot not allowed after a number: {s}.1 = 2[0m
+[33mline   22:[0m
+[1m[37m[41mE121: Undefined variable: a[0m
+[33mline   24:[0m
+[1m[37m[41mE708: [:] must come last[0m
+[33mline   26:[0m
+[1m[37m[41mE488: Trailing characters: .# = 5[0m
+[33mline   27:[0m
+[1m[37m[41mE716: Key not present in Dictionary: "m"[0m
+[33mline   28:[0m
+[1m[37m[41mE15: Invalid expression: "]"[0m
+[1m[37m[41mE15: Invalid expression: "]"[0m
+[33mline   30:[0m
+[1m[37m[41mE684: List index out of range: 2[0m
+[33mline   31:[0m
+[1m[37m[41mE710: List value has more items than targets[0m
+[33mline   32:[0m
+[1m[37m[41mE684: List index out of range: -3[0m
+[33mline   33:[0m
+[1m[37m[41mE711: List value does not have enough items[0m
+[33mline   34:[0m
+[1m[37m[41mE734: Wrong variable type for -=[0m
+[33mline   35:[0m
+[1m[37m[41mE734: Wrong variable type for +=[0m
+[33mline   36:[0m
+[1m[37m[41mE461: Illegal variable name: a;b[0m
+[33mline   37:[0m
+[1m[37m[41mE704: Funcref variable name must start with a capital: min[0m
+[33mline   38:[0m
+[1m[37m[41mE704: Funcref variable name must start with a capital: cos[0m
+[33mline   43:[0m
+[1m[37m[41mE488: Trailing characters: ,[0m
+[33mline   47:[0m
+[1m[37m[41mE452: Double ; in list of variables02:53 Executing Test_let_heredoc()
+02:53 Executing Test_let_heredoc_eval()
+[0m
+[1m[37m[41mError detected while processing command line..script J:/src3/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_let_heredoc_eval[94]..<SNR>9_CheckScriptFailure[6]..script J:/src3/testdir[0m
+[30;96H[1m[37m[41m/[31;1HXScriptFailure1:[0m
+[33mline    2:[0m
+[1m[37m[41mE1279: Missing '}': {[0m
+[1m[37m[41mError detected while processing command line..script J:/src3/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_let_heredoc_eval[101]..<SNR>9_CheckScriptFailure[6]..script J:/src3/testdi[0m
+[30;96H[1m[37m[41mr[31;1H/XScriptFailure2:[0m
+[33mline    2:[0m
+[1m[37m[41mE1279: Missing '}': {abc[0m
+[1m[37m[41mError detected while processing command line..script J:/src3/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_let_heredoc_eval[108]..<SNR>9_CheckScriptFailure[6]..script J:/src3/testdi[0m
+[30;96H[1m[37m[41mr[31;1H/XScriptFailure3:[0m
+[33mline    2:[0m
+[1m[37m[41mE15: Invalid expression: "}"[0m
+[1m[37m[41mError detected while processing command line..script J:/src3/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_let_heredoc_eval:[0m
+[33mline  134:[0m
+[1m[37m[41mE172: Missing marker[0m
+[33mline  135:[0m
+[1m[37m[41mE172: Missing marker[0m
+[33mline  134:[0m
+[1m[37m[41mE121: Undefined variable: y[0m
+[33mline  135:[0m
+[1m[37m[41mE121: Undefined variable: y[0m
+[33mline  134:[0m
+[1m[37m[41mE990: Missing end marker 'END'[0m
+[33mline  135:[0m
+[1m[37m[41mE990: Missing end marker 'END'[0m
+[33mline  134:[0m
+[1m[37m[41mE172: Missing marker[0m
+[33mline  135:[0m
+[1m[37m[41mE172: Missing marker[0m
+[33mline  134:[0m
+[1m[37m[41mE488: Trailing characters:  ![0m
+[33mline  135:[0m
+[1m[37m[41mE488: Trailing characters:  ![0m
+[33mline  134:[0m
+[1m[37m[41mE221: Marker cannot start with lower case letter[0m
+[33mline  135:[0m
+[1m[37m[41mE221: Marker cannot start with lower case letter[0m
+[1m[37m[41mError detected while processing command line..script J:/src3/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_let_heredoc_eval[160]..script :source buffer=3:[0m
+[33mline    3:[0m
+[1m[37m[41mE15: Invalid expression: "}"[0m
+[1m[37m[41mE121: Undefined variable: abc[0m
+[1m[37m[41mE121: Undefined variable: abc02:54 Executing Test_let_heredoc_fails()
+[0m
+[1m[37m[41mError detected while processing command line..script J:/src3/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_let_heredoc_fails:[0m
+[33mline    1:[0m
+[1m[37m[41mE991: Cannot use =<< here[0m
+[1m[37m[41mError detected while processing command line..script J:/src3/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_let_heredoc_fails[109]..script J:/src3/testdir/XheredocFail:[0m
+[33mline    1:[0m
+[1m[37m[41mE1145: Missing heredoc end marker: that[0m
+[1m[37m[41mError detected while processing command line..script J:/src3/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_let_heredoc_fails[117]..script J:/src3/testdir/XheredocWrong:[0m
+[33mline    1:[0m
+[1m[37m[41mE1145: Missing heredoc end marker: END[0m
+[1m[37m[41mError detected while processing command line..script J:/src3/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_let_heredoc_fails[123]..script J:/src3/testdir/XheredocNoMarker:[0m
+[33mline    1:[0m
+[1m[37m[41mE172: Missing marker[0m
+[1m[37m[41mError detected while processing command line..script J:/src3/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_let_heredoc_fails[129]..script J:/src3/testdir/XheredocBadMarker:[0m
+[33mline    1:[0m
+[1m[37m[41mE221: Marker cannot start with lower case letter[0m
+[1m[37m[41mError detected while processing command line..script J:/src3/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_let_heredoc_fails[132]..script J:/src3/testdir/XheredocMarker:[0m
+[33mline    3:[0m
+[1m[37m[41mE990: Missing end marker 'TEXT'02:54 Executing Test_let_heredoc_trim_no_indent_marker()
+02:55 Executing Test_let_interpolated()
+02:55 Executing Test_let_no_type_checking()
+02:55 Executing Test_let_option_error()
+[0m
+[1m[37m[41mError detected while processing command line..script J:/src3/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_let_option_error:[0m
+[33mline    3:[0m
+[1m[37m[41mE734: Wrong variable type for .=[0m
+[33mline    4:[0m
+[1m[37m[41mE734: Wrong variable type for .=[0m
+[33mline    5:[0m
+[1m[37m[41mE745: Using a List as a Number[0m
+[33mline    6:[0m
+[1m[37m[41mE745: Using a List as a Number[0m
+[33mline   12:[0m
+[1m[37m[41mE734: Wrong variable type for .=[0m
+[33mline   13:[0m
+[1m[37m[41mE734: Wrong variable type for .=[0m
+[33mline   14:[0m
+[1m[37m[41mE745: Using a List as a Number[0m
+[33mline   15:[0m
+[1m[37m[41mE745: Using a List as a Number[0m
+[33mline   21:[0m
+[1m[37m[41mE734: Wrong variable type for +=[0m
+[33mline   22:[0m
+[1m[37m[41mE734: Wrong variable type for +=[0m
+[33mline   23:[0m
+[1m[37m[41mE730: Using a List as a String[0m
+[33mline   24:[0m
+[1m[37m[41mE730: Using a List as a String[0m
+[33mline   28:[0m
+[1m[37m[41mE355: Unknown option: nosuchoption[0m
+[33mline   29:[0m
+[1m[37m[41mE355: Unknown option: nosuchoption[0m
+[33mline   30:[0m
+[1m[37m[41mE355: Unknown option: nosuchoption[0m
+[33mline   31:[0m
+[1m[37m[41mE730: Using a List as a String02:56 Executing Test_let_termcap()
+[0m
+[1m[37m[41mError detected while processing command line..script J:/src3/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_let_termcap:[0m
+[33mline   15:[0m
+[1m[37m[41mE113: Unknown option: t_xx[0m
+[33mline   19:[0m
+[1m[37m[41mE113: Unknown option: t_xx02:56 Executing Test_let_utf8_environment()
+02:56 Executing Test_let_varg_fail()
+[0m
+[1m[37m[41mError detected while processing command line..script J:/src3/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_let_varg_fail[1]..<SNR>8_set_varg1:[0m
+[33mline    1:[0m
+[1m[37m[41mE46: Cannot change read-only variable "a:000"[0m
+[1m[37m[41mError detected while processing command line..script J:/src3/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_let_varg_fail[2]..<SNR>8_set_varg2:[0m
+[33mline    1:[0m
+[1m[37m[41mE742: Cannot change value of a:000[0] = 1[0m
+[1m[37m[41mError detected while processing command line..script J:/src3/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_let_varg_fail[3]..<SNR>8_set_varg3:[0m
+[33mline    1:[0m
+[1m[37m[41mE46: Cannot change read-only variable "a:000"[0m
+[1m[37m[41mError detected while processing command line..script J:/src3/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_let_varg_fail[4]..<SNR>8_set_varg4:[0m
+[33mline    1:[0m
+[1m[37m[41mE742: Cannot change value of add() argument[0m
+[1m[37m[41mError detected while processing command line..script J:/src3/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_let_varg_fail[6]..<SNR>8_set_varg6:[0m
+[33mline    2:[0m
+[1m[37m[41mE742: Cannot change value of b[0] = 1[0m
+[1m[37m[41mError detected while processing command line..script J:/src3/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_let_varg_fail[7]..<SNR>8_set_varg7:[0m
+[33mline    2:[0m
+[1m[37m[41mE742: Cannot change value of b[0m
+[1m[37m[41mError detected while processing command line..script J:/src3/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_let_varg_fail[8]..<SNR>8_set_varg8:[0m
+[33mline    2:[0m
+[1m[37m[41mE742: Cannot change value of add() argument[0m"test_let.res" [New][31;21H[K[31;16H[K[31;16H[New] 0L, 0B written
+[34m^[[0m[1mExecuted 13 tests[31;47Hin   6.140000 seconds[34m^[[0m[0m"messages" [New][31;18H[K[31;12H[K[31;12H[New] 17L, 1050B written[>5h[0m

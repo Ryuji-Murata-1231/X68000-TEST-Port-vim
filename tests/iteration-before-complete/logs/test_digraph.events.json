@@ -1,0 +1,220 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_digraphs_option()",
+      "Test_loadkeymap_error()",
+      "Test_digraph_cmndline()",
+      "Test_digraphs_output()",
+      "Test_entering_digraph()",
+      "Test_digraph_get_function_encode()",
+      "Test_digraph_getlist_function()",
+      "Test_digraph_setlist_function()",
+      "Test_digraph_get_function()",
+      "Test_digraph_set_function()",
+      "Test_show_digraph()",
+      "Test_loadkeymap()",
+      "Test_digraph_angle_bracket_patch()",
+      "Test_loadkeymap_skipped()",
+      "Test_show_digraph_cp1251()",
+      "Test_digraphs()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_digraph_angle_bracket_patch()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_digraph_angle_bracket_patch()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_digraph_cmndline()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_digraph_cmndline()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_digraph_get_function()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_digraph_get_function()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_digraph_get_function_encode()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_digraph_get_function_encode(): iconv feature missing",
+    "test": "Test_digraph_get_function_encode()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_digraph_getlist_function()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_digraph_getlist_function()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_digraph_set_function()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_digraph_set_function()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_digraph_setlist_function()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_digraph_setlist_function()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_digraphs()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_digraphs()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_digraphs_option()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_digraphs_option()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_digraphs_output()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_digraphs_output()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_entering_digraph()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_entering_digraph(): cannot run Vim in a terminal window",
+    "test": "Test_entering_digraph()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_loadkeymap()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_loadkeymap(): keymap feature missing",
+    "test": "Test_loadkeymap()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_loadkeymap_error()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_loadkeymap_error(): keymap feature missing",
+    "test": "Test_loadkeymap_error()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_loadkeymap_skipped()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_loadkeymap_skipped(): keymap feature missing",
+    "test": "Test_loadkeymap_skipped()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_show_digraph()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_show_digraph()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_show_digraph_cp1251()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_show_digraph_cp1251()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_show_digraph_cp1251 line 4: Expected '\\n<�>  <|z>  <M-z>  250,  Hex fa,  Oct 372, Digr =''' but got '\\n<''>  39,  Hex 27,  Octal 047'"
+    ],
+    "event": "end"
+  },
+  {
+    "fail": 1,
+    "pending_errors": [],
+    "done": 16,
+    "skipped": [
+      "SKIPPED Test_digraph_get_function_encode(): iconv feature missing",
+      "SKIPPED Test_entering_digraph(): cannot run Vim in a terminal window",
+      "SKIPPED Test_loadkeymap(): keymap feature missing",
+      "SKIPPED Test_loadkeymap_error(): keymap feature missing",
+      "SKIPPED Test_loadkeymap_skipped(): keymap feature missing"
+    ],
+    "errors": [
+      "Found errors in Test_show_digraph_cp1251():",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_show_digraph_cp1251 line 4: Expected '\\n<�>  <|z>  <M-z>  250,  Hex fa,  Oct 372, Digr =''' but got '\\n<''>  39,  Hex 27,  Octal 047'"
+    ],
+    "event": "finish"
+  }
+]

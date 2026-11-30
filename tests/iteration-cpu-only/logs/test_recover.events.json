@@ -1,0 +1,172 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_recover_encrypted_swap_file()",
+      "Test_recover_empty_swap_file()",
+      "Test_recover_corrupted_swap_file1()",
+      "Test_recover_multiple_swap_files()",
+      "Test_recover_invalid_cursor_pos()",
+      "Test_noname_buffer()",
+      "Test_nocatch_process_still_running()",
+      "Test_swap_file()",
+      "Test_recover_corrupted_swap_file()",
+      "Test_recover_unmodified_file()",
+      "Test_recover_unreadable_swap_file()",
+      "Test_recover_symbolic_link()",
+      "Test_recover_root_dir()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_nocatch_process_still_running()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_nocatch_process_still_running(): only works on Linux",
+    "test": "Test_nocatch_process_still_running()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_noname_buffer()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_noname_buffer()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_recover_corrupted_swap_file()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_recover_corrupted_swap_file()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_recover_corrupted_swap_file line 80: Expected ['???LINES MISSING'] but got ['???ILLEGAL BLOCK NUMBER']",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_recover_corrupted_swap_file line 116: Expected ['??? from here until ???END lines may have been inserted/deleted', '', '???', '??? lines may be missing', '???END'] but got ['??? from here until ???END lines may have been inserted/deleted', '???', '???END']",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_recover_corrupted_swap_file line 140: Expected ['??? from here until ???END lines may be messed up', '', '???END'] but got ['??? from here until ???END lines may be messed up', '??? from here until ???END lines may have been inserted/deleted', '', '???', '??? lines may be missing', '???END']",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_recover_corrupted_swap_file line 164: Pattern '??? block header corrupted' does not match '??? from here until ???END lines may be messed up'"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_recover_corrupted_swap_file1()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_recover_corrupted_swap_file1(): Corrupt Swap file sample requires a little-endian 64bit Unix build",
+    "test": "Test_recover_corrupted_swap_file1()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_recover_empty_swap_file()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_recover_empty_swap_file()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_recover_encrypted_swap_file()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_recover_encrypted_swap_file()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_recover_encrypted_swap_file(): Vim(preserve):E817: Blowfish big/little endian use wrong @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_recover_encrypted_swap_file, line 8"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_recover_invalid_cursor_pos()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_recover_invalid_cursor_pos()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_recover_multiple_swap_files()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_recover_multiple_swap_files()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_recover_root_dir()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_recover_root_dir()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_recover_root_dir line 11: command did not fail: split Xtest"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_recover_symbolic_link()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_recover_symbolic_link()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_recover_symbolic_link line 5: Expected '.Xfile1.swp' but got '.Xfile2.swp'",
+      "Caught exception in Test_recover_symbolic_link(): Vim(let):E484: Can't open file .Xfile1.swp @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_recover_symbolic_link, line 7"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_recover_unmodified_file()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_recover_unmodified_file()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_recover_unreadable_swap_file()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_recover_unreadable_swap_file()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_recover_unreadable_swap_file(): Vim(elseif):E282: Cannot read from \"E:/X68_DEV/projects/vim/t/src/testdir1/v969777/0\" @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_recover_unreadable_swap_file[2]..CheckNotRoot[1]..IsRoot, line 3"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_swap_file()",
+    "event": "begin"
+  }
+]

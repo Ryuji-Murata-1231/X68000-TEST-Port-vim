@@ -1,0 +1,800 @@
+[0m[H[2J[>5l[31;1H"test_signs.vim" [unix] 2188L, 82830BExecuting Test_aaa_sign_id_autogen()
+
+Already only one window"Xsign"[31;9H[KExecuting Test_sign()
+[31;9H[unix] 30L, 450B
+Already only one window
+2 buffers wiped out"foo" [New][31;12H[K[0m[H[2J[1;1H[7m  [0ma
+[7m  [0mb
+x c
+[7m  [0md
+[1m~
+~[0m
+[1m[7m[No Name] [+]                                                                 3,1            All[0m[9;1H[1m~
+~
+~
+~
+~
+~[0m
+[7m[No Name]                                                                     0,0-1          All[0m[17;1H[1m~
+~
+~
+~
+~
+~[0m
+[7mfoo                                                                           0,0-1          All[0m[24;1H[7m  [0ma
+[7m  [0mb
+x c
+[7m  [0md
+[1m~
+~[0m
+[7m[No Name] [+]                                                                 1,1            All[>5h[3;3H[0m[>5l[31;1H[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir1/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_sign:[0m
+line   52:
+[7mE885: Not possible to change sign Sign1[0m
+line   62:
+[7mE157: Invalid sign ID: 41[0m
+line   73:
+[7mE159: Missing sign number[0m"foo" [New] --No lines in buffer--"bar[31;13H[K[31;2Hfoo"bar"foo" [Modified][New] 4 lines --75%--
+line  112:
+[7mE239: Invalid sign text: ^[[0m
+line  113:
+[7mE239: Invalid sign text: a^[[0m
+line  114:
+[7mE239: Invalid sign text: ^[a[0m
+line  117:
+[7mE239: Invalid sign text: abc[0m
+line  118:
+[7mE239: Invalid sign text: [0m
+line  119:
+[7mE239: Invalid sign text:  ab[0m
+line  183:
+[7mE155: Unknown sign: 4[0m
+line  189:
+[7mE155: Unknown sign: Sign1[0m"bar" [New][31;12H[KExecuting Test_sign_change_type()
+Executing Test_sign_completion()
+[31;1H
+3 buffers wiped out
+Already only one window
+2 buffers wiped out[31;1H[K[31;1H:sign ...define jump list place undefine unplace:"sign define jump list place undefine unplace:"[31;1H[K[31;1H:sign define Sign ...culhl= icon= linehl= numhl= priority= text= texthl=:"sign define Sign culhl= icon= linehl= numhl= priority= text= texthl=:"[31;1H[K[31;1H:sign define Sign culhl=Spell...Bad SpellCap SpellLocal SpellRare:"sign define Sign culhl=SpellBad SpellCap SpellLocal SpellRare:"[31;1H[K[31;1H:sign define Sign linehl=Spell...Bad SpellCap SpellLocal SpellRare:"sign define Sign linehl=SpellBad SpellCap SpellLocal SpellRare:"[31;1H[K[31;1H:sign define Sign numhl=Spell...Bad SpellCap SpellLocal SpellRare:"sign define Sign numhl=SpellBad SpellCap SpellLocal SpellRare:"[31;1H[K[31;1H:sign define Sign texthl=Spell...Bad SpellCap SpellLocal SpellRare:"sign define Sign texthl=SpellBad SpellCap SpellLocal SpellRare:"[31;1H[K[31;1H:sign define Sign icon=Xsig...nOne XsignTwo:"sign define Sign icon=XsignOne XsignTwo:"[31;1H[K[31;1H:sign undefine ...Sign1 Sign2:"sign undefine Sign1 Sign2:"[31;1H[K[31;1H:sign place 1 ...buffer= file= group= line= name= priority=:"sign place 1 buffer= file= group= line= name= priority=:"[31;1H[K[31;1H:sign place 1 name=...Sign1 Sign2:"sign place 1 name=Sign1 Sign2:""XsignOne" [31;12H[K[31;12H[unix] 30L, 450B[31;7HTwo[31;12H[K[31;12H[unix] 30L, 360B[31;1H[K[31;1H:sign place 1 name=Sign1 file=Xsign...One XsignTwo:"sign place 1 name=Sign1 file=XsignOne XsignTwo:"[31;1H[K[31;1H:sign place 1 name=Sign1 group=...g1 g2:"sign place 1 name=Sign1 group=g1 g2:"[31;1H[K[31;1H:sign place ...buffer= file= group=:"sign place buffer= file= group=:"[31;1H[K[31;1H:sign place file=Xsign...One XsignTwo:"sign place file=XsignOne XsignTwo:"[31;1H[K[31;1H:sign place group=...g1 g2:"sign place group=g1 g2:"[31;1H[K[31;1H:sign place group=g1 file=...XsignOne XsignTwo:"sign place group=g1 file=XsignOne XsignTwo:"[31;1H[K[31;1H:sign unplace 1 ...buffer= file= group=:"sign unplace 1 buffer= file= group=:"[31;1H[K[31;1H:sign unplace 1 file=Xsign...One XsignTwo:"sign unplace 1 file=XsignOne XsignTwo:"[31;1H[K[31;1H:sign unplace 1 group=...g1 g2:"sign unplace 1 group=g1 g2:"[31;1H[K[31;1H:sign unplace 1 group=g2 file=Xsign...One XsignTwo:"sign unplace 1 group=g2 file=XsignOne XsignTwo:"[31;1H[K[31;1H:sign list ...Sign1 Sign2:"sign list Sign1 Sign2:"[31;1H[K[31;1H:sign jump 1 ...buffer= file= group=:"sign jump 1 buffer= file= group=:"[31;1H[K[31;1H:sign jump 1 file=Xsign...One XsignTwo:"sign jump 1 file=XsignOne XsignTwo:"[31;1H[K[31;1H:sign jump 1 group=...g1 g2:"sign jump 1 group=g1 g2:"[31;1H[K[31;1H:sign here...[31;11H[K[31;11H:"sign here:"[31;1H[K[31;1H:sign define Sign here=^A:"sign define Sign here=^A:"[31;1H[K[31;1H:sign place 1 here=^A:"sign place 1 here=^A:"[31;1H[K[31;1H:sign jump 1 here=^A:"sign jump 1 here=^A:"[31;1H[K[31;1H:sign here there^A:"sign here there^A:"[31;1H[K[31;1H:sign here there=^A:"sign here there=^A:"Executing Test_sign_cursor_position()
+Executing Test_sign_delete_buffer()
+
+3 buffers wiped out
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir1/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_sign_delete_buffer:[0m
+line    7:
+[7mE934: Cannot jump to a buffer that does not have a nameExecuting Test_sign_funcs()
+[0m
+2 buffers wiped out
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir1/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_sign_funcs:[0m
+line   30:
+[7mE239: Invalid sign text: ===>[0m
+line   31:
+[7mE239: Invalid sign text: [0m
+line   32:
+[7mE731: Using a Dictionary as a String[0m
+line   33:
+[7mE1206: Dictionary required for argument 2[0m
+line   37:
+[7mE731: Using a Dictionary as a String[0m"Xsign" [31;9H[K[31;9H[unix] 30L, 450BExecuting Test_sign_funcs_multi()
+
+line   58:
+[7mE745: Using a List as a Number[0m
+line   59:
+[7mE158: Invalid buffer name: -1[0m
+line   60:
+[7mE1206: Dictionary required for argument 5[0m
+line   61:
+[7mE474: Invalid argument[0m
+line   63:
+[7mE155: Unknown sign: xsign1x[0m
+line   65:
+[7mE155: Unknown sign: [0m
+line   67:
+[7mE730: Using a List as a String[0m
+line   69:
+[7mE158: Invalid buffer name: abcxyz.xxx[0m
+line   71:
+[7mE158: Invalid buffer name: @[0m
+line   73:
+[7mE730: Using a List as a String[0m
+[7mE158: Invalid buffer name: [0m
+line   75:
+[7mE474: Invalid argument[0m
+line   77:
+[7mE474: Invalid argument[0m
+line   79:
+[7mE745: Using a List as a Number[0m
+[7mE474: Invalid argument[0m
+line   92:
+[7mE158: Invalid buffer name: dummy.sign[0m
+line   93:
+[7mE158: Invalid buffer name: &[0m
+line   94:
+[7mE158: Invalid buffer name: -1[0m
+line   95:
+[7mE1206: Dictionary required for argument 2[0m
+line   98:
+[7mE745: Using a List as a Number[0m
+line  102:
+[7mE745: Using a List as a Number[0m
+line  112:
+[7mE158: Invalid buffer name: buffer.c[0m
+line  114:
+[7mE158: Invalid buffer name: &[0m
+line  116:
+[7mE158: Invalid buffer name: 200[0m
+line  118:
+[7mE1206: Dictionary required for argument 2[0m
+line  133:
+[7mE155: Unknown sign: none[0m
+line  134:
+[7mE731: Using a Dictionary as a String[0m
+Already only one window
+2 buffers wiped out"Xsign" [31;9H[K[31;9H[unix] 30L, 450B
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir1/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_sign_funcs_multi:[0m
+line   19:
+[7mE715: Dictionary required[0m
+line   20:
+[7mE715: Dictionary required[0m
+line   21:
+[7mE715: Dictionary required[0m
+line   83:
+[7mE1211: List required for argument 1[0m
+line   84:
+[7mE715: Dictionary required[0m
+line   85:
+[7mE715: Dictionary required[0m
+line   86:
+[7mE715: Dictionary required[0m
+line   94:
+[7mE1211: List required for argument 1[0m
+line   95:
+[7mE715: Dictionary required[0m
+line   96:
+[7mE715: Dictionary required[0m
+line   97:
+[7mE715: Dictionary required[0m
+line   98:
+[7mE474: Invalid argument[0m
+line  106:
+[7mE730: Using a List as a String[0m
+line  107:
+[7mE731: Using a Dictionary as a String[0m
+line  108:
+[7mE155: Unknown sign: 1abc2Executing Test_sign_group()
+[0m
+2 buffers wiped out
+Already only one window"Xsign"[31;9H[K[31;9H[unix] 30L, 450B
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir1/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_sign_group:[0m
+line   15:
+[7mE730: Using a List as a String[0m
+line   84:
+[7mE730: Using a List as a String[0m
+line  117:
+[7mE1174: String required for argument 1[0m"foo" [New][31;12H[KExecuting Test_sign_invalid_commands()
+[31;1H
+line  244:
+[7mE474: Invalid argument[0m
+Already only one window
+2 buffers wiped out
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir1/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_sign_invalid_commands:[0m
+line    3:
+[7mE471: Argument required: sign[0m
+line    4:
+[7mE471: Argument required[0m
+line    5:
+[7mE160: Unknown sign command: xxx[0m
+line    6:
+[7mE156: Missing sign name[0m
+line    7:
+[7mE475: Invalid argument: xxx[0m
+line    8:
+[7mE156: Missing sign name[0m
+line    9:
+[7mE155: Unknown sign: xxx[0m
+line   10:
+[7mE158: Invalid buffer name: 999[0m
+line   11:
+[7mE158: Invalid buffer name: 999[0m
+line   12:
+[7mE158: Invalid buffer name: 999[0m
+line   13:
+[7mE158: Invalid buffer name: 999[0m
+line   14:
+[7mE158: Invalid buffer name: [0m
+line   15:
+[7mE474: Invalid argument[0m
+line   16:
+[7mE474: Invalid argument[0m
+line   17:
+[7mE474: Invalid argument[0m
+line   18:
+[7mE474: Invalid argument[0m
+line   19:
+[7mE239: Invalid sign text: [0m
+line   21:
+[7mE474: Invalid argument[0m
+line   24:
+[7mE474: Invalid argument[0m
+line   27:
+[7mE474: Invalid argument[0m
+line   30:
+[7mE474: Invalid argument[0m
+line   33:
+[7mE474: Invalid argument[0m
+line   35:
+[7mE488: Trailing characters: xxx[0m
+line   38:
+[7mE488: Trailing characters: xxx[0m
+line   39:
+[7mE488: Trailing characters: xxx[0m
+line   40:
+[7mE474: Invalid argument[0m
+line   41:
+[7mE474: Invalid argument[0m
+line   42:
+[7mE474: Invalid argument[0m
+line   44:
+[7mE474: Invalid argument[0m
+line   46:
+[7mE474: Invalid argument[0m
+line   48:
+[7mE474: Invalid argument[0m
+line   50:
+[7mE474: Invalid argument[0m
+line   52:
+[7mE474: Invalid argument[0m
+line   54:
+[7mE474: Invalid argument[0m
+line   56:
+[7mE474: Invalid argument[0m
+line   58:
+[7mE474: Invalid argument[0m
+line   60:
+[7mE474: Invalid argument[0m
+line   61:
+[7mE474: Invalid argument[0m
+line   63:
+[7mE474: Invalid argumentExecuting Test_sign_jump_func()
+[0m
+Already only one window"foo" [New][31;12H[K[31;2Hbar
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir1/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_sign_jump_func:[0m
+line   31:
+[7mE157: Invalid sign ID: 99[0m
+line   32:
+[7mE474: Invalid argument[0m
+line   33:
+[7mE157: Invalid sign ID: 5[0m
+line   34:
+[7mE745: Using a List as a Number[0m
+line   35:
+[7mE730: Using a List as a String[0m
+line   36:
+[7mE731: Using a Dictionary as a String[0m
+[7mE158: Invalid buffer name: [0m
+line   37:
+[7mE158: Invalid buffer name: bazExecuting Test_sign_jump_name_with_bar()
+[0m
+3 buffers wiped out"Xsign|call setline(1, "PWNED")" [New]Executing Test_sign_lnum_adjust()
+Executing Test_sign_many_bytes()
+Modified][New] 3 lines --66%--
+2 buffers wiped out
+Already only one window
+1 more line; before #2  0 seconds ago
+4 more lines; before #3  0 seconds ago
+2 buffers wiped out[0m[1;1H ▶᷄᷅[1;3H◀᷄᷅[1;4H some text[1;14H[K[2;2H[K[2;1H[1m~[0m[3;2H[K[3;1H[1m~[0m[4;2H[K[4;1H[1m~[0m[5;2H[K[5;1H[1m~[0m[6;2H[K[6;1H[1m~[0m[7;2H[K[7;1H[1m~[0m[8;2H[K[8;1H[1m~[0m[9;2H[K[9;1H[1m~[0m[10;2H[K[10;1H[1m~[0m[11;2H[K[11;1H[1m~[0m[12;2H[K[12;1H[1m~[0m[13;2H[K[13;1H[1m~[0m[14;2H[K[14;1H[1m~[0m
+[1m[7m[No Name] [+]                                                                 1,1            All[0m[16;1H[K[17;2H[K[17;1H[1m~[0m[18;2H[K[18;1H[1m~[0m[19;2H[K[19;1H[1m~[0m[20;2H[K[20;1H[1m~[0m[21;2H[K[21;1H[1m~[0m[22;2H[K[22;1H[1m~[0m[23;2H[K[23;1H[1m~[0m[24;2H[K[24;1H[1m~[0m[25;2H[K[25;1H[1m~[0m[26;2H[K[26;1H[1m~[0m[27;2H[K[27;1H[1m~[0m[28;2H[K[28;1H[1m~[0m[29;2H[K[29;1H[1m~[0m
+[7m[No Name]                                                                     0,0-1          All[0m[31;1H[K[>5h[1;5HExecuting Test_sign_memfailures()
+[>5l[31;1H"Xsign" [unix] 30L, 450B"E:/X68_DEV/projects/vim/t/src/alloc.h" [unix] 52L, 1245B
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir1/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_sign_memfailures:[0m
+line    5:
+[7mE342: Out of memory!  (allocating 62 bytes)[0m"E:/X68_DEV/projects/vim/t/src/alloc.h" [31;41H[K[31;41H[unix] 52L, 1245B
+line    7:
+[7mE342: Out of memory!  (allocating 62 bytes)[0m"E:/X68_DEV/projects/vim/t/src/alloc.h" [31;41H[K[31;41H[unix] 52L, 1245B
+line   10:
+[7mE342: Out of memory!  (allocating 40 bytes)[0m"E:/X68_DEV/projects/vim/t/src/alloc.h" [31;41H[K[31;41H[unix] 52L, 1245B
+line   15:
+[7mE342: Out of memory!  (allocating 62 bytes)[0m"E:/X68_DEV/projects/vim/t/src/alloc.h" [31;41H[K[31;41H[unix] 52L, 1245B
+line   19:
+[7mE342: Out of memory!  (allocating 62 bytes)[0m"E:/X68_DEV/projects/vim/t/src/alloc.h" [31;41H[K[31;41H[unix] 52L, 1245B
+line   21:
+[7mE342: Out of memory!  (allocating 62 bytes)[0m"E:/X68_DEV/projects/vim/t/src/alloc.h" [31;41H[K[31;41H[unix] 52L, 1245B
+line   24:
+[7mE342: Out of memory!  (allocating 28 bytes)[0m"E:/X68_DEV/projects/vim/t/src/alloc.h" [31;41H[K[31;41H[unix] 52L, 1245B
+line   28:
+[7mE342: Out of memory!  (allocating 62 bytes)[0m"E:/X68_DEV/projects/vim/t/src/alloc.h" [31;41H[K[31;41H[unix] 52L, 1245BExecuting Test_sign_null_list()
+Executing Test_sign_number_without_signtext()
+Executing Test_sign_numcol()
+
+line   31:
+[7mE342: Out of memory!  (allocating 62 bytes)[0m
+Already only one window
+3 buffers wiped out[0m[H[2J[1;1H=> 01234
+ 2
+[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[1m[7m[No Name] [+]                                                                 2,0-1          All[0m[17;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7m[No Name]                                                                     0,0-1          All[>5h[2;4H[0m[>5l[0m[H[2J[1;1H1 01234
+2
+[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[1m[7m[No Name] [+]                                                                 2,0-1          All[0m[17;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7m[No Name]                                                                     0,0-1          All[>5h[2;3H[0m[>5l[0m[H[2J[1;1H=>01234
+[7m  [0m
+[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[1m[7m[No Name] [+]                                                                 2,0-1          All[0m[17;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7m[No Name]                                                                     0,0-1          All[>5h[2;3H[0m[>5l[0m[H[2J[1;2H=> 01234
+  2
+[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[1m[7m[No Name] [+]                                                                 2,0-1          All[0m[17;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7m[No Name]                                                                     0,0-1          All[>5h[2;5H[0m[>5l[0m[H[2J[1;3H1 01234
+  2
+[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[1m[7m[No Name] [+]                                                                 2,0-1          All[0m[17;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7m[No Name]                                                                     0,0-1          All[>5h[2;5H[0m[>5l[0m[H[2J[1;1H=>  1 01234
+[7m  [0m  2
+[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[1m[7m[No Name] [+]                                                                 2,0-1          All[0m[17;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7m[No Name]                                                                     0,0-1          All[>5h[2;7H[0m[>5l[0m[H[2J[1;1H1 01234
+2 abcde
+3 01234
+4
+[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[1m[7m[No Name] [+]                                                                 4,0-1          All[0m[17;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7m[No Name]                                                                     0,0-1          All[>5h[4;3H[0m[>5l[0m[H[2J[1;1H[7m  [0m1 01234
+=>2 abcde
+[7m  [0m3 01234
+[7m  [0m4
+[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[1m[7m[No Name] [+]                                                                 4,0-1          All[0m[17;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7m[No Name]                                                                     0,0-1          All[>5h[4;5H[0m[>5l[0m[H[2J[1;2H1 01234
+=> abcde
+ 3 01234
+ 4
+[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[1m[7m[No Name] [+]                                                                 4,0-1          All[0m[17;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7m[No Name]                                                                     0,0-1          All[>5h[4;4H[0m[>5l[0m[H[2J[1;1H[7m  [0m1 01234
+=>2 abcde
+[7m  [0m3 01234
+[7m  [0m4
+[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[1m[7m[No Name] [+]                                                                 4,0-1          All[0m[17;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7m[No Name]                                                                     0,0-1          All[>5h[4;5H[0m[>5l[0m[H[2J[1;2H1 01234
+=> abcde
+ 3 01234
+ 4
+[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[1m[7m[No Name] [+]                                                                 4,0-1          All[0m[17;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7m[No Name]                                                                     0,0-1          All[>5h[4;4H[0m[>5l[0m[H[2J[1;1H[7m  [0m01234
+=>abcde
+[7m  [0m01234
+[7m  [0m
+[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[1m[7m[No Name] [+]                                                                 4,0-1          All[0m[17;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7m[No Name]                                                                     0,0-1          All[>5h[4;3H[0m[>5l[0m[H[2J[1;2H1 01234
+=> abcde
+ 3 01234
+ 4
+[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[1m[7m[No Name] [+]                                                                 4,0-1          All[0m[17;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7m[No Name]                                                                     0,0-1          All[>5h[4;4H[0m[>5l[0m[H[2J[1;1H1 01234
+2 abcde
+3 01234
+4
+[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[1m[7m[No Name] [+]                                                                 4,0-1          All[0m[17;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7m[No Name]                                                                     0,0-1          All[>5h[4;3H[0m[>5l[0m[H[2J[1;1H=> 01234
+ 2 abcde
+ 3 01234
+ 4
+[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[1m[7m[No Name] [+]                                                                 4,0-1          All[0m[17;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7m[No Name]                                                                     0,0-1          All[>5h[4;4H[0m[>5l[0m[H[2J[1;2H=> 01234
+ Ｖ abcde
+  3 01234
+  4
+[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[1m[7m[No Name] [+]                                                                 4,0-1          All[0m[17;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7m[No Name]                                                                     0,0-1          All[>5h[4;5H[0mExecuting Test_sign_priority()
+[>5l[31;1H3 buffers wiped out
+Already only one window"Xsign"[31;9H[KExecuting Test_sign_signcolumn_change_no_clear()
+[31;9H[unix] 30L, 450B
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir1/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_sign_priority:[0m
+line  362:
+[7mE1206: Dictionary required for argument 5[0m
+line  363:
+[7mE745: Using a List as a Number[0m
+Already only one window
+2 buffers wiped out[0m[H[2J[1;1H[7m>>[0m  1 a
+[7m  [0m  2 b
+[7m  [0m  3 c
+[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[1m[7m[No Name] [+]                                                                 1,1            All[0m[17;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7m[No Name]                                                                     0,0-1          All[>5h[1;7H[0m[31;1HSIGNTEST[>5l[1;1H[7m >> [0ma[1;7H[K[2;1H  2 b[2;7H[K[3;1H  3 c[3;7H[K[>5h[1;5HExecuting Test_sign_undefine_still_placed()
+[>5l[31;1H"foobar" [New]Executing Test_sign_unplace()
+
+Already only one window"Xsign1" [31;10H[K[31;10H[unix] 30L, 450B[31;7H2[31;10H[K[31;10H[unix] 30L, 480B
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir1/run[0m
+[30;96H[7mt[31;1Hest.vim[699]..function FinishTesting[3]..Delete_Xtest_Files:[0m
+line   12:
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir1/v969953/0"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir1/v969953/1"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir1/v969953/2"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir1/v969953/3"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir1/v969953/4"[0m[31;69H[K[31;1H"test_signs.res" [New][31;23H[K[31;18H[K[31;18H[New] 0L, 0B written
+Executed 22 tests"messages" [New][31;17H[K[31;12H[K[31;12H[New] 30L, 967B written[>5h[0m

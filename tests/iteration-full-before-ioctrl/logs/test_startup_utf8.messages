@@ -1,0 +1,17 @@
+
+
+From test_startup_utf8.vim:
+    Skipped
+Executed Test_detect_ambiwidth()                   in   0.050000 seconds
+    Skipped
+Executed Test_detect_fifo()                        in   0.040000 seconds
+    Skipped
+Executed Test_read_fifo_utf8()                     in   0.040000 seconds
+Executed Test_read_stdin_utf8()                    in   0.140000 seconds
+Executed 4 tests                         in   0.870000 seconds
+1 FAILED:
+Found errors in Test_read_stdin_utf8():
+command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_read_stdin_utf8 line 18: Expected ['テスト', '€ÀÈÌÒÙ'] but got ['']
+SKIPPED Test_detect_ambiwidth(): cannot run Vim in a terminal window
+SKIPPED Test_detect_fifo(): only works on Unix
+SKIPPED Test_read_fifo_utf8(): only works on Unix

@@ -1,0 +1,106 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_signal_WINCH()",
+      "Test_signal_INT()",
+      "Test_deadly_signal_TERM()",
+      "Test_signal_PWR()",
+      "Test_signal_TSTP()",
+      "Test_signal_WINCH_during_startup()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_deadly_signal_TERM()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_deadly_signal_TERM()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_deadly_signal_TERM(): Vim(let):E282: Cannot read from \"E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968779/0\" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_deadly_signal_TERM[1]..HasSignal, line 1"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_signal_INT()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_signal_INT(): cannot run Vim in a terminal window",
+    "test": "Test_signal_INT()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_signal_PWR()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_signal_PWR()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_signal_PWR(): Vim(let):E282: Cannot read from \"E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968779/1\" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_signal_PWR[1]..HasSignal, line 1"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_signal_TSTP()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_signal_TSTP(): cannot run Vim in a terminal window",
+    "test": "Test_signal_TSTP()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_signal_WINCH()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_signal_WINCH()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_signal_WINCH(): Vim(let):E282: Cannot read from \"E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968779/2\" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_signal_WINCH[2]..HasSignal, line 1"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_signal_WINCH_during_startup()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_signal_WINCH_during_startup(): cannot run Vim in a terminal window",
+    "test": "Test_signal_WINCH_during_startup()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 3,
+    "pending_errors": [],
+    "done": 6,
+    "skipped": [
+      "SKIPPED Test_signal_INT(): cannot run Vim in a terminal window",
+      "SKIPPED Test_signal_TSTP(): cannot run Vim in a terminal window",
+      "SKIPPED Test_signal_WINCH_during_startup(): cannot run Vim in a terminal window"
+    ],
+    "errors": [
+      "Found errors in Test_deadly_signal_TERM():",
+      "Caught exception in Test_deadly_signal_TERM(): Vim(let):E282: Cannot read from \"E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968779/0\" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_deadly_signal_TERM[1]..HasSignal, line 1",
+      "Found errors in Test_signal_PWR():",
+      "Caught exception in Test_signal_PWR(): Vim(let):E282: Cannot read from \"E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968779/1\" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_signal_PWR[1]..HasSignal, line 1",
+      "Found errors in Test_signal_WINCH():",
+      "Caught exception in Test_signal_WINCH(): Vim(let):E282: Cannot read from \"E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968779/2\" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_signal_WINCH[2]..HasSignal, line 1"
+    ],
+    "event": "finish"
+  }
+]

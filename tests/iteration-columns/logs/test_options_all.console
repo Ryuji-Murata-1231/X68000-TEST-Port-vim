@@ -1,0 +1,21 @@
+[0m[H[2J[>5l[31;1H"test_options_all.vim" [unix] 13L, 314B00:05 Executing Test_opt_set_columns()
+[0m[H[2J[>5h[0m[H[2Jrun68 exec error: ÉÅÉCÉìÉÅÉÇÉä(ÉXÅ[ÉpÅ[ÉoÉCÉUóÃàÊ)($00000000)Ç÷ÇÃèëÇ´çûÇ›Ç≈ÉoÉXÉGÉâÅ[Ç™î≠ê∂ÇµÇ‹ÇµÇΩÅB PC=2A8B84
+** EXECUTED INSTRUCTION HISTORY **
+ADDRESS OPCODE                    MNEMONIC
+-------------------------------------------------------
+$002a8b58 4840                    swap    d0
+$002a8b5a 3002                    move.w  d2,d0
+$002a8b5c 2408                    move.l  a0,d2
+$002a8b5e 4482                    neg.l   d2
+$002a8b60 0282 0000 0003          and.l   #$00000003,d2
+$002a8b66 6700 0014               beq.w   $2A8B7C
+$002a8b7c 2401                    move.l  d1,d2
+$002a8b7e e48a                    lsr.l   #2,d2
+$002a8b80 5382                    subq.l  #1,d2
+$002a8b82 20c0                    move.l  d0,(a0)+
+ÉAÉhÉåÉXÅF$002a8b84
+D0-D7=00000000,00004E20,00001387,00000001,0027355C,00000000,00000002,003C3810
+A0-A7=00000000,004C6FD0,004F84D0,0002886C,004C6FD0,0027355C,00273590,004C6F4C
+  PC=002A8B84    SR=0000
+$002a8b84 51ca fffc               dbf     d2,$2a8b82
+(run68)quit

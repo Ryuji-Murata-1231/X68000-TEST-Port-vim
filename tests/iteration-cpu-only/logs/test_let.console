@@ -1,0 +1,292 @@
+[0m[H[2J[>5l[31;1H"test_let.vim" [unix] 868L, 21363BExecuting Test_let()
+
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_let:[0m
+line   59:
+[7mE684: List index out of range: 1[0m
+line  112:
+[7mE745: Using a List as a Number[0m
+line  113:
+[7mE121: Undefined variable: :[0m
+line  114:
+[7mE15: Invalid expression: "1 ? 0 : 5+"[0m
+line  119:
+[7mE745: Using a List as a Number[0m[31;1H[K[31;1H:let val = 0 || []
+line  120:
+[7mE745: Using a List as a Number[0m
+line  121:
+[7mE745: Using a List as a Number[0m
+line  122:
+[7mE745: Using a List as a NumberExecuting Test_let_arg_fail()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_let_arg_fail[1]..<SNR>8_set_arg1:[0m
+line    1:
+[7mE46: Cannot change read-only variable "a:a"[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_let_arg_fail[2]..<SNR>8_set_arg2:[0m
+line    1:
+[7mE461: Illegal variable name: a:b[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_let_arg_fail[3]..<SNR>8_set_arg3:[0m
+line    2:
+[7mE46: Cannot change read-only variable "b['a'] = 1"[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_let_arg_fail[4]..<SNR>8_set_arg4:[0m
+line    2:
+[7mE46: Cannot change read-only variable "b['a'] = 1"[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_let_arg_fail[5]..<SNR>8_set_arg5:[0m
+line    2:
+[7mE46: Cannot change read-only variable "b['a'][0] = 1"[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_let_arg_fail[7]..<SNR>8_set_arg7:[0m
+line    1:
+[7mE742: Cannot change value of extend() argument[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_let_arg_fail[8]..<SNR>8_set_arg8:[0m
+line    1:
+[7mE742: Cannot change value of extend() argument[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_let_arg_fail[9]..<SNR>8_set_arg9:[0m
+line    1:
+[7mE461: Illegal variable name: a:['b'] = 1[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_let_arg_fail[10]..<SNR>8_set_arg10:[0m
+line    2:
+[7mE742: Cannot change value of extend() argument[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_let_arg_fail[11]..<SNR>8_set_arg11:[0m
+line    2:
+[7mE742: Cannot change value of extend() argument[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_let_arg_fail[12]..<SNR>8_set_arg12:[0m
+line    2:
+[7mE461: Illegal variable name: b['b'] = 1Executing Test_let_errors()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_let_errors:[0m
+line    2:
+[7mE689: Index not allowed after a string: s[1] = 5[0m
+line    5:
+[7mE709: [:] requires a List or Blob value[0m
+line    7:
+[7mE121: Undefined variable: x[0m
+line    8:
+[7mE461: Illegal variable name: v:[0m
+line    9:
+[7mE474: Invalid argument[0m
+line   10:
+[7mE697: Missing end of List ']': [0m
+line   11:
+[7mE696: Missing comma in List: [0m
+line   12:
+[7mE1535: List or Tuple required[0m
+line   13:
+[7mE475: Invalid argument: , b] = [10, 20][0m
+line   14:
+[7mE475: Invalid argument: &] = [10, 20][0m
+line   15:
+[7mE475: Invalid argument: $ = 10[0m
+line   16:
+[7mE18: Unexpected characters in :let[0m
+line   17:
+[7mE18: Unexpected characters in :let[0m
+line   20:
+[7mE734: Wrong variable type for +=[0m
+line   21:
+[7mE1203: Dot not allowed after a number: {s}.1 = 2[0m
+line   22:
+[7mE121: Undefined variable: a[0m
+line   24:
+[7mE708: [:] must come last[0m
+line   26:
+[7mE488: Trailing characters: .# = 5[0m
+line   27:
+[7mE716: Key not present in Dictionary: "m"[0m
+line   28:
+[7mE15: Invalid expression: "]"[0m
+[7mE15: Invalid expression: "]"[0m
+line   30:
+[7mE684: List index out of range: 2[0m
+line   31:
+[7mE710: List value has more items than targets[0m
+line   32:
+[7mE684: List index out of range: -3[0m
+line   33:
+[7mE711: List value does not have enough items[0m
+line   34:
+[7mE734: Wrong variable type for -=[0m
+line   35:
+[7mE734: Wrong variable type for +=[0m
+line   36:
+[7mE461: Illegal variable name: a;b[0m
+line   37:
+[7mE704: Funcref variable name must start with a capital: min[0m
+line   38:
+[7mE704: Funcref variable name must start with a capital: cos[0m
+line   43:
+[7mE488: Trailing characters: ,[0m
+line   47:
+[7mE452: Double ; in list of variablesExecuting Test_let_heredoc()
+Executing Test_let_heredoc_eval()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_let_heredoc_eval[94]..<SNR>9_CheckScriptFailure[6].[0m
+[30;96H[7m.[31;1Hscript E:/X68_DEV/projects/vim/t/src/testdir3/XScriptFailure1:[0m
+line    2:
+[7mE1279: Missing '}': {[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_let_heredoc_eval[101]..<SNR>9_CheckScriptFailure[6][0m
+[30;96H[7m.[31;1H.script E:/X68_DEV/projects/vim/t/src/testdir3/XScriptFailure2:[0m
+line    2:
+[7mE1279: Missing '}': {abc[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_let_heredoc_eval[108]..<SNR>9_CheckScriptFailure[6][0m
+[30;96H[7m.[31;1H.script E:/X68_DEV/projects/vim/t/src/testdir3/XScriptFailure3:[0m
+line    2:
+[7mE15: Invalid expression: "}"[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_let_heredoc_eval:[0m
+line  134:
+[7mE172: Missing marker[0m
+line  135:
+[7mE172: Missing marker[0m
+line  134:
+[7mE121: Undefined variable: y[0m
+line  135:
+[7mE121: Undefined variable: y[0m
+line  134:
+[7mE990: Missing end marker 'END'[0m
+line  135:
+[7mE990: Missing end marker 'END'[0m
+line  134:
+[7mE172: Missing marker[0m
+line  135:
+[7mE172: Missing marker[0m
+line  134:
+[7mE488: Trailing characters:  ![0m
+line  135:
+[7mE488: Trailing characters:  ![0m
+line  134:
+[7mE221: Marker cannot start with lower case letter[0m
+line  135:
+[7mE221: Marker cannot start with lower case letter[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_let_heredoc_eval[160]..script :source buffer=3:[0m
+line    3:
+[7mE15: Invalid expression: "}"[0m
+[7mE121: Undefined variable: abc[0m
+[7mE121: Undefined variable: abcExecuting Test_let_heredoc_fails()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_let_heredoc_fails:[0m
+line    1:
+[7mE991: Cannot use =<< here[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_let_heredoc_fails[109]..script E:/X68_DEV/projects/[0m
+[30;96H[7mv[31;1Him/t/src/testdir3/XheredocFail:[0m
+line    1:
+[7mE1145: Missing heredoc end marker: that[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_let_heredoc_fails[117]..script E:/X68_DEV/projects/[0m
+[30;96H[7mv[31;1Him/t/src/testdir3/XheredocWrong:[0m
+line    1:
+[7mE1145: Missing heredoc end marker: END[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_let_heredoc_fails[123]..script E:/X68_DEV/projects/[0m
+[30;96H[7mv[31;1Him/t/src/testdir3/XheredocNoMarker:[0m
+line    1:
+[7mE172: Missing marker[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_let_heredoc_fails[129]..script E:/X68_DEV/projects/[0m
+[30;96H[7mv[31;1Him/t/src/testdir3/XheredocBadMarker:[0m
+line    1:
+[7mE221: Marker cannot start with lower case letterExecuting Test_let_heredoc_trim_no_indent_marker()
+Executing Test_let_interpolated()
+Executing Test_let_no_type_checking()
+Executing Test_let_option_error()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_let_option_error:[0m
+line    3:
+[7mE734: Wrong variable type for .=[0m
+line    4:
+[7mE734: Wrong variable type for .=[0m
+line    5:
+[7mE745: Using a List as a Number[0m
+line    6:
+[7mE745: Using a List as a Number[0m
+line   12:
+[7mE734: Wrong variable type for .=[0m
+line   13:
+[7mE734: Wrong variable type for .=[0m
+line   14:
+[7mE745: Using a List as a Number[0m
+line   15:
+[7mE745: Using a List as a Number[0m
+line   21:
+[7mE734: Wrong variable type for +=[0m
+line   22:
+[7mE734: Wrong variable type for +=[0m
+line   23:
+[7mE730: Using a List as a String[0m
+line   24:
+[7mE730: Using a List as a String[0m
+line   28:
+[7mE355: Unknown option: nosuchoption[0m
+line   29:
+[7mE355: Unknown option: nosuchoption[0m
+line   30:
+[7mE355: Unknown option: nosuchoption[0m
+line   31:
+[7mE730: Using a List as a StringExecuting Test_let_termcap()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_let_termcap:[0m
+line   15:
+[7mE113: Unknown option: t_xx[0m
+line   19:
+[7mE113: Unknown option: t_xxExecuting Test_let_utf8_environment()
+Executing Test_let_varg_fail()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_let_varg_fail[1]..<SNR>8_set_varg1:[0m
+line    1:
+[7mE46: Cannot change read-only variable "a:000"[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_let_varg_fail[2]..<SNR>8_set_varg2:[0m
+line    1:
+[7mE742: Cannot change value of a:000[0] = 1[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_let_varg_fail[3]..<SNR>8_set_varg3:[0m
+line    1:
+[7mE46: Cannot change read-only variable "a:000"[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_let_varg_fail[4]..<SNR>8_set_varg4:[0m
+line    1:
+[7mE742: Cannot change value of add() argument[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_let_varg_fail[6]..<SNR>8_set_varg6:[0m
+line    2:
+[7mE742: Cannot change value of b[0] = 1[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_let_varg_fail[7]..<SNR>8_set_varg7:[0m
+line    2:
+[7mE742: Cannot change value of b[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_let_varg_fail[8]..<SNR>8_set_varg8:[0m
+line    2:
+[7mE742: Cannot change value of add() argument[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[699]..function FinishTesting[3]..Delete_Xtest_Files:[0m
+line   12:
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir3/v969474/0"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir3/v969474/1"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir3/v969474/2"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir3/v969474/3"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir3/v969474/4"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir3/v969474/5"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir3/v969474/6"[0m[31;69H[K[31;1H"test.log" [New][31;17H[K[31;12H[K[31;12H[New] 5L, 308B written
+Executed 13 tests
+1 FAILED:"messages" [New][31;12H[K[31;12H[New] 20L, 770B written[>5h[0m

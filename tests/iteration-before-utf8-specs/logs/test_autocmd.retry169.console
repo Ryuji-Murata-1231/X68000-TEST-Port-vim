@@ -1,0 +1,65 @@
+[0m[H[2J[>5l[31;1H"test_autocmd.vim" [unix] 6727L, 202124B24:40 Executing Test_setfname_wipe_in_autocmd()
+
+[1m[37m[41mError detected while processing command line..script J:/src7/testdir/runtest.vim:[0m
+[33mline  622:[0m
+[1m[37m[41mE342: Out of memory!  (allocating 3071448 bytes)[0m"Xsetfname_a" [New][31;20H[K24:41 Executing Test_switch_window_in_autocmd_window()
+[31;1H
+[1m[37m[41mError detected while processing command line..script J:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_setfname_wipe_in_autocmd[8]..BufWipeout Autocommands for "Xsetfname_b":[0m
+[1m[37m[41mE937: Attempt to delete a buffer that is in use: Xsetfname_a[0m
+"Xsetfname_b" [Not edited][New] --No lines in buffer--
+3 buffers wiped out"Xa.txt" [New][31;15H[K[31;3Hb24:42 Executing Test_three_windows()
+testje1" [New][31;12H[K[31;12H[New] 1L, 9B written[31;9H2[31;18H[K[31;12H[K[31;12H[New] 1L, 9B written[31;9H3[31;18H[K[31;12H[K[31;12H[New] 1L, 9B written[31;9H1[31;12H[K[31;12H1L, 9B
+[1m[37m[41mError detected while processing command line..script J:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_three_windows[30]..BufUnload Autocommands for "Xtestje1":[0m
+[1m[37m[41mE937: Attempt to delete a buffer that is in use: Xtestje1[0m"Xtestje3" [31;12H[K[31;12H1L, 9B[31;9H2[31;12H[K[31;12H1L, 9B[31;9H1[31;12H[K[31;12H1L, 9B
+[1m[37m[41mE937: Attempt to delete a buffer that is in use: Xtestje1[0m"Xtestje1" [31;12H[K[31;12H1L, 9B"Xanother" [New][31;17H[K[31;3Htestje1[31;12H[K[31;12H1L, 9B"Xanother" [New][31;17H[K[31;1H
+Already only one window"help.txt" [31;12H[K24:44 Executing Test_throw_in_BufWritePre()
+24:44 Executing Test_v_event_nested()
+24:45 Executing Test_v_event_nested_garbagecollect()
+24:45 Executing Test_v_event_readonly()
+[31;12H[readonly][unix] 259L, 9700B
+3 buffers wiped out[32mmatch 1 of 634[0m[31;15H[K[1;2H[0m[H[2J[1;1H![2;27H[1m[34m                                                                      [3;27H                                                                      [4;27H                                                                      [5;27H                                                                      [6;27H                                                                      [7;27H                                                                      [8;27H                                                                      [9;27H                                                                      [10;27H                                                                      [11;27H                                                                      [12;27H                                                                      [13;27H                                                                      [14;27H                                                                      [15;27H                                                                      [16;27H                                                                      [17;27H                                                                      [18;27H                                                                      [19;27H                                                                      [20;27H                                                                      [21;27H                                                                      [22;27H                                                                      [23;27H                                                                      [24;27H                                                                      [25;27H                                                                      [26;27H                                                                      [27;27H                                                                      [28;27H                                                                      [29;27H                                                                      [30;27H                                                                      [>5h[0m[2;1H[30m[47m!                        [0m[40m [0m
+[30m[45m#                        [0m[47m [0m
+[30m[45m&                        [0m[47m [0m
+[30m[45m*                        [0m[47m [0m
+[30m[45m++                       [0m[47m [0m
+[30m[45m--                       [0m[47m [0m
+[30m[45m<                        [0m[47m [0m
+[30m[45m=                        [0m[47m [0m
+[30m[45m>                        [0m[47m [0m
+[30m[45m@                        [0m[47m [0m
+[30m[45mCheckAllOf               [0m[47m [0m
+[30m[45mCheckAnyOf               [0m[47m [0m
+[30m[45mCheckAsan                [0m[47m [0m
+[30m[45mCheckCanRunGui           [0m[47m [0m
+[30m[45mCheckClipboardInTerminal [0m[47m [0m
+[30m[45mCheckCommand             [0m[47m [0m
+[30m[45mCheckEnglish             [0m[47m [0m
+[30m[45mCheckEnv                 [0m[47m [0m
+[30m[45mCheckExecutable          [0m[47m [0m
+[30m[45mCheckFeature             [0m[47m [0m
+[30m[45mCheckFunction            [0m[47m [0m
+[30m[45mCheckGithubActions       [0m[47m [0m
+[30m[45mCheckGui                 [0m[47m [0m
+[30m[45mCheckIPv6                [0m[47m [0m
+[30m[45mCheckImageBackend        [0m[47m [0m
+[30m[45mCheckLinux               [0m[47m [0m
+[30m[45mCheckMSWindows           [0m[47m [0m
+[30m[45mCheckNotAsan             [0m[47m [0m
+[30m[45mCheckNotBSD              [0m[47m [>5l[0m
+[1m[37m[41mError detected while processing command line..script J:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_v_event_readonly[2]..CompleteChanged Autocommands for "*":[0m
+[1m[37m[41mE46: Cannot change read-only variable "v:event.width = 0"[1;2H[0m[31;1H[K[31;1H
+[1m[37m[41mError detected while processing command line..script J:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_v_event_readonly[6]..DirChangedPre Autocommands for "*":[0m
+[1m[37m[41mE46: Cannot change read-only variable "v:event.directory = ''"Error detected while processing command line..script J:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_v_event_readonly[10]..ModeChanged Autocommands for "*":[0m
+[1m[37m[41mE46: Cannot change read-only variable "v:event.new_mode = ''"Error detected while processing command line..script J:/src7/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_v_event_readonly[14]..TextYankPost Autocommands for "*":[0m
+[1m[37m[41mE46: Cannot change read-only variable "v:event.operator = ''"24:46 Executing Test_vim_did_enter()
+24:46 Executing Test_win_tab_autocmd()
+[0m"somefile" [New][31;17H[K[31;2Hhelp.txt[31;12H[K[31;12H[readonly][unix] 259L, 9700B24:48 Executing Test_win_tabclose_autocmd()
+
+2 buffers wiped out"test_autocmd.res" [New][31;20H[K[31;20H[New] 0L, 0B written
+[34m^[[0m[1mExecuted 10 tests[31;47Hin  16.790000 seconds[34m^[[0m[0m"messages" [New][31;18H[K[31;12H[K[31;12H[New] 183L, 9661B written[>5h[0m

@@ -1,0 +1,77 @@
+[0m[H[2J[>5l[31;1H"test_options_all.vim" [unix] 13L, 314B15:11 Executing Test_opt_set_aleph()
+15:11 Executing Test_opt_set_allowrevins()
+15:11 Executing Test_opt_set_altkeymap()
+15:12 Executing Test_opt_set_ambiwidth()
+15:12 Executing Test_opt_set_antialias()
+15:12 Executing Test_opt_set_arabic()
+15:12 Executing Test_opt_set_arabicshape()
+15:12 Executing Test_opt_set_autochdir()
+15:12 Executing Test_opt_set_autocomplete()
+15:12 Executing Test_opt_set_autocompletedelay()
+15:13 Executing Test_opt_set_autocompletetimeout()
+15:13 Executing Test_opt_set_autoindent()
+15:13 Executing Test_opt_set_autoprint()
+15:13 Executing Test_opt_set_autoread()
+15:13 Executing Test_opt_set_autoshelldir()
+15:13 Executing Test_opt_set_autowrite()
+15:14 Executing Test_opt_set_autowriteall()
+15:14 Executing Test_opt_set_background()
+15:14 Executing Test_opt_set_backspace()
+15:14 Executing Test_opt_set_backup()
+15:14 Executing Test_opt_set_backupcopy()
+15:15 Executing Test_opt_set_backupdir()
+15:15 Executing Test_opt_set_backupext()
+15:15 Executing Test_opt_set_backupskip()
+15:15 Executing Test_opt_set_balloondelay()
+15:15 Executing Test_opt_set_ballooneval()
+15:15 Executing Test_opt_set_balloonevalterm()
+15:15 Executing Test_opt_set_balloonexpr()
+15:16 Executing Test_opt_set_beautify()
+15:16 Executing Test_opt_set_belloff()
+15:16 Executing Test_opt_set_binary()
+15:16 Executing Test_opt_set_bioskey()
+15:16 Executing Test_opt_set_bomb()
+15:16 Executing Test_opt_set_breakat()
+15:16 Executing Test_opt_set_breakindent()
+15:17 Executing Test_opt_set_breakindentopt()
+15:17 Executing Test_opt_set_browsedir()
+15:17 Executing Test_opt_set_bufhidden()
+15:17 Executing Test_opt_set_buflisted()
+15:17 Executing Test_opt_set_buftype()
+15:17 Executing Test_opt_set_casemap()
+15:18 Executing Test_opt_set_cdhome()
+15:18 Executing Test_opt_set_cdpath()
+15:18 Executing Test_opt_set_cedit()
+15:18 Executing Test_opt_set_charconvert()
+15:18 Executing Test_opt_set_chistory()
+15:18 Executing Test_opt_set_cindent()
+15:19 Executing Test_opt_set_cinkeys()
+15:19 Executing Test_opt_set_cinoptions()
+15:19 Executing Test_opt_set_cinscopedecls()
+15:19 Executing Test_opt_set_cinwords()
+15:19 Executing Test_opt_set_clipboard()
+15:19 Executing Test_opt_set_clipmethod()
+15:20 Executing Test_opt_set_cmdheight()
+15:20 Executing Test_opt_set_cmdwinheight()
+15:20 Executing Test_opt_set_colorcolumn()
+15:20 Executing Test_opt_set_columns()
+[0m[H[2J[>5h[0m[H[2Jrun68 exec error: ÉÅÉCÉìÉÅÉÇÉä(ÉXÅ[ÉpÅ[ÉoÉCÉUóÃàÊ)($00000000)Ç÷ÇÃèëÇ´çûÇ›Ç≈ÉoÉXÉGÉâÅ[Ç™î≠ê∂ÇµÇ‹ÇµÇΩÅB PC=2A87B4
+** EXECUTED INSTRUCTION HISTORY **
+ADDRESS OPCODE                    MNEMONIC
+-------------------------------------------------------
+$002a8788 4840                    swap    d0
+$002a878a 3002                    move.w  d2,d0
+$002a878c 2408                    move.l  a0,d2
+$002a878e 4482                    neg.l   d2
+$002a8790 0282 0000 0003          and.l   #$00000003,d2
+$002a8796 6700 0014               beq.w   $2A87AC
+$002a87ac 2401                    move.l  d1,d2
+$002a87ae e48a                    lsr.l   #2,d2
+$002a87b0 5382                    subq.l  #1,d2
+$002a87b2 20c0                    move.l  d0,(a0)+
+ÉAÉhÉåÉXÅF$002a87b4
+D0-D7=00000000,00004E20,00001387,00000001,002734F0,00000000,00000002,003C34E4
+A0-A7=00000000,004C6CA0,004F8690,0002886C,004C6CA0,002734F0,00273524,004C6C1C
+  PC=002A87B4    SR=0000
+$002a87b4 51ca fffc               dbf     d2,$2a87b2
+(run68)quit

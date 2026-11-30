@@ -1,0 +1,24 @@
+
+
+From test_compiler.vim:
+    Skipped
+Executed Test_compiler()
+Executed Test_compiler_commandline()
+Executed Test_compiler_completion()
+Executed Test_compiler_cppcheck_project_path()
+Executed Test_compiler_error()
+Executed Test_compiler_just()
+Executed Test_compiler_spotbugs_makeprg()
+Executed Test_compiler_spotbugs_properties()
+Executed Test_compiler_without_arg()
+Executed 9 tests
+4 FAILED:
+Found errors in Test_compiler_commandline():
+Caught exception in Test_compiler_commandline(): Vim(call):Human68k command line exceeds 255 bytes @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_compiler_commandline, line 1
+Found errors in Test_compiler_cppcheck_project_path():
+Caught exception in Test_compiler_cppcheck_project_path(): Vim(call):E482: Can't create file X$(touch${IFS}Xcppcheck_dir)%/compile_commands.json @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_compiler_cppcheck_project_path, line 8
+Found errors in Test_compiler_spotbugs_makeprg():
+Caught exception in Test_compiler_spotbugs_makeprg(): Vim(call):E484: Can't open file E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/Xspotbugs/src/tests/α/β/γ/δ @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_compiler_spotbugs_makeprg, line 137
+Found errors in Test_compiler_spotbugs_properties():
+Caught exception in Test_compiler_spotbugs_properties(): Vim(call):E482: Can't create file Xspotbugs/src/𐌄.java @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_compiler_spotbugs_properties, line 10
+SKIPPED Test_compiler(): perl program not executable

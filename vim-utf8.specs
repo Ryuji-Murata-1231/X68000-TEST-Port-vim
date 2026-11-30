@@ -1,0 +1,5 @@
+# elf2x68k's installed specs append cp932 after ordinary command-line flags.
+# Override only the execution character set, preserving its Human68k ABI.
+*cc1_options:
++ -fexec-charset=UTF-8
+

@@ -1,0 +1,298 @@
+[0m[H[2J[>5l[24;1H"test_substitute.vim" [unix] 1552L, 47147B00:05 Executing Test_aaaa_substitute_expr_recursive_special()
+"Xfoobar_UAF" [New]00:05 Executing Test_invalid_submatch()
+
+6 matches on 1 line
+6 matches on 1 line
+6 matches on 1 line
+6 matches on 1 line
+6 matches on 1 line
+6 matches on 1 line
+7 substitutions on 2 lines
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_invalid_submatch[2]..<lambda>1:[0m
+[33mline    1:[0m
+[1m[37m[41mE935: Invalid submatch number: 10[0m
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_invalid_submatch:[0m
+[33mline    3:[0m
+[1m[37m[41mE935: Invalid submatch number: -100:05 Executing Test_multiline_subst()
+00:06 Executing Test_nocatch_sub_failure_handling()
+00:06 Executing Test_recursive_expr_substitute()
+[0m
+[31msearch hit BOTTOM, continuing at TOP[0m3 substitutions on 3 lines[24;27H[K[24;1H
+3 substitutions on 2 lines
+2 buffers wiped out
+1 match on 1 line[>5h[24;18H[0m[H[2J[>5l[31;1H"0" [New]
+[1m[37m[41mError detected while processing command line..script J:\src0\testdir\XexprSubst[7]..function Re[0m
+[30;96H[1m[37m[41mp[31;1Hl[1]..Repl[1]..Repl[1]..Repl:[0m
+[33mline    1:[0m
+[1m[37m[41mE1290: substitute nesting too deep[0m
+[33mline    2:[0m
+[1m[37m[41mE1290: substitute nesting too deep[0m
+[1m[37m[41mE565: Not allowed to change text or change window[0m
+[33mline    1:[0m
+[1m[37m[41mE565: Not allowed to change text or change window[0m
+[33mline    2:[0m
+[1m[37m[41mE565: Not allowed to change text or change window[0m
+[33mline    1:[0m
+[1m[37m[41mE565: Not allowed to change text or change window[0m
+[33mline    2:[0m
+[1m[37m[41mE565: Not allowed to change text or change window[0m
+[33mline    1:[0m
+[1m[37m[41mE565: Not allowed to change text or change window[0m
+3 substitutions on 3 lines
+[33mline    2:[0m
+[1m[37m[41mE565: Not allowed to change text or change window[0m
+4 substitutions on 4 lines[>5h[0m00:08 Executing Test_repeat_last_sub()
+00:08 Executing Test_replace_keeppatterns()
+[24;1H
+[>5l[31msearch hit BOTTOM, continuing at TOP[0m[24;1H[K[24;1H/bar /e00:08 Executing Test_replace_with_tilde()
+00:08 Executing Test_sub_beyond_end()
+00:08 Executing Test_sub_change_window()
+00:08 Executing Test_sub_cmd_1()
+00:09 Executing Test_sub_cmd_2()
+00:09 Executing Test_sub_cmd_3()
+00:09 Executing Test_sub_cmd_4()
+00:09 Executing Test_sub_cmd_5()
+00:09 Executing Test_sub_cmd_6()
+00:10 Executing Test_sub_cmd_7()
+[24;1H[K[24;1H2 buffers wiped out
+2 buffers wiped out
+2 buffers wiped out
+2 buffers wiped out
+2 buffers wiped out
+3 buffers wiped out
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_sub_cmd_7:[0m
+[33mline   14:[0m
+[1m[37m[41mE486: Pattern not found: Q[^\n]Q00:10 Executing Test_sub_cmd_8()
+[0m
+3 buffers wiped out[24;1H[K[24;1H:/^test_two/s/.*/\="foo\nbar"/c[0m[H[2J[2;1Hfoo
+bar
+[7mtest_two[0m
+
+[1m[34m~                                                                               [7;1H~                                                                               [8;1H~                                                                               [9;1H~                                                                               [10;1H~                                                                               [11;1H~                                                                               [12;1H~                                                                               [13;1H~                                                                               [14;1H~                                                                               [15;1H~                                                                               [16;1H~                                                                               [17;1H~                                                                               [18;1H~                                                                               [19;1H~                                                                               [20;1H~                                                                               [21;1H~                                                                               [22;1H~                                                                               [23;1H~                                                                               [0m[24;63H4,1[24;77HAll[>5h[>5l[32mreplace with \="foo\nbar" (y/n/a/q/l/^E/^Y)?[0m[24;63H[K[24;63H4,1[24;77HAll[24;45H[24;1H[K[24;1H00:10 Executing Test_sub_cmd_9()
+2 buffers wiped out00:10 Executing Test_sub_edit_scriptfile()
+00:10 Executing Test_sub_expand_text()
+00:10 Executing Test_sub_expr_goto_other_file()
+00:11 Executing Test_sub_highlight_zero_match()
+00:11 Executing Test_sub_open_cmdline_win()
+
+3 matches on 3 lines[>5h[24;1H[0m[H[2J[>5l[31;1H/
+[1m[37m[41mError detected while processing command line..script J:\src0\testdir\Xscript[6]..function Repla[0m
+[30;96H[1m[37m[41mc[31;1He:[0m
+[33mline    1:[0m
+[1m[37m[41mE565: Not allowed to change text or change windowE[0m
+[1m[37m[41mError detected while processing command line..script J:\src0\testdir\Xscript[6]..function Repla[0m
+[30;96H[1m[37m[41mc[31;1He:[0m
+[33mline    1:[0m
+[1m[37m[41mE565: Not allowed to change text or change window[0m
+[>5h[0m00:11 Executing Test_sub_replace_1()
+00:11 Executing Test_sub_replace_10()
+00:11 Executing Test_sub_replace_2()
+00:11 Executing Test_sub_replace_3()
+00:11 Executing Test_sub_replace_4()
+00:12 Executing Test_sub_replace_5()
+00:12 Executing Test_sub_replace_6()
+00:12 Executing Test_sub_replace_7()
+00:12 Executing Test_sub_replace_8()
+[>5l[24;1H[K[24;1H:s/\(^\|,\)\ze\(,\|Y\)/\1N/gc[0m[1;1H[K[2;1HN,,NX[2;6H[K[3;1H[7m,[0m,Y[3;4H[K[4;1H[1m[34m~                                                                               [5;1H~                                                                               [6;1H~                                                                               [7;1H~                                                                               [8;1H~                                                                               [9;1H~                                                                               [10;1H~                                                                               [11;1H~                                                                               [0m[12;1H[1m[7m[No Name] [+]                                                 3,1            All[0m[13;1H[K[14;1H[1m[34m~                                                                               [15;1H~                                                                               [16;1H~                                                                               [17;1H~                                                                               [18;1H~                                                                               [19;1H~                                                                               [20;1H~                                                                               [21;1H~                                                                               [22;1H~                                                                               [0m[23;1H[7m[No Name]                                                     0,0-1          All[0m[24;1H[K[>5h[>5l[24;1H[32mreplace with \1N (y/n/a/q/l/^E/^Y)?[0m[24;1H[K[24;1H:s/\(^\|,\)\ze\(,\|Z\)/\1N/gc[3;1HN,,NY
+[7m,[0m,Z[4;4H[K[>5h[>5l[24;1H[32mreplace with \1N (y/n/a/q/l/^E/^Y)?[0m[12;63H[1m[7m4[24;36H[0m[24;1H[K[24;1H[4;1HN,[7m,[0mZ[>5h[>5l[24;1H[32mreplace with \1N (y/n/a/q/l/^E/^Y)?[0m[12;65H[1m[7m3[24;36H[0m[24;1H[K[24;1H00:12 Executing Test_sub_replace_9()
+3 buffers wiped out[24;1H[K[24;1H:s/x/X/gc[2;1H[7mx[0mxx[2;4H[K[3;1H[1m[34m~                                                                               [4;1H~                                                                               [0m[12;63H[1m[7m2,1[>5h[>5l[0m[24;1H[32mreplace with X (y/n/a/q/l/^E/^Y)?[0m[24;1H[K[24;1H[2;1HX[7mx[>5h[>5l[0m[24;1H[32mreplace with X (y/n/a/q/l/^E/^Y)?[0m[12;65H[1m[7m2[24;34H[0m[24;1H[K[24;1H[2;2HX[7mx[>5h[>5l[0m[24;1H[32mreplace with X (y/n/a/q/l/^E/^Y)?[0m[12;65H[1m[7m3[24;34H[0m[24;1H[K[24;1H00:12 Executing Test_sub_undo_after_confirm()
+3 buffers wiped out[24;1H[K[24;1H:s/foo/bar\r/gc[1;1H[7mfoo[0mfoo
+[1m[34m~                                                                               [0m[12;63H[1m[7m1,1[>5h[>5l[0m[24;1H[32mreplace with bar\r (y/n/a/q/l/^E/^Y)?[0m[24;1H[K[24;1H[1;1Hbar[1;4H[K[2;1H[7mfoo[0m[2;4H[K[>5h[>5l[24;1H[32mreplace with bar\r (y/n/a/q/l/^E/^Y)?[0m[12;63H[1m[7m2[24;38H[0m[24;1H[K[24;1H1 line less; before #3  0 seconds ago[24;22H2[24;1H[K[24;1H:s/X/-/gc[1;1Ha[7mX[0mbXcXd
+[1m[34m~                                                                               [0m[12;63H[1m[7m1,2[>5h[>5l[0m[24;1H[32mreplace with - (y/n/a/q/l/^E/^Y)?[0m[24;1H[K[24;1H[1;2H-b[7mX[>5h[>5l[0m[24;1H[32mreplace with - (y/n/a/q/l/^E/^Y)?[0m[12;65H[1m[7m4[24;34H[0m[24;1H[K[24;1H[1;4H-c[7mX[>5h[>5l[0m[24;1H[32mreplace with - (y/n/a/q/l/^E/^Y)?[0m[12;65H[1m[7m6[24;34H[0m[24;1H[K[24;1H3 substitutions on 1 line1 change; before #2  0 seconds ago00:12 Executing Test_sub_undo_change()
+00:13 Executing Test_sub_vi_compatibility()
+
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_sub_vi_compatibility:[0m
+[33mline   12:[0m
+[1m[37m[41mE1270: Cannot use :s\/sub/ in Vim9 script[0m
+[33mline   13:[0m
+[1m[37m[41mE1270: Cannot use :s\/sub/ in Vim9 script[0m
+[33mline   14:[0m
+[1m[37m[41mE1270: Cannot use :s\/sub/ in Vim9 script00:13 Executing Test_sub_with_no_last_pat()
+[0m[>5h[24;1H[0m[H[2J[>5l[31;1H[1m[37m[41mError detected while processing command line..script J:\src0\testdir\Xscript:[0m
+[33mline    1:[0m
+[1m[37m[41mE33: No previous substitute regular expression[0m
+[33mline    2:[0m
+[1m[37m[41mE35: No previous regular expression[0m
+[1m[37m[41mE476: Invalid command[0m
+[33mline    3:[0m
+[1m[37m[41mE35: No previous regular expression[0m
+[1m[37m[41mE476: Invalid command[0m
+[33mline    4:[0m
+[1m[37m[41mE33: No previous substitute regular expression[0m
+[1m[37m[41mE476: Invalid command[0m[>5h[0m[24;1H[24;1H[0m[H[2J[>5l[31;1H[1m[37m[41mError detected while processing command line..script J:\src0\testdir\Xscript:[0m
+[33mline    2:[0m
+[1m[37m[41mE33: No previous substitute regular expression[0m[>5h[0m00:15 Executing Test_submatch_list_concatenate()
+00:15 Executing Test_substitute()
+00:15 Executing Test_substitute_count()
+[24;1H
+[>5l3 substitutions on 3 lines
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_substitute_count:[0m
+[33mline    9:[0m
+[1m[37m[41mE939: Positive count required[0m
+[33mline   16:[0m
+[1m[37m[41mE1510: Value too large: 214748364700:15 Executing Test_substitute_errors()
+[0m
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_substitute_errors:[0m
+[33mline    4:[0m
+[1m[37m[41mE486: Pattern not found: FOO[0m
+[33mline    5:[0m
+[1m[37m[41mE488: Trailing characters: @[0m
+[33mline    6:[0m
+[1m[37m[41mE54: Unmatched \([0m
+[1m[37m[41mE476: Invalid command[0m
+[33mline    7:[0m
+[1m[37m[41mE146: Regular expressions can't be delimited by letters[0m
+[33mline    8:[0m
+[1m[37m[41mE10: \ should be followed by /, ? or &[0m
+[33mline   11:[0m
+[1m[37m[41mE21: Cannot make changes, 'modifiable' is off[0m
+[33mline   13:[0m
+[1m[37m[41mE730: Using a List as a String[0m
+[33mline   14:[0m
+[1m[37m[41mE730: Using a List as a String[0m
+[33mline   15:[0m
+[1m[37m[41mE730: Using a List as a String[0m
+[33mline   16:[0m
+[1m[37m[41mE730: Using a List as a String[0m
+[33mline   17:[0m
+[1m[37m[41mE53: Unmatched \%(00:15 Executing Test_substitute_expr()
+[0m
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_substitute_expr:[0m
+[33mline   18:[0m
+[1m[37m[41mE745: Using a List as a Number[0m
+[33mline   19:[0m
+[1m[37m[41mE745: Using a List as a Number00:15 Executing Test_substitute_expr_arg()
+[0m
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_substitute_expr_arg[13]..<lambda>11:[0m
+[33mline    1:[0m
+[1m[37m[41mE742: Cannot change value of add() argument[0m
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_substitute_expr_arg[14]..<lambda>12:[0m
+[33mline    1:[0m
+[1m[37m[41mE742: Cannot change value of insert() argument[0m
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_substitute_expr_arg[15]..<lambda>13:[0m
+[33mline    1:[0m
+[1m[37m[41mE742: Cannot change value of extend() argument[0m
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_substitute_expr_arg[16]..<lambda>14:[0m
+[33mline    1:[0m
+[1m[37m[41mE742: Cannot change value of remove() argument00:16 Executing Test_substitute_expr_cpo()
+00:16 Executing Test_substitute_expr_recursive()
+[0m"Xfoobar_UAF" [New][24;20H[K[24;1H
+6 matches on 1 line
+6 matches on 1 line
+6 matches on 1 line
+6 matches on 1 line
+6 matches on 1 line
+6 matches on 1 line
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_substitute_expr_recursive[12]..R:[0m
+[33mline    1:[0m
+[1m[37m[41mE565: Not allowed to change text or change window[0m
+7 substitutions on 2 lines
+6 matches on 1 line
+6 matches on 1 line
+6 matches on 1 line
+6 matches on 1 line
+6 matches on 1 line
+6 matches on 1 line
+[1m[37m[41mE565: Not allowed to change text or change window[0m
+7 substitutions on 2 lines
+6 matches on 1 line
+6 matches on 1 line
+6 matches on 1 line
+6 matches on 1 line
+6 matches on 1 line
+6 matches on 1 line
+[1m[37m[41mE565: Not allowed to change text or change window[0m
+7 substitutions on 2 lines
+6 matches on 1 line
+6 matches on 1 line
+6 matches on 1 line
+6 matches on 1 line
+6 matches on 1 line
+6 matches on 1 line
+[1m[37m[41mE565: Not allowed to change text or change window[0m
+7 substitutions on 2 lines
+6 matches on 1 line
+6 matches on 1 line
+6 matches on 1 line
+6 matches on 1 line
+6 matches on 1 line
+6 matches on 1 line
+[1m[37m[41mE565: Not allowed to change text or change window[0m
+7 substitutions on 2 lines
+6 matches on 1 line
+6 matches on 1 line
+6 matches on 1 line
+6 matches on 1 line
+6 matches on 1 line
+6 matches on 1 line
+[1m[37m[41mE565: Not allowed to change text or change window[0m
+7 substitutions on 2 lines
+8 substitutions on 3 lines00:16 Executing Test_substitute_expr_switch_win()
+"Xfoobar" [New][24;17H[K[24;1H
+[1m[37m[41mE565: Not allowed to change text or change window[0m
+[1m[37m[41mE565: Not allowed to change text or change window[0m
+[1m[37m[41mE565: Not allowed to change text or change window[0m
+[1m[37m[41mE565: Not allowed to change text or change window[0m
+[1m[37m[41mE565: Not allowed to change text or change window[0m
+[1m[37m[41mE565: Not allowed to change text or change window[0m
+[1m[37m[41mE565: Not allowed to change text or change window[0m
+[1m[37m[41mE565: Not allowed to change text or change window[0m
+[1m[37m[41mE565: Not allowed to change text or change window[0m
+[1m[37m[41mE565: Not allowed to change text or change window00:16 Executing Test_substitute_flag_n()
+00:16 Executing Test_substitute_flags_lp()
+00:16 Executing Test_substitute_float()
+00:17 Executing Test_substitute_gdefault()
+00:17 Executing Test_substitute_join()
+00:17 Executing Test_substitute_multiline_submatch()
+00:17 Executing Test_substitute_partial()
+[0m
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_substitute_partial:[0m
+[33mline   11:[0m
+[1m[37m[41mE118: Too many arguments for function: SubReplacer2000:17 Executing Test_substitute_question_delimiter()
+00:17 Executing Test_substitute_repeat()
+[0m"Xsubfile" [New][24;17H[K[24;1HEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:sc
+x
+[>5l^[>5hy
+[>5lxx00:17 Executing Test_substitute_short_cmd()
+[24;1H[K[24;1H:sc[0m[H[2J[1;1Htwo
+[7mone[0m one one
+[1m[34m~                                                                               [4;1H~                                                                               [5;1H~                                                                               [6;1H~                                                                               [7;1H~                                                                               [8;1H~                                                                               [9;1H~                                                                               [10;1H~                                                                               [11;1H~                                                                               [0m[12;1H[1m[7m[No Name] [+]                                                 2,1            All[0m[14;1H[1m[34m~                                                                               [15;1H~                                                                               [16;1H~                                                                               [17;1H~                                                                               [18;1H~                                                                               [19;1H~                                                                               [20;1H~                                                                               [21;1H~                                                                               [22;1H~                                                                               [0m[23;1H[7m[No Name]                                                     0,0-1          All[>5h[>5l[0m[24;1H[32mreplace with two (y/n/a/q/l/^E/^Y)?[0m[24;1H[K[24;1H:scg[>5h[>5l[32mreplace with two (y/n/a/q/l/^E/^Y)?[0m[24;1H[K[24;1H[2;1Hone [7mone[>5h[>5l[0m[24;1H[32mreplace with two (y/n/a/q/l/^E/^Y)?[0m[12;65H[1m[7m5[24;36H[0m[24;1H[K[24;1H[2;5Htwo [7mone[>5h[>5l[0m[24;1H[32mreplace with two (y/n/a/q/l/^E/^Y)?[0m[12;65H[1m[7m9[24;36H[0m[24;1H[K[24;1H:sci[2;1H[7mONE[0m One onE[>5h[>5l[24;1H[32mreplace with two (y/n/a/q/l/^E/^Y)?[0m[12;65H[1m[7m1[24;36H[0m[24;1H[K[24;1H:scI[2;1HONE One [7mone[>5h[>5l[0m[24;1H[32mreplace with two (y/n/a/q/l/^E/^Y)?[0m[12;65H[1m[7m9[24;36H[0m[24;1H[K[24;1H:scp[2;1H       [2;13Hone one[>5h[>5l[24;1H[32mreplace with two (y/n/a/q/l/^E/^Y)?[0m[12;65H[1m[7m2-9[24;36H[0m[24;1H[K[24;1H[24;9Htwo one one[24;9H[K[24;1H:scl[>5h[>5l[32mreplace with two (y/n/a/q/l/^E/^Y)?[0m[24;1H[K[24;1H[34m^I[0mtwo one one[1m[34m$[0m[24;1H[K[24;1H:sgc[2;1H[7mone[0m one one[>5h[>5l[24;1H[32mreplace with two (y/n/a/q/l/^E/^Y)?[0m[12;65H[1m[7m1  [24;36H[0m[24;1H[K[24;1H[2;1Hone [7mone[>5h[>5l[0m[24;1H[32mreplace with two (y/n/a/q/l/^E/^Y)?[0m[12;65H[1m[7m5[24;36H[0m[24;1H[K[24;1H[2;5Htwo [7mone[>5h[>5l[0m[24;1H[32mreplace with two (y/n/a/q/l/^E/^Y)?[0m[12;65H[1m[7m9[24;36H[0m[24;1H[K[24;1H[2;9Htwo [7mone[>5h[>5l[0m[24;1H[32mreplace with two (y/n/a/q/l/^E/^Y)?[0m[12;65H[1m[7m13[24;36H[0m[24;1H[K[24;1H3 substitutions on 1 line
+3 substitutions on 1 line
+3 substitutions on 1 line
+[24;9Htwo two two
+3 substitutions on 1 line
+[34m^I[0mtwo two two[1m[34m$[0m
+3 substitutions on 1 line[24;1H[K[24;1H:sic[0m[1;1Htwo[1;4H[K[2;1H[7mONE[0m One one[2;12H[K[3;1H[1m[34m~                                                                               [4;1H~                                                                               [5;1H~                                                                               [6;1H~                                                                               [7;1H~                                                                               [8;1H~                                                                               [9;1H~                                                                               [10;1H~                                                                               [11;1H~                                                                               [0m[12;1H[1m[7m[No Name] [+]                                                 2,1            All[0m[13;1H[K[14;1H[1m[34m~                                                                               [15;1H~                                                                               [16;1H~                                                                               [17;1H~                                                                               [18;1H~                                                                               [19;1H~                                                                               [20;1H~                                                                               [21;1H~                                                                               [22;1H~                                                                               [0m[23;1H[7m[No Name]                                                     0,0-1          All[0m[24;1H[K[>5h[>5l[24;1H[32mreplace with two (y/n/a/q/l/^E/^Y)?[0m[24;1H[K[24;1H[24;9Htwo One onE[24;9H[K[24;1H:sIc[2;1HONE One [7mone[0m[12;65H[1m[7m9[>5h[>5l[0m[24;1H[32mreplace with two (y/n/a/q/l/^E/^Y)?[0m[24;1H[K[24;1H[24;9HONE One two
+[34m^I[0mONE onE two[1m[34m$[0m[24;1H[K[24;1H:src[0m[1;1Htwo[1;4H[K[2;1HONE [7mone[0m one[2;12H[K[3;1H[1m[34m~                                                                               [4;1H~                                                                               [5;1H~                                                                               [6;1H~                                                                               [7;1H~                                                                               [8;1H~                                                                               [9;1H~                                                                               [10;1H~                                                                               [11;1H~                                                                               [0m[12;1H[1m[7m[No Name] [+]                                                 2,5            All[0m[13;1H[K[14;1H[1m[34m~                                                                               [15;1H~                                                                               [16;1H~                                                                               [17;1H~                                                                               [18;1H~                                                                               [19;1H~                                                                               [20;1H~                                                                               [21;1H~                                                                               [22;1H~                                                                               [0m[23;1H[7m[No Name]                                                     0,0-1          All[0m[24;1H[K[>5h[>5l[24;1H[32mreplace with xyz (y/n/a/q/l/^E/^Y)?[0m[24;1H[K[24;1H3 substitutions on 1 line
+[24;9HONE xyz onE
+[34m^I[0mONE xyz onE[1m[34m$[0m
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_substitute_short_cmd:[0m
+[33mline  267:[0m
+[1m[37m[41mE486: Pattern not found: abc[0m
+[33mline  270:[0m
+[1m[37m[41mE486: Pattern not found: abc[0m
+[33mline  273:[0m
+[1m[37m[41mE486: Pattern not found: abc[0m
+[33mline  276:[0m
+[1m[37m[41mE486: Pattern not found: abc00:18 Executing Test_substitute_skipped_range()
+00:18 Executing Test_substitute_using_func()
+00:18 Executing Test_substitute_variants()
+[0m[24;1H[K[24;1H:s/Test/test/c[1;1H[7mTest[0ming string[11;1H[1m[34m~                                                                               [12;1H~                                                                               [13;1H~                                                                               [14;1H~                                                                               [15;1H~                                                                               [16;1H~                                                                               [17;1H~                                                                               [18;1H~                                                                               [19;1H~                                                                               [20;1H~                                                                               [21;1H~                                                                               [22;1H~                                                                               [23;1H~                                                                               [0m[24;63H1,1[24;77HAll[>5h[>5l[32mreplace with test (y/n/a/q/l/^E/^Y)?[0m[24;63H[K[24;63H1,1[24;77HAll[24;37H[24;1H[K[24;1H:sc[24;63H1,1[24;77HAll[>5h[>5l[32mreplace with test (y/n/a/q/l/^E/^Y)?[0m[24;63H[K[24;63H1,1[24;77HAll[24;37H[24;1H[K[24;1H:s/foo/bar/ce[24;1H[K[24;1H:sce[24;1H[K[24;1H:s/t/r/cg[1;1HTes[24;63H1,4[24;77HAll[>5h[>5l[32mreplace with r (y/n/a/q/l/^E/^Y)?[0m[24;63H[K[24;63H1,4[24;77HAll[24;34H[24;1H[K[24;1H:scg[24;63H1,4[24;77HAll[>5h[>5l[32mreplace with r (y/n/a/q/l/^E/^Y)?[0m[24;63H[K[24;63H1,4[24;77HAll[24;34H[24;1H[K[24;1H:s/t/r/ci[1;1H[7mT[0mest[24;63H1,1[24;77HAll[>5h[>5l[32mreplace with r (y/n/a/q/l/^E/^Y)?[0m[24;63H[K[24;63H1,1[24;77HAll[24;34H[24;1H[K[24;1H:sci[24;63H1,1[24;77HAll[>5h[>5l[32mreplace with r (y/n/a/q/l/^E/^Y)?[0m[24;63H[K[24;63H1,1[24;77HAll[24;34H[24;1H[K[24;1H:s/t/r/cI[1;1HTes[7mt[0m[24;63H1,4[24;77HAll[>5h[>5l[32mreplace with r (y/n/a/q/l/^E/^Y)?[0m[24;63H[K[24;63H1,4[24;77HAll[24;34H[24;1H[K[24;1H:scI[24;63H1,4[24;77HAll[>5h[>5l[32mreplace with r (y/n/a/q/l/^E/^Y)?[0m[24;63H[K[24;63H1,4[24;77HAll[24;34H[24;1H[K[24;1H:s/t/r/c[24;63H1,4[24;77HAll[>5h[>5l[32mreplace with r (y/n/a/q/l/^E/^Y)?[0m[24;63H[K[24;63H1,4[24;77HAll[24;34H[24;1H[K[24;1H:sc[24;63H1,4[24;77HAll[>5h[>5l[32mreplace with r (y/n/a/q/l/^E/^Y)?[0m[24;63H[K[24;63H1,4[24;77HAll[24;34H[24;1H[K[24;1H:s/t/r/cn1 match on 1 line[24;1H[K[24;1H:scn1 match on 1 line[24;1H[K[24;1H:s/t/r/cp[24;63H1,4[24;77HAll[>5h[>5l[32mreplace with r (y/n/a/q/l/^E/^Y)?[0m[24;63H[K[24;63H1,4[24;77HAll[24;34H[24;1H[K[24;1HTesring string[24;1H[K[24;1H:scp[24;63H1,4[24;77HAll[>5h[>5l[32mreplace with r (y/n/a/q/l/^E/^Y)?[0m[24;63H[K[24;63H1,4[24;77HAll[24;34H[24;1H[K[24;1HTesring string[24;1H[K[24;1H:s/t/r/cl[24;63H1,4[24;77HAll[>5h[>5l[32mreplace with r (y/n/a/q/l/^E/^Y)?[0m[24;63H[K[24;63H1,4[24;77HAll[24;34H[24;1H[K[24;1HTesring string[1m[34m$[0m[24;1H[K[24;1H:scl[24;63H1,4[24;77HAll[>5h[>5l[32mreplace with r (y/n/a/q/l/^E/^Y)?[0m[24;63H[K[24;63H1,4[24;77HAll[24;34H[24;1H[K[24;1HTesring string[1m[34m$[0m[24;1H[K[24;1H:s/t/r/gc[24;63H1,4[24;77HAll[>5h[>5l[32mreplace with r (y/n/a/q/l/^E/^Y)?[0m[24;63H[K[24;63H1,4[24;77HAll[24;34H[24;1H[K[24;1H:sgc[24;63H1,4[24;77HAll[>5h[>5l[32mreplace with r (y/n/a/q/l/^E/^Y)?[0m[24;63H[K[24;63H1,4[24;77HAll[24;34H[24;1H[K[24;1H:s/i/I/gc[1;4Ht[7mi[0m[24;63H1,5[24;77HAll[>5h[>5l[32mreplace with I (y/n/a/q/l/^E/^Y)?[0m[24;63H[K[24;63H1,5[24;77HAll[24;34H[24;1H[K[24;1H:sgc[24;63H1,5[24;77HAll[>5h[>5l[32mreplace with I (y/n/a/q/l/^E/^Y)?[0m[24;63H[K[24;63H1,5[24;77HAll[24;34H[24;1H[K[24;1H:s/foo/bar/ge[24;1H[K[24;1H:sge[24;1H[K[24;1H:s/t/r/g[24;1H[K[24;1H:sg[24;1H[K[24;1H:s/t/r/gi3 substitutions on 1 line[24;1H[K[24;1H:sgi3 substitutions on 1 line[24;1H[K[24;1H:s/t/r/gI[24;1H[K[24;1H:sgI[24;1H[K[24;1H:s/t/r/gn2 matches on 1 line[24;1H[K[24;1H:sgn2 matches on 1 line[24;1H[K[24;1H:s/t/r/gpTesring srring[24;1H[K[24;1H:sgpTesring srring[24;1H[K[24;1H:s/t/r/glTesring srring[1m[34m$[0m[24;1H[K[24;1H:sglTesring srring[1m[34m$[0m[24;1H[K[24;1H:s//r/gr[24;1H[K[24;1H:sgr[24;1H[K[24;1H:s/t/r/ic[1;1H[7mT[0mesti[24;63H1,1[24;77HAll[>5h[>5l[32mreplace with r (y/n/a/q/l/^E/^Y)?[0m[24;63H[K[24;63H1,1[24;77HAll[24;34H[24;1H[K[24;1H:sic[24;63H1,1[24;77HAll[>5h[>5l[32mreplace with r (y/n/a/q/l/^E/^Y)?[0m[24;63H[K[24;63H1,1[24;77HAll[24;34H[24;1H[K[24;1H:s/foo/bar/ie[24;1H[K[24;1H:sie[24;1H[K[24;1H:s/t/r/i[24;1H[K[24;1H:si[24;1H[K[24;1H:s/t/r/iI[24;1H[K[24;1H:siI[24;1H[K[24;1H:s/t/r/in1 match on 1 line[24;1H[K[24;1H:sin1 match on 1 line[24;1H[K[24;1H:s/t/r/ipresting string[24;1H[K[24;1H:sipresting string[24;1H[K[24;1H:s//r/ir[24;1H[K[24;1H:sir[24;1H[K[24;1H:s/t/r/Ic[1;1HTes[7mt[0m[24;63H1,4[24;77HAll[>5h[>5l[32mreplace with r (y/n/a/q/l/^E/^Y)?[0m[24;63H[K[24;63H1,4[24;77HAll[24;34H[24;1H[K[24;1H:sIc[24;63H1,4[24;77HAll[>5h[>5l[32mreplace with r (y/n/a/q/l/^E/^Y)?[0m[24;63H[K[24;63H1,4[24;77HAll[24;34H[24;1H[K[24;1H:s/foo/bar/Ie[24;1H[K[24;1H:sIe[24;1H[K[24;1H:s/t/r/Ig[24;1H[K[24;1H:sIg[24;1H[K[24;1H:s/t/r/Ii[24;1H[K[24;1H:sIi[24;1H[K[24;1H:s/t/r/I[24;1H[K[24;1H:sI[24;1H[K[24;1H:s/t/r/IpTesring string[24;1H[K[24;1H:sIpTesring string[24;1H[K[24;1H:s/t/r/IlTesring string[1m[34m$[0m[24;1H[K[24;1H:sIlTesring string[1m[34m$[0m[24;1H[K[24;1H:s//r/Ir[24;1H[K[24;1H:sIr[24;1H[K[24;1H:s//r/rc[1;4Ht[7ming[0m[24;63H1,5[24;77HAll[>5h[>5l[32mreplace with r (y/n/a/q/l/^E/^Y)?[0m[24;63H[K[24;63H1,5[24;77HAll[24;34H[24;1H[K[24;1H:src[24;63H1,5[24;77HAll[>5h[>5l[32mreplace with r (y/n/a/q/l/^E/^Y)?[0m[24;63H[K[24;63H1,5[24;77HAll[24;34H[24;1H[K[24;1H:s//r/rg[24;1H[K[24;1H:srg[24;1H[K[24;1H:s//r/ri[24;1H[K[24;1H:sri[24;1H[K[24;1H:s//r/rI[24;1H[K[24;1H:srI[24;1H[K[24;1H:s//r/rn1 match on 1 line[24;1H[K[24;1H:srn1 match on 1 line[24;1H[K[24;1H:s//r/rpTestr string[24;1H[K[24;1H:srpTestr string[24;1H[K[24;1H:s//r/rlTestr string[1m[34m$[0m[24;1H[K[24;1H:srlTestr string[1m[34m$[0m[24;1H[K[24;1H:s//r/r[24;1H[K[24;1H:sr[24;1H[K[24;1H:s/i/I/gc[1;6Hng[24;63H1,5[24;77HAll[>5h[>5l[32mreplace with I (y/n/a/q/l/^E/^Y)?[0m[24;63H[K[24;63H1,5[24;77HAll[24;34H[24;1H[K[24;1H:sgc[24;63H1,5[24;77HAll[>5h[>5l[32mreplace with I (y/n/a/q/l/^E/^Y)?[0m[24;63H[K[24;63H1,5[24;77HAll[24;34H[24;1H[K[24;1H00:19 Executing Test_using_old_sub()
+00:19 Executing Test_z_substitute_expr_leak()
+"test_substitute.res" [New][24;23H[K[24;23H[New] 0L, 0B written
+[34m^[[0m[1mExecuted 62 tests[24;47Hin  14.910000 seconds[34m^[[0m[0m"messages" [New][24;18H[K[24;12H[K[24;12H[New] 68L, 4766B written[>5h[0m

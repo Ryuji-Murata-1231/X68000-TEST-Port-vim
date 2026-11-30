@@ -1,0 +1,35 @@
+
+
+From test_digraph.vim:
+Executed Test_digraph_angle_bracket_patch()
+Executed Test_digraph_cmndline()
+Executed Test_digraph_get_function()
+    Skipped
+Executed Test_digraph_get_function_encode()
+Executed Test_digraph_getlist_function()
+Executed Test_digraph_set_function()
+Executed Test_digraph_setlist_function()
+Executed Test_digraphs()
+Executed Test_digraphs_option()
+Executed Test_digraphs_output()
+    Skipped
+Executed Test_entering_digraph()
+    Skipped
+Executed Test_loadkeymap()
+    Skipped
+Executed Test_loadkeymap_error()
+    Skipped
+Executed Test_loadkeymap_skipped()
+Executed Test_show_digraph()
+Executed Test_show_digraph_cp1251()
+Executed 16 tests
+2 FAILED:
+Found errors in Test_digraph_getlist_function():
+Caught exception in Test_digraph_getlist_function(): Vim(call):E684: List index out of range: 1 @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_digraph_getlist_function, line 5
+Found errors in Test_show_digraph_cp1251():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_show_digraph_cp1251 line 4: Expected '\n<ú>  <|z>  <M-z>  250,  Hex fa,  Oct 372, Digr =''' but got '\n<''>  39,  Hex 27,  Octal 047'
+SKIPPED Test_digraph_get_function_encode(): iconv feature missing
+SKIPPED Test_entering_digraph(): cannot run Vim in a terminal window
+SKIPPED Test_loadkeymap(): keymap feature missing
+SKIPPED Test_loadkeymap_error(): keymap feature missing
+SKIPPED Test_loadkeymap_skipped(): keymap feature missing

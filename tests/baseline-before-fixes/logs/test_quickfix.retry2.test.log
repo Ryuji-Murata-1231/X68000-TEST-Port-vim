@@ -1,0 +1,15 @@
+
+
+From test_quickfix.vim:
+Found errors in Test_resize_list_stack():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_resize_list_stack[2]..Xtest_resize_list_stack line 8: Expected 91 but got 100
+Found errors in Test_shorten_fname():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_shorten_fname line 26: Expected ['test_quickfix.vim|10| ', 'test_quickfix.vim|20| ', 'test_quickfix.vim|30| '] but got ['test_quickfix.vim|10| ', '../testdir/test_quickfix.vim|20| ', 'test_quickfix.vim|30| ']
+Found errors in Test_splitview():
+Caught exception in Test_splitview(): Vim(lhelpgrep):E480: No match: window @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_splitview, line 32
+Found errors in Test_vimgrep_nomatch():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_vimgrep_nomatch line 8: Expected 'E480:' but got 'E303: Unable to open swap file for "*.zzz", recovery impossible': vimgrep foo *.zzz
+Found errors in Test_vimgrep_with_no_last_search_pat():
+Caught exception in Test_vimgrep_with_no_last_search_pat(): Vim(call):E484: Can't open file Xresult @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_vimgrep_with_no_last_search_pat, line 8
+Found errors in Test_vimgrep_without_swap_file():
+Caught exception in Test_vimgrep_without_swap_file(): Vim(call):E484: Can't open file Xresult @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_vimgrep_without_swap_file, line 8

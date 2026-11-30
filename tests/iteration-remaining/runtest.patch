@@ -1,0 +1,71 @@
+--- upstream/runtest.vim
++++ x68k/runtest.vim
+@@ -101,7 +101,9 @@
+ endif
+ 
+ " Always use forward slashes.
+-set shellslash
++if exists('+shellslash')
++  set shellslash
++endif
+ 
+ " Common with all tests on all systems.
+ source util/setup.vim
+@@ -250,6 +252,8 @@
+ let g:timeout_start = 0
+ 
+ func RunTheTest(test)
++  let &directory=g:x68_swap_dir
++  call writefile([json_encode({'event': 'begin', 'test': a:test})], g:x68_events, 'a')
+   let prefix = ''
+   if has('reltime')
+     let prefix = strftime('%M:%S', localtime() - s:test_start_time) .. ' '
+@@ -435,6 +439,7 @@
+       endfor
+     endif
+   endif
++  call writefile([json_encode({'event': 'end', 'test': a:test, 'errors': copy(v:errors), 'skipped': skipped, 'reason': skipped ? get(s:skipped, -1, '') : ''})], g:x68_events, 'a')
+ endfunc
+ 
+ function Delete_Xtest_Files()
+@@ -482,6 +487,7 @@
+ 
+ " This function can be called by a test if it wants to abort testing.
+ func FinishTesting()
++  call writefile([json_encode({'event': 'finish', 'done': s:done, 'fail': s:fail, 'errors': copy(s:errors), 'pending_errors': copy(v:errors), 'skipped': copy(s:skipped)})], g:x68_events, 'a')
+   call AfterTheTest('')
+   call Delete_Xtest_Files()
+ 
+@@ -586,6 +592,8 @@
+ redir END
+ let s:tests = split(substitute(@q, '\(function\|def\) \(\k*()\)', '\2', 'g'))
+ 
++call writefile([json_encode({'event': 'discovered', 'tests': s:tests, 'source_errors': copy(s:errors), 'source_skipped': copy(s:skipped)})], g:x68_events, 'a')
++
+ " If there is an extra argument filter the function names against it.
+ if argc() > 1
+   let s:tests = filter(s:tests, 'v:val =~ argv(1)')
+@@ -604,6 +612,23 @@
+ if $TEST_MAY_FAIL != ''
+   " Split the list at commas and add () to make it match g:testfunc.
+   let s:may_fail_list = split($TEST_MAY_FAIL, ',')->map({i, v -> v .. '()'})
++endif
++
++" Each selected function gets a fresh target process; unrelated test
++" definitions do not need to remain resident beside a child Vim.
++if index(['test_quickfix.vim', 'test_listdict.vim'], g:testname) >= 0
++  let s:x68_candidates=filter(copy(s:tests), '$TEST_SKIP_PAT == "" || v:val !~ $TEST_SKIP_PAT')
++  if !empty(s:x68_candidates)
++    let s:x68_one=sort(s:x68_candidates)[0]
++    for s:x68_other in s:tests
++      if s:x68_other != s:x68_one
++        execute 'delfunction ' .. substitute(s:x68_other, '()$', '', '')
++      endif
++    endfor
++    let s:tests=[s:x68_one]
++  else
++    let s:tests=[]
++  endif
+ endif
+ 
+ " Execute the tests in alphabetical order.

@@ -1,0 +1,41 @@
+
+
+From test_timers.vim:
+Test_nocatch_timer_garbage_collect() matches $TEST_SKIP_PAT
+Test_timer_catch_error() matches $TEST_SKIP_PAT
+Test_timer_changing_function_list() matches $TEST_SKIP_PAT
+Test_timer_delete_myself() matches $TEST_SKIP_PAT
+Test_timer_error_in_timer_callback() matches $TEST_SKIP_PAT
+Test_timer_errors() matches $TEST_SKIP_PAT
+Test_timer_errors_are_independent() matches $TEST_SKIP_PAT
+Test_timer_ex_mode() matches $TEST_SKIP_PAT
+Test_timer_garbage_collect() matches $TEST_SKIP_PAT
+Test_timer_getchar_zero() matches $TEST_SKIP_PAT
+Test_timer_info() matches $TEST_SKIP_PAT
+Test_timer_input_in_timer() matches $TEST_SKIP_PAT
+Executed Test_timer_invalid_callback()             in   0.030000 seconds
+Executed Test_timer_nonconsecutive_errors()        in   0.280000 seconds
+Executed Test_timer_oneshot()                      in   0.090000 seconds
+    Skipped
+Executed Test_timer_outputting_message()           in   0.030000 seconds
+Executed Test_timer_paused()                       in   0.160000 seconds
+    Skipped
+Executed Test_timer_peek_and_get_char()            in   0.030000 seconds
+Executed Test_timer_repeat_many()                  in   0.250000 seconds
+Executed Test_timer_repeat_three()                 in   0.200000 seconds
+    Skipped
+Executed Test_timer_restore_count()                in   0.030000 seconds
+Executed Test_timer_retain_partial()               in   0.130000 seconds
+Executed Test_timer_stop_all_in_callback()         in   0.070000 seconds
+Executed Test_timer_stop_in_callback()             in   0.090000 seconds
+Executed Test_timer_stopall()                      in   0.030000 seconds
+Executed Test_timer_stopall_with_popup()           in   0.160000 seconds
+Filtered 12 tests with $TEST_FILTER and $TEST_SKIP_PAT
+Executed 14 tests                        in   3.110000 seconds
+1 FAILED:
+Found errors in Test_timer_using_win_execute_undo_sync():
+
+Test caused Vim to exit: Test_timer_using_win_execute_undo_sync()
+SKIPPED Test_timer_outputting_message(): cannot run Vim in a terminal window
+SKIPPED Test_timer_peek_and_get_char(): cannot feed low-level input
+SKIPPED Test_timer_restore_count(): cannot run Vim in a terminal window

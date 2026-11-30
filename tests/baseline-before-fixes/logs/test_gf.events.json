@@ -1,0 +1,164 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_gF()",
+      "Test_gf_subdirs_wildcard()",
+      "Test_gf()",
+      "Test_gf_error()",
+      "Test_gf_with_suffixesadd()",
+      "Test_gf_visual()",
+      "Test_gf_switchbuf()",
+      "Test_gf_url()",
+      "Test_includeexpr_scriptlocal_func()",
+      "Test_gf_includeexpr()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_gF()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_gF()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_gF line 9: Expected 'E37:' but got 'E447: Can''t find file \"Xgffile\" in path': normal gF",
+      "Caught exception in Test_gF(): Vim(normal):E447: Can't find file \"Xgffile\" in path @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_gF, line 12"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_gf()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_gf()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_gf_error()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_gf_error()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_gf_includeexpr()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_gf_includeexpr()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_gf_subdirs_wildcard()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_gf_subdirs_wildcard()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_gf_subdirs_wildcard(): Vim(call):E344: Can't find directory \"Xtestgf_dir\" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_gf_subdirs_wildcard, line 4"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_gf_switchbuf()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_gf_switchbuf()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_gf_switchbuf(): Vim(normal):E447: Can't find file \"Xtest1\" in path @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_gf_switchbuf, line 9"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_gf_url()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_gf_url()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_gf_url(): Vim(wincmd):E303: Unable to open swap file for \"demo://remote_file\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_gf_url, line 35"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_gf_visual()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_gf_visual()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_gf_visual(): Vim(normal):E447: Can't find file \"Xtest_gf_visual\" in path @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_gf_visual, line 7"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_gf_with_suffixesadd()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_gf_with_suffixesadd()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_gf_with_suffixesadd(): Vim(call):E344: Can't find directory \"Xtestgf_sua_dir\" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_gf_with_suffixesadd, line 4"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_includeexpr_scriptlocal_func()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_includeexpr_scriptlocal_func()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 6,
+    "pending_errors": [],
+    "done": 10,
+    "skipped": [],
+    "errors": [
+      "Found errors in Test_gF():",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_gF line 9: Expected 'E37:' but got 'E447: Can''t find file \"Xgffile\" in path': normal gF",
+      "Caught exception in Test_gF(): Vim(normal):E447: Can't find file \"Xgffile\" in path @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_gF, line 12",
+      "Found errors in Test_gf_subdirs_wildcard():",
+      "Caught exception in Test_gf_subdirs_wildcard(): Vim(call):E344: Can't find directory \"Xtestgf_dir\" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_gf_subdirs_wildcard, line 4",
+      "Found errors in Test_gf_switchbuf():",
+      "Caught exception in Test_gf_switchbuf(): Vim(normal):E447: Can't find file \"Xtest1\" in path @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_gf_switchbuf, line 9",
+      "Found errors in Test_gf_url():",
+      "Caught exception in Test_gf_url(): Vim(wincmd):E303: Unable to open swap file for \"demo://remote_file\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_gf_url, line 35",
+      "Found errors in Test_gf_visual():",
+      "Caught exception in Test_gf_visual(): Vim(normal):E447: Can't find file \"Xtest_gf_visual\" in path @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_gf_visual, line 7",
+      "Found errors in Test_gf_with_suffixesadd():",
+      "Caught exception in Test_gf_with_suffixesadd(): Vim(call):E344: Can't find directory \"Xtestgf_sua_dir\" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_gf_with_suffixesadd, line 4"
+    ],
+    "event": "finish"
+  }
+]

@@ -1,0 +1,17 @@
+
+
+From test_autochdir.vim:
+Executed Test_acd_win_execute()
+Executed Test_multibyte()
+Executed Test_set_filename()
+Executed Test_set_filename_other_window()
+Executed Test_verbose_pwd()
+Executed 5 tests
+2 FAILED:
+Found errors in Test_acd_win_execute():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_acd_win_execute line 8: Pattern 'testdir.XacdDir$' does not match 'E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/XacdDir'
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_acd_win_execute line 10: Pattern 'testdir$' does not match 'E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2'
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_acd_win_execute line 12: Pattern 'testdir$' does not match 'E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2'
+Found errors in Test_verbose_pwd():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_verbose_pwd line 5: Pattern '\\[global\\].*testdir$' does not match '\n[global] E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2'
+Caught exception in Test_verbose_pwd(): Vim(lcd):E344: Can't find directory "Xautodir" in cdpath @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_verbose_pwd, line 9

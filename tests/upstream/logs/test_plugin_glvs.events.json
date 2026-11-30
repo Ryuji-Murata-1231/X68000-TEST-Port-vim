@@ -1,0 +1,49 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_glvs_pwsh_vba_gz()",
+      "Test_glvs_powershell_vmb()",
+      "Test_glvs_default_vba_gz()",
+      "Test_glvs_default_vmb()",
+      "Test_glvs_pwsh_vim_bz2()",
+      "Test_glvs_pwsh_vmb()",
+      "Test_glvs_default_tar_xz()",
+      "Test_glvs_powershell_vim_bz2()",
+      "Test_glvs_default_vim_bz2()",
+      "Test_glvs_powershell_tar_xz()",
+      "Test_glvs_pwsh_tar_xz()",
+      "Test_glvs_powershell_vba_gz()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_glvs_default_tar_xz()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_glvs_default_tar_xz(): Missing tool to decompress .xz files",
+    "test": "Test_glvs_default_tar_xz()",
+    "skipped": true,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[43]..SetUp[12]..SwapExists Autocommands for \"*\"..function HandleSwapExists line 13: Unexpected swap file: E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XfakeHOME/.vim/doc/.tags.swp",
+      "Caught exception in SetUp() before Test_glvs_default_tar_xz(): Vim(split):E303: Unable to open swap file for \"E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XfakeHOME/.vim/doc/tags\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[43]..SetUp, line 12"
+    ],
+    "event": "end"
+  },
+  {
+    "fail": 1,
+    "pending_errors": [],
+    "done": 1,
+    "skipped": [
+      "SKIPPED Test_glvs_default_tar_xz(): Missing tool to decompress .xz files"
+    ],
+    "errors": [
+      "Found errors in Test_glvs_default_tar_xz():",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[43]..SetUp[12]..SwapExists Autocommands for \"*\"..function HandleSwapExists line 13: Unexpected swap file: E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XfakeHOME/.vim/doc/.tags.swp",
+      "Caught exception in SetUp() before Test_glvs_default_tar_xz(): Vim(split):E303: Unable to open swap file for \"E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XfakeHOME/.vim/doc/tags\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[43]..SetUp, line 12"
+    ],
+    "event": "finish"
+  }
+]

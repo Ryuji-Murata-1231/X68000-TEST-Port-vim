@@ -1,0 +1,196 @@
+{
+  "date": "2026-11-30",
+  "timezone": "Asia/Tokyo",
+  "status": "PASS",
+  "vim_x_sha256": "a2693e13450441c6dd1b07550a90b2d2ac0ac7c29cedc050365e98bc06567a85",
+  "make_check": {
+    "count": 20,
+    "status": "PASS"
+  },
+  "startup_cases": [
+    {
+      "case": "auto",
+      "exit_code": 0,
+      "command": [
+        "/j/auto/run68.exe",
+        "J:/auto/bin/vim.x",
+        "-i",
+        "NONE",
+        "-n",
+        "-s",
+        "KEYS"
+      ],
+      "state": {
+        "vim": "J:\\auto\\bin\\VIM",
+        "compat": 0,
+        "timeout": 100,
+        "rt": "J:\\auto\\bin\\VIM",
+        "scrolloff": 5,
+        "marker": "",
+        "error": "",
+        "filetypes": 1
+      }
+    },
+    {
+      "case": "runtime",
+      "exit_code": 0,
+      "command": [
+        "/j/runtime/run68.exe",
+        "J:/runtime/bin/vim.x",
+        "-i",
+        "NONE",
+        "-n",
+        "-s",
+        "KEYS"
+      ],
+      "state": {
+        "vim": "J:\\runtime\\bin\\runtime",
+        "compat": 0,
+        "timeout": -1,
+        "rt": "J:\\runtime\\bin\\runtime",
+        "scrolloff": 0,
+        "marker": "adjacent",
+        "error": "",
+        "filetypes": 0
+      }
+    },
+    {
+      "case": "direct",
+      "exit_code": 0,
+      "command": [
+        "/j/direct/run68.exe",
+        "J:/direct/bin/vim.x",
+        "-i",
+        "NONE",
+        "-n",
+        "-s",
+        "KEYS"
+      ],
+      "state": {
+        "vim": "J:\\direct\\bin\\",
+        "compat": 0,
+        "timeout": -1,
+        "rt": "J:\\direct\\bin\\",
+        "scrolloff": 0,
+        "marker": "adjacent",
+        "error": "",
+        "filetypes": 0
+      }
+    },
+    {
+      "case": "envvim",
+      "exit_code": 0,
+      "command": [
+        "/j/envvim/run68.exe",
+        "J:/envvim/bin/vim.x",
+        "-i",
+        "NONE",
+        "-n",
+        "-s",
+        "KEYS"
+      ],
+      "state": {
+        "vim": "J:/envvim/custom",
+        "compat": 0,
+        "timeout": -1,
+        "rt": "J:/envvim/custom",
+        "scrolloff": 0,
+        "marker": "explicit",
+        "error": "",
+        "filetypes": 0
+      }
+    },
+    {
+      "case": "envrt",
+      "exit_code": 0,
+      "command": [
+        "/j/envrt/run68.exe",
+        "J:/envrt/bin/vim.x",
+        "-i",
+        "NONE",
+        "-n",
+        "-s",
+        "KEYS"
+      ],
+      "state": {
+        "vim": "J:/envrt/custom",
+        "compat": 0,
+        "timeout": -1,
+        "rt": "J:/envrt/custom",
+        "scrolloff": 0,
+        "marker": "explicit",
+        "error": "",
+        "filetypes": 0
+      }
+    },
+    {
+      "case": "invalid",
+      "exit_code": 0,
+      "command": [
+        "/j/invalid/run68.exe",
+        "J:/invalid/bin/vim.x",
+        "-i",
+        "NONE",
+        "-n",
+        "-s",
+        "KEYS"
+      ],
+      "state": {
+        "vim": "",
+        "compat": 1,
+        "timeout": -1,
+        "rt": "J:/invalid/missing",
+        "scrolloff": 0,
+        "marker": "",
+        "error": "E1187: Failed to source defaults.vim",
+        "filetypes": 0
+      }
+    }
+  ],
+  "before_vim_x_sha256": "93de591254edf4f6cd32637cb914569b099a2b49b2af7a618985fbeaefb4843d",
+  "xm6": {
+    "command": "vim",
+    "arguments": [],
+    "startup_error_observed": false,
+    "defaults_loaded": "A:\\VIM\\defaults.vim",
+    "scriptnames_verified": true,
+    "help_displayed": true,
+    "normal_exit": true,
+    "help_warning": "'redrawtime' exceeded, syntax highlighting disabled; initial display took minutes",
+    "environment": "XM6 TypeG 3.38 / EXPERT / 10MHz / 12MiB / Human68k 3.02",
+    "input": "XM6 software keyboard clicks; no startup script or batch",
+    "screenshots": [
+      {
+        "file": "xm6-e1187-before-error.jpg",
+        "sha256": "8792027f19e83e0f8b84b5bc4f5c2ec035245960cef443e9981c54653d902b37"
+      },
+      {
+        "file": "xm6-e1187-finished.jpg",
+        "sha256": "ea3688fdda0a788515279074cfca2d165c42633c196f30e06f958c15aa12587f"
+      },
+      {
+        "file": "xm6-e1187-help.jpg",
+        "sha256": "0281d1021c449759f3da3571fd71d8639b0de0a043f02dea1b4f975a88d18dd3"
+      },
+      {
+        "file": "xm6-e1187-plain-command.jpg",
+        "sha256": "0a38f15feecfda931f955a8f4173cb88164193237afa1bfa909fe1015e58f0c8"
+      },
+      {
+        "file": "xm6-e1187-scriptnames.jpg",
+        "sha256": "fce396148a4ae34d80b4dd92f6c82e3c3680dc9a553cb14c060f00f17913a162"
+      },
+      {
+        "file": "xm6-e1187-started.jpg",
+        "sha256": "5802f96526bbad59e54573935ce08f4e29e4fdd74dd4f5bac5eba20d7df9ac2e"
+      }
+    ]
+  },
+  "source": {
+    "file": "os_x68k.c",
+    "sha256": "e61be6794bfe781b7c323d89f29cae47f8a1251b8ced48cdb089ef287ca5db73"
+  },
+  "runtime_defaults_sha256": "94d9a89460aa34925ab2caea80d3c232dc9386e63c49743608dc6511a0611521",
+  "autoexec_sha256": "b409a8b2dc7dacce8fbe6b948b18f6d6af0f6174774aa0bf6474872df6b91f6e",
+  "full_upstream_suite_rerun": false
+}

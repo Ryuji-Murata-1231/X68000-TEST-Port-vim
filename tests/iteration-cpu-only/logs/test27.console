@@ -1,0 +1,190 @@
+[0m[H[2J[>5l[31;1H"test27.in" [converted][unix] 130L, 2385B[1;1HTest for writing and reading a file starting with a BOM
+
+STARTTEST
+:so mbyte.vim
+:set encoding=utf-8
+:set fileencodings=ucs-bom,latin-1
+:set ff=unix ffs=unix[7;33H" This changes the file for DOS and MAC
+:" --- Write the test files
+:/^latin-1$/+1w! Xtest0
+:/^utf-8$/+1w! Xtest1
+:/^utf-8-err$/+1w! Xtest2
+:/^ucs-2$/+1w! Xtest3
+:/^ucs-2le$/+1w! Xtest4
+:" Need to add a NUL byte after the NL byte
+:set bin
+:e! Xtest4[16;33H" Ignore change from setting 'ff'
+o^V^@^[:set noeol
+:w
+:set ffs& nobinary[19;33H" Allow default test42.in format
+:e #
+:set ff=unix[21;33H" Format for files to write
+:/^ucs-4$/+1w! Xtest5
+:/^ucs-4le$/+1w! Xtest6
+:" Need to add three NUL bytes after the NL byte
+:set bin
+:e! Xtest6[26;33H" ! for when setting 'ff' is a change
+o^V^@^V^@^V^@^[:set noeol
+:w
+:set nobin
+:e #[31;79H1,1[31;93HTop[>5h[1;1H[>5l[31;1H[K[31;1H:s[>5het cp[>5l[>5h[1;1H[>5l[31;1H[K[31;1H:[>5hmap dotest /^STARTTEST^^Mj:set ff=unix cpo-=A^^M:.,/ENDTEST/-1w! Xdotest^^M:set ff& cpo+=A^^Mnj0:s
+[30;96Ho[31;1H! Xdotest^^Mdotest[>5l[0m[1;1HTest for writing and reading a file starting with a BOM[1;56H[K[2;1H[K[3;1HSTARTTEST[3;10H[K[4;1H:so mbyte.vim[4;14H[K[5;1H:set encoding=utf-8[5;20H[K[6;1H:set fileencodings=ucs-bom,latin-1[6;35H[K[7;1H:set ff=unix ffs=unix           " This changes the file for DOS and MAC[7;72H[K[8;1H:" --- Write the test files[8;28H[K[9;1H:/^latin-1$/+1w! Xtest0[9;24H[K[10;1H:/^utf-8$/+1w! Xtest1[10;22H[K[11;1H:/^utf-8-err$/+1w! Xtest2[11;26H[K[12;1H:/^ucs-2$/+1w! Xtest3[12;22H[K[13;1H:/^ucs-2le$/+1w! Xtest4[13;24H[K[14;1H:" Need to add a NUL byte after the NL byte[14;44H[K[15;1H:set bin[15;9H[K[16;1H:e! Xtest4                      " Ignore change from setting 'ff'[16;66H[K[17;1Ho^V^@^[:set noeol[17;18H[K[18;1H:w[18;3H[K[19;1H:set ffs& nobinary              " Allow default test42.in format[19;65H[K[20;1H:e #[20;5H[K[21;1H:set ff=unix                    " Format for files to write[21;60H[K[22;1H:/^ucs-4$/+1w! Xtest5[22;22H[K[23;1H:/^ucs-4le$/+1w! Xtest6[23;24H[K[24;1H:" Need to add three NUL bytes after the NL byte[24;49H[K[25;1H:set bin[25;9H[K[26;1H:e! Xtest6                      " ! for when setting 'ff' is a change[26;70H[K[27;1Ho^V^@^V^@^V^@^[:set noeol[27;26H[K[28;1H:w[28;3H[K[29;1H:set nobin[29;11H[K[30;1H:e #[30;5H[K[31;1H[K[>5h[1;1H[>5l[31;1H/^STARTTEST[>5h[3;1H
+[>5l[31;1H[K[31;1H:set ff=unix cpo-=A[>5h[4;1H[>5l[31;1H[K[31;1H:.,/ENDTEST/-1w! Xdotest"Xdotest" [31;11H[K[31;11H[converted][New File][unix format] 111 lines, 2116 bytes written[4;1H[>5h[>5l[31;1H[K[31;1H:set ff& cpo+=A[>5h[4;1H[>5l[31;1H/ENDTEST[31;10H[K[31;1H[1;1H:"[1;3H[K[2;1H:" --- Check the files written with BOM
+:set bin[3;9H[K[4;2He! test.out[4;13H[K[5;2H$r Xtest0x[5;12H[K[6;2H$r Xtest1x[6;12H[K[7;2H$r Xtest2x[7;12H[K[8;2H$r Xtest3x[8;12H[K[9;2H$r Xtest4x[9;12H[K[10;2H$r Xtest5x[10;12H[K[11;2H$r Xtest6x[11;12H[K[12;2Hset nobin ff&       [12;30H" Write the file in default format
+:w! test.out[13;13H[K[14;2Hqa![14;5H[K[15;1HENDTEST[15;8H[K[16;1H[K[17;1Hlatin-1[17;8H[K[18;1Hþ[18;2Hþ[18;3Hlatin-1
+utf-8[19;6H[K[20;1Hï»¿[20;4Hutf-8
+utf-8-err[21;10H[K[22;1Hï»¿[22;5Htf-8<80>err[22;16H[K[23;1Hucs-2[23;6H[K[24;1Hþ[24;2Hÿ^@u^@c^@s^@-^@2^@[24;20H[K[25;1Hucs-2le[25;8H[K[26;1Hÿþ[26;3Hu^@c^@s^@-^@2^@l^@e^@[26;33H[K[27;1Hucs-4[27;6H[K[28;1H^@^@þ[28;6Hÿ^@^@^@u^@^@^@c^@^@^@s^@^@^@-^@^@^@4^@^@^@
+ucs-4le[29;8H[K[30;1Hÿþ[30;3H^@^@u^@^@^@c^@^@^@s^@^@^@-^@^@^@4^@^@^@l^@^@^@e^@^@^@[>5h[15;1H
+[>5l[31;1H[K[31;1H:so! Xdotest[16;1H[>5h[>5l[31;1H[K[31;1H:[>5hso mbyte.vim[>5l[7mE484: Can't open file mbyte.vim[16;1H[>5h[>5l[0m[31;1H[K[31;1H:[>5hset encoding=utf-8[>5l[0m[H[2J[1;1H:"
+:" --- Check the files written with BOM
+:set bin
+:e! test.out
+:$r Xtest0x
+:$r Xtest1x
+:$r Xtest2x
+:$r Xtest3x
+:$r Xtest4x
+:$r Xtest5x
+:$r Xtest6x
+:set nobin ff&[12;30H" Write the file in default format
+:w! test.out
+:qa!
+ENDTEST
+
+latin-1
+þ[18;2Hþ[18;3Hlatin-1
+utf-8
+ï»¿[20;4Hutf-8
+utf-8-err
+ï»¿[22;4Hutf-8<80>err
+ucs-2
+þ[24;2Hÿ^@u^@c^@s^@-^@2^@
+ucs-2le
+ÿþ[26;3Hu^@c^@s^@-^@2^@l^@e^@
+ucs-4
+^@^@þ[28;6Hÿ^@^@^@u^@^@^@c^@^@^@s^@^@^@-^@^@^@4^@^@^@
+ucs-4le
+ÿþ[30;3H^@^@u^@^@^@c^@^@^@s^@^@^@-^@^@^@4^@^@^@l^@^@^@e^@^@^@[>5h[16;1H[>5l[31;1H:[>5hset fileencodings=ucs-bom,latin-1[>5l[16;1H[>5h[>5l[31;1H[K[31;1H:[>5hset ff=unix ffs=unix           " This changes the file for DOS and MAC[>5l[16;1H[>5h[>5l[31;1H[K[31;1H:[>5h" --- Write the test files[>5l[16;1H[>5h[>5l[31;1H[K[31;1H:[>5h/^latin-1$/+1w! Xtest0[>5l"Xtest0" [31;10H[K[31;10H[converted][New File][unix format] 1 line, 12 bytes written[16;1H[>5h[>5l[31;1H[K[31;1H:[>5h/^utf-8$/+1w! Xtest1[>5l"Xtest1" [31;10H[K[31;10H[converted][New File][unix format] 1 line, 12 bytes written[16;1H[>5h[>5l[31;1H[K[31;1H:[>5h/^utf-8-err$/+1w! Xtest2[>5l"Xtest2" [31;10H[K[31;10H[converted][New File][unix format] 1 line, 17 bytes written[16;1H[>5h[>5l[31;1H[K[31;1H:[>5h/^ucs-2$/+1w! Xtest3[>5l"Xtest3" [31;10H[K[31;10H[converted][New File][unix format] 1 line, 16 bytes written[16;1H[>5h[>5l[31;1H[K[31;1H:[>5h/^ucs-2le$/+1w! Xtest4[>5l"Xtest4" [31;10H[K[31;10H[converted][New File][unix format] 1 line, 19 bytes written[16;1H[>5h[>5l[31;1H[K[31;1H:[>5h" Need to add a NUL byte after the NL byte[>5l[16;1H[>5h[>5l[31;1H[K[31;1H:[>5hset bin[>5l[16;1H[>5h[>5l[31;1H[K[31;1H:[>5he! Xtest4                      " Ignore change from setting 'ff'[>5l"Xtest4" [31;10H[K[31;10H[unix format] 1 line, 17 bytes[1;1H<ff><fe>u^@c^@s^@-^@2^@l^@e^@[2;2H[K[2;1H[1m~[0m[3;2H[K[3;1H[1m~[0m[4;2H[K[4;1H[1m~[0m[5;2H[K[5;1H[1m~[0m[6;2H[K[6;1H[1m~[0m[7;2H[K[7;1H[1m~[0m[8;2H[K[8;1H[1m~[0m[9;2H[K[9;1H[1m~[0m[10;2H[K[10;1H[1m~[0m[11;2H[K[11;1H[1m~[0m[12;2H[K[12;1H[1m~[0m[13;2H[K[13;1H[1m~[0m[14;2H[K[14;1H[1m~[0m[15;2H[K[15;1H[1m~
+~[0m[17;2H[K[17;1H[1m~[0m[18;2H[K[18;1H[1m~[0m[19;2H[K[19;1H[1m~[0m[20;2H[K[20;1H[1m~[0m[21;2H[K[21;1H[1m~[0m[22;2H[K[22;1H[1m~[0m[23;2H[K[23;1H[1m~[0m[24;2H[K[24;1H[1m~[0m[25;2H[K[25;1H[1m~[0m[26;2H[K[26;1H[1m~[0m[27;2H[K[27;1H[1m~[0m[28;2H[K[28;1H[1m~[0m[29;2H[K[29;1H[1m~[0m[30;2H[K[30;1H[1m~[>5h[1;1H
+[>5l[0m^@[>5h[>5l[31;1H[K[31;1H:[>5hset noeol[>5l[2;1H[>5h[>5l[31;1H[K[31;1H:[>5hw[>5l"Xtest4" [Incomplete last line][unix format] 2 lines, 18 bytes written[2;1H[>5h[>5l[31;1H[K[31;1H:[>5hset ffs& nobinary              " Allow default test42.in format[>5l[2;1H[>5h[>5l[31;1H[K[31;1H:[>5he #[>5l"test27.in" [converted][unix format] 130 lines, 2385 bytes[1;1H:"[1;3H[K[2;1H:" --- Check the files written with BOM
+:set bin
+:e! test.out
+:$r Xtest0x
+:$r Xtest1x
+:$r Xtest2x
+:$r Xtest3x
+:$r Xtest4x
+:$r Xtest5x
+:$r Xtest6x
+:set nobin ff&[12;30H" Write the file in default format
+:w! test.out
+:qa!
+ENDTEST[16;1H[K[17;1Hlatin-1
+þ[18;2Hþ[18;3Hlatin-1
+utf-8
+ï»¿[20;4Hutf-8
+utf-8-err
+ï»¿[22;4Hutf-8<80>err
+ucs-2
+þ[24;2Hÿ^@u^@c^@s^@-^@2^@
+ucs-2le
+ÿþ[26;3Hu^@c^@s^@-^@2^@l^@e^@
+ucs-4
+^@^@þ[28;6Hÿ^@^@^@u^@^@^@c^@^@^@s^@^@^@-^@^@^@4^@^@^@
+ucs-4le
+ÿþ[30;3H^@^@u^@^@^@c^@^@^@s^@^@^@-^@^@^@4^@^@^@l^@^@^@e^@^@^@[>5h[16;1H[>5l[31;1H[K[31;1H:[>5hset ff=unix                    " Format for files to write[>5l[16;1H[>5h[>5l[31;1H[K[31;1H:[>5h/^ucs-4$/+1w! Xtest5[>5l"Xtest5" [31;10H[K[31;10H[converted][New File][unix format] 1 line, 30 bytes written[16;1H[>5h[>5l[31;1H[K[31;1H:[>5h/^ucs-4le$/+1w! Xtest6[>5l"Xtest6" [31;10H[K[31;10H[converted][New File][unix format] 1 line, 35 bytes written[16;1H[>5h[>5l[31;1H[K[31;1H:[>5h" Need to add three NUL bytes after the NL byte[>5l[16;1H[>5h[>5l[31;1H[K[31;1H:[>5hset bin[>5l[16;1H[>5h[>5l[31;1H[K[31;1H:[>5he! Xtest6                      " ! for when setting 'ff' is a change[>5l"Xtest6" [31;10H[K[31;10H[unix format] 1 line, 33 bytes[1;1H<ff><fe>^@^@u^@^@^@c^@^@^@s^@^@^@-^@^@^@4^@^@^@l^@^@^@e^@^@^@[2;2H[K[2;1H[1m~[0m[3;2H[K[3;1H[1m~[0m[4;2H[K[4;1H[1m~[0m[5;2H[K[5;1H[1m~[0m[6;2H[K[6;1H[1m~[0m[7;2H[K[7;1H[1m~[0m[8;2H[K[8;1H[1m~[0m[9;2H[K[9;1H[1m~[0m[10;2H[K[10;1H[1m~[0m[11;2H[K[11;1H[1m~[0m[12;2H[K[12;1H[1m~[0m[13;2H[K[13;1H[1m~[0m[14;2H[K[14;1H[1m~[0m[15;2H[K[15;1H[1m~
+~[0m[17;2H[K[17;1H[1m~[0m[18;2H[K[18;1H[1m~[0m[19;2H[K[19;1H[1m~[0m[20;2H[K[20;1H[1m~[0m[21;2H[K[21;1H[1m~[0m[22;2H[K[22;1H[1m~[0m[23;2H[K[23;1H[1m~[0m[24;2H[K[24;1H[1m~[0m[25;2H[K[25;1H[1m~[0m[26;2H[K[26;1H[1m~[0m[27;2H[K[27;1H[1m~[0m[28;2H[K[28;1H[1m~[0m[29;2H[K[29;1H[1m~[0m[30;2H[K[30;1H[1m~[>5h[1;1H
+~[0m   [>5l^@^@^@[>5h[>5l[31;1H[K[31;1H:[>5hset noeol[>5l[2;5H[>5h[>5l[31;1H[K[31;1H:[>5hw[>5l"Xtest6" [Incomplete last line][unix format] 2 lines, 36 bytes written[2;5H[>5h[>5l[31;1H[K[31;1H:[>5hset nobin[>5l[2;5H[>5h[>5l[31;1H[K[31;1H:[>5he #[>5l"test27.in" [converted][unix format] 130 lines, 2385 bytes[1;1H:"[1;3H[K[2;1H:" --- Check the files written with BOM
+:set bin
+:e! test.out
+:$r Xtest0x
+:$r Xtest1x
+:$r Xtest2x
+:$r Xtest3x
+:$r Xtest4x
+:$r Xtest5x
+:$r Xtest6x
+:set nobin ff&[12;30H" Write the file in default format
+:w! test.out
+:qa!
+ENDTEST[16;1H[K[17;1Hlatin-1
+þ[18;2Hþ[18;3Hlatin-1
+utf-8
+ï»¿[20;4Hutf-8
+utf-8-err
+ï»¿[22;4Hutf-8<80>err
+ucs-2
+þ[24;2Hÿ^@u^@c^@s^@-^@2^@
+ucs-2le
+ÿþ[26;3Hu^@c^@s^@-^@2^@l^@e^@
+ucs-4
+^@^@þ[28;6Hÿ^@^@^@u^@^@^@c^@^@^@s^@^@^@-^@^@^@4^@^@^@
+ucs-4le
+ÿþ[30;3H^@^@u^@^@^@c^@^@^@s^@^@^@-^@^@^@4^@^@^@l^@^@^@e^@^@^@[>5h[16;1H[>5l[31;1H[K[31;1H:[>5h"[>5l[16;1H[>5h[>5l[31;1H[K[31;1H:[>5h" --- Check that editing a latin-1 file doesn't see a BOM[>5l[16;1H[>5h[>5l[31;1H[K[31;1H:[>5he! Xtest0[>5l"Xtest0" [31;10H[K[31;10H[converted][unix format] 1 line, 12 bytes[1;1Hþ[1;2Hþ[1;3Hlatin-1[2;2H[K[2;1H[1m~[0m[3;2H[K[3;1H[1m~[0m[4;2H[K[4;1H[1m~[0m[5;2H[K[5;1H[1m~[0m[6;2H[K[6;1H[1m~[0m[7;2H[K[7;1H[1m~[0m[8;2H[K[8;1H[1m~[0m[9;2H[K[9;1H[1m~[0m[10;2H[K[10;1H[1m~[0m[11;2H[K[11;1H[1m~[0m[12;2H[K[12;1H[1m~[0m[13;2H[K[13;1H[1m~[0m[14;2H[K[14;1H[1m~[0m[15;2H[K[15;1H[1m~
+~[0m[17;2H[K[17;1H[1m~[0m[18;2H[K[18;1H[1m~[0m[19;2H[K[19;1H[1m~[0m[20;2H[K[20;1H[1m~[0m[21;2H[K[21;1H[1m~[0m[22;2H[K[22;1H[1m~[0m[23;2H[K[23;1H[1m~[0m[24;2H[K[24;1H[1m~[0m[25;2H[K[25;1H[1m~[0m[26;2H[K[26;1H[1m~[0m[27;2H[K[27;1H[1m~[0m[28;2H[K[28;1H[1m~[0m[29;2H[K[29;1H[1m~[0m[30;2H[K[30;1H[1m~[>5h[1;1H[>5l[0m[31;1H[K[31;1H:[>5hredir! >test.out[>5l[1;1H[>5h[>5l[31;1H[K[31;1H:[>5hset fileencoding bomb?[>5l[31;1H[K[31;1H  fileencoding=latin1
+nobomb
+[7mPress ENTER or type command to continue[>5h[1;1H[>5l[0m[31;1H[K[31;1H:[>5hredir END[>5l[0m[1;1Hþ[1;2Hþ[1;3Hlatin-1[1;10H[K[2;2H[K[2;1H[1m~[0m[3;2H[K[3;1H[1m~[0m[4;2H[K[4;1H[1m~[0m[5;2H[K[5;1H[1m~[0m[6;2H[K[6;1H[1m~[0m[7;2H[K[7;1H[1m~[0m[8;2H[K[8;1H[1m~[0m[9;2H[K[9;1H[1m~[0m[10;2H[K[10;1H[1m~[0m[11;2H[K[11;1H[1m~[0m[12;2H[K[12;1H[1m~[0m[13;2H[K[13;1H[1m~[0m[14;2H[K[14;1H[1m~[0m[15;2H[K[15;1H[1m~[0m[16;2H[K[16;1H[1m~[0m[17;2H[K[17;1H[1m~[0m[18;2H[K[18;1H[1m~[0m[19;2H[K[19;1H[1m~[0m[20;2H[K[20;1H[1m~[0m[21;2H[K[21;1H[1m~[0m[22;2H[K[22;1H[1m~[0m[23;2H[K[23;1H[1m~[0m[24;2H[K[24;1H[1m~[0m[25;2H[K[25;1H[1m~[0m[26;2H[K[26;1H[1m~[0m[27;2H[K[27;1H[1m~[0m[28;2H[K[28;1H[1m~[0m[29;2H[K[29;1H[1m~[0m[30;2H[K[30;1H[1m~[0m[31;1H[K[>5h[1;1H[>5l[31;1H:[>5hset fenc=latin-1[>5l[>5h[1;1H[>5l[31;1H[K[31;1H:[>5hw >>test.out[>5l"test.out" [31;12H[K[31;12H[converted][unix format] 1 line, 12 bytes appended[1;1H[>5h[>5l[31;1H[K[31;1H:[>5hset bomb fenc=latin-1[>5l[>5h[1;1H[>5l[31;1H[K[31;1H:[>5hw! Xtest0x[>5l"Xtest0x" [31;11H[K[31;11H[converted][New File][unix format] 1 line, 12 bytes written[1;1H[>5h[>5l[31;1H[K[31;1H:[>5h"[>5l[1;1H[>5h[>5l[31;1H[K[31;1H:[>5h" --- Check utf-8[>5l[1;1H[>5h[>5l[31;1H[K[31;1H:[>5he! Xtest1[>5l"Xtest1" [31;10H[K[31;10H[unix format] 1 line, 9 bytes[1;1Hutf-8[1;6H[K[>5h[1;1H[>5l[31;1H[K[31;1H:[>5hredir >>test.out[>5l[1;1H[>5h[>5l[31;1H[K[31;1H:[>5hset fileencoding bomb?[>5l[31;1H[K[31;1H  fileencoding=utf-8
+  bomb
+[7mPress ENTER or type command to continue[>5h[1;1H[>5l[0m[31;1H[K[31;1H:[>5hredir END[>5l[0m[1;1Hutf-8[1;6H[K[2;2H[K[2;1H[1m~[0m[3;2H[K[3;1H[1m~[0m[4;2H[K[4;1H[1m~[0m[5;2H[K[5;1H[1m~[0m[6;2H[K[6;1H[1m~[0m[7;2H[K[7;1H[1m~[0m[8;2H[K[8;1H[1m~[0m[9;2H[K[9;1H[1m~[0m[10;2H[K[10;1H[1m~[0m[11;2H[K[11;1H[1m~[0m[12;2H[K[12;1H[1m~[0m[13;2H[K[13;1H[1m~[0m[14;2H[K[14;1H[1m~[0m[15;2H[K[15;1H[1m~[0m[16;2H[K[16;1H[1m~[0m[17;2H[K[17;1H[1m~[0m[18;2H[K[18;1H[1m~[0m[19;2H[K[19;1H[1m~[0m[20;2H[K[20;1H[1m~[0m[21;2H[K[21;1H[1m~[0m[22;2H[K[22;1H[1m~[0m[23;2H[K[23;1H[1m~[0m[24;2H[K[24;1H[1m~[0m[25;2H[K[25;1H[1m~[0m[26;2H[K[26;1H[1m~[0m[27;2H[K[27;1H[1m~[0m[28;2H[K[28;1H[1m~[0m[29;2H[K[29;1H[1m~[0m[30;2H[K[30;1H[1m~[0m[31;1H[K[>5h[1;1H[>5l[31;1H:[>5hset fenc=latin-1[>5l[>5h[1;1H[>5l[31;1H[K[31;1H:[>5hw >>test.out[>5l"test.out" [31;12H[K[31;12H[converted][unix format] 1 line, 6 bytes appended[1;1H[>5h[>5l[31;1H[K[31;1H:[>5hset fenc=utf-8[>5l[>5h[1;1H[>5l[31;1H[K[31;1H:[>5hw! Xtest1x[>5l"Xtest1x" [31;11H[K[31;11H[New File][unix format] 1 line, 9 bytes written[1;1H[>5h[>5l[31;1H[K[31;1H:[>5h"[>5l[1;1H[>5h[>5l[31;1H[K[31;1H:[>5h" --- Check utf-8 with an error (will fall back to latin-1)[>5l[1;1H[>5h[>5l[31;1H[K[31;1H:[>5he! Xtest2[>5l"Xtest2" [31;10H[K[31;10H[converted][unix format] 1 line, 17 bytes[1;1Hï»¿[1;4Hutf-8<80>err[>5h[>5l[31;1H[K[31;1H:[>5hredir >>test.out[>5l[1;1H[>5h[>5l[31;1H[K[31;1H:[>5hset fileencoding bomb?[>5l[31;1H[K[31;1H  fileencoding=latin1
+nobomb
+[7mPress ENTER or type command to continue[>5h[1;1H[>5l[0m[31;1H[K[31;1H:[>5hredir END[>5l[0m[1;1Hï»¿[1;4Hutf-8<80>err[1;16H[K[2;2H[K[2;1H[1m~[0m[3;2H[K[3;1H[1m~[0m[4;2H[K[4;1H[1m~[0m[5;2H[K[5;1H[1m~[0m[6;2H[K[6;1H[1m~[0m[7;2H[K[7;1H[1m~[0m[8;2H[K[8;1H[1m~[0m[9;2H[K[9;1H[1m~[0m[10;2H[K[10;1H[1m~[0m[11;2H[K[11;1H[1m~[0m[12;2H[K[12;1H[1m~[0m[13;2H[K[13;1H[1m~[0m[14;2H[K[14;1H[1m~[0m[15;2H[K[15;1H[1m~[0m[16;2H[K[16;1H[1m~[0m[17;2H[K[17;1H[1m~[0m[18;2H[K[18;1H[1m~[0m[19;2H[K[19;1H[1m~[0m[20;2H[K[20;1H[1m~[0m[21;2H[K[21;1H[1m~[0m[22;2H[K[22;1H[1m~[0m[23;2H[K[23;1H[1m~[0m[24;2H[K[24;1H[1m~[0m[25;2H[K[25;1H[1m~[0m[26;2H[K[26;1H[1m~[0m[27;2H[K[27;1H[1m~[0m[28;2H[K[28;1H[1m~[0m[29;2H[K[29;1H[1m~[0m[30;2H[K[30;1H[1m~[0m[31;1H[K[>5h[1;1H[>5l[31;1H:[>5hset fenc=latin-1[>5l[>5h[1;1H[>5l[31;1H[K[31;1H:[>5hw >>test.out[>5l"test.out" [31;12H[K[31;12H[converted][unix format] 1 line, 17 bytes appended[1;1H[>5h[>5l[31;1H[K[31;1H:[>5hset fenc=utf-8[>5l[>5h[1;1H[>5l[31;1H[K[31;1H:[>5hw! Xtest2x[>5l"Xtest2x" [31;11H[K[31;11H[New File][unix format] 1 line, 17 bytes written[1;1H[>5h[>5l[31;1H[K[31;1H:[>5h"[>5l[1;1H[>5h[>5l[31;1H[K[31;1H:[>5h" --- Check ucs-2[>5l[1;1H[>5h[>5l[31;1H[K[31;1H:[>5he! Xtest3[>5l"Xtest3" [31;10H[K[31;10H[converted][unix format] 1 line, 8 bytes[1;1Hucs-2[1;6H[K[>5h[1;1H[>5l[31;1H[K[31;1H:[>5hredir >>test.out[>5l[1;1H[>5h[>5l[31;1H[K[31;1H:[>5hset fileencoding bomb?[>5l[31;1H[K[31;1H  fileencoding=utf-16
+  bomb
+[7mPress ENTER or type command to continue[>5h[1;1H[>5l[0m[31;1H[K[31;1H:[>5hredir END[>5l[0m[1;1Hucs-2[1;6H[K[2;2H[K[2;1H[1m~[0m[3;2H[K[3;1H[1m~[0m[4;2H[K[4;1H[1m~[0m[5;2H[K[5;1H[1m~[0m[6;2H[K[6;1H[1m~[0m[7;2H[K[7;1H[1m~[0m[8;2H[K[8;1H[1m~[0m[9;2H[K[9;1H[1m~[0m[10;2H[K[10;1H[1m~[0m[11;2H[K[11;1H[1m~[0m[12;2H[K[12;1H[1m~[0m[13;2H[K[13;1H[1m~[0m[14;2H[K[14;1H[1m~[0m[15;2H[K[15;1H[1m~[0m[16;2H[K[16;1H[1m~[0m[17;2H[K[17;1H[1m~[0m[18;2H[K[18;1H[1m~[0m[19;2H[K[19;1H[1m~[0m[20;2H[K[20;1H[1m~[0m[21;2H[K[21;1H[1m~[0m[22;2H[K[22;1H[1m~[0m[23;2H[K[23;1H[1m~[0m[24;2H[K[24;1H[1m~[0m[25;2H[K[25;1H[1m~[0m[26;2H[K[26;1H[1m~[0m[27;2H[K[27;1H[1m~[0m[28;2H[K[28;1H[1m~[0m[29;2H[K[29;1H[1m~[0m[30;2H[K[30;1H[1m~[0m[31;1H[K[>5h[1;1H[>5l[31;1H:[>5hset fenc=latin-1[>5l[>5h[1;1H[>5l[31;1H[K[31;1H:[>5hw >>test.out[>5l"test.out" [31;12H[K[31;12H[converted][unix format] 1 line, 6 bytes appended[1;1H[>5h[>5l[31;1H[K[31;1H:[>5hset fenc=ucs-2[>5l[>5h[1;1H[>5l[31;1H[K[31;1H:[>5hw! Xtest3x[>5l"Xtest3x" [31;11H[K[31;11H[converted][New File][unix format] 1 line, 8 bytes written[1;1H[>5h[>5l[31;1H[K[31;1H:[>5h"[>5l[1;1H[>5h[>5l[31;1H[K[31;1H:[>5h" --- Check ucs-2le[>5l[1;1H[>5h[>5l[31;1H[K[31;1H:[>5he! Xtest4[>5l"Xtest4" [31;10H[K[31;10H[converted][unix format] 1 line, 10 bytes[1;6Hle[>5h[>5l[31;1H[K[31;1H:[>5hredir >>test.out[>5l[1;1H[>5h[>5l[31;1H[K[31;1H:[>5hset fileencoding bomb?[>5l[31;1H[K[31;1H  fileencoding=utf-16le
+  bomb
+[7mPress ENTER or type command to continue[>5h[1;1H[>5l[0m[31;1H[K[31;1H:[>5hredir END[>5l[0m[1;1Hucs-2le[1;8H[K[2;2H[K[2;1H[1m~[0m[3;2H[K[3;1H[1m~[0m[4;2H[K[4;1H[1m~[0m[5;2H[K[5;1H[1m~[0m[6;2H[K[6;1H[1m~[0m[7;2H[K[7;1H[1m~[0m[8;2H[K[8;1H[1m~[0m[9;2H[K[9;1H[1m~[0m[10;2H[K[10;1H[1m~[0m[11;2H[K[11;1H[1m~[0m[12;2H[K[12;1H[1m~[0m[13;2H[K[13;1H[1m~[0m[14;2H[K[14;1H[1m~[0m[15;2H[K[15;1H[1m~[0m[16;2H[K[16;1H[1m~[0m[17;2H[K[17;1H[1m~[0m[18;2H[K[18;1H[1m~[0m[19;2H[K[19;1H[1m~[0m[20;2H[K[20;1H[1m~[0m[21;2H[K[21;1H[1m~[0m[22;2H[K[22;1H[1m~[0m[23;2H[K[23;1H[1m~[0m[24;2H[K[24;1H[1m~[0m[25;2H[K[25;1H[1m~[0m[26;2H[K[26;1H[1m~[0m[27;2H[K[27;1H[1m~[0m[28;2H[K[28;1H[1m~[0m[29;2H[K[29;1H[1m~[0m[30;2H[K[30;1H[1m~[0m[31;1H[K[>5h[1;1H[>5l[31;1H:[>5hset fenc=latin-1[>5l[>5h[1;1H[>5l[31;1H[K[31;1H:[>5hw >>test.out[>5l"test.out" [31;12H[K[31;12H[converted][unix format] 1 line, 8 bytes appended[1;1H[>5h[>5l[31;1H[K[31;1H:[>5hset fenc=ucs-2le[>5l[>5h[1;1H[>5l[31;1H[K[31;1H:[>5hw! Xtest4x[>5l"Xtest4x" [31;11H[K[31;11H[converted][New File][unix format] 1 line, 10 bytes written[1;1H[>5h[>5l[31;1H[K[31;1H:[>5h"[>5l[1;1H[>5h[>5l[31;1H[K[31;1H:[>5h" --- Check ucs-4[>5l[1;1H[>5h[>5l[31;1H[K[31;1H:[>5he! Xtest5[>5l"Xtest5" [31;10H[K[31;10H[converted][unix format] 1 line, 10 bytes[1;5H4[1;6H[K[>5h[1;1H[>5l[31;1H[K[31;1H:[>5hredir >>test.out[>5l[1;1H[>5h[>5l[31;1H[K[31;1H:[>5hset fileencoding bomb?[>5l[31;1H[K[31;1H  fileencoding=ucs-4
+  bomb
+[7mPress ENTER or type command to continue[>5h[1;1H[>5l[0m[31;1H[K[31;1H:[>5hredir END[>5l[0m[1;1Hucs-4[1;6H[K[2;2H[K[2;1H[1m~[0m[3;2H[K[3;1H[1m~[0m[4;2H[K[4;1H[1m~[0m[5;2H[K[5;1H[1m~[0m[6;2H[K[6;1H[1m~[0m[7;2H[K[7;1H[1m~[0m[8;2H[K[8;1H[1m~[0m[9;2H[K[9;1H[1m~[0m[10;2H[K[10;1H[1m~[0m[11;2H[K[11;1H[1m~[0m[12;2H[K[12;1H[1m~[0m[13;2H[K[13;1H[1m~[0m[14;2H[K[14;1H[1m~[0m[15;2H[K[15;1H[1m~[0m[16;2H[K[16;1H[1m~[0m[17;2H[K[17;1H[1m~[0m[18;2H[K[18;1H[1m~[0m[19;2H[K[19;1H[1m~[0m[20;2H[K[20;1H[1m~[0m[21;2H[K[21;1H[1m~[0m[22;2H[K[22;1H[1m~[0m[23;2H[K[23;1H[1m~[0m[24;2H[K[24;1H[1m~[0m[25;2H[K[25;1H[1m~[0m[26;2H[K[26;1H[1m~[0m[27;2H[K[27;1H[1m~[0m[28;2H[K[28;1H[1m~[0m[29;2H[K[29;1H[1m~[0m[30;2H[K[30;1H[1m~[0m[31;1H[K[>5h[1;1H[>5l[31;1H:[>5hset fenc=latin-1[>5l[>5h[1;1H[>5l[31;1H[K[31;1H:[>5hw >>test.out[>5l"test.out" [31;12H[K[31;12H[converted][unix format] 1 line, 6 bytes appended[1;1H[>5h[>5l[31;1H[K[31;1H:[>5hset fenc=ucs-4[>5l[>5h[1;1H[>5l[31;1H[K[31;1H:[>5hw! Xtest5x[>5l"Xtest5x" [31;11H[K[31;11H[converted][New File][unix format] 1 line, 10 bytes written[1;1H[>5h[>5l[31;1H[K[31;1H:[>5h"[>5l[1;1H[>5h[>5l[31;1H[K[31;1H:[>5h" --- Check ucs-4le[>5l[1;1H[>5h[>5l[31;1H[K[31;1H:[>5he! Xtest6[>5l"Xtest6" [31;10H[K[31;10H[converted][unix format] 1 line, 12 bytes[1;6Hle[>5h[>5l[31;1H[K[31;1H:[>5hredir >>test.out[>5l[1;1H[>5h[>5l[31;1H[K[31;1H:[>5hset fileencoding bomb?[>5l[31;1H[K[31;1H  fileencoding=ucs-4le
+  bomb
+[7mPress ENTER or type command to continue[>5h[1;1H[>5l[0m[31;1H[K[31;1H:[>5hredir END[>5l[0m[1;1Hucs-4le[1;8H[K[2;2H[K[2;1H[1m~[0m[3;2H[K[3;1H[1m~[0m[4;2H[K[4;1H[1m~[0m[5;2H[K[5;1H[1m~[0m[6;2H[K[6;1H[1m~[0m[7;2H[K[7;1H[1m~[0m[8;2H[K[8;1H[1m~[0m[9;2H[K[9;1H[1m~[0m[10;2H[K[10;1H[1m~[0m[11;2H[K[11;1H[1m~[0m[12;2H[K[12;1H[1m~[0m[13;2H[K[13;1H[1m~[0m[14;2H[K[14;1H[1m~[0m[15;2H[K[15;1H[1m~[0m[16;2H[K[16;1H[1m~[0m[17;2H[K[17;1H[1m~[0m[18;2H[K[18;1H[1m~[0m[19;2H[K[19;1H[1m~[0m[20;2H[K[20;1H[1m~[0m[21;2H[K[21;1H[1m~[0m[22;2H[K[22;1H[1m~[0m[23;2H[K[23;1H[1m~[0m[24;2H[K[24;1H[1m~[0m[25;2H[K[25;1H[1m~[0m[26;2H[K[26;1H[1m~[0m[27;2H[K[27;1H[1m~[0m[28;2H[K[28;1H[1m~[0m[29;2H[K[29;1H[1m~[0m[30;2H[K[30;1H[1m~[0m[31;1H[K[>5h[1;1H[>5l[31;1H:[>5hset fenc=latin-1[>5l[>5h[1;1H[>5l[31;1H[K[31;1H:[>5hw >>test.out[>5l"test.out" [31;12H[K[31;12H[converted][unix format] 1 line, 8 bytes appended[1;1H[>5h[>5l[31;1H[K[31;1H:[>5hset fenc=ucs-4le[>5l[>5h[1;1H[>5l[31;1H[K[31;1H:[>5hw! Xtest6x[>5l"Xtest6x" [31;11H[K[31;11H[converted][New File][unix format] 1 line, 12 bytes written[1;1H[>5h[>5l[31;1H[K[31;1H:[>5h"[>5l[1;1H[>5h[>5l[31;1H[K[31;1H:[>5h" --- Check the files written with BOM[>5l[1;1H[>5h[>5l[31;1H[K[31;1H:[>5hset bin[>5l[1;1H[>5h[>5l[31;1H[K[31;1H:[>5he! test.out[>5l"test.out" [31;12H[K[31;12H[unix format] 35 lines, 303 bytes[1;1H^M[1;3H[K[2;1H^M
+  fileencoding=latin1^M
+nobomb^M
+<fe><fe>latin-1
+^M
+^M
+  fileencoding=utf-8^M
+  bomb^M
+utf-8
+^M
+^M
+  fileencoding=latin1^M
+nobomb^M
+<feff>utf-8<80>err
+^M
+^M
+  fileencoding=utf-16^M
+  bomb^M
+ucs-2
+^M
+^M
+  fileencoding=utf-16le^M
+  bomb^M
+ucs-2le
+^M
+^M
+  fileencoding=ucs-4^M
+  bomb^M
+ucs-4[>5h[1;1H[>5l[31;1H[K[31;1H:[>5h$r Xtest0x[>5l"Xtest0x" [31;11H[K[31;11H[unix format] 1 line, 10 bytes
+
+
+
+
+
+[25;1H^M[25;3H[K[26;1H^M
+  fileencoding=ucs-4le^M
+  bomb^M
+ucs-4le
+<fe><fe>latin-1[>5h[>5l
+:[>5h$r Xtest1x[>5l"Xtest1x" [31;11H[K[31;11H[unix format] 1 line, 9 bytes
+[30;1H<feff>utf-8[30;12H[K[>5h[30;1H[>5l
+:[>5h$r Xtest2x[>5l"Xtest2x" [31;11H[K[31;11H[unix format] 1 line, 17 bytes
+[30;1Hï»¿[30;4Hutf-8<80>err[30;17H[K[>5h[30;1H[>5l
+:[>5h$r Xtest3x[>5l"Xtest3x" [31;11H[K[31;11H[unix format] 1 line, 14 bytes
+[30;1H<fe><ff>^@u^@c^@s^@-^@2^@[30;27H[K[>5h[30;1H[>5l
+:[>5h$r Xtest4x[>5l"Xtest4x" [31;11H[K[31;11H[Incomplete last line][unix format] 2 lines, 18 bytes
+[30;1H<ff><fe>u^@c^@s^@-^@2^@l^@e^@[30;30H[K[>5h[30;1H[>5l
+:[>5h$r Xtest5x[>5l"Xtest5x" [31;11H[K[31;11H[unix format] 1 line, 28 bytes
+
+[29;1H^@[29;3H[K[30;1H^@^@<fe><ff>^@^@^@u^@^@^@c^@^@^@s^@^@^@-^@^@^@4^@^@^@[>5h[>5l
+:[>5h$r Xtest6x[>5l"Xtest6x" [31;11H[K[31;11H[Incomplete last line][unix format] 2 lines, 36 bytes
+[30;1H<ff><fe>^@^@u^@^@^@c^@^@^@s^@^@^@-^@^@^@4^@^@^@l^@^@^@e^@^@^@[30;62H[K[>5h[30;1H[>5l
+:[>5hset nobin ff&               " Write the file in default format[>5l[30;1H[>5h[>5l[31;1H[K[31;1H:[>5hw! test.out[>5l"test.out" [31;12H[K[31;12H44 lines, 481 bytes written[30;1H[>5h[>5l[31;1H[K[31;1H:[>5hqa![>5l[>5h[0m

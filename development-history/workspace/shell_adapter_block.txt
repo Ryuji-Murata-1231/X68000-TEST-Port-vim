@@ -1,0 +1,20 @@
+        elif filename=='test_shell.vim':
+            a=text.index('func Test_shellescape()');b=text.index('\nendfunc',a)
+            lines=[]
+            for line in text[a:b].splitlines(True):
+                if 'call assert_equal(' in line:
+                    before,after=line.split(', ',1)
+                    expected=before[len('  call assert_equal('):]
+                    if 'shellescape("te' in after and "'xt" in after:
+                        expected='"\\"te\'xt\\""'
+                    else:
+                        expected='X68_dos_expected('+expected+')'
+                    line='  call assert_equal('+expected+', '+after
+                lines.append(line)
+            oracle='func X68_dos_expected(s)\n  return \'"\' .. substitute(a:s[1:-2], \'"\', \'""\', \'g\') .. \'"\'\nendfunc\n'
+            text=oracle+text[:a]+''.join(lines)+text[b:]
+            # Test the supported native shell convention, independent of
+            # Windows shell-name heuristics in the upstream matrix.
+            a=text.index('  let shells = [[',text.index('func Test_shellslash()'))
+            b=text.index('  for e in shells',a)
+            text=text[:a]+"  let shells = [['command.x', '/c', '\\\\', '/']]\n"+text[b:]

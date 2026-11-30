@@ -1,0 +1,1 @@
+Interrupted full run: Test_Multi_LL_Help exceeded 12 MiB when copying 6379 location-list entries to dictionaries. NOT a passing run. The fix queries size for the identical nonempty assertion. All patterns and the official runtime remain unchanged.

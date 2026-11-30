@@ -1,0 +1,44 @@
+
+
+From test_search_stat.vim:
+Test_search_stat() matches $TEST_SKIP_PAT
+    Skipped
+Executed Test_search_stat_and_incsearch()
+    Skipped
+Executed Test_search_stat_backwards()
+    Skipped
+Executed Test_search_stat_foldopen()
+Executed Test_search_stat_narrow_screen()
+Executed Test_search_stat_option()
+Executed Test_search_stat_option_values()
+    Skipped
+Executed Test_search_stat_screendump()
+    Skipped
+Executed Test_search_stat_smartcase_ignorecase()
+    Skipped
+Executed Test_search_stat_then_gd()
+Executed Test_searchcount_fails()
+    Skipped
+Executed Test_searchcount_in_statusline()
+Filtered 1 tests with $TEST_FILTER and $TEST_SKIP_PAT
+Executed 11 tests
+2 FAILED:
+Found errors in Test_search_stat_narrow_screen():
+Caught exception in Test_search_stat_narrow_screen(): Vim(call):E484: Can't open file Xdone @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_narrow_screen, line 16
+Found errors in Test_search_stat_option():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 13: Expected {'incomplete': 2, 'total': 1000} but got {'incomplete': 0, 'total': 456} - 3 equal items omitted
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 17: Expected {'incomplete': 2, 'total': 1000} but got {'incomplete': 0, 'total': 456} - 3 equal items omitted
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 21: Expected {'incomplete': 2, 'total': 1000} but got {'incomplete': 0, 'total': 456} - 3 equal items omitted
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 52: Expected {'current': 27992, 'total': 28000} but got {'current': 12760, 'total': 12768} - 3 equal items omitted
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 55: Expected {'total': 28000} but got {'total': 12768} - 4 equal items omitted
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 65: Expected {'total': 28000} but got {'total': 12768} - 4 equal items omitted
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 68: Expected {'current': 27991, 'total': 28000} but got {'current': 12759, 'total': 12768} - 3 equal items omitted
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 133: Pattern '?foobar\\s\\+W \\[>999/>999\\]' does not match '\n?foobar\[  occurs 59 times]\n\n?foobar\[  occurs 48 times]W [912/912]'
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 134: Pattern 'W \\[>999/>999\\]' does not match '?foobar\[  occurs 48 times]W [912/912]'
+SKIPPED Test_search_stat_and_incsearch(): cannot make screendumps
+SKIPPED Test_search_stat_backwards(): cannot make screendumps
+SKIPPED Test_search_stat_foldopen(): cannot make screendumps
+SKIPPED Test_search_stat_screendump(): cannot make screendumps
+SKIPPED Test_search_stat_smartcase_ignorecase(): cannot run Vim in a terminal window
+SKIPPED Test_search_stat_then_gd(): cannot make screendumps
+SKIPPED Test_searchcount_in_statusline(): cannot make screendumps

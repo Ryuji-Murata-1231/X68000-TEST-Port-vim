@@ -1,0 +1,68 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_exit_code()",
+      "Test_exit_error_reading_input()",
+      "Test_exiting()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_exit_code()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_exit_code()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_exit_code(): Vim(call):E484: Can't open file Xtestout @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_exit_code, line 11"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_exit_error_reading_input()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_exit_error_reading_input()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_exit_error_reading_input line 10: Expected 1 but got -11",
+      "Caught exception in Test_exit_error_reading_input(): Vim(call):E484: Can't open file Xtestout @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_exit_error_reading_input, line 11"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_exiting()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_exiting()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_exiting(): Vim(call):E484: Can't open file Xtestout @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_exiting, line 8"
+    ],
+    "event": "end"
+  },
+  {
+    "fail": 3,
+    "pending_errors": [],
+    "done": 3,
+    "skipped": [],
+    "errors": [
+      "Found errors in Test_exit_code():",
+      "Caught exception in Test_exit_code(): Vim(call):E484: Can't open file Xtestout @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_exit_code, line 11",
+      "Found errors in Test_exit_error_reading_input():",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_exit_error_reading_input line 10: Expected 1 but got -11",
+      "Caught exception in Test_exit_error_reading_input(): Vim(call):E484: Can't open file Xtestout @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_exit_error_reading_input, line 11",
+      "Found errors in Test_exiting():",
+      "Caught exception in Test_exiting(): Vim(call):E484: Can't open file Xtestout @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_exiting, line 8"
+    ],
+    "event": "finish"
+  }
+]

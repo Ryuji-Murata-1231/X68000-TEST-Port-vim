@@ -1,0 +1,144 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_matchfuzzypos()",
+      "Test_matchfuzzy_text_cb_change_list()",
+      "Test_matchfuzzypos_mbyte()",
+      "Test_matchfuzzy()",
+      "Test_matchfuzzy_oversized_candidate()",
+      "Test_matchfuzzy_limit()",
+      "Test_matchfuzzy_long_multiword_no_overflow()",
+      "Test_matchfuzzy_long_candidate_mbyte()",
+      "Test_matchfuzzy_initialized()",
+      "Test_matchfuzzy_mbyte()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_matchfuzzy()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_matchfuzzy()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_matchfuzzy_initialized()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_matchfuzzy_initialized(): cannot run Vim in a terminal window",
+    "test": "Test_matchfuzzy_initialized()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_matchfuzzy_limit()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_matchfuzzy_limit()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_matchfuzzy_long_candidate_mbyte()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_matchfuzzy_long_candidate_mbyte()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_matchfuzzy_long_multiword_no_overflow()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_matchfuzzy_long_multiword_no_overflow()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_matchfuzzy_mbyte()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_matchfuzzy_mbyte()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_matchfuzzy_oversized_candidate()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_matchfuzzy_oversized_candidate()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_matchfuzzy_oversized_candidate(): Vim(call):E342: Out of memory!  (allocating 16777216 bytes) @ command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_matchfuzzy_oversized_candidate, line 17"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_matchfuzzy_text_cb_change_list()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_matchfuzzy_text_cb_change_list()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_matchfuzzypos()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_matchfuzzypos()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_matchfuzzypos_mbyte()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_matchfuzzypos_mbyte()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 1,
+    "pending_errors": [],
+    "done": 10,
+    "skipped": [
+      "SKIPPED Test_matchfuzzy_initialized(): cannot run Vim in a terminal window"
+    ],
+    "errors": [
+      "Found errors in Test_matchfuzzy_oversized_candidate():",
+      "Caught exception in Test_matchfuzzy_oversized_candidate(): Vim(call):E342: Out of memory!  (allocating 16777216 bytes) @ command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_matchfuzzy_oversized_candidate, line 17"
+    ],
+    "event": "finish"
+  }
+]

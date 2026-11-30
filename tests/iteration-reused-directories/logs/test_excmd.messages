@@ -1,0 +1,60 @@
+
+
+From test_excmd.vim:
+    Skipped
+Executed Test_address_line_overflow()              in   0.060000 seconds
+Executed Test_append_cmd()                         in   0.080000 seconds
+    Skipped
+Executed Test_append_cmd_empty_buf()               in   0.060000 seconds
+Executed Test_append_cmd_skipped()                 in   0.100000 seconds
+Executed Test_buffers_lastused()                   in   0.140000 seconds
+Executed Test_change_cmd()                         in   0.100000 seconds
+Executed Test_command_not_implemented_E319()       in   0.050000 seconds
+    Skipped
+Executed Test_confirm_cmd()                        in   0.060000 seconds
+    Skipped
+Executed Test_confirm_cmd_cancel()                 in   0.070000 seconds
+    Skipped
+Executed Test_confirm_q_wq()                       in   0.070000 seconds
+    Skipped
+Executed Test_confirm_write_partial_file()         in   0.030000 seconds
+    Skipped
+Executed Test_confirm_write_ro()                   in   0.050000 seconds
+Executed Test_copy()                               in   0.080000 seconds
+Executed Test_drop_cmd()                           in   0.140000 seconds
+    Skipped
+Executed Test_drop_modified_file()                 in   0.080000 seconds
+Executed Test_ex_address_range_overflow()          in   0.070000 seconds
+Executed Test_file_cmd()                           in   0.110000 seconds
+Executed Test_filetype_cmd()                       in   0.050000 seconds
+Executed Test_insert_cmd()                         in   0.120000 seconds
+    Skipped
+Executed Test_insert_cmd_empty_buf()               in   0.080000 seconds
+Executed Test_language_cmd()                       in   0.060000 seconds
+Executed Test_mode_cmd()                           in   0.050000 seconds
+Executed Test_not_break_expression_register()      in   0.040000 seconds
+Executed Test_print_cmd()                          in   0.060000 seconds
+Executed Test_range_error()                        in   0.090000 seconds
+Executed Test_read_cmd()                           in   0.130000 seconds
+Executed Test_redir_cmd()                          in   0.090000 seconds
+Executed Test_redir_cmd_readonly()                 in   0.060000 seconds
+Executed Test_run_excmd_with_text_locked()         in   0.150000 seconds
+Executed Test_sandbox()                            in   0.150000 seconds
+Executed Test_sleep_cmd()                          in   0.050000 seconds
+Executed Test_using_zero_in_range()                in   0.060000 seconds
+Executed Test_verbose_cmd()                        in   0.080000 seconds
+Executed Test_winsize_cmd()                        in   0.080000 seconds
+Executed Test_write_after_rename()                 in   0.130000 seconds
+Executed 35 tests                        in   5.980000 seconds
+1 FAILED:
+Found errors in Test_append_cmd_skipped():
+Caught exception in Test_append_cmd_skipped(): Vim(call):E482: Can't create file Xappend_skipped_vim9 @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_append_cmd_skipped, line 42
+SKIPPED Test_address_line_overflow(): only works with 64 bit long ints
+SKIPPED Test_append_cmd_empty_buf(): cannot run Vim in a terminal window
+SKIPPED Test_confirm_cmd(): cannot run Vim in a terminal window
+SKIPPED Test_confirm_cmd_cancel(): cannot run Vim in a terminal window
+SKIPPED Test_confirm_q_wq(): cannot run Vim in a terminal window
+SKIPPED Test_confirm_write_partial_file(): cannot run Vim in a terminal window
+SKIPPED Test_confirm_write_ro(): cannot run Vim in a terminal window
+SKIPPED Test_drop_modified_file(): cannot make screendumps
+SKIPPED Test_insert_cmd_empty_buf(): cannot run Vim in a terminal window

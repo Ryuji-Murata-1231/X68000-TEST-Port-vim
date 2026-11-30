@@ -1,0 +1,62 @@
+
+
+From test_excmd.vim:
+    Skipped
+Executed Test_address_line_overflow()
+Executed Test_append_cmd()
+    Skipped
+Executed Test_append_cmd_empty_buf()
+Executed Test_append_cmd_skipped()
+Executed Test_buffers_lastused()
+Executed Test_change_cmd()
+Executed Test_command_not_implemented_E319()
+    Skipped
+Executed Test_confirm_cmd()
+    Skipped
+Executed Test_confirm_cmd_cancel()
+    Skipped
+Executed Test_confirm_q_wq()
+    Skipped
+Executed Test_confirm_write_partial_file()
+    Skipped
+Executed Test_confirm_write_ro()
+Executed Test_copy()
+Executed Test_drop_cmd()
+    Skipped
+Executed Test_drop_modified_file()
+Executed Test_ex_address_range_overflow()
+Executed Test_file_cmd()
+Executed Test_filetype_cmd()
+Executed Test_insert_cmd()
+    Skipped
+Executed Test_insert_cmd_empty_buf()
+Executed Test_language_cmd()
+Executed Test_mode_cmd()
+Executed Test_not_break_expression_register()
+Executed Test_print_cmd()
+Executed Test_range_error()
+Executed Test_read_cmd()
+Executed Test_redir_cmd()
+Executed Test_redir_cmd_readonly()
+Executed Test_run_excmd_with_text_locked()
+Executed Test_sandbox()
+Executed Test_sleep_cmd()
+Executed Test_using_zero_in_range()
+Executed Test_verbose_cmd()
+Executed Test_winsize_cmd()
+Executed Test_write_after_rename()
+Executed 35 tests
+2 FAILED:
+Found errors in Test_append_cmd_skipped():
+Caught exception in Test_append_cmd_skipped(): Vim(call):E482: Can't create file Xappend_skipped_vim9 @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_append_cmd_skipped, line 42
+Found errors in Test_sandbox():
+command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_sandbox[1]..Sandbox_tests line 8: Expected 'E48:' but got 'E117: Unknown function: timer_start': call timer_start(100, '')
+SKIPPED Test_address_line_overflow(): only works with 64 bit long ints
+SKIPPED Test_append_cmd_empty_buf(): cannot run Vim in a terminal window
+SKIPPED Test_confirm_cmd(): cannot run Vim in a terminal window
+SKIPPED Test_confirm_cmd_cancel(): cannot run Vim in a terminal window
+SKIPPED Test_confirm_q_wq(): cannot run Vim in a terminal window
+SKIPPED Test_confirm_write_partial_file(): cannot run Vim in a terminal window
+SKIPPED Test_confirm_write_ro(): cannot run Vim in a terminal window
+SKIPPED Test_drop_modified_file(): cannot make screendumps
+SKIPPED Test_insert_cmd_empty_buf(): cannot run Vim in a terminal window

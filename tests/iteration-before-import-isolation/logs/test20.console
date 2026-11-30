@@ -1,0 +1,56 @@
+[0m[H[2J[>5l[24;1H"test20.in" 27L, 412B[1;1HTests Blockwise Visual when there are TABs before the text.
+First test for undo working properly when executing commands from a register.
+Also test this in an empty buffer.
+
+STARTTEST
+G0"ay$k@au
+:new
+@auY:quit!
+GP
+/start here$
+"by$[34m^V[0mjjlld
+/456$
+[34m^V[0mjj"bP
+:/56$/,$-1w! test.out
+:qa!
+ENDTEST
+
+123456
+234567
+345678
+
+test text test tex start here[23;17Hsome text[24;63H1,1[24;77HTop[>5h[1;1H[>5l[24;1H[K[24;1H:s[>5het cp[>5l[>5h[1;1H[>5l[24;1H[K[24;1H:[>5hmap dotest /^STARTTEST^[34m^M[0mj:set ff=unix cpo-=A^[34m^M[0m:.,/ENDTEST/-1w! Xdotest^[34m^M[0m:set f
+[23;80Hf[24;1H& cpo+=A^[34m^M[0mnj0:so! Xdotest^[34m^M[0mdotest[>5l[0m[1;1HTests Blockwise Visual when there are TABs before the text.[1;60H[K[2;1HFirst test for undo working properly when executing commands from a register.[2;78H[K[3;1HAlso test this in an empty buffer.[3;35H[K[4;1H[K[5;1HSTARTTEST[5;10H[K[6;1HG0"ay$k@au[6;11H[K[7;1H:new[7;5H[K[8;1H@auY:quit![8;11H[K[9;1HGP[9;3H[K[10;1H/start here$[10;13H[K[11;1H"by$[34m^V[0mjjlld[11;12H[K[12;1H/456$[12;6H[K[13;1H[34m^V[0mjj"bP[13;8H[K[14;1H:/56$/,$-1w! test.out[14;22H[K[15;1H:qa![15;5H[K[16;1HENDTEST[16;8H[K[17;1H[K[18;1H123456[18;7H[K[19;1H234567[19;7H[K[20;1H345678[20;7H[K[21;1H[K[22;1Htest text test tex start here[22;30H[K[23;1H                some text[23;26H[K[24;1H[K[>5h[1;1H[>5l[24;1H/^STARTTEST[>5h[5;1H
+[>5l[24;1H[K[24;1H:set ff=unix cpo-=A[>5h[6;1H[>5l[24;1H[K[24;1H:.,/ENDTEST/-1w! Xdotest"Xdotest" [24;11H[K[24;11H[New File][unix format] 10 lines, 94 bytes written[6;1H[>5h[>5l[24;1H[K[24;1H:set ff& cpo+=A[>5h[6;1H[>5l[24;1H/ENDTEST[24;10H[K[24;1H[16;1H[>5h
+[>5l[24;1H[K[24;1H:so! Xdotest[17;1H[>5h[>5l[24;1H
+
+
+
+[20;1H                test text
+test text
+
+Ox[34m^[[0mjAy[34m^[[0mkdd[>5h[22;1H[>5lx[23;1H[K[>5h[22;1H
+[>5ly[>5h[22;1H[>5ly
+Ox[34m^[[0mjAy[34m^[[0mkdd[>5h[22;1H[>5l
+
+2 changes; before #1  0 seconds ago[22;1H[K[>5h[>5l[22;1H[>5h
+[>5l[24;1H[K[24;1H:[>5hnew[>5l[1;1H[K[2;1H[1m[34m~                                                                               [3;1H~                                                                               [4;1H~                                                                               [5;1H~                                                                               [6;1H~                                                                               [7;1H~                                                                               [8;1H~                                                                               [9;1H~                                                                               [10;1H~                                                                               [11;1H~                                                                               [0m[12;1H[1m[7m[No Name]                                                                       [0m[13;1H123456
+234567
+345678[16;1H[K[17;1Htest text test tex start here
+                some text[18;26H[K[19;17Htest
+test text[20;17H[K[21;1H[K[22;1HOx[34m^[[0mjAy[34m^[[0mkdd
+[7mtest20.in                                                                       [>5h[1;1H[>5l[0mx[2;1H[K[12;11H[1m[7m[+][>5h[1;1H
+[>5l[0my[>5h[1;1H[>5ly
+[1m[34m~                                                                               [0m[24;1H[K[>5h[1;1H[>5l[24;1H1 line less; before #1  0 seconds ago[1;1H[K[12;11H[1m[7m   [>5h[>5l[1;1H[>5h[>5l[0m[24;1H[K[24;1H:[>5hquit![>5l[1;1HSTARTTEST
+G0"ay$k@au[2;11H[K[3;1H:new[3;5H[K[4;1H@auY:quit![4;11H[K[5;1HGP[5;3H[K[6;1H/start here$[6;13H[K[7;1H"by$[34m^V[0mjjlld[7;12H[K[8;1H/456$[8;6H[K[9;1H[34m^V[0mjj"bP[9;8H[K[10;1H:/56$/,$-1w! test.out[10;22H[K[11;1H:qa![11;5H[K[12;1HENDTEST[12;8H[K[13;1H[K[14;1H123456
+234567
+345678[17;1H[K[18;1Htest text test tex start here[19;17Hsome
+         [20;17Htest text
+test text[22;1H[K[23;1HOx[34m^[[0mjAy[34m^[[0mkdd[23;13H[K[>5h[23;1H[>5l[23;1H[K[>5h[23;1H[>5l
+
+[23;1HOx[34m^[[0mjAy[34m^[[0mkdd[>5h[>5l
+/[>5hstart here$[>5l[31msearch hit BOTTOM, continuing at TOP[17;20H[>5h[>5l[>5h[>5l[0m[30m[47ms[>5h[18;20H[>5le[>5h[19;20H[>5l[17;21Ht[18;21H [19;20Ht[>5h[>5l[17;22Ha[18;22Ht[19;21H [>5h[>5l[0m[17;20Hrt here[17;27H[K[18;20Hext[18;23H[K[19;20Hex[19;23H[K[>5h[17;20H[18;20H[>5l[24;1H[K[24;1H/[>5h456$[>5l[31msearch hit BOTTOM, continuing at TOP[13;4H[>5h[>5l[>5h[>5l[0m[30m[47m4[>5h
+[0m234[>5l[30m[47m5[>5h
+[0m345[>5l[>5h[>5l[13;4Hstart here56
+234start here67
+345start here78[>5h[13;13H[14;13H[>5l[24;1H[K[24;1H:[>5h/56$/,$-1w! test.out[>5l[31msearch hit BOTTOM, continuing at TOP[0m"test.out" [24;12H[K[24;12H[New File] 10 lines, 116 bytes written[14;13H[>5h[>5l[24;1H[K[24;1H:[>5hqa![>5l[>5h[0m

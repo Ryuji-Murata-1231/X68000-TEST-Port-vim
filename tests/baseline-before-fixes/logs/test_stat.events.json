@@ -1,0 +1,172 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_getfsize_symlink()",
+      "Test_checktime()",
+      "Test_getftype()",
+      "Test_checktime_fast()",
+      "Test_nonexistent_file()",
+      "Test_win32_symlink_dir()",
+      "Test_autoread_file_deleted()",
+      "Test_nonexistent_file_win32()",
+      "Test_existent_directory()",
+      "Test_existent_file()",
+      "Test_autoread_fast()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_autoread_fast()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_autoread_fast(): nanotime feature missing",
+    "test": "Test_autoread_fast()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_autoread_file_deleted()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_autoread_file_deleted()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_autoread_file_deleted line 13: Expected 'changed' but got 'original'",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_autoread_file_deleted line 23: Pattern 'E211:' does not match ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_autoread_file_deleted line 24: Expected 'changed' but got 'original'",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_autoread_file_deleted line 33: Expected 'recreated' but got 'original'"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_checktime()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_checktime()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_checktime_fast()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_checktime_fast(): nanotime feature missing",
+    "test": "Test_checktime_fast()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_existent_directory()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_existent_directory()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_existent_file()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_existent_file()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_getfsize_symlink()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_getfsize_symlink(): cannot create symlinks",
+    "test": "Test_getfsize_symlink()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_getftype()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_getftype()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_getftype line 9: Expected 'link' but got ''",
+      "Caught exception in Test_getftype(): Vim(for):E282: Cannot read from \"E:/X68_DEV/projects/vim/t/src/testdir3/v969993/0\" @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_getftype, line 18"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_nonexistent_file()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_nonexistent_file()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_nonexistent_file_win32()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_nonexistent_file_win32(): only works on MS-Windows",
+    "test": "Test_nonexistent_file_win32()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_win32_symlink_dir()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_win32_symlink_dir(): only works on MS-Windows",
+    "test": "Test_win32_symlink_dir()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 2,
+    "pending_errors": [],
+    "done": 11,
+    "skipped": [
+      "SKIPPED Test_autoread_fast(): nanotime feature missing",
+      "SKIPPED Test_checktime_fast(): nanotime feature missing",
+      "SKIPPED Test_getfsize_symlink(): cannot create symlinks",
+      "SKIPPED Test_nonexistent_file_win32(): only works on MS-Windows",
+      "SKIPPED Test_win32_symlink_dir(): only works on MS-Windows"
+    ],
+    "errors": [
+      "Found errors in Test_autoread_file_deleted():",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_autoread_file_deleted line 13: Expected 'changed' but got 'original'",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_autoread_file_deleted line 23: Pattern 'E211:' does not match ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_autoread_file_deleted line 24: Expected 'changed' but got 'original'",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_autoread_file_deleted line 33: Expected 'recreated' but got 'original'",
+      "Found errors in Test_getftype():",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_getftype line 9: Expected 'link' but got ''",
+      "Caught exception in Test_getftype(): Vim(for):E282: Cannot read from \"E:/X68_DEV/projects/vim/t/src/testdir3/v969993/0\" @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_getftype, line 18"
+    ],
+    "event": "finish"
+  }
+]

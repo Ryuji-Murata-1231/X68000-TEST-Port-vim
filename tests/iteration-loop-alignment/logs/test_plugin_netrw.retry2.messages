@@ -1,0 +1,62 @@
+
+
+From test_plugin_netrw.vim:
+Test_netrw_FileUrlEdit_pipe_injection() matches $TEST_SKIP_PAT
+Test_netrw_Home_tilde() matches $TEST_SKIP_PAT
+Test_netrw_NetrwMaps_CR_dirname() matches $TEST_SKIP_PAT
+Test_netrw_RFC2396() matches $TEST_SKIP_PAT
+Test_netrw_a_empty_buffer_fastpath_wipe() matches $TEST_SKIP_PAT
+Test_netrw_bookmark_goto_delete_prompt() matches $TEST_SKIP_PAT
+Test_netrw_bookmark_marked_file() matches $TEST_SKIP_PAT
+Test_netrw_check_UNC_paths() matches $TEST_SKIP_PAT
+Test_netrw_dircopy_default() matches $TEST_SKIP_PAT
+Test_netrw_dircopy_powershell() matches $TEST_SKIP_PAT
+Test_netrw_dircopy_pwsh() matches $TEST_SKIP_PAT
+Test_netrw_dircopy_rename_default() matches $TEST_SKIP_PAT
+Test_netrw_dircopy_rename_powershell() matches $TEST_SKIP_PAT
+Test_netrw_dircopy_rename_pwsh() matches $TEST_SKIP_PAT
+Test_netrw_filecopy_default() matches $TEST_SKIP_PAT
+Test_netrw_filecopy_powershell() matches $TEST_SKIP_PAT
+Test_netrw_filecopy_pwsh() matches $TEST_SKIP_PAT
+Test_netrw_filemove_default() matches $TEST_SKIP_PAT
+Test_netrw_filemove_powershell() matches $TEST_SKIP_PAT
+Test_netrw_filemove_pwsh() matches $TEST_SKIP_PAT
+Test_netrw_forward_slashes() matches $TEST_SKIP_PAT
+Test_netrw_home_setting() matches $TEST_SKIP_PAT
+Test_netrw_hostname() matches $TEST_SKIP_PAT
+Test_netrw_injection() matches $TEST_SKIP_PAT
+Test_netrw_lcd_failure() matches $TEST_SKIP_PAT
+Test_netrw_local_rm_injection() matches $TEST_SKIP_PAT
+Test_netrw_markings_match_pattern_rebuild() matches $TEST_SKIP_PAT
+Test_netrw_mf_command_injection() matches $TEST_SKIP_PAT
+Test_netrw_mkdir_default() matches $TEST_SKIP_PAT
+    Skipped
+Executed Test_netrw_mkdir_powershell()             in   7.220000 seconds
+    Skipped
+Executed Test_netrw_mkdir_pwsh()                   in   3.140000 seconds
+Executed Test_netrw_obtain_local()                 in   3.200000 seconds
+Executed Test_netrw_obtain_reject_evil_hostname()  in   3.470000 seconds
+    Skipped
+Executed Test_netrw_open_backslash_file()          in   3.130000 seconds
+Executed Test_netrw_open_no_dir_arg()              in   3.320000 seconds
+Executed Test_netrw_parse_regular_usernames()      in 153.890000 seconds
+Executed Test_netrw_parse_remote_simple()          in   3.200000 seconds
+Executed Test_netrw_parse_special_char_user()      in   3.320000 seconds
+Executed Test_netrw_parse_ssh_config_entries()     in   3.560000 seconds
+Executed Test_netrw_reject_evil_hostname()         in   3.750000 seconds
+    Skipped
+Executed Test_netrw_tempfile_suffix_injection()    in   3.520000 seconds
+Executed Test_netrw_unmark_all()                   in   3.690000 seconds
+Filtered 29 tests with $TEST_FILTER and $TEST_SKIP_PAT
+Executed 13 tests                        in 200.730000 seconds
+3 FAILED:
+Found errors in Test_netrw_obtain_local():
+Caught exception in Test_netrw_obtain_local(): Vim(call):E484: Can't open file Xobtainfile @ command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_netrw_obtain_local, line 10
+Found errors in Test_netrw_open_no_dir_arg():
+command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_netrw_open_no_dir_arg line 6: Expected 'E:/X68_DEV/projects/vim/t/src3/testdir/v982050/0/' but got 'E:/X68_DEV/projects/vim/t/src3/testdir/'
+Found errors in Test_netrw_reject_evil_hostname():
+command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_netrw_reject_evil_hostname line 3: Pattern 'Rejecting invalid hostname' does not match 'No matching autocommands: BufReadPost scp://x;touch\\ RCE;x/dir/'
+SKIPPED Test_netrw_mkdir_powershell(): powershell desktop is missing
+SKIPPED Test_netrw_mkdir_pwsh(): powershell core is missing
+SKIPPED Test_netrw_open_backslash_file(): only works on Unix
+SKIPPED Test_netrw_tempfile_suffix_injection(): only works on Unix

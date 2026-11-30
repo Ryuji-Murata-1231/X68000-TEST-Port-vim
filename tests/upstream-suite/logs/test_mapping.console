@@ -1,0 +1,174 @@
+[0m[H[2J[>5l[24;1H"test_mapping.vim" [unix] 1990L, 54635B07:27 Executing Test_abbr_after_line_join()
+07:27 Executing Test_abbr_remove()
+07:27 Executing Test_abbr_trigger_special()
+07:27 Executing Test_abbreviate_latin1_encoding()
+2 buffers wiped out07:28 Executing Test_abbreviate_multi_byte()
+07:28 Executing Test_abbreviation()
+07:28 Executing Test_abbreviation_CR()
+07:28 Executing Test_abbreviation_with_noremap()
+
+[1m[37m[41mError detected while processing command line..script J:/src2/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_abbreviate_latin1_encoding:[0m
+[33mline    2:[0m
+[1m[37m[41mE474: Invalid argument[0m
+2 buffers wiped out:echo "cheese[24;13H[K[24;13H[24;12H[K[24;12H[24;11H[K[24;11H[24;10H[K[24;10H[24;9H[K[24;9H[24;8H[K[24;8Hxxx":"echo "xxx":"[24;1H[K[24;1H:echo "cheese":"echo "cheese":"[24;1H[K[24;1H:echo "cheese[24;13H[K[24;13H[24;12H[K[24;12H[24;11H[K[24;11H[24;10H[K[24;10H[24;9H[K[24;9H[24;8H[K[24;8Hxxx":"echo "xxx":"07:29 Executing Test_abclear()
+[1m[37m[41mError detected while processing command line..script J:/src2/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_abclear:[0m
+[33mline   25:[0m
+[1m[37m[41mE481: No range allowed: %abclear07:29 Executing Test_abclear_buffer()
+[0m"X1" [New][24;11H[K[24;3H207:29 Executing Test_break_undo()
+07:29 Executing Test_cabbr_visual_mode()
+
+3 buffers wiped out[24;1H[K[24;1H:s[24;2H[K[24;2Hsu :"su[24;1H[K[24;1H:'<,'>s[24;7H[K[24;7Hsu :"'<,'>su:"[24;1H[K[24;1H:  '<,'>s[24;9H[K[24;9Hsu :"  '<,'>su:"[24;1H[K[24;1H:'a,'bs[24;7H[K[24;7Hsu :"'a,'bsu:"07:30 Executing Test_error_in_map_expr()
+07:30 Executing Test_expr_abbr()
+[1m[37m[41mError detected while processing command line..script J:/src2/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_expr_abbr:[0m
+[33mline   10:[0m
+[1m[37m[41mE117: Unknown function: GetAbbr07:30 Executing Test_expr_map_error()
+07:30 Executing Test_expr_map_escape_special()
+07:30 Executing Test_expr_map_gets_cursor()
+07:30 Executing Test_expr_map_restore_cursor()
+07:31 Executing Test_hasmapto()
+07:31 Executing Test_list_mappings()
+07:31 Executing Test_map_after_timed_out_nop()
+07:31 Executing Test_map_cmdkey()
+Error detected while processing command line..script J:/src2/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_map_cmdkey:[0m
+[33mline    6:[0m
+[1m[37m[41mE1136: <Cmd> mapping must end with <CR> before second <Cmd>[0m[33mline   10:[0m[24;11H[K[24;1H
+[1m[37m[41mE1255: <Cmd> mapping must end with <CR>[0m[24;70H1 ~@õ1   1 [24;1H[K[24;1H:"xxx[24;1H[K[24;1H:bar[24;1H[K[24;1H:foo[24;1H[K[24;5Hx "barx "2 buffers wiped out07:32 Executing Test_map_cmdkey_cmdline_mode()
+[24;1H[K[24;1H:let x= 10[24;1H[K[24;1H:let x
+[1m[37m[41mError detected while processing command line..script J:/src2/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_map_cmdkey_cmdline_mode[11]..command line.[0m
+[23;80H[1m[37m[41m.[24;1Hscript J:/src2/testdir/runtest.vim[696]..function RunTheTest[65]..Test_map_cmdk[0m
+[23;80H[1m[37m[41me[24;1Hy_cmdline_mode:[0m
+[33mline   11:[0m
+[1m[37m[41mE605: Exception not caught: very error[24;7H[0m= 20[24;1H[K[24;1H:let x= 30[24;1H[K[24;1H:let x= 4007:32 Executing Test_map_cmdkey_insert_complete_mode()
+
+2 buffers wiped out[32mmatch 1 of 2[0m[24;13H[K[2;5H[0m[H[2J[1;1Hsome short lines
+some[3;16H[1m[34m                                                                 [4;16H                                                                 [5;1H~                                                                               [6;1H~                                                                               [7;1H~                                                                               [8;1H~                                                                               [9;1H~                                                                               [10;1H~                                                                               [11;1H~                                                                               [0m[12;1H[1m[7m[No Name] [+]                                                 2,5            All[0m[14;1H[1m[34m~                                                                               [15;1H~                                                                               [16;1H~                                                                               [17;1H~                                                                               [18;1H~                                                                               [19;1H~                                                                               [20;1H~                                                                               [21;1H~                                                                               [22;1H~                                                                               [0m[23;1H[7m[No Name]                                                     0,1            All[>5h[0m[3;1H[30m[47msome           [0m
+[30m[45mshort          [2;5H[>5l[0m[24;1H[32mmatch 2 of 207:32 Executing Test_map_cmdkey_insert_mode()
+[2;6H[0mshort[12;65H[1m[7m6[>5h[0m[3;1H[30m[45msome           [0m
+[30m[47mshort          [2;6H[0m[24;1H[K[24;1H
+[>5l2 buffers wiped out[1m[37m[41mError detected while processing command line..script J:/src2/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_map_cmdkey_insert_mode[8]..command line..s[0m
+[23;80H[1m[37m[41mc[24;1Hript J:/src2/testdir/runtest.vim[696]..function RunTheTest[65]..Test_map_cmdkey[0m
+[23;80H[1m[37m[41m_[24;1Hinsert_mode:[0m
+[33mline    8:[0m
+[1m[37m[41mE605: Exception not caught: very error[0m[24;70H124  [24;1H[K[24;1H2 buffers wiped out07:33 Executing Test_map_cmdkey_normal_cmd()
+[1m[37m[41mError detected while processing command line..script J:/src2/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_map_cmdkey_normal_cmd:[0m
+[33mline   12:[0m
+[1m[37m[41mE492: Not an editor command: nosuchcommandError detected while processing command line..script J:/src2/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_map_cmdkey_normal_cmd[13]..command line..s[0m
+[23;80H[1m[37m[41mc[24;1Hript J:/src2/testdir/runtest.vim[696]..function RunTheTest[65]..Test_map_cmdkey[0m
+[23;80H[1m[37m[41m_[24;1Hnormal_cmd:[0m
+[33mline   13:[0m
+[1m[37m[41mE605: Exception not caught: very errorError detected while processing command line..script J:/src2/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_map_cmdkey_normal_cmd:[0m
+[33mline   14:[0m
+[1m[37m[41mThe message.[0m[33mline   28:[0m[24;11H[K07:33 Executing Test_map_cmdkey_normal_mode()
+07:33 Executing Test_map_cmdkey_op_pending_mode()
+[24;1H
+[1m[37m[41mErr[0m
+2 buffers wiped out[24;70H13 1 more line; before #3  0 seconds ago1 change; before #2  0 seconds ago[24;35H[K[24;1H[1m[37m[41mError detected while processing command line..script J:/src2/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_map_cmdkey_op_pending_mode[21]..command li[0m
+[23;80H[1m[37m[41mn[24;1He..script J:/src2/testdir/runtest.vim[696]..function RunTheTest[65]..Test_map_c[0m
+[23;80H[1m[37m[41mm[24;1Hdkey_op_pending_mode:[0m
+[33mline   21:[0m
+[1m[37m[41mE605: Exception not caught: very error[0m[24;70H13 2 buffers wiped out[24;20H[K07:34 Executing Test_map_cmdkey_redo()
+[24;1H"Xcmdtext" [New][24;17H[K[24;70H1 1 1 3 fewer lines[24;14H[K07:34 Executing Test_map_cmdkey_select_mode()
+[24;70H12  ~@õ12 [0m[H[2J[1;1H[30m[47msome short [0mlines
+of test text
+[1m[34m~                                                                               [4;1H~                                                                               [5;1H~                                                                               [6;1H~                                                                               [7;1H~                                                                               [8;1H~                                                                               [9;1H~                                                                               [10;1H~                                                                               [11;1H~                                                                               [0m[12;1H[1m[7m[No Name] [+]                                                 1,12           All[0m[14;1H[1m[34m~                                                                               [15;1H~                                                                               [16;1H~                                                                               [17;1H~                                                                               [18;1H~                                                                               [19;1H~                                                                               [20;1H~                                                                               [21;1H~                                                                               [22;1H~                                                                               [0m[23;1H[7m[No Name]                                                     0,0-1          All[0m[24;1H[1m-- SELECT --[0m[24;70H12[1;12H[>5h[>5l[24;70H  ~@õ12   [1m[37m[41mError detected while processing command line..script J:/src2/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_map_cmdkey_select_mode[27]..command line..[0m
+[23;80H[1m[37m[41ms[24;1Hcript J:/src2/testdir/runtest.vim[696]..function RunTheTest[65]..Test_map_cmdke[0m
+[23;80H[1m[37m[41my[24;1H_select_mode:[0m
+[33mline   27:[0m
+[1m[37m[41mE605: Exception not caught: very error[0m[24;70H6[0m[H[2J[1;1H[30m[47msome [0mshort lines
+of test text
+[1m[34m~                                                                               [4;1H~                                                                               [5;1H~                                                                               [6;1H~                                                                               [7;1H~                                                                               [8;1H~                                                                               [9;1H~                                                                               [10;1H~                                                                               [11;1H~                                                                               [0m[12;1H[1m[7m[No Name] [+]                                                 1,6            All[0m[14;1H[1m[34m~                                                                               [15;1H~                                                                               [16;1H~                                                                               [17;1H~                                                                               [18;1H~                                                                               [19;1H~                                                                               [20;1H~                                                                               [21;1H~                                                                               [22;1H~                                                                               [0m[23;1H[7m[No Name]                                                     0,0-1          All[0m[24;1H[1m-- VISUAL --[0m[24;70H6[1;6H[>5h[>5l[24;70H [33mline   34:[0m[24;11H[K[24;1H
+[1m[37m[41mE605: Exception not caught: very error[0m[24;70H6[0m[H[2J[1;1H[30m[47msome [0mshort lines
+of test text
+[1m[34m~                                                                               [4;1H~                                                                               [5;1H~                                                                               [6;1H~                                                                               [7;1H~                                                                               [8;1H~                                                                               [9;1H~                                                                               [10;1H~                                                                               [11;1H~                                                                               [0m[12;1H[1m[7m[No Name] [+]                                                 1,6            All[0m[14;1H[1m[34m~                                                                               [15;1H~                                                                               [16;1H~                                                                               [17;1H~                                                                               [18;1H~                                                                               [19;1H~                                                                               [20;1H~                                                                               [21;1H~                                                                               [22;1H~                                                                               [0m[23;1H[7m[No Name]                                                     0,0-1          All[0m[24;1H[1m-- SELECT --[0m[24;70H6[1;6H[>5h[>5l[24;70H3 ~@õ2  [0m[H[2J[1;1Hso[30m[47mme short lines 
+of [0mtest text
+[1m[34m~                                                                               [4;1H~                                                                               [5;1H~                                                                               [6;1H~                                                                               [7;1H~                                                                               [8;1H~                                                                               [9;1H~                                                                               [10;1H~                                                                               [11;1H~                                                                               [0m[12;1H[1m[7m[No Name] [+]                                                 2,4            All[0m[14;1H[1m[34m~                                                                               [15;1H~                                                                               [16;1H~                                                                               [17;1H~                                                                               [18;1H~                                                                               [19;1H~                                                                               [20;1H~                                                                               [21;1H~                                                                               [22;1H~                                                                               [0m[23;1H[7m[No Name]                                                     0,0-1          All[0m[24;1H[1m-- SELECT --[0m[24;70H2[2;4H[>5h[>5l[24;70H ~@õ2  [0m[H[2J[1;1Hso[30m[47mme short lines 
+of [0mtest text
+[1m[34m~                                                                               [4;1H~                                                                               [5;1H~                                                                               [6;1H~                                                                               [7;1H~                                                                               [8;1H~                                                                               [9;1H~                                                                               [10;1H~                                                                               [11;1H~                                                                               [0m[12;1H[1m[7m[No Name] [+]                                                 2,4            All[0m[14;1H[1m[34m~                                                                               [15;1H~                                                                               [16;1H~                                                                               [17;1H~                                                                               [18;1H~                                                                               [19;1H~                                                                               [20;1H~                                                                               [21;1H~                                                                               [22;1H~                                                                               [0m[23;1H[7m[No Name]                                                     0,0-1          All[0m[24;1H[1m-- (insert) SELECT --[0m[24;70H2[2;4H[>5h[>5l[24;70H 2 buffers wiped out[24;20H[K07:35 Executing Test_map_cmdkey_visual_mode()
+[24;70H12  [1m[37m[41mError detected while processing command line..script J:/src2/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_map_cmdkey_visual_mode[16]..command line..[0m
+[23;80H[1m[37m[41ms[24;1Hcript J:/src2/testdir/runtest.vim[696]..function RunTheTest[65]..Test_map_cmdke[0m
+[23;80H[1m[37m[41my[24;1H_visual_mode:[0m
+[33mline   16:[0m
+[1m[37m[41mE605: Exception not caught: very error[0m[24;70H632[0m[H[2J[1;1Hso[30m[47mme short lines 
+of [0mtest text
+[1m[34m~                                                                               [4;1H~                                                                               [5;1H~                                                                               [6;1H~                                                                               [7;1H~                                                                               [8;1H~                                                                               [9;1H~                                                                               [10;1H~                                                                               [11;1H~                                                                               [0m[12;1H[1m[7m[No Name] [+]                                                 2,4            All[0m[14;1H[1m[34m~                                                                               [15;1H~                                                                               [16;1H~                                                                               [17;1H~                                                                               [18;1H~                                                                               [19;1H~                                                                               [20;1H~                                                                               [21;1H~                                                                               [22;1H~                                                                               [0m[23;1H[7m[No Name]                                                     0,0-1          All[0m[24;1H[1m-- (insert) VISUAL --[0m[24;70H2[2;4H[>5h[>5l[24;70H 2 buffers wiped out[24;20H[K07:36 Executing Test_map_cpo_special_keycode()
+[24;1H[K[24;1H:imap x...\k[24;10H[K[24;10H:"imap x\k:"[24;1H[K[24;1H:imap x...<Bslash>k:"imap x<Bslash>k:"07:36 Executing Test_map_ctrl_c_insert()
+07:36 Executing Test_map_ctrl_c_visual()
+[24;1H[K[24;1H:'<,'>[24;2H[K[24;2H$put ='vmap works'07:36 Executing Test_map_cursor()
+1 line less; before #6  0 seconds ago07:37 Executing Test_map_cursor_ctrl_gU()
+/\<foo\> [24;10H[K[24;1H?[24;1H[K[24;1H1 change; before #3  0 seconds ago[24;19H2/\<foo\> [24;11H[K[24;1H?07:37 Executing Test_map_error()
+[1m[37m[41mError detected while processing command line..script J:/src2/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_map_error:[0m
+[33mline    1:[0m
+[1m[37m[41mE474: Invalid argument[0m
+[33mline    2:[0m
+[1m[37m[41mE474: Invalid argument[0m
+[33mline    3:[0m
+[1m[37m[41mE31: No such mapping[0m
+[33mline    4:[0m
+[1m[37m[41mE24: No such abbreviation[0m[24;1H[K[24;1H
+[33mline    6:[0m
+[1m[37m[41mE730: Using a List as a String[0m
+[33mline   10:[0m
+[1m[37m[41mE227: Mapping already exists for ,w[0m
+[33mline   12:[0m
+[1m[37m[41mE225: Global mapping already exists for ,w[0m
+[33mline   17:[0m
+[1m[37m[41mE226: Abbreviation already exists for SP[0m
+[33mline   19:[0m
+[1m[37m[41mE224: Global abbreviation already exists for SP[0m
+[33mline   22:[0m
+[1m[37m[41mE474: Invalid argument[0m
+[33mline   23:[0m
+[1m[37m[41mE474: Invalid argument[0m
+[33mline   24:[0m
+[1m[37m[41mE474: Invalid argument[0m
+[33mline   27:[0m
+[1m[37m[41mE474: Invalid argument[0m
+[33mline   31:[0m
+[1m[37m[41mE121: Undefined variable: abc[24;23H[0m[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq[24;1H[K[24;1H:normal gq
+[33mline   37:[0m
+[1m[37m[41mE192: Recursive use of :normal too deep07:37 Executing Test_map_feedkeys()
+[0m[24;1H[K[24;1H:call feedkeys(".", "in")[24;1H[K[24;1H:call feedkeys(".", "in")07:38 Executing Test_map_langmap()
+07:38 Executing Test_map_listing()
+07:38 Executing Test_map_meta_multibyte()
+07:38 Executing Test_map_meta_quotes()
+07:38 Executing Test_map_recursive()
+[1m[37m[41mError detected while processing command line..script J:/src2/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_map_recursive:[0m
+[33mline    3:[0m
+[1m[37m[41mE223: Recursive mapping07:38 Executing Test_map_rhs_starts_with_lhs()
+07:39 Executing Test_map_script_cmd_finds_func()
+07:39 Executing Test_map_script_cmd_redo()
+[0m[24;70H1 1 1 07:39 Executing Test_map_script_cmd_restore()
+[24;1H[K[24;1H:let g:result = 3+407:39 Executing Test_map_script_cmd_survives_unmap()
+[24;1H[K[24;1H:07:40 Executing Test_map_special()
+2 buffers wiped out07:40 Executing Test_map_super_multibyte()
+07:40 Executing Test_map_super_quotes()
+07:40 Executing Test_map_timeout()
+[24;70Hb[>5h[>5l [>5h[>5l^[[>5h[>5l  07:41 Executing Test_map_timeout_with_timer_interrupt()
+07:41 Executing Test_mapclear_while_listing()
+07:41 Executing Test_mapcomplete()
+[24;1H[K[24;1H:unmap <buf...fer>:"unmap <buffer>:"[24;1H[K[24;1H:unabbr <buf...fer>:"unabbr <buffer>:"[24;1H[K[24;1H:abbr! [34m^A[0m:"abbr! [34m^A[0m:"[24;1H[K[24;1H:map ,...<C-F>:"map ,<C-F>:"07:41 Executing Test_mkvimrc_mapmodes()
+07:42 Executing Test_motionforce_omap()
+[24;1H[K[24;1H:call Select()[24;70H13 [24;1H[K[24;1H:call Select()[24;70H13 [24;1H[K[24;1H:call Select()[24;70H13 [24;1H[K[24;1H:call Select()[24;70H1x13x3   07:42 Executing Test_mouse_drag_insert_map()
+[24;1H[K[24;53H1 07:43 Executing Test_mouse_drag_mapped_start_select()
+1 07:43 Executing Test_mouse_drag_statusline()
+:tabnew07:43 Executing Test_plug_remap()
+2 buffers wiped out07:43 Executing Test_script_local_remap()
+07:44 Executing Test_showcmd_part_map()
+07:44 Executing Test_unmap_simplifiable()
+07:44 Executing Test_using_past_typeahead()
+[24;1H[K[24;1H:set <t_[34m<fb>[0m0>=0:se[24;1H[K[24;1H:set <t_[34m<fb>[0m0>="test_mapping.res" [New][24;20H[K[24;20H[New] 0L, 0B written
+[34m^[[0m[1mExecuted 65 tests[24;47Hin  18.690000 seconds[34m^[[0m[0m"messages" [New][24;18H[K[24;12H[K[24;12H[New] 91L, 5750B written[>5h[0m

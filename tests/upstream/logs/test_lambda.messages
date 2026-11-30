@@ -1,0 +1,40 @@
+
+
+From test_lambda.vim:
+Executed Test_closure_counter()
+Executed Test_closure_error()
+Executed Test_closure_refcount()
+Executed Test_closure_unlet()
+Executed Test_lamba_compiled_linebreak()
+Executed Test_lambda_call_lambda_from_lambda()
+Executed Test_lambda_capture_by_reference()
+Executed Test_lambda_circular_reference()
+Executed Test_lambda_closure_counter()
+Executed Test_lambda_combination()
+Executed Test_lambda_delfunc()
+Executed Test_lambda_do_not_share_local_variable()
+Executed Test_lambda_error()
+Executed Test_lambda_fails()
+Executed Test_lambda_feature()
+Executed Test_lambda_refer_local_variable_from_other_scope()
+Executed Test_lambda_scope()
+Executed Test_lambda_share_scope()
+Executed Test_lambda_side_effect()
+    Skipped
+Executed Test_lambda_vim9cmd_linebreak()
+Executed Test_lambda_with_a_var()
+Executed Test_lambda_with_filter()
+Executed Test_lambda_with_index()
+Executed Test_lambda_with_map()
+Executed Test_lambda_with_partial()
+Executed Test_lambda_with_sort()
+    Skipped
+Executed Test_lambda_with_timer()
+Executed Test_named_function_closure()
+Executed Test_not_lamda()
+Executed 29 tests
+1 FAILED:
+Found errors in Test_lambda_circular_reference():
+Caught exception in Test_lambda_circular_reference(): Vim(call):E342: Out of memory!  (allocating 1031 bytes) @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_lambda_circular_reference, line 9
+SKIPPED Test_lambda_vim9cmd_linebreak(): timers feature missing
+SKIPPED Test_lambda_with_timer(): timers feature missing

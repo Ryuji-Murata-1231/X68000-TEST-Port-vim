@@ -1,0 +1,17 @@
+
+
+From test_filter_cmd.vim:
+Executed Test_filter()                             in   0.120000 seconds
+Executed Test_filter_cmd_completion()              in   0.190000 seconds
+Executed Test_filter_cmd_with_filter()             in   0.110000 seconds
+Executed Test_filter_commands()                    in   0.280000 seconds
+Executed Test_filter_display()                     in   0.090000 seconds
+Executed Test_filter_fails()                       in   0.080000 seconds
+Executed Test_filter_scriptnames()                 in   0.060000 seconds
+Executed 7 tests                         in   2.160000 seconds
+2 FAILED:
+Found errors in Test_filter_cmd_with_filter():
+command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filter_cmd_with_filter line 9: Expected 'a|b' but got '"a|b" '
+Found errors in Test_filter_commands():
+command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filter_commands line 22: Pattern '^\\s*helplang=\\w*$' does not match '  helplang=en   helpfile=W:/runtime/doc/help.txt'
+command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filter_commands line 28: Expected [' 1 /path/vim.c:  '] but got [' 1 W:/path/vim.c:  ']

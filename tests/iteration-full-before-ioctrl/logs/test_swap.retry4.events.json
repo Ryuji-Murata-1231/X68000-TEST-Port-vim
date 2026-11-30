@@ -1,0 +1,60 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_swap_split_win()",
+      "Test_swap_auto_delete()",
+      "Test_swap_recover()",
+      "Test_swap_symlink()",
+      "Test_swapchoice()",
+      "Test_missing_swap_file()",
+      "Test_swap_directory()",
+      "Test_no_swap_file()",
+      "Test_swap_prompt_splitwin()",
+      "Test_preserve()",
+      "Test_missing_dir()",
+      "Test_swapfile_delete()",
+      "Test_swap_recover_ext()",
+      "Test_swap_group()",
+      "Test_swapname()",
+      "Test_swapinfo()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_swapinfo()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_swapinfo()",
+    "skipped": false,
+    "errors": [
+      "command line..script W:/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_swapinfo line 5: Pattern 'Xswapinfo' does not match 'W:/src0/swap/Xswapinf.swp'"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_swapname()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_swapname()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 1,
+    "pending_errors": [],
+    "done": 2,
+    "skipped": [],
+    "errors": [
+      "Found errors in Test_swapinfo():",
+      "command line..script W:/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_swapinfo line 5: Pattern 'Xswapinfo' does not match 'W:/src0/swap/Xswapinf.swp'"
+    ],
+    "event": "finish"
+  }
+]

@@ -1,0 +1,124 @@
+
+
+From test_mksession.vim:
+Executed Test__mksession_arglocal()                in   4.490000 seconds
+Executed Test_altfile()                            in   2.130000 seconds
+Executed Test_mksession()                          in   0.670000 seconds
+Executed Test_mksession_arglist()                  in   1.870000 seconds
+Executed Test_mksession_arglocal_localdir()        in   2.200000 seconds
+Executed Test_mksession_avoid_lambda_options()     in   1.190000 seconds
+Executed Test_mksession_blank_tabs()               in   3.830000 seconds
+Executed Test_mksession_blank_windows()            in   3.520000 seconds
+Executed Test_mksession_buffer_count()             in   2.790000 seconds
+Executed Test_mksession_buffer_order()             in   0.990000 seconds
+Executed Test_mksession_compatible()               in   0.110000 seconds
+Executed Test_mksession_cursor_position()          in   9.160000 seconds
+Executed Test_mksession_foldopt()                  in   0.110000 seconds
+Executed Test_mksession_globals()                  in   0.970000 seconds
+Executed Test_mksession_help_noopt()               in   2.160000 seconds
+Executed Test_mksession_hlsearch()                 in   1.810000 seconds
+Executed Test_mksession_large_winheight()          in   0.050000 seconds
+Executed Test_mksession_lcd_multiple_tabs()        in   2.840000 seconds
+Executed Test_mksession_legacy_expr_mappings()     in   0.050000 seconds
+Executed Test_mksession_localmappings()            in   0.070000 seconds
+Executed Test_mksession_no_balt()                  in   0.970000 seconds
+Executed Test_mksession_no_errmsg()                in   1.250000 seconds
+Executed Test_mksession_one_buffer_two_windows()   in   2.670000 seconds
+Executed Test_mksession_preserve_option_script_version_set_from_script() in   0.060000 seconds
+Executed Test_mksession_preserve_option_script_version_set_manually() in   0.130000 seconds
+    Skipped
+Executed Test_mksession_quote_in_filename()        in   0.060000 seconds
+Executed Test_mksession_resize()                   in   0.590000 seconds
+Executed Test_mksession_rtp()                      in   0.290000 seconds
+Executed Test_mksession_scratch()                  in   1.310000 seconds
+Executed Test_mksession_sesdir()                   in   2.080000 seconds
+Executed Test_mksession_shortmess()                in   1.330000 seconds
+Executed Test_mksession_shortmess_with_A()         in   0.190000 seconds
+Executed Test_mksession_skiprtp()                  in   0.310000 seconds
+    Skipped
+Executed Test_mksession_slash()                    in   0.050000 seconds
+Executed Test_mksession_tcd_multiple_tabs()        in   1.600000 seconds
+Executed Test_mksession_tcd_single_tabs()          in   1.220000 seconds
+    Skipped
+Executed Test_mksession_terminal_default_restore() in   0.220000 seconds
+    Skipped
+Executed Test_mksession_terminal_no_restore_cmdarg() in   0.060000 seconds
+    Skipped
+Executed Test_mksession_terminal_no_restore_func() in   0.040000 seconds
+    Skipped
+Executed Test_mksession_terminal_no_restore_funcarg() in   0.040000 seconds
+    Skipped
+Executed Test_mksession_terminal_no_ssop()         in   0.170000 seconds
+    Skipped
+Executed Test_mksession_terminal_restore_other()   in   0.040000 seconds
+    Skipped
+Executed Test_mksession_terminal_shared_windows()  in   0.060000 seconds
+    Skipped
+Executed Test_mksession_terminal_shell()           in   0.070000 seconds
+    Skipped
+Executed Test_mksession_terminal_shell_command()   in   0.240000 seconds
+Executed Test_mksession_vim9_duplicate_import()    in   3.910000 seconds
+Executed Test_mksession_vim9_expr_mappings()       in   0.060000 seconds
+Executed Test_mksession_vim9_relative_auto_import() in   3.910000 seconds
+Executed Test_mksession_winheight()                in   1.800000 seconds
+Executed Test_mksession_winminheight()             in   0.210000 seconds
+Executed Test_mksession_winminwidth()              in   0.110000 seconds
+    Skipped
+Executed Test_mksession_winpos()                   in   0.030000 seconds
+Executed Test_mksession_with_Ctrl_I_map()          in   1.200000 seconds
+Executed Test_mksession_zero_winheight()           in   0.110000 seconds
+Executed Test_mkview_default_home()                in   0.040000 seconds
+Executed Test_mkview_file()                        in   2.400000 seconds
+Executed Test_mkview_ignore_invalid_folds()        in   0.940000 seconds
+Executed Test_mkview_loadview_jumplist()           in   0.080000 seconds
+Executed Test_mkview_loadview_with_viewdir()       in   0.610000 seconds
+Executed Test_mkview_manual_fold()                 in   2.690000 seconds
+Executed Test_mkview_no_balt()                     in   1.020000 seconds
+Executed Test_mkview_no_file_name()                in   1.750000 seconds
+Executed Test_mkview_open_folds()                  in   1.300000 seconds
+    Skipped
+Executed Test_mkview_terminal_windows()            in   0.060000 seconds
+Executed Test_mkvimrc()                            in   0.250000 seconds
+Executed Test_scrolloff()                          in   1.310000 seconds
+Executed 66 tests                        in  86.900000 seconds
+13 FAILED:
+Found errors in Test_mksession_arglocal_localdir():
+Caught exception in Test_mksession_arglocal_localdir(): Vim(argument):E303: Unable to open swap file for "Xb.txt", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_mksession_arglocal_localdir, line 29
+Found errors in Test_mksession_large_winheight():
+Caught exception in Test_mksession_large_winheight(): Vim(mksession):E190: Cannot open "Xtest_mks_winheight.out" for writing @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_mksession_large_winheight, line 3
+Found errors in Test_mksession_legacy_expr_mappings():
+Caught exception in Test_mksession_legacy_expr_mappings(): Vim(call):E482: Can't create file E:/X68_DEV/projects/vim/t/src0/testdir/rtdir/pack/test/opt/dummy/plugin/dummy.vim @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_mksession_legacy_expr_mappings, line 15
+Found errors in Test_mksession_localmappings():
+Caught exception in Test_mksession_localmappings(): Vim(mksession):E190: Cannot open "XSession_mapping_local_&" for writing @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_mksession_localmappings, line 28
+Found errors in Test_mksession_preserve_option_script_version_set_from_script():
+Caught exception in Test_mksession_preserve_option_script_version_set_from_script(): Vim(call):E482: Can't create file E:/X68_DEV/projects/vim/t/src0/testdir/rtdir/pack/test/opt/test_option_script_version/ftplugin/vim9test_lang.vim @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_mksession_preserve_option_script_version_set_from_script, line 31
+Found errors in Test_mksession_sesdir():
+Caught exception in Test_mksession_sesdir(): Vim(setlocal):E303: Unable to open swap file for "[No Name]", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_mksession_sesdir[10]..script E:/X68_DEV/projects/vim/t/src0/testdir/Xproj/Xtest_mks2.out, line 150
+Found errors in Test_mksession_tcd_multiple_tabs():
+Caught exception in Test_mksession_tcd_multiple_tabs(): Vim(setlocal):E303: Unable to open swap file for "[No Name]", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_mksession_tcd_multiple_tabs[26]..script E:/X68_DEV/projects/vim/t/src0/testdir/Xtopdir/Xwindir1/Xtest_mks.out, line 172
+Found errors in Test_mksession_tcd_single_tabs():
+Caught exception in Test_mksession_tcd_single_tabs(): Vim(setlocal):E303: Unable to open swap file for "[No Name]", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_mksession_tcd_single_tabs[15]..script E:/X68_DEV/projects/vim/t/src0/testdir/Xtopdir2/Xtest_tcd_single, line 155
+Found errors in Test_mksession_vim9_expr_mappings():
+Caught exception in Test_mksession_vim9_expr_mappings(): Vim(call):E482: Can't create file E:/X68_DEV/projects/vim/t/src0/testdir/rtdir/pack/test/opt/dummy9/plugin/dummy9.vim @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_mksession_vim9_expr_mappings, line 13
+Found errors in Test_mksession_winminheight():
+command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_mksession_winminheight line 24: Expected 3 but got 1
+Caught exception in Test_mksession_winminheight(): Vim(tabclose):E784: Cannot close last tab page @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_mksession_winminheight, line 26
+Found errors in Test_mkview_file():
+command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_mkview_file line 17: Expected [0, 1497, 1, 0] but got [0, 1497, 17, 0]
+Found errors in Test_mkview_loadview_jumplist():
+Caught exception in Test_mkview_loadview_jumplist(): Vim(mkview):E190: Cannot open "Xviewdir/E=-=+X68_DEV=+projects=+vim=+t=+src0=+testdir=+Xfile1=" for writing @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_mkview_loadview_jumplist[11]..BufWinLeave Autocommands for "*"
+Found errors in Test_mkview_loadview_with_viewdir():
+Caught exception in Test_mkview_loadview_with_viewdir(): Vim(mkview):E190: Cannot open "Xviewdir/E=-=+X68_DEV=+projects=+vim=+t=+runtime=+doc=+starting.txt=1.vim" for writing @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_mkview_loadview_with_viewdir, line 8
+SKIPPED Test_mksession_quote_in_filename(): only works on Unix
+SKIPPED Test_mksession_slash(): cannot use backslash in file name
+SKIPPED Test_mksession_terminal_default_restore(): terminal feature missing
+SKIPPED Test_mksession_terminal_no_restore_cmdarg(): terminal feature missing
+SKIPPED Test_mksession_terminal_no_restore_func(): terminal feature missing
+SKIPPED Test_mksession_terminal_no_restore_funcarg(): terminal feature missing
+SKIPPED Test_mksession_terminal_no_ssop(): terminal feature missing
+SKIPPED Test_mksession_terminal_restore_other(): terminal feature missing
+SKIPPED Test_mksession_terminal_shared_windows(): terminal feature missing
+SKIPPED Test_mksession_terminal_shell(): terminal feature missing
+SKIPPED Test_mksession_terminal_shell_command(): terminal feature missing
+SKIPPED Test_mksession_winpos(): only works in the GUI
+SKIPPED Test_mkview_terminal_windows(): terminal feature missing

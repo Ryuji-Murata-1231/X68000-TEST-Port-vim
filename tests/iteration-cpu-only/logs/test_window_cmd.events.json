@@ -1,0 +1,814 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_wincmd_errors()",
+      "Test_new_help_window_on_error()",
+      "Test_window_jump()",
+      "Test_relative_cursor_position_after_move_and_resize()",
+      "Test_abort_in_wincmd_f()",
+      "Test_split_cmds_with_no_room()",
+      "Test_splitkeep_screen_cursor_pos()",
+      "Test_window_split_edit_bufnr()",
+      "Test_visual_cleared_after_window_split()",
+      "Test_window_cmd_ls0_with_split()",
+      "Test_window_w_locked_bypass()",
+      "Test_window_colon_command()",
+      "Test_relative_cursor_position_after_resize()",
+      "Test_window_cmd_wincmd_gf()",
+      "Test_window_height()",
+      "Test_cmdheight_not_changed()",
+      "Test_splitmove_flatten_frame()",
+      "Test_window_newtab()",
+      "Test_winnr()",
+      "Test_relative_cursor_position_in_one_line_window()",
+      "Test_close_dest_window()",
+      "Test_winfixsize_close_non_leaf_frame()",
+      "Test_winfixheight_resize_wmh_zero()",
+      "Test_wincmd_equal()",
+      "Test_window_width()",
+      "Test_window_alloc_failure()",
+      "Test_splitkeep_skipcol()",
+      "Test_window_rotate()",
+      "Test_winrestcmd()",
+      "Test_next_split_all()",
+      "Test_winfixheight_split_only_window()",
+      "Test_splitkeep_line()",
+      "Test_splitkeep_status()",
+      "Test_win_equal_last_status()",
+      "Test_window_jump_tag()",
+      "Test_window_split_no_room()",
+      "Test_window_minimal_size()",
+      "Test_window_width_adjust()",
+      "Test_splitkeep_phantom_jump()",
+      "Test_window_cmd_ls0_split_scrolling()",
+      "Test_window_cmd_cmdwin_with_vsp()",
+      "Test_win_screenpos()",
+      "Test_aucmd_win_scroll_multibyte()",
+      "Test_splitkeep_screen_smoothscroll()",
+      "Test_window_goto_neighbor()",
+      "Test_splitkeep_cmdwin_cursor_position()",
+      "Test_window_contents()",
+      "Test_win_move_statusline()",
+      "Test_splitkeep_cursor()",
+      "Test_window_height_adjust_nested_winfixheight()",
+      "Test_window_width_adjust_nested_winfixwidth()",
+      "Test_win_splitmove()",
+      "Test_window_resize()",
+      "Test_split_cmd()",
+      "Test_equalalways_on_open()",
+      "Test_winfixsize_positions()",
+      "Test_window_vertical_split()",
+      "Test_splitkeep_callback()",
+      "Test_window_exchange()",
+      "Test_equalalways_on_close()",
+      "Test_winfixsize_vsep_statusline()",
+      "Test_insert_cleared_on_switch_to_term()",
+      "Test_window_quit()",
+      "Test_laststatus_vsplit_row_height_mixed_stlo_reversed()",
+      "Test_split_noscroll()",
+      "Test_winrestview()",
+      "Test_autocmd_window_force_room()",
+      "Test_win_gotoid_splitmove_textlock_cmdwin()",
+      "Test_splitkeep_options()",
+      "Test_wincmd_fails()",
+      "Test_resize_from_another_tabpage()",
+      "Test_splitkeep_cmdheight()",
+      "Test_access_freed_mem()",
+      "Test_relative_cursor_second_line_after_resize()",
+      "Test_laststatus_vsplit_row_height_mixed_stlo()",
+      "Test_win_move_separator()",
+      "Test_window_prevwin()",
+      "Test_window_horizontal_split()",
+      "Test_window_split_edit_alternate()",
+      "Test_laststatus_vsplit_row_height()",
+      "Test_winpos_errors()",
+      "Test_window_only()",
+      "Test_splitkeep_misc()",
+      "Test_splitkeep_fold()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_abort_in_wincmd_f()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_abort_in_wincmd_f()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_abort_in_wincmd_f(): Vim(wincmd):E447: Can't find file \"test_f.txt\" in path @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_abort_in_wincmd_f, line 16"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_access_freed_mem()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_access_freed_mem()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_aucmd_win_scroll_multibyte()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_aucmd_win_scroll_multibyte()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_autocmd_window_force_room()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_autocmd_window_force_room()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_close_dest_window()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_close_dest_window()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_cmdheight_not_changed()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_cmdheight_not_changed()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_equalalways_on_close()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_equalalways_on_close()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_equalalways_on_open()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_equalalways_on_open()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_insert_cleared_on_switch_to_term()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_insert_cleared_on_switch_to_term(): terminal feature missing",
+    "test": "Test_insert_cleared_on_switch_to_term()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_laststatus_vsplit_row_height()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_laststatus_vsplit_row_height(): cannot make screendumps",
+    "test": "Test_laststatus_vsplit_row_height()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_laststatus_vsplit_row_height_mixed_stlo()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_laststatus_vsplit_row_height_mixed_stlo(): cannot make screendumps",
+    "test": "Test_laststatus_vsplit_row_height_mixed_stlo()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_laststatus_vsplit_row_height_mixed_stlo_reversed()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_laststatus_vsplit_row_height_mixed_stlo_reversed(): cannot make screendumps",
+    "test": "Test_laststatus_vsplit_row_height_mixed_stlo_reversed()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_new_help_window_on_error()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_new_help_window_on_error()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_new_help_window_on_error(): Vim(normal):E486: Pattern not found: CTRL-@ @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_new_help_window_on_error, line 2"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_next_split_all()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_next_split_all()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_relative_cursor_position_after_move_and_resize()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_relative_cursor_position_after_move_and_resize()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_relative_cursor_position_after_resize()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_relative_cursor_position_after_resize()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_relative_cursor_position_in_one_line_window()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_relative_cursor_position_in_one_line_window()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_relative_cursor_second_line_after_resize()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_relative_cursor_second_line_after_resize()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_resize_from_another_tabpage()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_resize_from_another_tabpage(): cannot make screendumps",
+    "test": "Test_resize_from_another_tabpage()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_split_cmd()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_split_cmd()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_split_cmds_with_no_room()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_split_cmds_with_no_room()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_split_cmds_with_no_room[1]..Run_noroom_for_newwindow_test line 36: Expected 'E36:' but got 'E345: Can''t find file \"runtest.vim\" in path': sfind runtest.vim",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_split_cmds_with_no_room[1]..Run_noroom_for_newwindow_test line 40: command did not fail: help",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_split_cmds_with_no_room[1]..Run_noroom_for_newwindow_test line 41: Expected 'E36:' but got 'E480: No match: window': helpgrep window",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_split_cmds_with_no_room[1]..Run_noroom_for_newwindow_test line 67: Expected 'E36:' but got 'E447: Can''t find file \"Xnorfile1\" in path': call feedkeys(\"gg\\<C-W>f\", \"xt\")",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_split_cmds_with_no_room[1]..Run_noroom_for_newwindow_test line 77: Expected 'E36:' but got 'E433: No tags file': stag second",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_split_cmds_with_no_room[1]..Run_noroom_for_newwindow_test line 78: Expected 'E36:' but got 'E433: No tags file': call feedkeys(\":\" .. dir .. \"stselect second\\n1\\n\", \"xt\")",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_split_cmds_with_no_room[1]..Run_noroom_for_newwindow_test line 79: Expected 'E36:' but got 'E433: No tags file': stjump second",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_split_cmds_with_no_room[1]..Run_noroom_for_newwindow_test line 80: Expected 'E36:' but got 'E433: No tags file': ptag second",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_split_cmds_with_no_room[2]..Run_noroom_for_newwindow_test line 36: Expected 'E36:' but got 'E345: Can''t find file \"runtest.vim\" in path': vert sfind runtest.vim",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_split_cmds_with_no_room[2]..Run_noroom_for_newwindow_test line 40: command did not fail: vert help",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_split_cmds_with_no_room[2]..Run_noroom_for_newwindow_test line 41: Expected 'E36:' but got 'E480: No match: window': vert helpgrep window",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_split_cmds_with_no_room[2]..Run_noroom_for_newwindow_test line 77: Expected 'E36:' but got 'E433: No tags file': vert stag second",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_split_cmds_with_no_room[2]..Run_noroom_for_newwindow_test line 78: Expected 'E36:' but got 'E433: No tags file': call feedkeys(\":\" .. dir .. \"stselect second\\n1\\n\", \"xt\")",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_split_cmds_with_no_room[2]..Run_noroom_for_newwindow_test line 79: Expected 'E36:' but got 'E433: No tags file': vert stjump second",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_split_cmds_with_no_room[2]..Run_noroom_for_newwindow_test line 80: Expected 'E36:' but got 'E433: No tags file': vert ptag second"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_split_noscroll()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_split_noscroll()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_splitkeep_callback()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_splitkeep_callback(): cannot make screendumps",
+    "test": "Test_splitkeep_callback()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_splitkeep_cmdheight()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_splitkeep_cmdheight()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_splitkeep_cmdwin_cursor_position()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_splitkeep_cmdwin_cursor_position()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_splitkeep_cursor()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_splitkeep_cursor(): cannot make screendumps",
+    "test": "Test_splitkeep_cursor()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_splitkeep_fold()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_splitkeep_fold(): cannot make screendumps",
+    "test": "Test_splitkeep_fold()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_splitkeep_line()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_splitkeep_line(): cannot make screendumps",
+    "test": "Test_splitkeep_line()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_splitkeep_misc()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_splitkeep_misc()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_splitkeep_misc(): Vim(close):E37: No write since last change (add ! to override) @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_splitkeep_misc, line 22"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_splitkeep_options()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_splitkeep_phantom_jump()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_splitkeep_phantom_jump line 19: Expected 4 but got 3",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_splitkeep_phantom_jump line 22: Expected [0, 6, 1, 0, 1] but got [0, 7, 1, 0, 1]"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_splitkeep_screen_cursor_pos()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_splitkeep_screen_cursor_pos()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_splitkeep_screen_smoothscroll()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_splitkeep_screen_smoothscroll()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_splitkeep_skipcol()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_splitkeep_skipcol(): cannot make screendumps",
+    "test": "Test_splitkeep_skipcol()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_splitkeep_status()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_splitkeep_status(): cannot make screendumps",
+    "test": "Test_splitkeep_status()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_splitmove_flatten_frame()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_splitmove_flatten_frame()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_visual_cleared_after_window_split()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_visual_cleared_after_window_split()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_win_equal_last_status()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_win_equal_last_status()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_win_gotoid_splitmove_textlock_cmdwin()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_win_gotoid_splitmove_textlock_cmdwin()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_win_move_separator()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_win_move_separator()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_win_move_statusline()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_win_move_statusline()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_win_screenpos()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_win_screenpos()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_win_splitmove()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_win_splitmove()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_wincmd_equal()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_wincmd_equal()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_wincmd_errors()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_wincmd_errors()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_wincmd_fails()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_wincmd_fails()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_window_alloc_failure()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_window_alloc_failure()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_window_cmd_cmdwin_with_vsp()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_window_cmd_cmdwin_with_vsp()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_window_cmd_ls0_split_scrolling()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_window_cmd_ls0_split_scrolling(): cannot run Vim in a terminal window",
+    "test": "Test_window_cmd_ls0_split_scrolling()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_window_cmd_ls0_with_split()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_window_cmd_ls0_with_split()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_window_cmd_wincmd_gf()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_window_cmd_wincmd_gf()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_window_cmd_wincmd_gf(): Vim(wincmd):E447: Can't find file \"test_gf.txt\" in path @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_window_cmd_wincmd_gf, line 18"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_window_colon_command()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_window_colon_command()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_window_contents()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_window_contents()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_window_contents line 15: Expected 50 but got 44",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_window_contents line 22: Expected 59 but got 53",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_window_contents line 23: Expected '59 ' but got '53 '"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_window_exchange()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_window_exchange()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_window_goto_neighbor()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_window_goto_neighbor()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_window_height()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_window_height()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_window_height(): Vim(split):E36: Not enough room @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_window_height, line 27"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_window_height_adjust_nested_winfixheight()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_window_height_adjust_nested_winfixheight()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_window_horizontal_split()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_window_horizontal_split()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_window_jump()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_window_jump()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_window_jump_tag()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_window_jump_tag()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_window_jump_tag(): Vim:E486: Pattern not found: Kuwasha @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_window_jump_tag, line 4"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_window_minimal_size()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_window_minimal_size()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_window_newtab()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_window_newtab()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_window_only()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_window_only()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_window_prevwin()",
+    "event": "begin"
+  }
+]

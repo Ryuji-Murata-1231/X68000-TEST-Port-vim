@@ -1,0 +1,953 @@
+[0m[H[2J[>5l[31;1H"test_options.vim" [unix] 3397L, 110558BExecuting Test_000_term_option_verbose()
+[>5h[0m[H[2J[31;1H[0m[0m[H[2JExecuting Test_VIM_POSIX()
+[31;1H[0m[31;1HExecuting Test_backupskip()
+[31;1H[31;1HExecuting Test_binary_depending_options()
+[31;1H[31;1HExecuting Test_buf_copy_winopt()
+Executing Test_buftype()
+[>5l[31;1H[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_buftype:[0m
+line    4:
+[7mE382: Cannot write, 'buftype' option is set[0m
+line    9:
+[7mE13: File exists (add ! to override)[0m
+[7mE13: File exists (add ! to override)[0m
+[7mE13: File exists (add ! to override)[0m
+[7mE13: File exists (add ! to override)[0m
+[7mE13: File exists (add ! to override)[0m
+[7mE13: File exists (add ! to override)[0m
+[7mE13: File exists (add ! to override)[0m
+[7mE13: File exists (add ! to override)[0m
+[7mE13: File exists (add ! to override)Executing Test_cinkeys()
+Executing Test_comma_option_key_value()
+Executing Test_complete()
+[0m
+2 buffers wiped out[7mPattern not found[0m[31;18H[K[1;1H[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_complete:[0m
+line    6:
+[7mE535: Illegal character after <i>: complete=ix[0m
+line    7:
+[7mE539: Illegal character <x>: complete=x[0m
+line    8:
+[7mE535: Illegal character after <.>: complete=..[0m
+line   10:
+[7mE535: Illegal character after <^>: complete=i^-10[0m
+line   11:
+[7mE535: Illegal character after <^>: complete=i^x[0m
+line   12:
+[7mE535: Illegal character after <^>: complete=k^2,t^-1,s^[0m
+line   13:
+[7mE535: Illegal character after <^>: complete=t^-1[0m
+line   14:
+[7mE535: Illegal character after <^>: complete=kfoo^foo2[0m
+line   15:
+[7mE535: Illegal character after <^>: complete=kfoo^[0m
+line   16:
+[7mE535: Illegal character after <^>: complete=.^[0m
+Executing Test_copy_context()
+"Xsomebuf" [New]Executing Test_debug_option()
+[0m[H[2J[2;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m[31;79H0,0-1[31;93HAll[10;40HVIM - Vi IMproved[12;41Hversion 9.2.1428[13;37Hby Bram Moolenaar et al.[14;27HVim is open source and freely distributable[16;34HHelp poor children in Uganda![17;26Htype  :help Kuwasha<Enter>    for information[19;26Htype  :q<Enter>[19;56Hto exit[20;26Htype  :help<Enter>  or  <F1>  for on-line help[21;26Htype  :help version9<Enter>   for version info[>5h[1;1H[>5l[31;1HType  :qa  and press <Enter> to exit Vim[31;79H[KExecuting Test_default_keyprotocol()
+Executing Test_delcombine()
+Executing Test_dictionary()
+[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_debug_option:[0m
+line    4:
+[7mBeep![0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_dictionary[1]..Check_dir_option:[0m
+line   10:
+[7mE474: Invalid argument: dictionary=/not&there[0m
+line   11:
+[7mE474: Invalid argument: dictionary=/not>there[0m
+line   12:
+[7mE474: Invalid argument: dictionary=/not.*thereExecuting Test_endoffile_default()
+[0m[>5h[31;1HExecuting Test_filetype_valid()
+[31;1H
+[>5l[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_filetype_valid:[0m
+line    6:
+[7mE474: Invalid argument: ft=wrong;name[0m
+line    7:
+[7mE474: Invalid argument: ft=wrong\\name[0m
+line    8:
+[7mE474: Invalid argument: ft=wrong|name[0m
+line    9:
+[7mE474: Invalid argument: ft=wrong/name[0m
+line   10:
+[7mE474: Invalid argument: ft=wrong^@nameExecuting Test_formatexpr_insecure_copied_to_new_buffer()
+Executing Test_includeexpr_insecure_copied_to_new_buffer()
+Executing Test_insecure_flag_copied_to_new_buffer_indentexpr()
+Executing Test_insecure_flag_not_cleared_by_other_buffer_complete()
+Executing Test_isfname()
+[0m2 buffers wiped out[31;20H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_isfname:[0m
+line    7:
+[7mE474: Invalid argument: isfname+=ሴExecuting Test_isfname_with_options()
+Executing Test_keymap_valid()
+Executing Test_keywordprg_empty()
+Executing Test_local_scrolloff()
+Executing Test_local_scrolloffpad()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_local_scrolloffpad:[0m
+line   30:
+[7mE474: Invalid argument: sop=-2[0m
+line   33:
+[7mE521: Number required after =: sop=fooExecuting Test_opt_cdhome()
+Executing Test_opt_cmdheight()
+[0m[2;1H[K[3;1H[K[4;1H[K[5;1H[K[6;1H[K[7;1H[K[8;1H[K[9;1H[K[10;1H[K[11;1H[K[12;1H[K[13;1H[K[14;1H[K[15;1H[K[16;1H[K[17;1H[K[18;1H[K[19;1H[K[20;1H[K[21;1H[K[22;1H[K[23;1H[K[24;1H[K[25;1H[K[26;1H[K[27;1H[K[28;1H[K[29;1H[K[30;1H[K[31;1H[K[5;1H2 buffers wiped outExecuting Test_opt_control_char()
+Executing Test_opt_default()
+Executing Test_opt_default_cdpath()
+[31;20H[>5h[31;20HExecuting Test_opt_errorbells()
+Executing Test_opt_reset_scroll()
+Executing Test_opt_sandbox()
+[31;1H
+[>5l[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_opt_errorbells:[0m
+line    2:
+[7mE486: Pattern not found: a1b2[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_opt_sandbox:[0m
+line    2:
+[7mE48: Not allowed in sandbox: backupdir?[0m
+line    3:
+[7mE48: Not allowed in sandbox[0m
+line    2:
+[7mE48: Not allowed in sandbox: cdpath?[0m
+line    3:
+[7mE48: Not allowed in sandbox[0m
+line    2:
+[7mE48: Not allowed in sandbox: exrc?[0m
+line    3:
+[7mE48: Not allowed in sandbox[0m
+line    2:
+[7mE48: Not allowed in sandbox: findfunc?[0m
+line    3:
+[7mE48: Not allowed in sandbox[0m
+line    2:
+[7mE48: Not allowed in sandbox: tagsecure?[0m
+line    3:
+[7mE48: Not allowed in sandbox[0m
+line    5:
+[7mE48: Not allowed in sandboxExecuting Test_opt_scrolljump()
+Executing Test_opt_set_keycode()
+[0m
+Sorry, help file "$VIMRUNTIME/doc/help.txt" not found
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_opt_set_keycode:[0m
+line    1:
+[7mE474: Invalid argument: <t_k1=l[0m
+line    2:
+[7mE474: Invalid argument: <Home=lExecuting Test_opt_winminheight()
+[0m
+Already only one window
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_opt_winminheight:[0m
+line    3:
+[7mE36: Not enough roomExecuting Test_opt_winminheight_term()
+Executing Test_opt_winminheight_term_tabs()
+Executing Test_opt_winminwidth()
+[0m
+Already only one window
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_opt_winminwidth:[0m
+line    3:
+[7mE36: Not enough roomExecuting Test_options_command()
+[0m"option-window" [New]Executing Test_paste_depending_options()
+[>5h[31;1HExecuting Test_pastetoggle()
+[31;1HExecuting Test_path_keep_commas()
+Executing Test_path_too_long()
+
+[>5l[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_path_too_long:[0m
+line    2:
+[7mE854: Path too long for completion[0m
+[7mE345: Can't find file "x" in pathExecuting Test_renderoptions()
+Executing Test_rightleftcmd()
+Executing Test_set_all()
+Executing Test_set_all_one_column()
+Executing Test_set_boolean_global_local_option()
+Executing Test_set_boolean_option()
+Executing Test_set_boolean_option_errors()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_set_boolean_option_errors:[0m
+line    2:
+[7mE474: Invalid argument: number=[0m
+line    3:
+[7mE474: Invalid argument: number=[0m
+line    4:
+[7mE474: Invalid argument: number=[0m
+line    5:
+[7mE474: Invalid argument: number=1[0m
+line    6:
+[7mE474: Invalid argument: number=1[0m
+line    7:
+[7mE474: Invalid argument: number=1[0m
+line   10:
+[7mE474: Invalid argument: number:[0m
+line   11:
+[7mE474: Invalid argument: number:[0m
+line   12:
+[7mE474: Invalid argument: number:[0m
+line   13:
+[7mE474: Invalid argument: number:1[0m
+line   14:
+[7mE474: Invalid argument: number:1[0m
+line   15:
+[7mE474: Invalid argument: number:1[0m
+line   18:
+[7mE474: Invalid argument: number+=1[0m
+line   19:
+[7mE474: Invalid argument: number+=1[0m
+line   20:
+[7mE474: Invalid argument: number+=1[0m
+line   23:
+[7mE474: Invalid argument: number^=1[0m
+line   24:
+[7mE474: Invalid argument: number^=1[0m
+line   25:
+[7mE474: Invalid argument: number^=1[0m
+line   28:
+[7mE474: Invalid argument: number-=1[0m
+line   29:
+[7mE474: Invalid argument: number-=1[0m
+line   30:
+[7mE474: Invalid argument: number-=1[0m
+line   33:
+[7mE488: Trailing characters: number!![0m
+line   34:
+[7mE488: Trailing characters: number!![0m
+line   35:
+[7mE488: Trailing characters: number!![0m
+line   36:
+[7mE488: Trailing characters: number??[0m
+line   37:
+[7mE488: Trailing characters: number??[0m
+line   38:
+[7mE488: Trailing characters: number??[0m
+line   39:
+[7mE488: Trailing characters: number&&[0m
+line   40:
+[7mE488: Trailing characters: number&&[0m
+line   41:
+[7mE488: Trailing characters: number&&[0m
+line   42:
+[7mE488: Trailing characters: number<<[0m
+line   43:
+[7mE488: Trailing characters: number<<[0m
+line   44:
+[7mE488: Trailing characters: number<<[0m
+line   45:
+[7mE488: Trailing characters: number@[0m
+line   46:
+[7mE488: Trailing characters: number@[0m
+line   47:
+[7mE488: Trailing characters: number@[0m
+line   50:
+[7mE521: Number required: &number = 'xxx'Executing Test_set_completion()
+[0m[11;1H[K[12;1H[K[13;1H[K[14;1H[K[15;1H[K[16;1H[K[17;1H[K[18;1H[K[19;1H[K[20;1H[K[21;1H[K[22;1H[K[23;1H[K[24;1H[K[25;1H[K[26;1H[K[27;1H[K[28;1H[K[29;1H[K[30;1H[K[31;1H[K[11;1H:set di...ctionary diff diffanchors diffexpr diffopt digraph directory display:"set dictionary diff diffanchors diffexpr diffopt digraph directory display:"[11;1H[K[11;1H:setlocal di...ctionary diff diffanchors diffexpr diffopt digraph directory display:"setlocal dictionary diff diffanchors diffexpr diffopt digraph directory display:"[11;1H[K[11;1H:setglobal di...ctionary diff diffanchors diffexpr diffopt digraph directory display:"setglobal dictionary diff diffanchors diffexpr diffopt digraph directory display:"[11;1H[K[11;1H:set nodi...ff nodigraph:"set nodiff nodigraph:"[11;1H[K[11;1H:set invdi...ff invdigraph:"set invdiff invdigraph:"[11;1H[K[11;1H:set noinv...[11;11H[K[11;11H:"set noinv:"[11;1H[K[11;1H:set ts...abstop tagsecure termsync thesaurus thesaurusfunc ttyscroll:"set tabstop tagsecure termsync thesaurus thesaurusfunc ttyscroll:"[11;1H[K[11;1H:set suffixes=...bak,~,.o,.h,.info,.swp,.obj:"set suffixes=.bak,~,.o,.h,.info,.swp,.obj:"[11;1H[K[11;1H:set suffixes:...bak,~,.o,.h,.info,.swp,.obj:"set suffixes:.bak,~,.o,.h,.info,.swp,.obj:"[11;1H[K[11;1H:set <H...elp> <Home>:"set <Help> <Home>:"[11;1H[K[11;1H:set <B...ackSpace> <Bar> <BS> <Bslash>:"set <BackSpace> <Bar> <BS> <Bslash>:"[11;1H[K[11;1H:set <ScrollWheel...Down> <ScrollWheelLeft> <ScrollWheelRight> <ScrollWheelUp>:"set <ScrollWheelDown> <ScrollWheelLeft> <ScrollWheelRight> <ScrollWheelUp>:"[11;1H[K[11;1H:set t_A...B t_AF t_AU t_AL:"set t_AB t_AF t_AU t_AL:"[11;1H[K[11;1H:set <t_afoo>=^A
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/work[13;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_set_completion:[0m
+line   47:
+[7mE474: Invalid argument: <t_afoo>=^A[0m[11;1H[K[12;1H[K[13;1H[K[14;1H[K[15;1H[K[11;1H:set cdpath=./...crash/ ./dumps/ ./python2/ ./python3/ ./pythonx/ ./python_after/ ./python_before/
+./pyxfile/ ./ru_RU/ ./samples/ ./sautest/ ./testluaplugin/ ./util/ ./Xcopydir1/ ./Xdir\\\ ~\\\ d[13;1Hir/ ./Xdir1/ ./Xdir2/ ./Xdir3/ ./XdirCpoD/ ./Xeditdir/ ./XfakeHOME/ ./Xrecdel/ ./Xrecdir3/ ./Xre[14;1Hcdir4/[11;2H"set cdpath=./crash/ ./dumps/ ./python2/ ./python3/ ./pythonx/ ./python_after/ ./python_before/[12;1H ./pyxfile/ ./ru_RU/ ./samples/ ./sautest/ ./testluaplugin/ ./util/ ./Xcopydir1/ ./Xdir\\\ ~\\\ [13;1Hdir/ ./Xdir1/ ./Xdir2/ ./Xdir3/ ./XdirCpoD/ ./Xeditdir/ ./XfakeHOME/ ./Xrecdel/ ./Xrecdir3/ ./Xr[14;1Hecdir4/[11;3H[11;1H[K[12;2H[K[13;1H[K[14;1H[K[11;1H:set tags=./...AGENTS.md ./AGENTS_AREAS.md ./commondumps.vim ./crash/ ./dotest.in ./dumps/ ./events[12;1H.jsonl ./keycode_check.json ./keycode_check.vim ./lsan-suppress.txt ./Makefile ./Make_all.mak ./[13;1HMake_amiga.mak ./Make_dos.mak ./Make_ming.mak ./Make_mvc.mak ./Make_vms.mms ./portinit.vim ./pyt[14;1Hhon2/ ./python3/ ./pythonx/ ./python_after/ ./python_before/ ./pyxfile/ ./README.txt ./runtest.v[15;1Him ./ru_RU/ ./samples/ ./sautest/ ./Sessionx.vim ./silent.wav ./test.ok ./test10.in ./test10.ok
+./test20.in ./test20.ok ./test21.in ./test21.ok ./test22.in ./test22.ok ./test23.in ./test23.ok
+./test24.in ./test24.ok ./test25.in ./test25.ok ./test26.in ./test26.ok ./test27.in ./test27.ok
+./test28.in ./test28.ok ./test29.in ./test29.ok ./test77a.com ./test77a.in ./test77a.ok ./testlu[19;1Haplugin/ ./test_alot.vim ./test_alot_latin.vim ./test_alot_utf8.vim ./test_arabic.res ./test_ara[20;1Hbic.vim ./test_arglist.vim ./test_assert.vim ./test_autochdir.vim ./test_autocmd.vim ./test_auto[21;1Hload.vim ./test_backspace_opt.vim ./test_backup.vim ./test_balloon.res ./test_balloon.vim ./test[22;1H_balloon_gui.vim ./test_behave.vim ./test_bench_regexp.vim ./test_blob.vim ./test_blockedit.vim
+./test_breakindent.vim ./test_buffer.vim ./test_bufline.vim ./test_bufwintabinfo.vim ./test_cd.v[24;1Him ./test_cdo.vim ./test_changedtick.vim ./test_changelist.vim ./test_channel.py ./test_channel.[25;1Hvim ./test_channel_6.py ./test_channel_dap.py ./test_channel_lsp.py ./test_channel_pipe.py ./tes[26;1Ht_channel_unix.py ./test_channel_write.py ./test_charsearch.vim ./test_checkpath.vim ./test_cind[27;1Hent.vim ./test_cjk_linebreak.vim ./test_clientserver.vim ./test_clipmethod.vim ./test_close_coun[28;1Ht.vim ./test_cmdline.vim ./test_cmdmods.vim ./test_cmdwin.vim ./test_cmd_lists.vim ./test_codest[29;1Hyle.vim ./test_command_count.vim ./test_comments.vim ./test_comparators.vim ./test_compiler.vim
+./test_conceal.vim ./test_const.vim ./test_cpoptions.vim ./test_crash.vim ./test_crypt.vim ./tes[31;1Ht_cscope.vim ./test_cursorline.vim ./test_cursor_func.vim ./test_curswant.vim ./test_debugger.v
+[30;96Hi[31;1Hm ./test_delete.vim ./test_diffmode.vim ./test_digraph.vim ./test_display.vim ./test_edit.vim .
+[30;96H/[31;1Htest_environ.vim ./test_erasebackword.vim ./test_escaped_glob.vim ./test_eval_stuff.vim ./test_
+[30;96He[31;1Hxcmd.vim ./test_execute_func.vim ./test_exec_while_if.vim ./test_exists.vim ./test_exit.vim ./t
+[30;96He[31;1Hst_expand.vim ./test_expand_func.vim ./test_expr.vim ./test_expr_utf8.vim ./test_ex_delete.vim
+[30;96H.[31;1H/test_ex_equal.vim ./test_ex_mode.vim ./test_ex_undo.res ./test_ex_undo.vim ./test_ex_z.vim ./t
+[30;96He[31;1Hst_filechanged.vim ./test_filecopy.vim ./test_fileformat.vim ./test_filetype.vim ./test_file_pe
+[30;96Hr[31;1Hm.vim ./test_file_size.vim ./test_filter_cmd.vim ./test_filter_map.vim ./test_findfile.vim ./te
+[30;96Hs[31;1Ht_find_complete.vim ./test_fixeol.vim ./test_flatten.res ./test_flatten.vim ./test_float_func.v
+[30;96Hi[31;1Hm ./test_fnameescape.vim ./test_fnamemodify.vim ./test_fold.vim ./test_format.vim ./test_functi
+[30;96Ho[31;1Hns.vim ./test_ga.res ./test_ga.vim ./test_getcwd.vim ./test_gettext.vim ./test_gettext_make.vim[1;2H"set tags=./AGENTS.md ./AGENTS_AREAS.md ./commondumps.vim ./crash/ ./dotest.in ./dumps/ ./event[2;1Hs.jsonl ./keycode_check.json ./keycode_check.vim ./lsan-suppress.txt ./Makefile ./Make_all.mak .[3;1H/Make_amiga.mak ./Make_dos.mak ./Make_ming.mak ./Make_mvc.mak ./Make_vms.mms ./portinit.vim ./py[4;1Hthon2/ ./python3/ ./pythonx/ ./python_after/ ./python_before/ ./pyxfile/ ./README.txt ./runtest.[5;1Hvim ./ru_RU/ ./samples/ ./sautest/ ./Sessionx.vim ./silent.wav ./test.ok ./test10.in ./test10.ok[6;1H ./test20.in ./test20.ok ./test21.in ./test21.ok ./test22.in ./test22.ok ./test23.in ./test23.ok[7;1H ./test24.in ./test24.ok ./test25.in ./test25.ok ./test26.in ./test26.ok ./test27.in ./test27.ok[8;1H ./test28.in ./test28.ok ./test29.in ./test29.ok ./test77a.com ./test77a.in ./test77a.ok ./testl[9;1Huaplugin/ ./test_alot.vim ./test_alot_latin.vim ./test_alot_utf8.vim ./test_arabic.res ./test_ar[10;1Habic.vim ./test_arglist.vim ./test_assert.vim ./test_autochdir.vim ./test_autocmd.vim ./test_aut[11;1Hoload.vim ./test_backspace_opt.vim ./test_backup.vim ./test_balloon.res ./test_balloon.vim ./tes[12;1Ht_balloon_gui.vim ./test_behave.vim ./test_bench_regexp.vim ./test_blob.vim ./test_blockedit.vim[13;1H ./test_breakindent.vim ./test_buffer.vim ./test_bufline.vim ./test_bufwintabinfo.vim ./test_cd.[14;1Hvim ./test_cdo.vim ./test_changedtick.vim ./test_changelist.vim ./test_channel.py ./test_channel[15;1H.vim ./test_channel_6.py ./test_channel_dap.py ./test_channel_lsp.py ./test_channel_pipe.py ./te[16;1Hst_channel_unix.py ./test_channel_write.py ./test_charsearch.vim ./test_checkpath.vim ./test_cin[17;1Hdent.vim ./test_cjk_linebreak.vim ./test_clientserver.vim ./test_clipmethod.vim ./test_close_cou[18;1Hnt.vim ./test_cmdline.vim ./test_cmdmods.vim ./test_cmdwin.vim ./test_cmd_lists.vim ./test_codes[19;1Htyle.vim ./test_command_count.vim ./test_comments.vim ./test_comparators.vim ./test_compiler.vim[20;1H ./test_conceal.vim ./test_const.vim ./test_cpoptions.vim ./test_crash.vim ./test_crypt.vim ./te[21;1Hst_cscope.vim ./test_cursorline.vim ./test_cursor_func.vim ./test_curswant.vim ./test_debugger.v[22;1Him ./test_delete.vim ./test_diffmode.vim ./test_digraph.vim ./test_display.vim ./test_edit.vim .[23;1H/test_environ.vim ./test_erasebackword.vim ./test_escaped_glob.vim ./test_eval_stuff.vim ./test_[24;1Hexcmd.vim ./test_execute_func.vim ./test_exec_while_if.vim ./test_exists.vim ./test_exit.vim ./t[25;1Hest_expand.vim ./test_expand_func.vim ./test_expr.vim ./test_expr_utf8.vim ./test_ex_delete.vim [26;1H./test_ex_equal.vim ./test_ex_mode.vim ./test_ex_undo.res ./test_ex_undo.vim ./test_ex_z.vim ./t[27;1Hest_filechanged.vim ./test_filecopy.vim ./test_fileformat.vim ./test_filetype.vim ./test_file_pe[28;1Hrm.vim ./test_file_size.vim ./test_filter_cmd.vim ./test_filter_map.vim ./test_findfile.vim ./te[29;1Hst_find_complete.vim ./test_fixeol.vim ./test_flatten.res ./test_flatten.vim ./test_float_func.v[30;1Him ./test_fnameescape.vim ./test_fnamemodify.vim ./test_fold.vim ./test_format.vim ./test_functi[31;1Hons.vim ./test_ga.res ./test_ga.vim ./test_getcwd.vim ./test_gettext.vim ./test_gettext_make.vi[1;3H[31;1H[K[31;1H:set tags=./\\ dif...f diffanchors diffexpr diffopt:"set tags=./\\ diff diffanchors diffexpr diffopt:"[31;1H[K[31;1H:set tags=./Xfoo\ Xsp..._dummy:"set tags=./Xfoo\ Xsp_dummy:"[31;1H[K[31;1H:set tags=./Xfoo\\\ Xsp...ace.txt:"set tags=./Xfoo\\\ Xspace.txt:"[31;1H[K[31;1H:set dictionary=./Xfoo\ Xsp...ace.txt:"set dictionary=./Xfoo\ Xspace.txt:"[31;1H[K[31;1H:set dictionary=./Xbar,Xcom...plete_cross_attack Xcom_dummy:"set dictionary=./Xbar,Xcomplete_cross_attack Xcom_dummy:"[31;1H[K[31;1H:set dictionary=Xbar\,Xcom...ma.txt:"set dictionary=Xbar\,Xcomma.txt:"[31;1H[K[31;1H:set dictionary=Xbar\\,Xcom...[31;22H,Xcomma.txt:"set dictionary=Xbar\,Xcomma.txt:"[31;1H[K[31;1H:set makeprg=./Xbar,Xcom...ma.txt:"set makeprg=./Xbar,Xcomma.txt:"[31;1H[K[31;1H:set ...all
+[30;1H[1m[7mall  termcap  ambiwidth  autochdir  autoindent  autoread  autowrite  autowriteall  background  >[0m[30;1Hall
+:set all[30;1H:set all[30;9H[K[31;1H[K[30;2H"set all:"
+:set wrapscan ...all
+[30;1H[1m[7mall  termcap  ambiwidth  autochdir  autoindent  autoread  autowrite  autowriteall  background  >[0m[30;1Hall
+:set wrapscan all[30;1H:set wrapscan all[30;18H[K[31;1H[K[30;2H"set wrapscan all:"
+:set <Home>:"set <Home>:"[31;1H[K[31;1H:set <<F9>>^I:"set <<F9>>^I:"[31;1H[K[31;1H:set t_AB:"set t_AB:"[31;1H[K[31;1H:set <F9>e=:"set <F9>e=:"[31;1H[K[31;1H:set wrapscan=^I:"set wrapscan=^I:"[31;1H[K[31;1H:set tabstop+=...8[31;16H[K[31;16H:"set tabstop+=8:"[31;1H[K[31;1H:set invtabstop=:"set invtabstop=:"[31;1H[K[31;1H:set spellsuggest=file:test_options.v...im[31;40H[K[31;40H:"set spellsuggest=file:test_options.vim:"[31;1H[K[31;1H:set spellsuggest=best,file:test_options.v...im[31;45H[K[31;45H:"set spellsuggest=best,file:test_options.vim:"[31;1H[K[31;1H:set key=:"set key=:"[31;1H[K[31;1H:set key-=:"set key-=:"[31;1H[K[31;1H:set filetype=sshdconfi...g[31;25H[K[31;25H:"set filetype=sshdconfig:"[31;1H[K[31;1H:set filetype=a...2ps a65 aap abap abaqus abc abel abnf acedb ada aflex ahdl aidl algol68 alsaconf
+amiga aml ampl ant antlr antlr4 apache apachestyle apkbuild aptconf arch arduino art ascendc as
+[30;96Hc[31;1Hiidoc asm asm68k asmh8300 asn aspperl aspvbs asterisk asteriskvm astro asy atlas autodoc autoho
+[30;96Ht[31;1Hkey autoit automake autopkgtest ave avra awk ayacc[28;2H"set filetype=a2ps a65 aap abap abaqus abc abel abnf acedb ada aflex ahdl aidl algol68 alsaconf[29;1H amiga aml ampl ant antlr antlr4 apache apachestyle apkbuild aptconf arch arduino art ascendc as[30;1Hciidoc asm asm68k asmh8300 asn aspperl aspvbs asterisk asteriskvm astro asy atlas autodoc autoho[31;1Htkey autoit automake autopkgtest ave avra awk ayacc[28;3H[31;1H[K[31;1H:set syntax=sshdconfi...g[31;23H[K[31;23H:"set syntax=sshdconfig:"[31;1H[K[31;1H:set syntax=a...2ps a65 aap abap abaqus abc abel abnf acedb ada aflex ahdl aidl algol68 alsaconf a
+[30;96Hm[31;1Higa aml ampl ant antlr antlr4 apache apachestyle apkbuild aptconf arch arduino art ascendc asci
+[30;96Hi[31;1Hdoc asm asm68k asmh8300 asn aspperl aspvbs asterisk asteriskvm astro asy atlas autodoc autohotk
+[30;96He[31;1Hy autoit automake autopkgtest ave avra awk ayacc[28;2H"set syntax=a2ps a65 aap abap abaqus abc abel abnf acedb ada aflex ahdl aidl algol68 alsaconf a[29;1Hmiga aml ampl ant antlr antlr4 apache apachestyle apkbuild aptconf arch arduino art ascendc asc
+idoc asm asm68k asmh8300 asn aspperl aspvbs asterisk asteriskvm astro asy atlas autodoc autohotk[31;1Hey autoit automake autopkgtest ave avra awk ayacc[28;3HExecuting Test_set_completion_fuzzy()
+Executing Test_set_completion_string_values()
+[31;1H[K[31;1H:set display=truncate,l...astline:"set display=truncate,lastline:"Executing Test_set_encoding()
+
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_set_encoding:[0m
+line   19:
+[7mE474: Invalid argument: enc=iso8858Executing Test_set_in_sandbox()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_set_in_sandbox:[0m
+line    2:
+[7mE48: Not allowed in sandbox: modelineexpr[0m
+line   16:
+[7mE48: Not allowed in sandbox: backupdir=/tmpExecuting Test_set_indentexpr()
+Executing Test_set_keyprotocol()
+[0m[>5h[0m[H[2J[0m[>4;m[=0;1u[0m[H[2JExecuting Test_set_min_lines_columns()
+[11;1H[0m[11;1HExecuting Test_set_missing_options()
+Executing Test_set_number_global_local_option()
+Executing Test_set_number_option()
+Executing Test_set_number_option_errors()
+[>5l[31;1H[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_set_number_option_errors:[0m
+line    2:
+[7mE474: Invalid argument: notabstop[0m
+line    3:
+[7mE474: Invalid argument: notabstop[0m
+line    4:
+[7mE474: Invalid argument: notabstop[0m
+line    7:
+[7mE474: Invalid argument: invtabstop[0m
+line    8:
+[7mE474: Invalid argument: invtabstop[0m
+line    9:
+[7mE474: Invalid argument: invtabstop[0m
+  tabstop=8
+line   12:
+[7mE488: Trailing characters: tabstop![0m
+  tabstop=8
+line   13:
+[7mE488: Trailing characters: tabstop![0m
+  tabstop=8
+line   14:
+[7mE488: Trailing characters: tabstop![0m
+line   17:
+[7mE488: Trailing characters: tabstop??[0m
+line   18:
+[7mE488: Trailing characters: tabstop??[0m
+line   19:
+[7mE488: Trailing characters: tabstop??[0m
+line   20:
+[7mE488: Trailing characters: tabstop&&[0m
+line   21:
+[7mE488: Trailing characters: tabstop&&[0m
+line   22:
+[7mE488: Trailing characters: tabstop&&[0m
+line   23:
+[7mE488: Trailing characters: tabstop<<[0m
+line   24:
+[7mE488: Trailing characters: tabstop<<[0m
+line   25:
+[7mE488: Trailing characters: tabstop<<[0m
+  tabstop=8
+line   26:
+[7mE488: Trailing characters: tabstop@[0m
+  tabstop=8
+line   27:
+[7mE488: Trailing characters: tabstop@[0m
+  tabstop=8
+line   28:
+[7mE488: Trailing characters: tabstop@[0m
+line   31:
+[7mE521: Number required after =: tabstop=[0m
+line   32:
+[7mE521: Number required after =: tabstop=[0m
+line   33:
+[7mE521: Number required after =: tabstop=[0m
+line   34:
+[7mE521: Number required after =: tabstop=x[0m
+line   35:
+[7mE521: Number required after =: tabstop=x[0m
+line   36:
+[7mE521: Number required after =: tabstop=x[0m
+line   37:
+[7mE521: Number required after =: tabstop=1x[0m
+line   38:
+[7mE521: Number required after =: tabstop=1x[0m
+line   39:
+[7mE521: Number required after =: tabstop=1x[0m
+line   40:
+[7mE521: Number required after =: tabstop=-x[0m
+line   41:
+[7mE521: Number required after =: tabstop=-x[0m
+line   42:
+[7mE521: Number required after =: tabstop=-x[0m
+line   43:
+[7mE521: Number required after =: tabstop=0x[0m
+line   44:
+[7mE521: Number required after =: tabstop=0x[0m
+line   45:
+[7mE521: Number required after =: tabstop=0x[0m
+line   46:
+[7mE521: Number required after =: tabstop=0o[0m
+line   47:
+[7mE521: Number required after =: tabstop=0o[0m
+line   48:
+[7mE521: Number required after =: tabstop=0o[0m
+line   49:
+[7mE521: Number required: &tabstop = 'x'[0m
+line   50:
+[7mE521: Number required: &tabstop = 'x'[0m
+line   51:
+[7mE521: Number required: &tabstop = 'x'[0m
+line   54:
+[7mE521: Number required: &tabstop = 'xxx'Executing Test_set_option_errors()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_set_option_errors:[0m
+line    1:
+[7mE49: Invalid scroll size: scroll=-1[0m
+line    2:
+[7mE474: Invalid argument: backupcopy=[0m
+line    3:
+[7mE474: Invalid argument: regexpengine=3[0m
+line    4:
+[7mE474: Invalid argument: history=10001[0m
+line    5:
+[7mE474: Invalid argument: numberwidth=21[0m
+line    6:
+[7mE474: Invalid argument: colorcolumn=-a[0m
+line    7:
+[7mE474: Invalid argument: colorcolumn=a[0m
+line    8:
+[7mE474: Invalid argument: colorcolumn=1,[0m
+line    9:
+[7mE474: Invalid argument: colorcolumn=1;[0m[31;1H[K[31;1H
+line   10:
+[7mE487: Argument must be positive: cmdheight=-1[0m
+line   11:
+[7mE487: Argument must be positive: cmdwinheight=-1[0m
+line   13:
+[7mE487: Argument must be positive: conceallevel=-1[0m
+line   14:
+[7mE474: Invalid argument: conceallevel=4[0m
+line   16:
+[7mE487: Argument must be positive: helpheight=-1[0m
+line   17:
+[7mE487: Argument must be positive: history=-1[0m
+line   18:
+[7mE487: Argument must be positive: report=-1[0m
+line   19:
+[7mE487: Argument must be positive: shiftwidth=-1[0m
+line   20:
+[7mE487: Argument must be positive: sidescroll=-1[0m
+line   21:
+[7mE487: Argument must be positive: tabstop=-1[0m
+line   22:
+[7mE474: Invalid argument: tabstop=10000[0m
+line   23:
+[7mE474: Invalid argument[0m
+line   24:
+[7mE474: Invalid argument: tabstop=5500000000[0m
+line   28:
+[7mE487: Argument must be positive: textwidth=-1[0m
+line   29:
+[7mE487: Argument must be positive: timeoutlen=-1[0m
+line   30:
+[7mE487: Argument must be positive: updatecount=-1[0m
+line   31:
+[7mE487: Argument must be positive: updatetime=-1[0m
+line   32:
+[7mE487: Argument must be positive: winheight=-1[0m
+  tabstop=8
+line   33:
+[7mE488: Trailing characters: tabstop![0m
+line   36:
+[7mE518: Unknown option: xxx[0m
+line   37:
+[7mE518: Unknown option: xxx[0m
+line   38:
+[7mE518: Unknown option: xxx[0m
+line   39:
+[7mE518: Unknown option: xxx=[0m
+line   40:
+[7mE518: Unknown option: xxx=[0m
+line   41:
+[7mE518: Unknown option: xxx=[0m
+line   42:
+[7mE518: Unknown option: xxx:[0m
+line   43:
+[7mE518: Unknown option: xxx:[0m
+line   44:
+[7mE518: Unknown option: xxx:[0m
+line   45:
+[7mE518: Unknown option: xxx![0m
+line   46:
+[7mE518: Unknown option: xxx![0m
+line   47:
+[7mE518: Unknown option: xxx![0m
+line   48:
+[7mE518: Unknown option: xxx?[0m
+line   49:
+[7mE518: Unknown option: xxx?[0m
+line   50:
+[7mE518: Unknown option: xxx?[0m
+line   51:
+[7mE518: Unknown option: xxx&[0m
+line   52:
+[7mE518: Unknown option: xxx&[0m
+line   53:
+[7mE518: Unknown option: xxx&[0m
+line   54:
+[7mE518: Unknown option: xxx<[0m
+line   55:
+[7mE518: Unknown option: xxx<[0m
+line   56:
+[7mE518: Unknown option: xxx<[0m
+line   59:
+[7mE519: Option not supported: autoprint?[0m
+line   60:
+[7mE519: Option not supported: beautify?[0m
+line   61:
+[7mE519: Option not supported: flash?[0m
+line   62:
+[7mE519: Option not supported: graphic?[0m
+line   63:
+[7mE519: Option not supported: hardtabs?[0m
+line   64:
+[7mE519: Option not supported: mesg?[0m
+line   65:
+[7mE519: Option not supported: novice?[0m
+line   66:
+[7mE519: Option not supported: open?[0m
+line   67:
+[7mE519: Option not supported: optimize?[0m
+line   68:
+[7mE519: Option not supported: redraw?[0m
+line   69:
+[7mE519: Option not supported: slowopen?[0m
+line   70:
+[7mE519: Option not supported: sourceany?[0m
+line   71:
+[7mE519: Option not supported: w300?[0m
+line   72:
+[7mE519: Option not supported: w1200?[0m
+line   73:
+[7mE519: Option not supported: w9600?[0m
+line   75:
+[7mE521: Number required after =: undolevels=x[0m
+line   76:
+[7mE521: Number required after =: tabstop=[0m
+line   77:
+[7mE524: Missing colon: comments=-[0m
+line   78:
+[7mE525: Zero length string: comments=a[0m
+line   79:
+[7mE536: Comma required: foldmarker=x[0m
+line   80:
+[7mE537: 'commentstring' must be empty or contain %s: commentstring=x[0m
+line   81:
+[7mE537: 'commentstring' must be empty or contain %s[0m
+line   82:
+[7mE539: Illegal character <x>: complete=x[0m
+line   85:
+[7mE539: Illegal character <$>: statusline=%$[0m
+line   86:
+[7mE540: Unclosed expression sequence: statusline=%{[0m
+line   87:
+[7mE540: Unclosed expression sequence: statusline=%{%[0m
+line   88:
+[7mE539: Illegal character <}>: statusline=%{%}[0m
+line   89:
+[7mE542: Unbalanced groups: statusline=%([0m
+line   90:
+[7mE542: Unbalanced groups: statusline=%)[0m
+line   93:
+[7mE539: Illegal character <$>: tabline=%$[0m
+line   94:
+[7mE540: Unclosed expression sequence: tabline=%{[0m
+line   95:
+[7mE540: Unclosed expression sequence: tabline=%{%[0m
+line   96:
+[7mE539: Illegal character <}>: tabline=%{%}[0m
+line   97:
+[7mE542: Unbalanced groups: tabline=%([0m
+line   98:
+[7mE542: Unbalanced groups: tabline=%)[0m
+line  101:
+[7mE539: Illegal character <^@>: rulerformat=%-[0m
+line  102:
+[7mE542: Unbalanced groups: rulerformat=%([0m
+line  103:
+[7mE542: Unbalanced groups: rulerformat=%15(%%[0m
+line  107:
+[7mE545: Missing colon: guicursor=i-ci,r-cr:h[0m
+line  108:
+[7mE545: Missing colon: guicursor=i-ci[0m
+line  109:
+[7mE545: Missing colon: guicursor=x[0m
+line  110:
+[7mE546: Illegal mode: guicursor=x:[0m
+line  111:
+[7mE548: Digit expected: guicursor=r-cr:horx[0m
+line  112:
+[7mE549: Illegal percentage: guicursor=r-cr:hor0[0m
+line  122:
+[7mE589: 'backupext' and 'patchmode' are equal: patchmode=.bak[0m
+line  124:
+[7mE589: 'backupext' and 'patchmode' are equal: backupext=.patch[0m
+line  129:
+[7mE591: 'winheight' cannot be smaller than 'winminheight': winminheight=10 [0m
+line  132:
+[7mE591: 'winheight' cannot be smaller than 'winminheight': winheight=9[0m
+line  136:
+[7mE592: 'winwidth' cannot be smaller than 'winminwidth': winwidth=9[0m
+line  138:
+[7mE592: 'winwidth' cannot be smaller than 'winminwidth': winminwidth=10[0m
+line  141:
+[7mE595: 'showbreak' contains unprintable or wide character: showbreak=^A[0m
+line  142:
+[7mE846: Key code not set: t_foo=[0m
+line  143:
+[7mE488: Trailing characters: tabstop??[0m
+line  144:
+[7mE488: Trailing characters: wrapscan!![0m
+line  145:
+[7mE488: Trailing characters: tabstop&&[0m
+line  146:
+[7mE488: Trailing characters: wrapscan<<[0m
+line  147:
+[7mE474: Invalid argument: wrapscan=1[0m
+line  148:
+[7mE488: Trailing characters: autoindent@[0m
+line  149:
+[7mE474: Invalid argument: wildchar=<abc>[0m
+line  150:
+[7mE521: Number required after =: cmdheight=1a[0m
+line  151:
+[7mE474: Invalid argument: invcmdheight[0m
+line  155:
+[7mE521: Number required: &tabstop = 'ab'[0m
+line  156:
+[7mE54: Unmatched \([0m
+[7mE474: Invalid argument: spellcapcheck=%\\([0m
+line  157:
+[7mE474: Invalid argument: sessionoptions=curdir,sesdir[0m
+line  158:
+[7mE474: Invalid argument: foldmarker={{{,[0m
+line  159:
+[7mE474: Invalid argument: sessionoptions=sesdir,curdir[0m
+line  163:
+[7mE834: Conflicts with value of 'listchars': ambiwidth=double[0m
+line  166:
+[7mE834: Conflicts with value of 'listchars': ambiwidth=double[0m
+line  171:
+[7mE835: Conflicts with value of 'fillchars': ambiwidth=double[0m
+line  174:
+[7mE835: Conflicts with value of 'fillchars': ambiwidth=double[0m
+line  177:
+[7mE474: Invalid argument: fileencoding=latin1,utf-8[0m
+line  179:
+[7mE21: Cannot make changes, 'modifiable' is off: fileencoding=latin1[0m
+line  181:
+[7mE522: Not found in termcap: t_#-&[0m
+line  182:
+[7mE539: Illegal character <?>[0m
+line  183:
+[7mE539: Illegal character <?>[0m
+line  186:
+[7mE745: Using a List as a Number[0m
+line  187:
+[7mE745: Using a List as a Number[0m
+line  188:
+[7mE730: Using a List as a String[0m
+line  189:
+[7mE355: Unknown option: nosuchoption[0m
+line  190:
+[7mE355: Unknown option: nosuchoption[0m
+line  191:
+[7mE355: Unknown option: nosuchoptionExecuting Test_set_option_termguicolors_side_effects()
+Executing Test_set_option_window_global_local()
+[0m
+1 buffer wiped out
+1 buffer wiped out"Xbuffer1" [New][31;17H[KExecuting Test_set_option_window_global_local_all()
+[31;1H
+2 buffers wiped out"Xbuffer2" [New][31;17H[KExecuting Test_set_pumopt_and_pumborder_completion()
+Executing Test_set_string_comma_list_option()
+Executing Test_set_string_flags_option()
+Executing Test_set_string_global_local_option()
+Executing Test_set_string_option()
+Executing Test_set_string_option_errors()
+[31;1H
+10917 fewer lines
+2 buffers wiped out
+1 buffer wiped out
+1 buffer wiped out
+1 buffer wiped out
+1 buffer wiped out
+1 buffer wiped out
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_set_string_option_errors:[0m
+line    2:
+[7mE474: Invalid argument: nomakeprg[0m
+line    3:
+[7mE474: Invalid argument: nomakeprg[0m
+line    4:
+[7mE474: Invalid argument: nomakeprg[0m
+line    7:
+[7mE474: Invalid argument: invmakeprg[0m
+line    8:
+[7mE474: Invalid argument: invmakeprg[0m
+line    9:
+[7mE474: Invalid argument: invmakeprg[0m
+  makeprg=make
+line   12:
+[7mE488: Trailing characters: makeprg![0m
+  makeprg=
+line   13:
+[7mE488: Trailing characters: makeprg![0m
+  makeprg=make
+line   14:
+[7mE488: Trailing characters: makeprg![0m
+line   17:
+[7mE488: Trailing characters: makeprg??[0m
+line   18:
+[7mE488: Trailing characters: makeprg??[0m
+line   19:
+[7mE488: Trailing characters: makeprg??[0m
+line   20:
+[7mE488: Trailing characters: makeprg&&[0m
+line   21:
+[7mE488: Trailing characters: makeprg&&[0m
+line   22:
+[7mE488: Trailing characters: makeprg&&[0m
+line   23:
+[7mE488: Trailing characters: makeprg<<[0m
+line   24:
+[7mE488: Trailing characters: makeprg<<[0m
+line   25:
+[7mE488: Trailing characters: makeprg<<[0m
+  makeprg=make
+line   26:
+[7mE488: Trailing characters: makeprg@[0m
+  makeprg=
+line   27:
+[7mE488: Trailing characters: makeprg@[0m
+  makeprg=make
+line   28:
+[7mE488: Trailing characters: makeprg@[0m
+line   31:
+[7mE730: Using a List as a StringExecuting Test_set_ttytype()
+[0m
+1 buffer wiped out[>5h[0m[H[2J[0m[>4;2m[?1h=[?2004h[?1004h[1;31r[29m[m[H[2J
+'xxx' not known. Available builtin terminals are:
+    x68k
+    ansi
+    vt320
+    vt52
+    xterm
+    iris-ansi
+    pcansi
+    win32
+    amiga
+    dumb
+    debug
+[1;31r[29m[m[?1004l[?2004l[?1l>[>4;m[0m[H[2JExecuting Test_set_wrap()
+[>5l[0m[31;1H1 buffer wiped out[1;1H                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    [0m[H[2J[1;1H[1m<<<[0maaaaaaaaaaaaaaaaa[7m|[0m
+aaaaaaaaaaaaaaaaaaaa[7m|[0m
+aaaaaaaaaaaaaaaaaaaa[7m|[0m
+aaaaaaaaaaaaaaaaaaaa[7m|[0m
+aaaaaaaaaaaaaaaaaaaa[7m|[0m
+aaaaaaaaaaaaaaaaaaaa[7m|[0m
+aaaaaaaaaaaaaaaaaaaa[7m|[0m
+aaaaaaaaaaaaaaaaaaaa[7m|[0m
+aaaaaaaaaaaaaaaaaaaa[7m|[0m
+aaaaaaaaaaaaaaaaaaaa[7m|[0m
+aaaaaaaaaaaaaaaaaaaa[7m|[0m
+aaaaaaaaaaaaaaaaaaaa[7m|[0m
+aaaaaaaaaaaaaaaaaaaa[7m|[0m
+aaaaaaaaaaaaaaaaaaaa[7m|[0m
+aaaaaaaaaaaaaaaaaaaa[7m|[0m
+aaaaaaaaaaaaaaaaaaaa[7m|[0m
+aaaaaaaaaaaaaaaaaaaa[7m|[0m
+aaaaaaaaaaaaaaaaaaaa[7m|[0m
+aaaaaaaaaaaaaaaaaaaa[7m|[0m
+aaaaaaaaaaaaaaaaaaaa[7m|[0m[21;21H[1m[7m [No Name] [+]       [0m[2;22Haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa[3;22Haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa[4;22Haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa[5;22Haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa[6;22Haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa[7;22Haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa[8;22Haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa[9;22Haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa[10;22Haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa[11;22Haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa[12;22Haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa[13;22Haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa[14;22Haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa[15;22Haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa[16;22Haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa[17;22Haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa[18;22Haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa[19;22Haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa[20;22Haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa[2;23H[K[2;22H[1m@[0m[3;23H[K[3;22H[1m@[0m[4;23H[K[4;22H[1m@[0m[5;23H[K[5;22H[1m@[0m[6;23H[K[6;22H[1m@[0m[7;23H[K[7;22H[1m@[0m[8;23H[K[8;22H[1m@[0m[9;23H[K[9;22H[1m@[0m[10;23H[K[10;22H[1m@[0m[11;23H[K[11;22H[1m@[0m[12;23H[K[12;22H[1m@[0m[13;23H[K[13;22H[1m@[0m[14;23H[K[14;22H[1m@[0m[15;23H[K[15;22H[1m@[0m[16;23H[K[16;22H[1m@[0m[17;23H[K[17;22H[1m@[0m[18;23H[K[18;22H[1m@[0m[19;23H[K[19;22H[1m@[0m[20;23H[K[20;22H[1m@[0m[21;22H[7m[No Name] [+]                                                              [0m[23;1Haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa[24;1Haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa[25;1Haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa[26;1Haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa[27;1Haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa[28;1Haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa[29;1Haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa[23;2H[K[23;1H[1m@[0m[24;2H[K[24;1H[1m@[0m[25;2H[K[25;1H[1m@[0m[26;2H[K[26;1H[1m@[0m[27;2H[K[27;1H[1m@[0m[28;2H[K[28;1H[1m@[0m[29;2H[K[29;1H[1m@[0m
+[7m[No Name] [+]                                                                                   [>5h[20;20H[0mExecuting Test_shortmess_F()
+[>5l[31;1H1 buffer wiped outExecuting Test_shortmess_F2()
+
+2 buffers wiped out"file1" [New][31;14H[K[31;6H212121
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_shortmess_F2:[0m
+line   25:
+[7mE475: Invalid argument: abcExecuting Test_shortmess_F3()
+[0m
+1 buffer wiped out"X_dummy" [31;11H[K[31;11H[unix] 1L, 4B"Xotherfile" [New][31;19H[K[31;1H
+[>5hExecuting Test_showcmd()
+Executing Test_signcolumn()
+[>5l1 buffer wiped out
+1 buffer wiped out
+1 buffer wiped out
+1 buffer wiped out
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_signcolumn:[0m
+line    5:
+[7mE474: Invalid argument: signcolumn=nopeExecuting Test_split_copy_options()
+Executing Test_string_option_revert_on_failure()
+[0m
+1 buffer wiped out
+1 buffer wiped out
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_string_option_revert_on_failure:[0m
+line  148:
+[7mE474: Invalid argument[0m
+[7mE474: Invalid argument[0m
+[7mE474: Invalid argument[0m
+[7mE474: Invalid argument[0m
+[7mE474: Invalid argument[0m
+[7mE474: Invalid argument[0m
+[7mE474: Invalid argument[0m
+[7mE474: Invalid argument[0m
+[7mE474: Invalid argument[0m
+[7mE474: Invalid argument[0m
+[7mE474: Invalid argument[0m
+[7mE537: 'commentstring' must be empty or contain %s[0m
+[7mE539: Illegal character <a>[0m
+[7mE921: Invalid callback argument[0m
+[7mE474: Invalid argument[0m
+[7mE474: Invalid argument[0m
+[7mE474: Invalid argument[0m
+[7mE539: Illegal character <x>[0m
+[7mE539: Illegal character <Q>[0m
+[7mE474: Invalid argumentExecuting Test_switchbuf_reset()
+Executing Test_syntax_valid()
+[0m
+1 buffer wiped out
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_syntax_valid:[0m
+line    7:
+[7mE474: Invalid argument: syn=wrong;name[0m
+line    8:
+[7mE474: Invalid argument: syn=wrong\\name[0m
+line    9:
+[7mE474: Invalid argument: syn=wrong|name[0m
+line   10:
+[7mE474: Invalid argument: syn=wrong/name[0m
+line   11:
+[7mE474: Invalid argument: syn=wrong^@nameExecuting Test_termbackgroundwait()
+Executing Test_thesaurus()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_thesaurus[1]..Check_dir_option:[0m
+line   10:
+[7mE474: Invalid argument: thesaurus=/not&there[0m
+line   11:
+[7mE474: Invalid argument: thesaurus=/not>there[0m
+line   12:
+[7mE474: Invalid argument: thesaurus=/not.*thereExecuting Test_visualbell()
+Executing Test_whichwrap()
+Executing Test_wildchar()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_wildchar:[0m
+line    2:
+[7mE521: Number required after =: wildchar=[0m
+line    3:
+[7mE521: Number required after =: wildchar=abcExecuting Test_wildchar_valid()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_wildchar_valid:[0m
+line    1:
+[7mE474: Invalid argument: wildchar=<CR>[0m
+line    2:
+[7mE474: Invalid argument: wildcharm=<C-C>Executing Test_wildoptions()
+Executing Test_window_opt()
+Executing Test_write()
+[0m
+2 buffers wiped out
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_write:[0m
+line    4:
+[7mE142: File not written: Writing is disabled by 'write' optionExecuting Test_writedelay()
+[0m[H[2J[1;1Hempty
+[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[1m[7m[No Name] [+]                                                                 1,1            All[0m[17;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7m[No Name]                                                                     0,0-1          All[>5h[1;1H[0m[>5lxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx[>5h[>5l[31;1H[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[699]..function FinishTesting[3]..Delete_Xtest_Files:[0m
+line   12:
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/v968565/0"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/v968565/1"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/v968565/2"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/v968565/3"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/v968565/4"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/v968565/5"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/v968565/6"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/v968565/7"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/v968565/8"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/v968565/9"[0m[31;69H[K[31;1H"test.log" [New][31;17H[K[31;12H[K[31;12H[New] 55L, 8852B written
+Executed 95 tests
+20 FAILED:"messages" [New][31;12H[K[31;12H[New] 170L, 12978B written[>5h[0m

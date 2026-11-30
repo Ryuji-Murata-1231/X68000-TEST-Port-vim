@@ -1,0 +1,29 @@
+[0m[H[2J[>5l[31;1H"test_shell.vim" [unix] 334L, 11988BExecuting Test_set_shell()
+[>5h[31;1HExecuting Test_shell()
+[31;1H
+Executing Test_shell_filter_buffer_with_nul_bytes()
+Executing Test_shell_no_prevcmd()
+[31;1H[0m[31;1HExecuting Test_shell_options()
+[31;1H[31;1HExecuting Test_shell_repeat()
+[>5l[31;1H:!echo coconut[31;15H[>5h[31;1H
+run68 exec error: ÉAÉhÉåÉXÉGÉâÅ[Ç™î≠ê∂ÇµÇ‹ÇµÇΩ PC=37C17D
+PC of previous op code: PC=37C10C
+** EXECUTED INSTRUCTION HISTORY **
+ADDRESS OPCODE                    MNEMONIC
+-------------------------------------------------------
+$0029d830 48e7 1f1e               movem.l d3-d7/a3-a6,-(a7)
+$0029d834 4cef 0303 0028          movem.l 40(a7),d0-d1/a0-a1
+$0029d83a 48e7 40c0               movem.l d1/a0-a1,-(a7)
+$0029d83e 3f00                    move.w  d0,-(a7)
+$0029d840 ff4b                    FCALL $4B
+$0037c100 2321                    move.l  -(a1),-(a1)
+$0037c102 2f62 696e               move.l  -(a2),26990(a7)
+$0037c106 2f73 680a 6563          move.l  10(a3,d6.l),25955(a7)
+$0037c10c 686f                    bvc.b   $37C17D
+$00000000 (read error)            or.b    #$00,d0
+ÉAÉhÉåÉXÅF$0037c17d
+D0-D7=00000000,00327414,0000000C,00327414,00327514,00000002,0000000D,003277FC
+A0-A7=0037C000,0037C11A,00327510,00016010,0037C100,002A9D57,0033C344,003273BA
+  PC=0037C17D    SR=0004
+$0037c17d 0022 002e               or.b    #$2e,-(a2)
+(run68)quit

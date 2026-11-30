@@ -1,0 +1,118 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_expand_SID()",
+      "Test_expand()",
+      "Test_expand_sflnum()",
+      "Test_expand_wildignore()",
+      "Test_expand_sfile_and_stack()",
+      "Test_expand_slnum()",
+      "Test_expand_long_str()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_expand()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_expand()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_expand_SID()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_expand_SID()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_expand_long_str()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_expand_long_str()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_expand_long_str(): Vim(call):E339: Pattern too long @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_expand_long_str, line 2"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_expand_sfile_and_stack()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_expand_sfile_and_stack()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_expand_sfile_and_stack line 3: Pattern 'script .*testdir/runtest.vim\\\\[\\\\d\\\\+\\\\]\\\\.\\\\.function RunTheTest\\\\[\\\\d\\\\+\\\\]\\\\.\\\\.Test_expand_sfile_and_stack$' does not match 'command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_expand_sfile_and_stack'",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_expand_sfile_and_stack line 4: Pattern 'script .*testdir/runtest.vim\\\\[\\\\d\\\\+\\\\]\\\\.\\\\.function RunTheTest\\\\[\\\\d\\\\+\\\\]\\\\.\\\\.Test_expand_sfile_and_stack\\\\[4\\\\]$' does not match 'command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_expand_sfile_and_stack[4]'",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_expand_sfile_and_stack line 7: Pattern 'script .*testdir/runtest.vim\\\\[\\\\d\\\\+\\\\]\\\\.\\\\.function RunTheTest\\\\[\\\\d\\\\+\\\\]\\\\.\\\\.Test_expand_sfile_and_stack\\\\[7\\\\]\\\\.\\\\.<SNR>\\\\d\\\\+_expand_sfile$' does not match 'command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_expand_sfile_and_stack[7]..<SNR>8_expand_sfile'",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_expand_sfile_and_stack line 11: Pattern 'script .*testdir/runtest.vim\\\\[\\\\d\\\\+\\\\]\\\\.\\\\.function RunTheTest\\\\[\\\\d\\\\+\\\\]\\\\.\\\\.Test_expand_sfile_and_stack$' does not match 'command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_expand_sfile_and_stack'",
+      "Caught exception in Test_expand_sfile_and_stack(): Vim(call):E482: Can't create file Xshellslash/Xstack @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_expand_sfile_and_stack, line 33"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_expand_sflnum()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_expand_sflnum()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_expand_slnum()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_expand_slnum()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_expand_wildignore()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_expand_wildignore()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 2,
+    "pending_errors": [],
+    "done": 7,
+    "skipped": [],
+    "errors": [
+      "Found errors in Test_expand_long_str():",
+      "Caught exception in Test_expand_long_str(): Vim(call):E339: Pattern too long @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_expand_long_str, line 2",
+      "Found errors in Test_expand_sfile_and_stack():",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_expand_sfile_and_stack line 3: Pattern 'script .*testdir/runtest.vim\\\\[\\\\d\\\\+\\\\]\\\\.\\\\.function RunTheTest\\\\[\\\\d\\\\+\\\\]\\\\.\\\\.Test_expand_sfile_and_stack$' does not match 'command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_expand_sfile_and_stack'",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_expand_sfile_and_stack line 4: Pattern 'script .*testdir/runtest.vim\\\\[\\\\d\\\\+\\\\]\\\\.\\\\.function RunTheTest\\\\[\\\\d\\\\+\\\\]\\\\.\\\\.Test_expand_sfile_and_stack\\\\[4\\\\]$' does not match 'command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_expand_sfile_and_stack[4]'",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_expand_sfile_and_stack line 7: Pattern 'script .*testdir/runtest.vim\\\\[\\\\d\\\\+\\\\]\\\\.\\\\.function RunTheTest\\\\[\\\\d\\\\+\\\\]\\\\.\\\\.Test_expand_sfile_and_stack\\\\[7\\\\]\\\\.\\\\.<SNR>\\\\d\\\\+_expand_sfile$' does not match 'command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_expand_sfile_and_stack[7]..<SNR>8_expand_sfile'",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_expand_sfile_and_stack line 11: Pattern 'script .*testdir/runtest.vim\\\\[\\\\d\\\\+\\\\]\\\\.\\\\.function RunTheTest\\\\[\\\\d\\\\+\\\\]\\\\.\\\\.Test_expand_sfile_and_stack$' does not match 'command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_expand_sfile_and_stack'",
+      "Caught exception in Test_expand_sfile_and_stack(): Vim(call):E482: Can't create file Xshellslash/Xstack @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_expand_sfile_and_stack, line 33"
+    ],
+    "event": "finish"
+  }
+]

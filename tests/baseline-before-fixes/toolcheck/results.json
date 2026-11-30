@@ -1,0 +1,26 @@
+{
+  "roundtrip": "PASS",
+  "input_hex": "58000d0a1a80ff0a",
+  "xxd_x_sha256": "8a0c0fce43632b9bb90afa91654c5006f2947c9f2239e76ae884c468d30d9957",
+  "runs": [
+    {
+      "args": [
+        "-p",
+        "input.bin",
+        "output.hex"
+      ],
+      "exit_code": 0,
+      "output": ""
+    },
+    {
+      "args": [
+        "-r",
+        "-p",
+        "output.hex",
+        "roundtrip.bin"
+      ],
+      "exit_code": 0,
+      "output": ""
+    }
+  ]
+}

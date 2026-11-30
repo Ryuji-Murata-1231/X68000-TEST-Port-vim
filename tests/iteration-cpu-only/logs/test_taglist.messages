@@ -1,0 +1,61 @@
+
+
+From test_taglist.vim:
+Executed Test_duplicate_field()
+    Skipped
+Executed Test_emacs_tagfile_underflow()
+    Skipped
+Executed Test_evil_emacs_tagfile()
+Executed Test_format_error()
+Executed Test_tag_addr_with_semicolon()
+Executed Test_tag_complete_wildoptions()
+Executed Test_tag_complete_with_overlong_line()
+Executed Test_tagfile_excmd()
+Executed Test_tagfile_ignore_comments()
+Executed Test_tagfiles()
+Executed Test_tagfiles_stopdir()
+Executed Test_taglist()
+    Skipped
+Executed Test_taglist_ctags_etags()
+    Skipped
+Executed Test_taglist_native_etags()
+Executed Test_tags_too_long()
+Executed Test_tagsfile_without_trailing_newline()
+Executed 16 tests
+11 FAILED:
+Found errors in Test_duplicate_field():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_duplicate_field line 7: Expected [{'cmd': '4', 'filename': 'Xfoo', 'static': 0, 'name': 'vFoo', 'kind': 'v', 'typename': 'int'}] but got []
+Found errors in Test_format_error():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_format_error line 13: Expected True but got v:false
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_format_error line 18: command did not fail: echo taglist('foo')
+Found errors in Test_tag_addr_with_semicolon():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_tag_addr_with_semicolon line 7: Expected [{'cmd': '6;/^Func1/', 'static': 0, 'name': 'Func1', 'kind': 'f', 'filename': 'Xfoo'}] but got []
+Found errors in Test_tag_complete_wildoptions():
+Caught exception in Test_tag_complete_wildoptions(): Vim(append):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_tag_complete_wildoptions, line 5
+Found errors in Test_tag_complete_with_overlong_line():
+Caught exception in Test_tag_complete_with_overlong_line(): Vim(append):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_tag_complete_with_overlong_line, line 14
+Found errors in Test_tagfile_excmd():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_tagfile_excmd line 7: Expected [{'cmd': 'call cursor(3, 4)', 'static': 0, 'name': 'vFoo', 'kind': 'v', 'filename': 'Xfoo'}] but got []
+Found errors in Test_tagfile_ignore_comments():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_tagfile_ignore_comments line 9: Expected 1 but got 0
+Caught exception in Test_tagfile_ignore_comments(): Vim(call):E684: List index out of range: 0 @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_tagfile_ignore_comments, line 10
+Found errors in Test_tagfiles():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_tagfiles line 6: Expected ['Xtags1', 'Xtags2'] but got []
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_tagfiles line 13: Expected range 1 - 2, but got 0
+Caught exception in Test_tagfiles(): Vim(call):E684: List index out of range: 0 @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_tagfiles, line 14
+Found errors in Test_tagfiles_stopdir():
+Caught exception in Test_tagfiles_stopdir(): Vim(cd):E344: Can't find directory "Xtagsdir1/" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_tagfiles_stopdir, line 6
+Found errors in Test_taglist():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_taglist line 13: Expected ['FFoo', 'BFoo'] but got []
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_taglist line 14: Expected ['FFoo', 'BFoo'] but got []
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_taglist line 15: Expected ['FFoo', 'BFoo'] but got []
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_taglist line 16: Expected ['BFoo', 'FFoo'] but got []
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_taglist line 19: Expected 1 but got 0
+Caught exception in Test_taglist(): Vim(call):E684: List index out of range: 0 @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_taglist, line 20
+Found errors in Test_tagsfile_without_trailing_newline():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_tagsfile_without_trailing_newline line 5: Expected 1 but got 0
+Caught exception in Test_tagsfile_without_trailing_newline(): Vim(call):E684: List index out of range: 0 @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_tagsfile_without_trailing_newline, line 6
+SKIPPED Test_emacs_tagfile_underflow(): emacs_tags feature missing
+SKIPPED Test_evil_emacs_tagfile(): emacs_tags feature missing
+SKIPPED Test_taglist_ctags_etags(): emacs_tags feature missing
+SKIPPED Test_taglist_native_etags(): emacs_tags feature missing

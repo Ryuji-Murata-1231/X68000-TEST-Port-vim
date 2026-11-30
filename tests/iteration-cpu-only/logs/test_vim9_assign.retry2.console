@@ -1,0 +1,731 @@
+[0m[H[2J[>5l[31;1H"test_vim9_assign.vim" [unix] 4353L, 114024BExecuting Test_type_specification_in_assignment()
+
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_type_specification_in_assignment[7]..<SNR>9_CheckSo[0m
+[30;96H[7mu[31;1HrceFailure[1]..<SNR>9_CheckSourceScriptFailure[6]..script :source buffer=3:[0m
+line    3:
+[7mE488: Trailing characters: : number = 20[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_type_specification_in_assignment[14]..<SNR>9_CheckS[0m
+[30;96H[7mo[31;1HurceFailure[1]..<SNR>9_CheckSourceScriptFailure[6]..script :source buffer=4:[0m
+line    2:
+[7mE492: Not an editor command: MyVar: string = 'abc'[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_type_specification_in_assignment[25]..<SNR>9_CheckSo[0m
+[30;96H[7mu[31;1HrceFailure[1]..<SNR>9_CheckSourceScriptFailure[6]..script :source buffer=5[6]..function <SNR>12[0m
+[30;96H[7m_[31;1HFoo:[0m
+line    2:
+[7mE488: Trailing characters: : number = 20[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_type_specification_in_assignment[35]..<SNR>9_CheckSo[0m
+[30;96H[7mu[31;1HrceFailure[1]..<SNR>9_CheckSourceScriptFailure[6]..script :source buffer=6[5]..function <SNR>13[0m
+[30;96H[7m_[31;1HFoo:[0m
+line    1:
+[7mE476: Invalid command: MyVar: string = 'abc'[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_type_specification_in_assignment[46]..<SNR>9_CheckSo[0m
+[30;96H[7mu[31;1HrceFailure[1]..<SNR>9_CheckSourceScriptFailure[6]..script :source buffer=7[6]..function <SNR>14[0m
+[30;96H[7m_[31;1HFoo:[0m
+line    2:
+[7mE1017: Variable already declared: n[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_type_specification_in_assignment[57]..<SNR>9_CheckSo[0m
+[30;96H[7mu[31;1HrceFailure[1]..<SNR>9_CheckSourceScriptFailure[6]..script :source buffer=8[6]..function <SNR>15[0m
+[30;96H[7m_[31;1HFoo:[0m
+line    2:
+[7mE1017: Variable already declared: xExecuting Test_type_with_extra_white()
+[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_type_with_extra_white[4]..<SNR>9_CheckDefExecAndScri[0m
+[30;96H[7mp[31;1HtFailure[13]..<SNR>9_CheckDefExecFailure[7]..Func:[0m
+line    2:
+[7mE1059: No white space allowed before colon:  : number = 3[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_type_with_extra_white[4]..<SNR>9_CheckDefExecAndScr[0m
+[30;96H[7mi[31;1HptFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScr[0m
+[30;96H[7mi[31;1HptFailure2:[0m
+line    2:
+[7mE1059: No white space allowed before colon:  : number = 3Executing Test_unlet()
+[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_unlet[10]..<SNR>9_CheckDefExecFailure[7]..Func:[0m
+line    2:
+[7mE1081: Cannot unlet s:somevar[0m
+[7mE1081: Cannot unlet s:somevar[0m
+[7mE1001: Variable not found: v:notfound[0m
+line    3:
+[7mE1081: Cannot unlet dd[0m
+[7mE1012: Type mismatch; expected list<number> but got number[0m
+[7mE1166: Cannot use a range with a dictionary[0m
+line    2:
+[7mE1148: Cannot index a dict[0m
+line    3:
+[7mE1004: White space required before and after ':' at ":1]"[0m
+[7mE1004: White space required before and after ':' at ":1]"[0m
+[7mE1004: White space required before and after ':' at ": 1]"[0m
+line    4:
+[7mE1029: Expected number but got string[0m
+[7mE1029: Expected number but got string[0m
+[7mE1029: Expected number but got string[0m
+line    3:
+[7mE1012: Type mismatch; expected number but got string[0m
+[7mE1012: Type mismatch; expected number but got string[0m
+[7mE684: List index out of range: 0[0m
+[7mE684: List index out of range: 2[0m
+[7mE1012: Type mismatch; expected number but got string[0m
+[7mE716: Key not present in Dictionary: "a"[0m
+[7mE716: Key not present in Dictionary: "b"[0m
+[7mE1105: Cannot convert list to string[0m
+[7mE1029: Expected string but got blob[0m
+[7mE1148: Cannot index a string[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_unlet[170]..<SNR>9_CheckScriptFailure[6]..script E:[0m
+[30;96H[7m/[31;1HX68_DEV/projects/vim/t/src/testdir0/XScriptFailure27:[0m
+line    3:
+[7mE1081: Cannot unlet svar[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_unlet[175]..<SNR>9_CheckScriptFailure[6]..script E:[0m
+[30;96H[7m/[31;1HX68_DEV/projects/vim/t/src/testdir0/XScriptFailure28:[0m
+line    3:
+[7mE1268: Cannot use s: in Vim9 script: s:svar[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_unlet[183]..<SNR>9_CheckScriptFailure[6]..script E:/[0m
+[30;96H[7mX[31;1H68_DEV/projects/vim/t/src/testdir0/XScriptFailure29[6]..function <SNR>44_Func:[0m
+line    1:
+[7mE1081: Cannot unlet svar[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_unlet[199]..<SNR>9_CheckScriptFailure[6]..script E:/[0m
+[30;96H[7mX[31;1H68_DEV/projects/vim/t/src/testdir0/XScriptFailure31[6]..function <SNR>46_Func:[0m
+line    1:
+[7mE1081: Cannot unlet s:svar[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_unlet[207]..<SNR>9_CheckScriptFailure[6]..script E:/[0m
+[30;96H[7mX[31;1H68_DEV/projects/vim/t/src/testdir0/XScriptFailure32[6]..function <SNR>47_Func:[0m
+line    1:
+[7mE1081: Cannot unlet s:svar[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_unlet[215]..<SNR>9_CheckScriptFailure[6]..script E:[0m
+[30;96H[7m/[31;1HX68_DEV/projects/vim/t/src/testdir0/XScriptFailure33[5]..function <SNR>48_Delcount:[0m
+line    1:
+[7mE742: Cannot change value[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_unlet[223]..<SNR>9_CheckScriptFailure[6]..script E:[0m
+[30;96H[7m/[31;1HX68_DEV/projects/vim/t/src/testdir0/XScriptFailure34[5]..function <SNR>49_DelChangedtick:[0m
+line    1:
+[7mE795: Cannot delete variable[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_unlet[234]..<SNR>9_CheckScriptFailure[6]..script E:/[0m
+[30;96H[7mX[31;1H68_DEV/projects/vim/t/src/testdir0/XScriptFailure35[6]..function <SNR>50_UnletSvar:[0m
+line    1:
+[7mE1260: Cannot unlet an imported item: exp.svar[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_unlet[242]..<SNR>9_CheckScriptFailure[6]..script E:[0m
+[30;96H[7m/[31;1HX68_DEV/projects/vim/t/src/testdir0/XScriptFailure36:[0m
+line    3:
+[7mE1260: Cannot unlet an imported item: svar[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_unlet[254]..<SNR>9_CheckScriptFailure[6]..script E:[0m
+[30;96H[7m/[31;1HX68_DEV/projects/vim/t/src/testdir0/XScriptFailure37[6]..function <SNR>53_F:[0m
+line    1:
+[7mE1260: Cannot unlet an imported item: svarExecuting Test_using_s_var_in_function()
+[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_using_s_var_in_function[9]..<SNR>9_CheckScriptFailur[0m
+[30;96H[7me[31;1H[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScriptFailure38[6]..function <SNR>54_SomeFu[0m
+[30;96H[7mn[31;1Hc:[0m
+line    1:
+[7mE1268: Cannot use s: in Vim9 script: s:scriptlevel[0m
+123
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_using_s_var_in_function[29]..<SNR>9_CheckScriptFailu[0m
+[30;96H[7mr[31;1He[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScriptFailure40[6]..function <SNR>56_SomeF[0m
+[30;96H[7mu[31;1Hnc:[0m
+line    1:
+[7mE1268: Cannot use s: in Vim9 script: s:scriptlevel = 456Executing Test_var_declaration()
+Executing Test_var_declaration_fails()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[5]..<SNR>9_CheckScriptFailure[0m
+[30;96H[7m[[31;1H6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScriptFailure43:[0m
+line    2:
+[7mE1125: Final requires a value[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[12]..<SNR>9_CheckScriptFailur[0m
+[30;96H[7me[31;1H[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScriptFailure44:[0m
+line    3:
+[7mE741: Value is locked: g:constvar[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[24]..<SNR>9_CheckScriptFailur[0m
+[30;96H[7me[31;1H[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScriptFailure45[7]..function <SNR>61_SetLoc[0m
+[30;96H[7mk[31;1Hed:[0m
+line    1:
+[7mE741: Value is locked: name[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[34]..<SNR>9_CheckScriptFailur[0m
+[30;96H[7me[31;1H[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScriptFailure46[6]..function SetLocked:[0m
+line    1:
+[7mE741: Value is locked: s:legacy[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[44]..<SNR>9_CheckScriptFailur[0m
+[30;96H[7me[31;1H[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScriptFailure47:[0m
+line    6:
+[7mE741: Value is locked: g:globConst[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[55]..<SNR>9_CheckScriptFailure[0m
+[30;96H[7m[[31;1H6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScriptFailure48[6]..function <SNR>64_Change:[0m
+line    1:
+[7mE46: Cannot change read-only variable "cdict"[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[62]..<SNR>9_CheckScriptFailur[0m
+[30;96H[7me[31;1H[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScriptFailure49:[0m
+line    3:
+[7mE1122: Variable is locked: w:finalvar[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[69]..<SNR>9_CheckScriptFailur[0m
+[30;96H[7me[31;1H[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScriptFailure50:[0m
+line    2:
+[7mE1021: Const requires a value[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[75]..<SNR>9_CheckScriptFailur[0m
+[30;96H[7me[31;1H[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScriptFailure51:[0m
+line    2:
+[7mE488: Trailing characters: 9var: string[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[77]..<SNR>9_CheckDefFailure[6][0m
+[30;96H[7m.[31;1H.script E:/X68_DEV/projects/vim/t/src/testdir0/XdefFailure52[6]..function Func:[0m
+line    2:
+[7mE1087: Cannot use an index when declaring a variable[0m
+[7mE1087: Cannot use an index when declaring a variable[0m
+[7mE1021: Const requires a value[0m
+[7mE1065: Command cannot be shortened: va foo = 123[0m
+[7mE476: Invalid command: va foo = 123[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[84]..<SNR>9_CheckDefAndScript[0m
+[30;96H[7mF[31;1Hailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScript[0m
+[30;96H[7mF[31;1Hailure56:[0m
+line    2:
+[7mE1065: Command cannot be shortened: va foo = 123[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[89]..<SNR>9_CheckDefAndScriptF[0m
+[30;96H[7ma[31;1Hilure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XdefFailure[0m
+[30;96H[7m5[31;1H7[6]..function Func:[0m
+line    2:
+[7mE110: Missing ')'[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[89]..<SNR>9_CheckDefAndScript[0m
+[30;96H[7mF[31;1Hailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScript[0m
+[30;96H[7mF[31;1Hailure58:[0m
+line    2:
+[7mE110: Missing ')'[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[94]..<SNR>9_CheckDefAndScriptF[0m
+[30;96H[7ma[31;1Hilure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XdefFailure[0m
+[30;96H[7m5[31;1H9[6]..function Func:[0m
+line    2:
+[7mE110: Missing ')'[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[94]..<SNR>9_CheckDefAndScript[0m
+[30;96H[7mF[31;1Hailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScript[0m
+[30;96H[7mF[31;1Hailure60:[0m
+line    2:
+[7mE110: Missing ')'[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScript[0m
+[30;96H[7mF[31;1Hailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XdefFailur[0m
+[30;96H[7me[31;1H61[6]..function Func:[0m
+line    2:
+[7mE1010: Type not recognized: num_ber[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScrip[0m
+[30;96H[7mt[31;1HFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScrip[0m
+[30;96H[7mt[31;1HFailure62:[0m
+line    2:
+[7mE1010: Type not recognized: num_ber[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScript[0m
+[30;96H[7mF[31;1Hailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XdefFailur[0m
+[30;96H[7me[31;1H63[6]..function Func:[0m
+line    2:
+[7mE1010: Type not recognized: anys[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScrip[0m
+[30;96H[7mt[31;1HFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScrip[0m
+[30;96H[7mt[31;1HFailure64:[0m
+line    2:
+[7mE1010: Type not recognized: anys[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScript[0m
+[30;96H[7mF[31;1Hailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XdefFailur[0m
+[30;96H[7me[31;1H65[6]..function Func:[0m
+line    2:
+[7mE1010: Type not recognized: ani[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScrip[0m
+[30;96H[7mt[31;1HFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScrip[0m
+[30;96H[7mt[31;1HFailure66:[0m
+line    2:
+[7mE1010: Type not recognized: ani[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScript[0m
+[30;96H[7mF[31;1Hailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XdefFailur[0m
+[30;96H[7me[31;1H67[6]..function Func:[0m
+line    2:
+[7mE1010: Type not recognized: bools[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScrip[0m
+[30;96H[7mt[31;1HFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScrip[0m
+[30;96H[7mt[31;1HFailure68:[0m
+line    2:
+[7mE1010: Type not recognized: bools[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScript[0m
+[30;96H[7mF[31;1Hailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XdefFailur[0m
+[30;96H[7me[31;1H69[6]..function Func:[0m
+line    2:
+[7mE1010: Type not recognized: boel[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScrip[0m
+[30;96H[7mt[31;1HFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScrip[0m
+[30;96H[7mt[31;1HFailure70:[0m
+line    2:
+[7mE1010: Type not recognized: boel[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScript[0m
+[30;96H[7mF[31;1Hailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XdefFailur[0m
+[30;96H[7me[31;1H71[6]..function Func:[0m
+line    2:
+[7mE1010: Type not recognized: blobs[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScrip[0m
+[30;96H[7mt[31;1HFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScrip[0m
+[30;96H[7mt[31;1HFailure72:[0m
+line    2:
+[7mE1010: Type not recognized: blobs[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScript[0m
+[30;96H[7mF[31;1Hailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XdefFailur[0m
+[30;96H[7me[31;1H73[6]..function Func:[0m
+line    2:
+[7mE1010: Type not recognized: blub[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScrip[0m
+[30;96H[7mt[31;1HFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScrip[0m
+[30;96H[7mt[31;1HFailure74:[0m
+line    2:
+[7mE1010: Type not recognized: blub[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScript[0m
+[30;96H[7mF[31;1Hailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XdefFailur[0m
+[30;96H[7me[31;1H75[6]..function Func:[0m
+line    2:
+[7mE1010: Type not recognized: channels[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScrip[0m
+[30;96H[7mt[31;1HFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScrip[0m
+[30;96H[7mt[31;1HFailure76:[0m
+line    2:
+[7mE1010: Type not recognized: channels[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScript[0m
+[30;96H[7mF[31;1Hailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XdefFailur[0m
+[30;96H[7me[31;1H77[6]..function Func:[0m
+line    2:
+[7mE1010: Type not recognized: channol[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScrip[0m
+[30;96H[7mt[31;1HFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScrip[0m
+[30;96H[7mt[31;1HFailure78:[0m
+line    2:
+[7mE1010: Type not recognized: channol[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScript[0m
+[30;96H[7mF[31;1Hailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XdefFailur[0m
+[30;96H[7me[31;1H79[6]..function Func:[0m
+line    2:
+[7mE1010: Type not recognized: dicts[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScrip[0m
+[30;96H[7mt[31;1HFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScrip[0m
+[30;96H[7mt[31;1HFailure80:[0m
+line    2:
+[7mE1010: Type not recognized: dicts[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScript[0m
+[30;96H[7mF[31;1Hailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XdefFailur[0m
+[30;96H[7me[31;1H81[6]..function Func:[0m
+line    2:
+[7mE1010: Type not recognized: duct[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScrip[0m
+[30;96H[7mt[31;1HFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScrip[0m
+[30;96H[7mt[31;1HFailure82:[0m
+line    2:
+[7mE1010: Type not recognized: duct[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScript[0m
+[30;96H[7mF[31;1Hailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XdefFailur[0m
+[30;96H[7me[31;1H83[6]..function Func:[0m
+line    2:
+[7mE1010: Type not recognized: floats[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScrip[0m
+[30;96H[7mt[31;1HFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScrip[0m
+[30;96H[7mt[31;1HFailure84:[0m
+line    2:
+[7mE1010: Type not recognized: floats[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScript[0m
+[30;96H[7mF[31;1Hailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XdefFailur[0m
+[30;96H[7me[31;1H85[6]..function Func:[0m
+line    2:
+[7mE1010: Type not recognized: floot[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScrip[0m
+[30;96H[7mt[31;1HFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScrip[0m
+[30;96H[7mt[31;1HFailure86:[0m
+line    2:
+[7mE1010: Type not recognized: floot[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScript[0m
+[30;96H[7mF[31;1Hailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XdefFailur[0m
+[30;96H[7me[31;1H87[6]..function Func:[0m
+line    2:
+[7mE1010: Type not recognized: funcs[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScrip[0m
+[30;96H[7mt[31;1HFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScrip[0m
+[30;96H[7mt[31;1HFailure88:[0m
+line    2:
+[7mE1010: Type not recognized: funcs[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScript[0m
+[30;96H[7mF[31;1Hailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XdefFailur[0m
+[30;96H[7me[31;1H89[6]..function Func:[0m
+line    2:
+[7mE1010: Type not recognized: funk[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScrip[0m
+[30;96H[7mt[31;1HFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScrip[0m
+[30;96H[7mt[31;1HFailure90:[0m
+line    2:
+[7mE1010: Type not recognized: funk[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScript[0m
+[30;96H[7mF[31;1Hailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XdefFailur[0m
+[30;96H[7me[31;1H91[6]..function Func:[0m
+line    2:
+[7mE1010: Type not recognized: jobs[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScrip[0m
+[30;96H[7mt[31;1HFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScrip[0m
+[30;96H[7mt[31;1HFailure92:[0m
+line    2:
+[7mE1010: Type not recognized: jobs[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScript[0m
+[30;96H[7mF[31;1Hailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XdefFailur[0m
+[30;96H[7me[31;1H93[6]..function Func:[0m
+line    2:
+[7mE1010: Type not recognized: jop[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScrip[0m
+[30;96H[7mt[31;1HFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScrip[0m
+[30;96H[7mt[31;1HFailure94:[0m
+line    2:
+[7mE1010: Type not recognized: jop[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScript[0m
+[30;96H[7mF[31;1Hailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XdefFailur[0m
+[30;96H[7me[31;1H95[6]..function Func:[0m
+line    2:
+[7mE1010: Type not recognized: lists[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScrip[0m
+[30;96H[7mt[31;1HFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScrip[0m
+[30;96H[7mt[31;1HFailure96:[0m
+line    2:
+[7mE1010: Type not recognized: lists[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScript[0m
+[30;96H[7mF[31;1Hailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XdefFailur[0m
+[30;96H[7me[31;1H97[6]..function Func:[0m
+line    2:
+[7mE1010: Type not recognized: last[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScrip[0m
+[30;96H[7mt[31;1HFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScrip[0m
+[30;96H[7mt[31;1HFailure98:[0m
+line    2:
+[7mE1010: Type not recognized: last[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScript[0m
+[30;96H[7mF[31;1Hailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XdefFailur[0m
+[30;96H[7me[31;1H99[6]..function Func:[0m
+line    2:
+[7mE1010: Type not recognized: numbers[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScrip[0m
+[30;96H[7mt[31;1HFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScrip[0m
+[30;96H[7mt[31;1HFailure100:[0m
+line    2:
+[7mE1010: Type not recognized: numbers[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScript[0m
+[30;96H[7mF[31;1Hailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XdefFailur[0m
+[30;96H[7me[31;1H101[6]..function Func:[0m
+line    2:
+[7mE1010: Type not recognized: numbar[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScrip[0m
+[30;96H[7mt[31;1HFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScrip[0m
+[30;96H[7mt[31;1HFailure102:[0m
+line    2:
+[7mE1010: Type not recognized: numbar[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScript[0m
+[30;96H[7mF[31;1Hailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XdefFailur[0m
+[30;96H[7me[31;1H103[6]..function Func:[0m
+line    2:
+[7mE1010: Type not recognized: strings[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScrip[0m
+[30;96H[7mt[31;1HFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScrip[0m
+[30;96H[7mt[31;1HFailure104:[0m
+line    2:
+[7mE1010: Type not recognized: strings[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScript[0m
+[30;96H[7mF[31;1Hailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XdefFailur[0m
+[30;96H[7me[31;1H105[6]..function Func:[0m
+line    2:
+[7mE1010: Type not recognized: strung[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScrip[0m
+[30;96H[7mt[31;1HFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScrip[0m
+[30;96H[7mt[31;1HFailure106:[0m
+line    2:
+[7mE1010: Type not recognized: strung[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScript[0m
+[30;96H[7mF[31;1Hailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XdefFailur[0m
+[30;96H[7me[31;1H107[6]..function Func:[0m
+line    2:
+[7mE1010: Type not recognized: voids[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScrip[0m
+[30;96H[7mt[31;1HFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScrip[0m
+[30;96H[7mt[31;1HFailure108:[0m
+line    2:
+[7mE1010: Type not recognized: voids[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScript[0m
+[30;96H[7mF[31;1Hailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XdefFailur[0m
+[30;96H[7me[31;1H109[6]..function Func:[0m
+line    2:
+[7mE1010: Type not recognized: viod[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_fails[109]..<SNR>9_CheckDefAndScrip[0m
+[30;96H[7mt[31;1HFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScrip[0m
+[30;96H[7mt[31;1HFailure110:[0m
+line    2:
+[7mE1010: Type not recognized: viodExecuting Test_var_declaration_inferred()
+[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_inferred[10]..<SNR>9_CheckScriptFai[0m
+[30;96H[7ml[31;1Hure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScriptFailure111:[0m
+line    6:
+[7mE1013: Argument 2: type mismatch, expected list<number> but got list<string> in extend()Executing Test_var_declaration_void_type()
+[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_var_declaration_void_type[5]..<SNR>9_CheckDefAndScri[0m
+[30;96H[7mp[31;1HtFailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XdefFail[0m
+[30;96H[7mu[31;1Hre113[6]..function Func:[0m
+line    2:
+[7mE1330: Invalid type used in variable declaration: void[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_void_type[5]..<SNR>9_CheckDefAndScr[0m
+[30;96H[7mi[31;1HptFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScr[0m
+[30;96H[7mi[31;1HptFailure114:[0m
+line    2:
+[7mE1330: Invalid type used in variable declaration: void[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_void_type[14]..<SNR>9_CheckSourceFa[0m
+[30;96H[7mi[31;1Hlure[1]..<SNR>9_CheckSourceScriptFailure[6]..script :source buffer=9:[0m
+line    2:
+[7mE1330: Invalid type used in variable declaration: void[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_var_declaration_void_type[20]..<SNR>9_CheckDefAndScr[0m
+[30;96H[7mi[31;1HptFailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XdefFai[0m
+[30;96H[7ml[31;1Hure115[6]..function Func:[0m
+line    2:
+[7mE1330: Invalid type used in variable declaration: void[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_void_type[20]..<SNR>9_CheckDefAndSc[0m
+[30;96H[7mr[31;1HiptFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XSc[0m
+[30;96H[7mr[31;1HiptFailure116:[0m
+line    2:
+[7mE1330: Invalid type used in variable declaration: void[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_var_declaration_void_type[26]..<SNR>9_CheckDefAndScr[0m
+[30;96H[7mi[31;1HptFailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XdefFai[0m
+[30;96H[7ml[31;1Hure117[6]..function Func:[0m
+line    2:
+[7mE1330: Invalid type used in variable declaration: void[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_void_type[26]..<SNR>9_CheckDefAndSc[0m
+[30;96H[7mr[31;1HiptFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XSc[0m
+[30;96H[7mr[31;1HiptFailure118:[0m
+line    2:
+[7mE1330: Invalid type used in variable declaration: void[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_var_declaration_void_type[32]..<SNR>9_CheckDefAndScr[0m
+[30;96H[7mi[31;1HptFailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XdefFai[0m
+[30;96H[7ml[31;1Hure119[6]..function Func:[0m
+line    2:
+[7mE1330: Invalid type used in variable declaration: void[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_void_type[32]..<SNR>9_CheckDefAndSc[0m
+[30;96H[7mr[31;1HiptFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XSc[0m
+[30;96H[7mr[31;1HiptFailure120:[0m
+line    2:
+[7mE1330: Invalid type used in variable declaration: void[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_var_declaration_void_type[38]..<SNR>9_CheckDefAndScr[0m
+[30;96H[7mi[31;1HptFailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XdefFai[0m
+[30;96H[7ml[31;1Hure121[6]..function Func:[0m
+line    2:
+[7mE1330: Invalid type used in variable declaration: void[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_void_type[38]..<SNR>9_CheckDefAndSc[0m
+[30;96H[7mr[31;1HiptFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XSc[0m
+[30;96H[7mr[31;1HiptFailure122:[0m
+line    2:
+[7mE1330: Invalid type used in variable declaration: void[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_var_declaration_void_type[44]..<SNR>9_CheckDefAndScr[0m
+[30;96H[7mi[31;1HptFailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XdefFai[0m
+[30;96H[7ml[31;1Hure123[6]..function Func:[0m
+line    2:
+[7mE1330: Invalid type used in variable declaration: void[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_void_type[44]..<SNR>9_CheckDefAndSc[0m
+[30;96H[7mr[31;1HiptFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XSc[0m
+[30;96H[7mr[31;1HiptFailure124:[0m
+line    2:
+[7mE1330: Invalid type used in variable declaration: void[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_void_type[54]..<SNR>9_CheckScriptFa[0m
+[30;96H[7mi[31;1Hlure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScriptFailure125:[0m
+line    3:
+[7mE1330: Invalid type used in variable declaration: void[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_var_declaration_void_type[61]..<SNR>9_CheckDefFailur[0m
+[30;96H[7me[31;1H[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XdefFailure126[7]..function Func:[0m
+line    2:
+[7mE1330: Invalid type used in variable declaration: void[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_void_type[70]..<SNR>9_CheckSourceFa[0m
+[30;96H[7mi[31;1Hlure[1]..<SNR>9_CheckSourceScriptFailure[6]..script :source buffer=10:[0m
+line    4:
+[7mE1330: Invalid type used in variable declaration: void[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_void_type[79]..<SNR>9_CheckSourceFa[0m
+[30;96H[7mi[31;1Hlure[1]..<SNR>9_CheckSourceScriptFailure[6]..script :source buffer=11:[0m
+line    4:
+[7mE1330: Invalid type used in variable declaration: void[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_declaration_void_type[87]..<SNR>9_CheckSourceFa[0m
+[30;96H[7mi[31;1Hlure[1]..<SNR>9_CheckSourceScriptFailure[6]..script :source buffer=12:[0m
+line    3:
+[7mE1330: Invalid type used in variable declaration: voidExecuting Test_var_func_call()
+Executing Test_var_list_dict_type()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_list_dict_type[13]..<SNR>9_CheckDefExecFailure[[0m
+[30;96H[7m7[31;1H]..Func:[0m
+line    3:
+[7mE1012: Type mismatch; expected list<number> but got list<string>Executing Test_var_missing_type()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_missing_type[5]..<SNR>9_CheckScriptFailure[6]..[0m
+[30;96H[7ms[31;1Hcript E:/X68_DEV/projects/vim/t/src/testdir0/XScriptFailure128:[0m
+line    2:
+[7mE121: Undefined variable: g:unknownExecuting Test_var_type_check()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_type_check[6]..<SNR>9_CheckScriptFailure[6]..sc[0m
+[30;96H[7mr[31;1Hipt E:/X68_DEV/projects/vim/t/src/testdir0/XScriptFailure130:[0m
+line    3:
+[7mE1012: Type mismatch; expected string but got number[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_type_check[12]..<SNR>9_CheckScriptFailure[6]..s[0m
+[30;96H[7mc[31;1Hript E:/X68_DEV/projects/vim/t/src/testdir0/XScriptFailure131:[0m
+line    2:
+[7mE1069: White space required after ':': :string[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_var_type_check[14]..<SNR>9_CheckDefAndScriptFailure[[0m
+[30;96H[7m1[31;1H3]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XdefFailure132[6].[0m
+[30;96H[7m.[31;1Hfunction Func:[0m
+line    2:
+[7mE1069: White space required after ':': :number = 42[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_type_check[14]..<SNR>9_CheckDefAndScriptFailure[0m
+[30;96H[7m[[31;1H14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScriptFailure[0m
+[30;96H[7m1[31;1H33:[0m
+line    2:
+[7mE1069: White space required after ':': :number = 42[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_type_check[20]..<SNR>9_CheckScriptFailure[6]..s[0m
+[30;96H[7mc[31;1Hript E:/X68_DEV/projects/vim/t/src/testdir0/XScriptFailure134:[0m
+line    2:
+[7mE1010: Type not recognized: asdf[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_type_check[52]..<SNR>9_CheckSourceFailure[1]..<[0m
+[30;96H[7mS[31;1HNR>9_CheckSourceScriptFailure[6]..script :source buffer=13:[0m
+line    3:
+[7mE1012: Type mismatch; expected number but got string[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_type_check[60]..<SNR>9_CheckSourceFailure[1]..<[0m
+[30;96H[7mS[31;1HNR>9_CheckSourceScriptFailure[6]..script :source buffer=14:[0m
+line    3:
+[7mE1012: Type mismatch; expected number but got string[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_type_check[71]..<SNR>9_CheckSourceFailure[1]..<[0m
+[30;96H[7mS[31;1HNR>9_CheckSourceScriptFailure[6]..script :source buffer=15[6]..function <SNR>161_Fn:[0m
+line    1:
+[7mE1012: Type mismatch; expected number but got string[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_type_check[82]..<SNR>9_CheckSourceFailure[1]..<[0m
+[30;96H[7mS[31;1HNR>9_CheckSourceScriptFailure[6]..script :source buffer=16[6]..function <SNR>162_Fn:[0m
+line    1:
+[7mE1012: Type mismatch; expected string but got number[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_var_type_check[90]..<SNR>9_CheckSourceFailureList[1[0m
+[30;96H[7m][31;1H..<SNR>9_CheckSourceScriptFailureList[6]..script :source buffer=17:[0m
+line    3:
+[7mE1012: Type mismatch; expected number but got stringExecuting Test_vim9_single_char_vars()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[699]..function FinishTesting[3]..Delete_Xtest_Files:[0m
+line   12:
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir0/v970065/0"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir0/v970065/1"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir0/v970065/2"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir0/v970065/3"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir0/v970065/4"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir0/v970065/5"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir0/v970065/6"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir0/v970065/7"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir0/v970065/8"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir0/v970065/9"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir0/v970065/10"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir0/v970065/11"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir0/v970065/12"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir0/v970065/13"[0m[31;69H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[699]..function FinishTesting:[0m
+line   10:
+[7mE303: Unable to open swap file for "test_vim9_assign.res", recovery impossible[0m"test_vim9_assign.res" [New][31;29H[K[31;1H
+line   11:
+[7mE32: No file name[0m
+Executed 13 tests"messages" [New][31;17H[K[31;12H[K[31;12H[New] 98L, 4699B written[>5h[0m

@@ -1,0 +1,31 @@
+
+
+From test_system.vim:
+Executed Test_System()                             in   0.130000 seconds
+Executed Test_system_exmode()                      in   0.260000 seconds
+    Skipped
+Executed Test_system_list_arg()                    in   0.040000 seconds
+    Skipped
+Executed Test_system_range_list_arg()              in   0.050000 seconds
+    Skipped
+Executed Test_system_with_powershell()             in   0.050000 seconds
+    Skipped
+Executed Test_system_with_shell_quote()            in   0.030000 seconds
+    Skipped
+Executed Test_windows_direct_cmd_in_cwd()          in   0.050000 seconds
+    Skipped
+Executed Test_windows_external_cmd_in_cwd()        in   0.040000 seconds
+Executed 8 tests                         in   1.670000 seconds
+1 FAILED:
+Found errors in Test_System():
+command line..script L:/src3/testdir/runtest.vim[666]..function RunTheTest[65]..Test_System line 3: Expected ['123'] but got ['123\r']
+command line..script L:/src3/testdir/runtest.vim[666]..function RunTheTest[65]..Test_System line 4: Expected '123' but got 'コマンドまたはファイル名が違います\n'
+command line..script L:/src3/testdir/runtest.vim[666]..function RunTheTest[65]..Test_System line 5: Expected ['123'] but got ['コマンドまたはファイル名が違います\r']
+command line..script L:/src3/testdir/runtest.vim[666]..function RunTheTest[65]..Test_System line 6: Expected ['as\ndf'] but got ['コマンドまたはファイル名が違います\r']
+command line..script L:/src3/testdir/runtest.vim[666]..function RunTheTest[65]..Test_System line 37: Expected ['asdf', 'pw\ner', 'xxxx'] but got ['コマンドまたはファイル名が違います\r']
+SKIPPED Test_system_list_arg(): python3 program not executable
+SKIPPED Test_system_range_list_arg(): only works on Unix
+SKIPPED Test_system_with_powershell(): requires Powershell to be installed
+SKIPPED Test_system_with_shell_quote(): only works on MS-Windows
+SKIPPED Test_windows_direct_cmd_in_cwd(): only works on MS-Windows
+SKIPPED Test_windows_external_cmd_in_cwd(): only works on MS-Windows

@@ -1,0 +1,61 @@
+[0m[H[2J[>5l[31;1H"test_source.vim" [unix] 764L, 18287BExecuting Test_different_script()
+
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_different_script[4]..script E:/X6[0m
+[30;96H[7m8[31;1H_DEV/projects/vim/tests/upstream/work/src/testdir2/XtwoScript:[0m
+line    1:
+[7mE121: Undefined variable: s:varExecuting Test_nested_script()
+Executing Test_source_autocmd()
+Executing Test_source_autocmd_sfile()
+Executing Test_source_buffer()
+Executing Test_source_buffer_line_after_long_line()
+Executing Test_source_buffer_long_line()
+Executing Test_source_buffer_vim9()
+[0m
+[7mW19: Deleting augroup that is still in useError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_source_buffer[80]..script :source[0m
+[30;96H[7m [31;1Hbuffer=3:[0m
+line    1:
+[7mE697: Missing end of List ']': [0m
+2 buffers wiped out"Xsubfile" [New][31;17H[K[31;1H[K[31;1H:'<,'>vim9cmd sourceExecuting Test_source_buffer_with_NUL_char()
+
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_source_buffer_vim9:[0m
+line  242:
+[7mE475: Invalid argument: ++clearx[0m
+line  243:
+[7mE484: Can't open file ++abcde[0m
+2 buffers wiped out"XsourceNul" [31;14H[KExecuting Test_source_cmd()
+Executing Test_source_cmd_full_path()
+Executing Test_source_cmd_patterns()
+Executing Test_source_error()
+[31;14H[unix] 5L, 93B
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_source_error:[0m
+line    1:
+[7mE167: :scriptencoding used outside of a sourced file[0m
+line    2:
+[7mE168: :finish used outside of a sourced file[0m
+line    3:
+[7mE984: :scriptversion used outside of a sourced file[0m
+line    4:
+[7mE471: Argument required[0m
+line    7:
+[7mE481: No range allowed[0m
+line    8:
+[7mE481: No range allowedExecuting Test_source_file_ignores_modifiers()
+Executing Test_source_ignore_shebang()
+Executing Test_source_sandbox()
+[>5h[>5l[0m[31;86H^@  [31;1H[K[31;1H[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_source_sandbox:[0m
+line    5:
+[7mE48: Not allowed in sandbox[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir2/runtest.vim[699]..function FinishTesting[3]..Delete_Xtest_Files:[0m
+line   12:
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/v969017/0"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/v969017/1"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/v969017/2"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/v969017/3"[0m[31;69H[K[31;1H"test.log" [New][31;17H[K[31;12H[K[31;12H[New] 10L, 1100B written
+Executed 16 tests
+3 FAILED:"messages" [New][31;12H[K[31;12H[New] 30L, 1801B written[>5h[0m

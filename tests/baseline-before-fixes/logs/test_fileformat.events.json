@@ -1,0 +1,94 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_fileformats()",
+      "Test_fileformat_on_startup()",
+      "Test_fileformat_autocommand()",
+      "Test_fileformat_plusplus_read()",
+      "Test_fileformat_nomodifiable()",
+      "Test_fileformat_after_bw()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_fileformat_after_bw()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_fileformat_after_bw()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_fileformat_autocommand()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_fileformat_autocommand()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_fileformat_nomodifiable()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_fileformat_nomodifiable()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_fileformat_on_startup()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_fileformat_on_startup()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_fileformat_on_startup(): Vim(call):E484: Can't open file Xonsfile @ command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_fileformat_on_startup, line 8"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_fileformat_plusplus_read()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_fileformat_plusplus_read()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_fileformats()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_fileformats()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 1,
+    "pending_errors": [],
+    "done": 6,
+    "skipped": [],
+    "errors": [
+      "Found errors in Test_fileformat_on_startup():",
+      "Caught exception in Test_fileformat_on_startup(): Vim(call):E484: Can't open file Xonsfile @ command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_fileformat_on_startup, line 8"
+    ],
+    "event": "finish"
+  }
+]

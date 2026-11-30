@@ -1,0 +1,2934 @@
+[
+  {
+    "file": "test_ex_undo.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 1.215,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_ex_undo()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "columns": 80,
+        "test": "Test_ex_undo()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_ex_undo()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 1,
+        "skipped": [],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": true,
+    "messages": "\r\n\r\nFrom test_ex_undo.vim:\r\nExecuted Test_ex_undo()                            in   0.050000 seconds\r\nExecuted 1 test                          in   0.560000 seconds\r\n"
+  },
+  {
+    "file": "test_writefile.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 14.088,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_write_file_mtime()",
+          "Test_write_autocmd_unloadbuf_lockmark()",
+          "Test_write_pipe_to_cmd()",
+          "Test_write_defer_delete_chdir()",
+          "Test_write_file_encoding()",
+          "Test_writefile_fails_gently()",
+          "Test_write_quit_split()",
+          "Test_write_acwrite_error()",
+          "Test_backupcopy_auto_restrictive_umask()",
+          "Test_writefile_ignore_regexp_error()",
+          "Test_writefile()",
+          "Test_write_readonly_dir()",
+          "Test_write_readonly()",
+          "Test_patchmode()",
+          "Test_nowrite_quit_split()",
+          "Test_read_write_bin()",
+          "Test_write_invalid_encoding()",
+          "Test_write_BufWritePre_cd_away()",
+          "Test_writefile_sync_dev_stdout()",
+          "Test_write_with_deferred_delete()",
+          "Test_wq_quitpre_autocommand()",
+          "Test_writefile_fails_conversion()",
+          "Test_write_backup_symlink()",
+          "Test_writefile_sync_arg()",
+          "Test_backupcopy()",
+          "Test_writefile_autowrite_nowrite()",
+          "Test_write_errors()",
+          "Test_write_utf16()",
+          "Test_readwrite_file_with_bom()",
+          "Test_write_binary_file()",
+          "Test_write_with_xattr_support()",
+          "Test_saveas()",
+          "Test_writefile_autowrite()",
+          "Test_write_autocmd_add_remove_lines()",
+          "Test_writefile_fails_conversion2()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "columns": 80,
+        "test": "Test_backupcopy()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_backupcopy(): only works on Unix",
+        "test": "Test_backupcopy()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_backupcopy_auto_restrictive_umask()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_backupcopy_auto_restrictive_umask(): only works on Unix",
+        "test": "Test_backupcopy_auto_restrictive_umask()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_nowrite_quit_split()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_nowrite_quit_split()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_patchmode()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_patchmode()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_read_write_bin()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_read_write_bin()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_readwrite_file_with_bom()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_readwrite_file_with_bom()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_saveas()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_saveas()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_wq_quitpre_autocommand()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_wq_quitpre_autocommand()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_write_BufWritePre_cd_away()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_write_BufWritePre_cd_away()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_write_acwrite_error()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_write_acwrite_error()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_write_autocmd_add_remove_lines()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_write_autocmd_add_remove_lines()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_write_autocmd_unloadbuf_lockmark()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_write_autocmd_unloadbuf_lockmark()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_write_backup_symlink()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_write_backup_symlink(): only works on Unix",
+        "test": "Test_write_backup_symlink()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_write_binary_file()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_write_binary_file()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_write_defer_delete_chdir()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_write_defer_delete_chdir()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_write_errors()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_write_errors()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_write_file_encoding()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_write_file_encoding(): only works on MS-Windows",
+        "test": "Test_write_file_encoding()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_write_file_mtime()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_write_file_mtime(): cannot run Vim in a terminal window",
+        "test": "Test_write_file_mtime()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_write_invalid_encoding()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_write_invalid_encoding()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_write_pipe_to_cmd()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_write_pipe_to_cmd(): only works on Unix",
+        "test": "Test_write_pipe_to_cmd()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_write_quit_split()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_write_quit_split()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_write_readonly()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_write_readonly()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_write_readonly_dir()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_write_readonly_dir(): only works on Unix",
+        "test": "Test_write_readonly_dir()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_write_utf16()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_write_utf16()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_write_with_deferred_delete()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_write_with_deferred_delete()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_write_with_xattr_support()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_write_with_xattr_support(): only works on Linux",
+        "test": "Test_write_with_xattr_support()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_writefile()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_writefile()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_writefile_autowrite()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_writefile_autowrite()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_writefile_autowrite_nowrite()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_writefile_autowrite_nowrite()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_writefile_fails_conversion()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_writefile_fails_conversion()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_writefile_fails_conversion2()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_writefile_fails_conversion2()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_writefile_fails_gently()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_writefile_fails_gently()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_writefile_ignore_regexp_error()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_writefile_ignore_regexp_error()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_writefile_sync_arg()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_writefile_sync_arg()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_writefile_sync_dev_stdout()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_writefile_sync_dev_stdout(): only works on Unix",
+        "test": "Test_writefile_sync_dev_stdout()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 35,
+        "skipped": [
+          "SKIPPED Test_backupcopy(): only works on Unix",
+          "SKIPPED Test_backupcopy_auto_restrictive_umask(): only works on Unix",
+          "SKIPPED Test_write_backup_symlink(): only works on Unix",
+          "SKIPPED Test_write_file_encoding(): only works on MS-Windows",
+          "SKIPPED Test_write_file_mtime(): cannot run Vim in a terminal window",
+          "SKIPPED Test_write_pipe_to_cmd(): only works on Unix",
+          "SKIPPED Test_write_readonly_dir(): only works on Unix",
+          "SKIPPED Test_write_with_xattr_support(): only works on Linux",
+          "SKIPPED Test_writefile_sync_dev_stdout(): only works on Unix"
+        ],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": true,
+    "messages": "\r\n\r\nFrom test_writefile.vim:\r\n    Skipped\r\nExecuted Test_backupcopy()                         in   0.050000 seconds\r\n    Skipped\r\nExecuted Test_backupcopy_auto_restrictive_umask()  in   0.030000 seconds\r\nExecuted Test_nowrite_quit_split()                 in   0.710000 seconds\r\nExecuted Test_patchmode()                          in   0.090000 seconds\r\nExecuted Test_read_write_bin()                     in   0.070000 seconds\r\nExecuted Test_readwrite_file_with_bom()            in   0.360000 seconds\r\nExecuted Test_saveas()                             in   2.600000 seconds\r\nExecuted Test_wq_quitpre_autocommand()             in   0.250000 seconds\r\nExecuted Test_write_BufWritePre_cd_away()          in   0.280000 seconds\r\nExecuted Test_write_acwrite_error()                in   0.230000 seconds\r\nExecuted Test_write_autocmd_add_remove_lines()     in   0.280000 seconds\r\nExecuted Test_write_autocmd_unloadbuf_lockmark()   in   0.220000 seconds\r\n    Skipped\r\nExecuted Test_write_backup_symlink()               in   0.050000 seconds\r\nExecuted Test_write_binary_file()                  in   0.250000 seconds\r\nExecuted Test_write_defer_delete_chdir()           in   0.050000 seconds\r\nExecuted Test_write_errors()                       in   0.670000 seconds\r\n    Skipped\r\nExecuted Test_write_file_encoding()                in   0.040000 seconds\r\n    Skipped\r\nExecuted Test_write_file_mtime()                   in   0.050000 seconds\r\nExecuted Test_write_invalid_encoding()             in   0.280000 seconds\r\n    Skipped\r\nExecuted Test_write_pipe_to_cmd()                  in   0.050000 seconds\r\nExecuted Test_write_quit_split()                   in   0.300000 seconds\r\nExecuted Test_write_readonly()                     in   0.460000 seconds\r\n    Skipped\r\nExecuted Test_write_readonly_dir()                 in   0.030000 seconds\r\nExecuted Test_write_utf16()                        in   0.220000 seconds\r\nExecuted Test_write_with_deferred_delete()         in   0.060000 seconds\r\n    Skipped\r\nExecuted Test_write_with_xattr_support()           in   0.030000 seconds\r\nExecuted Test_writefile()                          in   0.070000 seconds\r\nExecuted Test_writefile_autowrite()                in   0.480000 seconds\r\nExecuted Test_writefile_autowrite_nowrite()        in   0.490000 seconds\r\nExecuted Test_writefile_fails_conversion()         in   0.460000 seconds\r\nExecuted Test_writefile_fails_conversion2()        in   0.250000 seconds\r\nExecuted Test_writefile_fails_gently()             in   0.040000 seconds\r\nExecuted Test_writefile_ignore_regexp_error()      in   0.270000 seconds\r\nExecuted Test_writefile_sync_arg()                 in   0.040000 seconds\r\n    Skipped\r\nExecuted Test_writefile_sync_dev_stdout()          in   0.030000 seconds\r\nExecuted 35 tests                        in  13.160000 seconds\r\nSKIPPED Test_backupcopy(): only works on Unix\r\nSKIPPED Test_backupcopy_auto_restrictive_umask(): only works on Unix\r\nSKIPPED Test_write_backup_symlink(): only works on Unix\r\nSKIPPED Test_write_file_encoding(): only works on MS-Windows\r\nSKIPPED Test_write_file_mtime(): cannot run Vim in a terminal window\r\nSKIPPED Test_write_pipe_to_cmd(): only works on Unix\r\nSKIPPED Test_write_readonly_dir(): only works on Unix\r\nSKIPPED Test_write_with_xattr_support(): only works on Linux\r\nSKIPPED Test_writefile_sync_dev_stdout(): only works on Unix\r\n"
+  },
+  {
+    "file": "test_backup.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 4.648,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_backup2_backupcopy()",
+          "Test_backup_backupskip()",
+          "Test_non_existing_backupdir()",
+          "Test_backup()",
+          "Test_backup2()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "columns": 80,
+        "test": "Test_backup()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_backup()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_backup2()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_backup2()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_backup2_backupcopy()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_backup2_backupcopy()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_backup_backupskip()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_backup_backupskip()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_non_existing_backupdir()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_non_existing_backupdir()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 5,
+        "skipped": [],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": true,
+    "messages": "\r\n\r\nFrom test_backup.vim:\r\nExecuted Test_backup()                             in   0.060000 seconds\r\nExecuted Test_backup2()                            in   2.670000 seconds\r\nExecuted Test_backup2_backupcopy()                 in   0.080000 seconds\r\nExecuted Test_backup_backupskip()                  in   0.060000 seconds\r\nExecuted Test_non_existing_backupdir()             in   0.080000 seconds\r\nExecuted 5 tests                         in   3.980000 seconds\r\n"
+  },
+  {
+    "file": "test_substitute.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 15.496,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_sub_edit_scriptfile()",
+          "Test_replace_keeppatterns()",
+          "Test_sub_expand_text()",
+          "Test_sub_replace_1()",
+          "Test_sub_replace_2()",
+          "Test_sub_replace_3()",
+          "Test_sub_replace_4()",
+          "Test_sub_replace_6()",
+          "Test_sub_replace_8()",
+          "Test_sub_replace_9()",
+          "Test_substitute_variants()",
+          "Test_substitute_join()",
+          "Test_sub_highlight_zero_match()",
+          "Test_sub_beyond_end()",
+          "Test_multiline_subst()",
+          "Test_substitute_multiline_submatch()",
+          "Test_aaaa_substitute_expr_recursive_special()",
+          "Test_recursive_expr_substitute()",
+          "Test_sub_open_cmdline_win()",
+          "Test_substitute_repeat()",
+          "Test_substitute_expr_arg()",
+          "Test_substitute_errors()",
+          "Test_substitute()",
+          "Test_substitute_flags_lp()",
+          "Test_substitute_expr()",
+          "Test_invalid_submatch()",
+          "Test_sub_cmd_1()",
+          "Test_sub_cmd_2()",
+          "Test_sub_cmd_3()",
+          "Test_sub_cmd_4()",
+          "Test_sub_cmd_5()",
+          "Test_sub_cmd_6()",
+          "Test_sub_cmd_8()",
+          "Test_sub_cmd_9()",
+          "Test_substitute_flag_n()",
+          "Test_repeat_last_sub()",
+          "Test_sub_vi_compatibility()",
+          "Test_submatch_list_concatenate()",
+          "Test_substitute_expr_recursive()",
+          "Test_substitute_skipped_range()",
+          "Test_sub_expr_goto_other_file()",
+          "Test_sub_cmd_7()",
+          "Test_substitute_float()",
+          "Test_sub_undo_change()",
+          "Test_z_substitute_expr_leak()",
+          "Test_using_old_sub()",
+          "Test_sub_with_no_last_pat()",
+          "Test_substitute_using_func()",
+          "Test_sub_undo_after_confirm()",
+          "Test_substitute_question_delimiter()",
+          "Test_replace_with_tilde()",
+          "Test_sub_replace_10()",
+          "Test_nocatch_sub_failure_handling()",
+          "Test_substitute_expr_cpo()",
+          "Test_substitute_short_cmd()",
+          "Test_sub_change_window()",
+          "Test_substitute_partial()",
+          "Test_sub_replace_7()",
+          "Test_substitute_count()",
+          "Test_substitute_gdefault()",
+          "Test_substitute_expr_switch_win()",
+          "Test_sub_replace_5()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "columns": 80,
+        "test": "Test_aaaa_substitute_expr_recursive_special()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_aaaa_substitute_expr_recursive_special()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_invalid_submatch()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_invalid_submatch()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_multiline_subst()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_multiline_subst()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_nocatch_sub_failure_handling()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_nocatch_sub_failure_handling()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_recursive_expr_substitute()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_recursive_expr_substitute()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_repeat_last_sub()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_repeat_last_sub()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_replace_keeppatterns()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_replace_keeppatterns()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_replace_with_tilde()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_replace_with_tilde()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_sub_beyond_end()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_sub_beyond_end()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_sub_change_window()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_sub_change_window()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_sub_cmd_1()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_sub_cmd_1()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_sub_cmd_2()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_sub_cmd_2()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_sub_cmd_3()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_sub_cmd_3()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_sub_cmd_4()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_sub_cmd_4()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_sub_cmd_5()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_sub_cmd_5()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_sub_cmd_6()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_sub_cmd_6()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_sub_cmd_7()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_sub_cmd_7()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_sub_cmd_8()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_sub_cmd_8()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_sub_cmd_9()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_sub_cmd_9()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_sub_edit_scriptfile()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_sub_edit_scriptfile()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_sub_expand_text()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_sub_expand_text()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_sub_expr_goto_other_file()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_sub_expr_goto_other_file()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_sub_highlight_zero_match()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_sub_highlight_zero_match(): cannot make screendumps",
+        "test": "Test_sub_highlight_zero_match()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_sub_open_cmdline_win()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_sub_open_cmdline_win()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_sub_replace_1()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_sub_replace_1()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_sub_replace_10()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_sub_replace_10()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_sub_replace_2()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_sub_replace_2()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_sub_replace_3()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_sub_replace_3()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_sub_replace_4()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_sub_replace_4()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_sub_replace_5()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_sub_replace_5()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_sub_replace_6()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_sub_replace_6()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_sub_replace_7()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_sub_replace_7()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_sub_replace_8()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_sub_replace_8()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_sub_replace_9()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_sub_replace_9()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_sub_undo_after_confirm()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_sub_undo_after_confirm()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_sub_undo_change()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_sub_undo_change()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_sub_vi_compatibility()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_sub_vi_compatibility()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_sub_with_no_last_pat()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_sub_with_no_last_pat()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_submatch_list_concatenate()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_submatch_list_concatenate()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_substitute()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_substitute()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_substitute_count()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_substitute_count()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_substitute_errors()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_substitute_errors()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_substitute_expr()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_substitute_expr()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_substitute_expr_arg()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_substitute_expr_arg()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_substitute_expr_cpo()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_substitute_expr_cpo()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_substitute_expr_recursive()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_substitute_expr_recursive()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_substitute_expr_switch_win()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_substitute_expr_switch_win()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_substitute_flag_n()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_substitute_flag_n()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_substitute_flags_lp()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_substitute_flags_lp()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_substitute_float()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_substitute_float()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_substitute_gdefault()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_substitute_gdefault()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_substitute_join()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_substitute_join()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_substitute_multiline_submatch()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_substitute_multiline_submatch()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_substitute_partial()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_substitute_partial()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_substitute_question_delimiter()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_substitute_question_delimiter()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_substitute_repeat()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_substitute_repeat()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_substitute_short_cmd()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_substitute_short_cmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_substitute_skipped_range()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_substitute_skipped_range()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_substitute_using_func()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_substitute_using_func()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_substitute_variants()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_substitute_variants()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_using_old_sub()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_using_old_sub()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_z_substitute_expr_leak()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_z_substitute_expr_leak()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 62,
+        "skipped": [
+          "SKIPPED Test_sub_highlight_zero_match(): cannot make screendumps"
+        ],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": true,
+    "messages": "\r\n\r\nFrom test_substitute.vim:\r\nExecuted Test_aaaa_substitute_expr_recursive_special() in   0.080000 seconds\r\nExecuted Test_invalid_submatch()                   in   0.050000 seconds\r\nExecuted Test_multiline_subst()                    in   0.060000 seconds\r\nExecuted Test_nocatch_sub_failure_handling()       in   0.070000 seconds\r\nExecuted Test_recursive_expr_substitute()          in   1.750000 seconds\r\nExecuted Test_repeat_last_sub()                    in   0.040000 seconds\r\nExecuted Test_replace_keeppatterns()               in   0.040000 seconds\r\nExecuted Test_replace_with_tilde()                 in   0.070000 seconds\r\nExecuted Test_sub_beyond_end()                     in   0.050000 seconds\r\nExecuted Test_sub_change_window()                  in   0.080000 seconds\r\nExecuted Test_sub_cmd_1()                          in   0.200000 seconds\r\nExecuted Test_sub_cmd_2()                          in   0.190000 seconds\r\nExecuted Test_sub_cmd_3()                          in   0.130000 seconds\r\nExecuted Test_sub_cmd_4()                          in   0.120000 seconds\r\nExecuted Test_sub_cmd_5()                          in   0.080000 seconds\r\nExecuted Test_sub_cmd_6()                          in   0.090000 seconds\r\nExecuted Test_sub_cmd_7()                          in   0.090000 seconds\r\nExecuted Test_sub_cmd_8()                          in   0.080000 seconds\r\nExecuted Test_sub_cmd_9()                          in   0.050000 seconds\r\nExecuted Test_sub_edit_scriptfile()                in   0.060000 seconds\r\nExecuted Test_sub_expand_text()                    in   0.050000 seconds\r\nExecuted Test_sub_expr_goto_other_file()           in   0.070000 seconds\r\n    Skipped\r\nExecuted Test_sub_highlight_zero_match()           in   0.030000 seconds\r\nExecuted Test_sub_open_cmdline_win()               in   0.120000 seconds\r\nExecuted Test_sub_replace_1()                      in   0.070000 seconds\r\nExecuted Test_sub_replace_10()                     in   0.050000 seconds\r\nExecuted Test_sub_replace_2()                      in   0.050000 seconds\r\nExecuted Test_sub_replace_3()                      in   0.030000 seconds\r\nExecuted Test_sub_replace_4()                      in   0.050000 seconds\r\nExecuted Test_sub_replace_5()                      in   0.050000 seconds\r\nExecuted Test_sub_replace_6()                      in   0.030000 seconds\r\nExecuted Test_sub_replace_7()                      in   0.050000 seconds\r\nExecuted Test_sub_replace_8()                      in   0.110000 seconds\r\nExecuted Test_sub_replace_9()                      in   0.080000 seconds\r\nExecuted Test_sub_undo_after_confirm()             in   0.100000 seconds\r\nExecuted Test_sub_undo_change()                    in   0.110000 seconds\r\nExecuted Test_sub_vi_compatibility()               in   0.060000 seconds\r\nExecuted Test_sub_with_no_last_pat()               in   1.890000 seconds\r\nExecuted Test_submatch_list_concatenate()          in   0.030000 seconds\r\nExecuted Test_substitute()                         in   0.030000 seconds\r\nExecuted Test_substitute_count()                   in   0.060000 seconds\r\nExecuted Test_substitute_errors()                  in   0.080000 seconds\r\nExecuted Test_substitute_expr()                    in   0.050000 seconds\r\nExecuted Test_substitute_expr_arg()                in   0.080000 seconds\r\nExecuted Test_substitute_expr_cpo()                in   0.030000 seconds\r\nExecuted Test_substitute_expr_recursive()          in   0.230000 seconds\r\nExecuted Test_substitute_expr_switch_win()         in   0.060000 seconds\r\nExecuted Test_substitute_flag_n()                  in   0.050000 seconds\r\nExecuted Test_substitute_flags_lp()                in   0.050000 seconds\r\nExecuted Test_substitute_float()                   in   0.050000 seconds\r\nExecuted Test_substitute_gdefault()                in   0.080000 seconds\r\nExecuted Test_substitute_join()                    in   0.060000 seconds\r\nExecuted Test_substitute_multiline_submatch()      in   0.050000 seconds\r\nExecuted Test_substitute_partial()                 in   0.040000 seconds\r\nExecuted Test_substitute_question_delimiter()      in   0.040000 seconds\r\nExecuted Test_substitute_repeat()                  in   0.040000 seconds\r\nExecuted Test_substitute_short_cmd()               in   0.250000 seconds\r\nExecuted Test_substitute_skipped_range()           in   0.050000 seconds\r\nExecuted Test_substitute_using_func()              in   0.030000 seconds\r\nExecuted Test_substitute_variants()                in   1.120000 seconds\r\nExecuted Test_using_old_sub()                      in   0.070000 seconds\r\nExecuted Test_z_substitute_expr_leak()             in   0.030000 seconds\r\nExecuted 62 tests                        in  14.910000 seconds\r\nSKIPPED Test_sub_highlight_zero_match(): cannot make screendumps\r\n"
+  },
+  {
+    "file": "test_undo.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 40.304,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_corrupted_undofile()",
+          "Test_U_command()",
+          "Test_undotree()",
+          "Test_redo_repeat_numbered_register()",
+          "Test_undo_after_write()",
+          "Test_undo_write()",
+          "Test_undofile_zero_headers()",
+          "Test_undofile_cryptmethod_zip()",
+          "Test_undojoin_redo()",
+          "Test_insert_expr()",
+          "Test_undofile_reversed_header_chain()",
+          "Test_undojoin_after_undo()",
+          "Test_undo_del_chars()",
+          "Test_undo_line_backspace_after_insert_cmd_cursor_movement()",
+          "Test_undo_redo_noop()",
+          "Test_undofile_duplicate_seq()",
+          "Test_undofile_cryptmethod_blowfish2()",
+          "Test_redo_empty_line()",
+          "Test_restore_cursor_position_after_undo()",
+          "Test_undolist()",
+          "Test_undofile_next()",
+          "Test_undofile_cryptmethod_blowfish()",
+          "Test_undofile()",
+          "Test_undofile_earlier()",
+          "Test_undo_line_backspace_after_insert_cmd_edit()",
+          "Test_undotree_bufnr()",
+          "Test_undo_0()",
+          "Test_load_existing_undofile()",
+          "Test_cmd_in_reg_undo()",
+          "Test_undo_append()",
+          "Test_rundo_errors()",
+          "Test_wundo_errors()",
+          "Test_redo_multibyte_in_insert_mode()",
+          "Test_undofile_header_cycle()",
+          "Test_global_local_undolevels()",
+          "Test_undo_range_normal()",
+          "Test_undofile_missing_oldhead()",
+          "Test_undo_mark()",
+          "Test_undo_line_backspace_after_insert_func_edit()",
+          "Test_undojoin_noop()",
+          "Test_undofile_branches()",
+          "Test_undojoin()",
+          "Test_undofile_2()",
+          "Test_undofile_truncated()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "columns": 80,
+        "test": "Test_U_command()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_U_command()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_cmd_in_reg_undo()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_cmd_in_reg_undo()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_corrupted_undofile()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_corrupted_undofile()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_global_local_undolevels()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_global_local_undolevels()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_insert_expr()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_insert_expr()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_load_existing_undofile()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_load_existing_undofile()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_redo_empty_line()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_redo_empty_line()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_redo_multibyte_in_insert_mode()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_redo_multibyte_in_insert_mode()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_redo_repeat_numbered_register()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_redo_repeat_numbered_register()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_restore_cursor_position_after_undo()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_restore_cursor_position_after_undo()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_rundo_errors()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_rundo_errors()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_undo_0()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_undo_0()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_undo_after_write()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_undo_after_write(): cannot make screendumps",
+        "test": "Test_undo_after_write()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_undo_append()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_undo_append()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_undo_del_chars()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_undo_del_chars()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_undo_line_backspace_after_insert_cmd_cursor_movement()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_undo_line_backspace_after_insert_cmd_cursor_movement()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_undo_line_backspace_after_insert_cmd_edit()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_undo_line_backspace_after_insert_cmd_edit()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_undo_line_backspace_after_insert_func_edit()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_undo_line_backspace_after_insert_func_edit()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_undo_mark()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_undo_mark()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_undo_range_normal()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_undo_range_normal()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_undo_redo_noop()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_undo_redo_noop()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_undo_write()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_undo_write()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_undofile()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_undofile()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_undofile_2()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_undofile_2()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_undofile_branches()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_undofile_branches()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_undofile_cryptmethod_blowfish()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_undofile_cryptmethod_blowfish()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_undofile_cryptmethod_blowfish2()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_undofile_cryptmethod_blowfish2()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_undofile_cryptmethod_zip()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_undofile_cryptmethod_zip()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_undofile_duplicate_seq()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_undofile_duplicate_seq()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_undofile_earlier()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_undofile_earlier()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_undofile_header_cycle()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_undofile_header_cycle()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_undofile_missing_oldhead()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_undofile_missing_oldhead()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_undofile_next()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_undofile_next()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_undofile_reversed_header_chain()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_undofile_reversed_header_chain()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_undofile_truncated()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_undofile_truncated()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_undofile_zero_headers()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_undofile_zero_headers()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_undojoin()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_undojoin()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_undojoin_after_undo()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_undojoin_after_undo()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_undojoin_noop()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_undojoin_noop()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_undojoin_redo()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_undojoin_redo()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_undolist()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_undolist()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_undotree()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_undotree()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_undotree_bufnr()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_undotree_bufnr()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_wundo_errors()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_wundo_errors()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 44,
+        "skipped": [
+          "SKIPPED Test_undo_after_write(): cannot make screendumps"
+        ],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": true,
+    "messages": "\r\n\r\nFrom test_undo.vim:\r\nExecuted Test_U_command()                          in   0.050000 seconds\r\nExecuted Test_cmd_in_reg_undo()                    in   0.110000 seconds\r\nExecuted Test_corrupted_undofile()                 in   0.060000 seconds\r\nExecuted Test_global_local_undolevels()            in   0.140000 seconds\r\nExecuted Test_insert_expr()                        in   0.100000 seconds\r\nExecuted Test_load_existing_undofile()             in   0.070000 seconds\r\nExecuted Test_redo_empty_line()                    in   0.050000 seconds\r\nExecuted Test_redo_multibyte_in_insert_mode()      in   0.050000 seconds\r\nExecuted Test_redo_repeat_numbered_register()      in   0.070000 seconds\r\nExecuted Test_restore_cursor_position_after_undo() in   0.050000 seconds\r\nExecuted Test_rundo_errors()                       in   0.040000 seconds\r\nExecuted Test_undo_0()                             in   0.070000 seconds\r\n    Skipped\r\nExecuted Test_undo_after_write()                   in   0.050000 seconds\r\nExecuted Test_undo_append()                        in   0.050000 seconds\r\nExecuted Test_undo_del_chars()                     in   0.110000 seconds\r\nExecuted Test_undo_line_backspace_after_insert_cmd_cursor_movement() in   0.050000 seconds\r\nExecuted Test_undo_line_backspace_after_insert_cmd_edit() in   0.050000 seconds\r\nExecuted Test_undo_line_backspace_after_insert_func_edit() in   0.050000 seconds\r\nExecuted Test_undo_mark()                          in   0.050000 seconds\r\nExecuted Test_undo_range_normal()                  in   0.050000 seconds\r\nExecuted Test_undo_redo_noop()                     in   0.060000 seconds\r\nExecuted Test_undo_write()                         in   0.120000 seconds\r\nExecuted Test_undofile()                           in   0.050000 seconds\r\nExecuted Test_undofile_2()                         in   0.220000 seconds\r\nExecuted Test_undofile_branches()                  in   0.140000 seconds\r\nExecuted Test_undofile_cryptmethod_blowfish()      in  12.640000 seconds\r\nExecuted Test_undofile_cryptmethod_blowfish2()     in   9.500000 seconds\r\nExecuted Test_undofile_cryptmethod_zip()           in   0.840000 seconds\r\nExecuted Test_undofile_duplicate_seq()             in   3.800000 seconds\r\nExecuted Test_undofile_earlier()                   in   0.080000 seconds\r\nExecuted Test_undofile_header_cycle()              in   2.690000 seconds\r\nExecuted Test_undofile_missing_oldhead()           in   0.080000 seconds\r\nExecuted Test_undofile_next()                      in   0.080000 seconds\r\nExecuted Test_undofile_reversed_header_chain()     in   2.670000 seconds\r\nExecuted Test_undofile_truncated()                 in   0.170000 seconds\r\nExecuted Test_undofile_zero_headers()              in   0.080000 seconds\r\nExecuted Test_undojoin()                           in   0.050000 seconds\r\nExecuted Test_undojoin_after_undo()                in   0.050000 seconds\r\nExecuted Test_undojoin_noop()                      in   0.050000 seconds\r\nExecuted Test_undojoin_redo()                      in   0.050000 seconds\r\nExecuted Test_undolist()                           in   0.060000 seconds\r\nExecuted Test_undotree()                           in   0.080000 seconds\r\nExecuted Test_undotree_bufnr()                     in   0.090000 seconds\r\nExecuted Test_wundo_errors()                       in   0.040000 seconds\r\nExecuted 44 tests                        in  39.580000 seconds\r\nSKIPPED Test_undo_after_write(): cannot make screendumps\r\n"
+  }
+]

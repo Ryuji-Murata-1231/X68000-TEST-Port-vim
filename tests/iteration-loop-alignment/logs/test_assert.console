@@ -1,0 +1,131 @@
+[0m[H[2J[>5l[31;1H"test_assert.vim" [unix] 527L, 17111B00:00 Executing Test_assert_beeps()
+00:00 Executing Test_assert_equal()
+00:01 Executing Test_assert_equal_dict()
+00:01 Executing Test_assert_equal_typed()
+[>5h[31;1H[0m[H[2J[>5l[2;1H[1m[34m~                                                                                               [3;1H~                                                                                               [4;1H~                                                                                               [5;1H~                                                                                               [6;1H~                                                                                               [7;1H~                                                                                               [8;1H~                                                                                               [9;1H~                                                                                               [10;1H~                                                                                               [11;1H~                                                                                               [12;1H~                                                                                               [13;1H~                                                                                               [14;1H~                                                                                               [15;1H~                                                                                               [16;1H~                                                                                               [17;1H~                                                                                               [18;1H~                                                                                               [19;1H~                                                                                               [20;1H~                                                                                               [21;1H~                                                                                               [22;1H~                                                                                               [23;1H~                                                                                               [24;1H~                                                                                               [25;1H~                                                                                               [26;1H~                                                                                               [27;1H~                                                                                               [28;1H~                                                                                               [29;1H~                                                                                               [30;1H~                                                                                               [0m[8;40HVIM - Vi IMproved[10;41Hversion 9.2.1428[11;37Hby Bram Moolenaar et al.[12;27HVim is open source and freely distributable[14;37HSponsor Vim development![15;26Htype  :help sponsor[34m<Enter>[0m    for information [17;26Htype  :q[34m<Enter>[0m               to exit         [18;26Htype  :help[34m<Enter>[0m  or  [34m<F1>[0m  for on-line help[19;26Htype  :help version9[34m<Enter>[0m   for version info[21;34HRunning in Vi compatible mode[22;26Htype  :set nocp[34m<Enter>[0m        for Vim defaults[23;26Htype  :help cp-default[34m<Enter>[0m for info on this[>5h[1;1H[>5l[31;1H:call assert_equal(0, 1)[1;1H[>5h[>5l[31;1H[K[31;1H:call writefile(v:errors, 'Xerrors')[1;1H[>5h[>5l[31;1H[K[31;1H:qa![>5h[0m00:01 Executing Test_assert_equalfile()
+00:01 Executing Test_assert_exception()
+00:01 Executing Test_assert_fail_fails()
+[31;1H
+[>5l[1m[37m[41mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[1m[37m[41mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_assert_fail_fails:[0m
+[33mline    1:[0m
+[1m[37m[41mE492: Not an editor command: xxx[0m
+[33mline    5:[0m
+[1m[37m[41mE492: Not an editor command: xxx[0m
+[33mline    9:[0m
+[1m[37m[41mE492: Not an editor command: xxx[0m
+[33mline   13:[0m
+[1m[37m[41mE492: Not an editor command: xxx[0m[31;1H[K[31;1H
+[33mline   26:[0m
+[1m[37m[41mE492: Not an editor command: xxx[0m
+[33mline   33:[0m
+[1m[37m[41mE492: Not an editor command: xxx[0m
+[33mline   40:[0m
+[1m[37m[41mE492: Not an editor command: xxx[0m
+[33mline   47:[0m
+[1m[37m[41mE492: Not an editor command: xxx[0m
+[33mline   61:[0m
+[1m[37m[41mE492: Not an editor command: xxx[0m
+[33mline   69:[0m
+[1m[37m[41mE492: Not an editor command: xxx[0m
+[33mline   89:[0m
+[1m[37m[41mE939: Positive count required: c0[0m
+[1m[37m[41mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[1m[37m[41mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_assert_fail_fails[95]..script E:/X68_DEV/projects/v[0m
+[30;96H[1m[37m[41mi[31;1Hm/t/src1/testdir/Xassertfails.vim:[0m
+[33mline    2:[0m
+[1m[37m[41mE117: Unknown function: Xnonexisting[0m
+[1m[37m[41mE117: Unknown function: Xnonexisting00:02 Executing Test_assert_fails_in_timer()
+00:02 Executing Test_assert_fails_in_try_block()
+[0m
+[1m[37m[41mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[1m[37m[41mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_assert_fails_in_try_block[2]..command line..script [0m
+[30;96H[1m[37m[41mE[31;1H:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_assert_fa[0m
+[30;96H[1m[37m[41mi[31;1Hls_in_try_block:[0m
+[33mline    2:[0m
+[1m[37m[41mE605: Exception not caught: error00:02 Executing Test_assert_false()
+00:02 Executing Test_assert_inrange()
+[0m
+[1m[37m[41mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[1m[37m[41mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_assert_inrange:[0m
+[33mline   19:[0m
+[1m[37m[41mE119: Not enough arguments for function: assert_inrange[0m
+[33mline   44:[0m
+[1m[37m[41mE1219: Float or Number required for argument 1[0m
+[33mline   45:[0m
+[1m[37m[41mE1219: Float or Number required for argument 2[0m
+[33mline   46:[0m
+[1m[37m[41mE1219: Float or Number required for argument 300:02 Executing Test_assert_nobeep()
+00:03 Executing Test_assert_notequal()
+00:03 Executing Test_assert_report()
+00:03 Executing Test_assert_true()
+00:03 Executing Test_assert_with_msg()
+00:03 Executing Test_assert_wrong_arg_emsg_off()
+[0m[H[2J[1;1H[34m[47m0-----------------------------------------------------------------------------------------------[0m[2;1H[1m[34m~                                                                                               [3;1H~                                                                                               [4;1H~                                                                                               [5;1H~                                                                                               [6;1H~                                                                                               [7;1H~                                                                                               [8;1H~                                                                                               [9;1H~                                                                                               [10;1H~                                                                                               [11;1H~                                                                                               [12;1H~                                                                                               [13;1H~                                                                                               [14;1H~                                                                                               [0m[15;1H[1m[7m[No Name] [+]                                                                 1,1            All[0m[17;1H[1m[34m~                                                                                               [18;1H~                                                                                               [19;1H~                                                                                               [20;1H~                                                                                               [21;1H~                                                                                               [22;1H~                                                                                               [23;1H~                                                                                               [24;1H~                                                                                               [25;1H~                                                                                               [26;1H~                                                                                               [27;1H~                                                                                               [28;1H~                                                                                               [29;1H~                                                                                               [0m[30;1H[7m[No Name]                                                                     0,0-1          All[>5h[1;1H[0m[>5l[0m[H[2J[1;1H[34m[47m0-----------------------------------------------------------------------------------------------[0m[2;1H[1m[34m~                                                                                               [3;1H~                                                                                               [4;1H~                                                                                               [5;1H~                                                                                               [6;1H~                                                                                               [7;1H~                                                                                               [8;1H~                                                                                               [9;1H~                                                                                               [10;1H~                                                                                               [11;1H~                                                                                               [12;1H~                                                                                               [13;1H~                                                                                               [14;1H~                                                                                               [0m[15;1H[1m[7m[No Name] [+]                                                                 1,1            All[0m[17;1H[1m[34m~                                                                                               [18;1H~                                                                                               [19;1H~                                                                                               [20;1H~                                                                                               [21;1H~                                                                                               [22;1H~                                                                                               [23;1H~                                                                                               [24;1H~                                                                                               [25;1H~                                                                                               [26;1H~                                                                                               [27;1H~                                                                                               [28;1H~                                                                                               [29;1H~                                                                                               [0m[30;1H[7m[No Name]                                                                     0,0-1          All[>5h[1;1H[0m00:03 Executing Test_compare_fail()
+00:03 Executing Test_match()
+00:04 Executing Test_mouse_position()
+[>5l[31;1H[1m[37m[41mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[1m[37m[41mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_mouse_position:[0m
+[33mline   15:[0m
+[1m[37m[41mE474: Invalid argument[0m
+[33mline   16:[0m
+[1m[37m[41mE474: Invalid argument00:04 Executing Test_notmatch()
+00:04 Executing Test_override()
+[0m
+[1m[37m[41mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[1m[37m[41mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_override:[0m
+[33mline    4:[0m
+[1m[37m[41mE475: Invalid argument: xxx[0m
+[33mline    5:[0m
+[1m[37m[41mE1210: Number required for argument 200:04 Executing Test_test_alloc_fail()
+[0m
+[1m[37m[41mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[1m[37m[41mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_test_alloc_fail:[0m
+[33mline    1:[0m
+[1m[37m[41mE474: Invalid argument[0m
+[33mline    2:[0m
+[1m[37m[41mE474: Invalid argument[0m
+[33mline    3:[0m
+[1m[37m[41mE474: Invalid argument[0m
+[33mline    4:[0m
+[1m[37m[41mE474: Invalid argument00:04 Executing Test_test_option_not_set()
+[0m
+[1m[37m[41mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[1m[37m[41mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_test_option_not_set:[0m
+[33mline    1:[0m
+[1m[37m[41mE475: Invalid argument: Xinvalidopt00:04 Executing Test_user_is_happy()
+[0m
+
+[31;29H[30m[43moooo$$$$$$$$$$$$oooo[0m
+[31;25H[30m[43moo$$$$$$$$$$$$$$$$$$$$$$$$o[0m
+[31;22H[30m[43moo$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$o[31;64Ho$[0m   [30m[43m$$[0m [30m[43mo$[0m
+     [30m[43mo[0m [30m[43m$[0m [30m[43moo[31;20Ho$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$o[31;65H$$[0m [30m[43m$$[0m [30m[43m$$o$[0m
+  [30m[43moo[0m [30m[43m$[0m [30m[43m$[0m "[30m[43m$[0m      [30m[43mo$$$$$$$$$[0m    [30m[43m$$$$$$$$$$$$$[0m    [30m[43m$$$$$$$$$o[31;66H$$$o$$o$[0m
+  "[30m[43m$$$$$$o$[0m     [30m[43mo$$$$$$$$$[0m      [30m[43m$$$$$$$$$$$[0m      [30m[43m$$$$$$$$$$o[0m    [30m[43m$$$$$$$$[0m
+    [30m[43m$$$$$$$[0m    [30m[43m$$$$$$$$$$$[0m      [30m[43m$$$$$$$$$$$[0m      [30m[43m$$$$$$$$$$$$$$$$$$$$$$$[0m
+    [30m[43m$$$$$$$$$$$$$$$$$$$$$$$[0m    [30m[43m$$$$$$$$$$$$$[0m    [30m[43m$$$$$$$$$$$$$$[0m  """[30m[43m$$$[0m
+     "[30m[43m$$$[0m""""[30m[43m$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$[0m     "[30m[43m$$$[0m
+      [30m[43m$$$[0m   [30m[43mo$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$[0m     "[30m[43m$$$o[0m
+     [30m[43mo$$[0m"   [30m[43m$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$[31;71H$$$o[0m
+     [30m[43m$$$[0m    [30m[43m$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$[0m" "[30m[43m$$$$$$ooooo$$$$o[0m
+    [30m[43mo$$$oooo$$$$$[0m  [30m[43m$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$[0m   [30m[43mo$$$$$$$$$$$$$$$$$[0m
+    [30m[43m$$$$$$$$[0m"[30m[43m$$$$[0m   [30m[43m$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$[0m     [30m[43m$$$$[0m""""""""
+   """"[31;15H[30m[43m$$$$[0m    "[30m[43m$$$$$$$$$$$$$$$$$$$$$$$$$$$$[0m"      [30m[43mo$$$[0m
+[31;15H"[30m[43m$$$o[0m     """[30m[43m$$$$$$$$$$$$$$$$$$[0m"[30m[43m$$[0m"[31;59H[30m[43m$$$[0m
+[31;17H[30m[43m$$$o[0m[31;31H"[30m[43m$$[0m""[30m[43m$$$$$$[0m""""[31;57H[30m[43mo$$$[0m
+[31;18H[30m[43m$$$$o[31;55Ho$$$[0m"
+[31;19H"[30m[43m$$$$o[0m      [30m[43mo$$$$$$o[0m"[30m[43m$$$$o[31;53Ho$$$$[0m
+[31;21H"[30m[43m$$$$$oo[0m     ""[30m[43m$$$$o$$$$$o[0m   [30m[43mo$$$$[0m""
+[31;24H""[30m[43m$$$$$oooo[0m  "[30m[43m$$$o$$$$$$$$$[0m"""
+[31;27H""[30m[43m$$$$$$$oo[0m [30m[43m$$$$$$$$$$[0m
+[31;35H""""[30m[43m$$$$$$$$$$$[0m
+[31;39H[30m[43m$$$$$$$$$$$$[0m
+[31;40H[30m[43m$$$$$$$$$$[0m"
+[31;41H"[30m[43m$$$[0m""""
+[>5h00:05 Executing Test_wrong_error_type()
+00:05 Executing Test_zz_quit_detected()
+[>5l"test_assert.res" [New]
+"test_assert.res" [New] 0L, 0B written
+[34m^[[0m[1mExecuted 26 tests[31;47Hin   5.620000 seconds[34m^[[0m[0m
+"messages" [New]
+"messages" [New] 32L, 2103B written[>5h[0m

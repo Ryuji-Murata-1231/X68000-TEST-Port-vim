@@ -1,0 +1,130 @@
+  TOTAL      COUNT  MATCH   SLOWEST     AVERAGE   NAME               PATTERN
+  0.090000   36     0       0.020000    0.002500  helpCommand        \(^\|[^a-z"[]\)\zs`[^`]\+`
+  0.090000   36     0       0.020000    0.002500  helpNote           \%(^\|[^!#-)+-{}~\d192-\d2
+  0.080000   36     0       0.020000    0.002222  helpWarning        \%(^\|[^!#-)+-{}~\d192-\d2
+  0.080000   36     0       0.020000    0.002222  helpExampleHighlight_vim \%(^\| \)>vim$
+  0.070000   36     0       0.020000    0.001944  helpURL            \v<(((https?|ftp|gopher):/
+  0.060000   36     0       0.020000    0.001667  helpExampleHighlight_vim9 \%(^\| \)>vim9$
+  0.060000   36     0       0.020000    0.001667  helpExample        \%(^\| \)>[a-z0-9]*$
+  0.050000   36     0       0.020000    0.001389  helpDeprecated     \%(^\|[^!#-)+-{}~\d192-\d2
+  0.040000   36     0       0.020000    0.001111  helpNote           \c[[(]note\%(:\|\%([^!#-)+
+  0.030000   36     0       0.020000    0.000833  helpExampleHighlight_vim9mix \%(^\| \)>vim9mix$
+  0.020000   36     0       0.020000    0.000556  helpUnderlined     \t[* ]Underlined\t\+[a-z].
+  0.020000   36     0       0.010000    0.000556  helpCharacter      \t[* ]Character\t\+[a-z].*
+  0.020000   36     0       0.020000    0.000556  helpSpecial        \[addr]
+  0.020000   4      4       0.020000    0.005000  helpIgnore         .
+  0.020000   42     6       0.020000    0.000476  helpHyperTextJump  \\\@<!|[#-)!+-~]\+|
+  0.020000   36     0       0.020000    0.000556  helpStatement      \t[* ]Statement\t\+[a-z].*
+  0.020000   36     0       0.020000    0.000556  helpOption         't_..'
+  0.020000   36     0       0.020000    0.000556  helpDigraphTable   *digraph-table\%(-mbyte\)\
+  0.010000   36     0       0.010000    0.000278  helpSpecial        \s\[[-a-z^A-Z0-9_]\{2,}]
+  0.010000   36     0       0.010000    0.000278  helpIdentifier     \t[* ]Identifier\t\+[a-z].
+  0.010000   36     0       0.010000    0.000278  helpCommand        `[^` \t]\+`
+  0.010000   36     0       0.010000    0.000278  helpSpecial        CTRL-PageUp
+  0.010000   36     0       0.010000    0.000278  helpSpecial        \[group]
+  0.010000   36     0       0.010000    0.000278  helpSpecial        \%(^\|[^!#-)+-{}~\d192-\d2
+  0.010000   36     0       0.010000    0.000278  helpSpecial        \[line]
+  0.010000   38     2       0.010000    0.000263  helpHyperTextEntry \*[#-)!+-~]\+\*\s
+  0.000000   36     0       0.000000    0.000000  helpSpecial        \[+-]N\%([^!#-)+-{}~\d192-
+  0.000000   36     0       0.000000    0.000000  helpSpecial        ^\t-\?\zsNs\?\s
+  0.000000   36     0       0.000000    0.000000  helpSpecial        ^\t[>enf{}^L:=lbghNEpti+cC
+  0.000000   36     0       0.000000    0.000000  helpSpecial        {[-a-zA-Z0-9'"*+/:%#=[\]<>
+  0.000000   40     4       0.000000    0.000000  helpSpecial        <[-a-zA-Z0-9_]\+>
+  0.000000   36     0       0.000000    0.000000  helpSpecial        <buffer=\w\+>
+  0.000000   36     0       0.000000    0.000000  helpSpecial        <[SCM]-.>
+  0.000000   36     0       0.000000    0.000000  helpNormal         <---*>
+  0.000000   36     0       0.000000    0.000000  helpSpecial        \[range]
+  0.000000   36     0       0.000000    0.000000  helpSpecial        \[count]
+  0.000000   36     0       0.000000    0.000000  helpSpecial        \[offset]
+  0.000000   36     0       0.000000    0.000000  helpSpecial        \[cmd]
+  0.000000   36     0       0.000000    0.000000  helpNormal         vim9\[cmd]
+  0.000000   36     0       0.000000    0.000000  helpSpecial        \[num]
+  0.000000   36     0       0.000000    0.000000  helpSpecial        \[+num]
+  0.000000   36     0       0.000000    0.000000  helpSpecial        \[-num]
+  0.000000   36     0       0.000000    0.000000  helpSpecial        \[+cmd]
+  0.000000   36     0       0.000000    0.000000  helpSpecial        \[++opt]
+  0.000000   36     0       0.000000    0.000000  helpSpecial        \[++once]
+  0.000000   36     0       0.000000    0.000000  helpSpecial        \[++nested]
+  0.000000   36     0       0.000000    0.000000  helpSpecial        \[++t]
+  0.000000   36     0       0.000000    0.000000  helpSpecial        \[arg]
+  0.000000   36     0       0.000000    0.000000  helpSpecial        \[arguments]
+  0.000000   36     0       0.000000    0.000000  helpSpecial        \[ident]
+  0.000000   36     0       0.000000    0.000000  helpNormal         \[\(readonly\|fifo\|socket
+  0.000000   42     6       0.000000    0.000000  helpSpecial        CTRL-.
+  0.000000   36     0       0.000000    0.000000  helpSpecial        CTRL-<\a\+>
+  0.000000   36     0       0.000000    0.000000  helpSpecial        CTRL-SHIFT-.
+  0.000000   36     0       0.000000    0.000000  helpSpecial        CTRL-Break
+  0.000000   36     0       0.000000    0.000000  helpSpecial        CTRL-PageDown
+  0.000000   36     0       0.000000    0.000000  helpSpecial        CTRL-Insert
+  0.000000   36     0       0.000000    0.000000  helpSpecial        CTRL-Del
+  0.000000   36     0       0.000000    0.000000  helpSpecial        CTRL-{char}
+  0.000000   36     0       0.000000    0.000000  helpNotVi          {only
+  0.000000   36     0       0.000000    0.000000  helpNotVi          {not
+  0.000000   36     0       0.000000    0.000000  helpNotVi          {Vi[: ]
+  0.000000   36     0       0.000000    0.000000  helpComment        \t[* ]Comment\t\+[a-z].*
+  0.000000   36     0       0.000000    0.000000  helpConstant       \t[* ]Constant\t\+[a-z].*
+  0.000000   36     0       0.000000    0.000000  helpString         \t[* ]String\t\+[a-z].*
+  0.000000   36     0       0.000000    0.000000  helpNumber         \t[* ]Number\t\+[a-z].*
+  0.000000   36     0       0.000000    0.000000  helpBoolean        \t[* ]Boolean\t\+[a-z].*
+  0.000000   36     0       0.000000    0.000000  helpRegexp         \t[* ]Regexp\t\+[a-z].*
+  0.000000   36     0       0.000000    0.000000  helpFloat          \t[* ]Float\t\+[a-z].*
+  0.000000   36     0       0.000000    0.000000  helpFunction       \t[* ]Function\t\+[a-z].*
+  0.000000   36     0       0.000000    0.000000  helpConditional    \t[* ]Conditional\t\+[a-z]
+  0.000000   36     0       0.000000    0.000000  helpRepeat         \t[* ]Repeat\t\+[a-z].*
+  0.000000   36     0       0.000000    0.000000  helpLabel          \t[* ]Label\t\+[a-z].*
+  0.000000   36     0       0.000000    0.000000  helpOperator       \t[* ]Operator\t\+["a-z].*
+  0.000000   36     0       0.000000    0.000000  helpKeyword        \t[* ]Keyword\t\+[a-z].*
+  0.000000   36     0       0.000000    0.000000  helpException      \t[* ]Exception\t\+[a-z].*
+  0.000000   36     0       0.000000    0.000000  helpPreProc        \t[* ]PreProc\t\+[a-z].*
+  0.000000   36     0       0.000000    0.000000  helpInclude        \t[* ]Include\t\+[a-z].*
+  0.000000   36     0       0.000000    0.000000  helpDefine         \t[* ]Define\t\+[a-z].*
+  0.000000   36     0       0.000000    0.000000  helpMacro          \t[* ]Macro\t\+[a-z].*
+  0.000000   36     0       0.000000    0.000000  helpPreCondit      \t[* ]PreCondit\t\+[a-z].*
+  0.000000   36     0       0.000000    0.000000  helpType           \t[* ]Type\t\+[a-z].*
+  0.000000   36     0       0.000000    0.000000  helpStorageClass   \t[* ]StorageClass\t\+[a-z
+  0.000000   36     0       0.000000    0.000000  helpStructure      \t[* ]Structure\t\+[a-z].*
+  0.000000   36     0       0.000000    0.000000  helpTypedef        \t[* ]Typedef\t\+[Aa-z].*
+  0.000000   36     0       0.000000    0.000000  helpSpecial        \t[* ]Special\t\+[a-z].*
+  0.000000   36     0       0.000000    0.000000  helpSpecialChar    \t[* ]SpecialChar\t\+[a-z]
+  0.000000   36     0       0.000000    0.000000  helpTag            \t[* ]Tag\t\+[a-z].*
+  0.000000   36     0       0.000000    0.000000  helpDelimiter      \t[* ]Delimiter\t\+[a-z].*
+  0.000000   36     0       0.000000    0.000000  helpSpecialComment \t[* ]SpecialComment\t\+[a
+  0.000000   36     0       0.000000    0.000000  helpDebug          \t[* ]Debug\t\+[a-z].*
+  0.000000   36     0       0.000000    0.000000  helpBold           \t[* ]Bold\t\+[a-z].*
+  0.000000   36     0       0.000000    0.000000  helpItalic         \t[* ]Italic\t\+[a-z].*
+  0.000000   36     0       0.000000    0.000000  helpBoldItalic     \t[* ]BoldItalic\t\+[a-z].
+  0.000000   36     0       0.000000    0.000000  helpError          \t[* ]Error\t\+[a-z].*
+  0.000000   36     0       0.000000    0.000000  helpTodo           \t[* ]Todo\t\+[a-z].*
+  0.000000   36     0       0.000000    0.000000  helpDiffAdded      \t[* ]Added\t\+[a-z].*
+  0.000000   36     0       0.000000    0.000000  helpDiffChanged    \t[* ]Changed\t\+[a-z].*
+  0.000000   36     0       0.000000    0.000000  helpDiffRemoved    \t[* ]Removed\t\+[a-z].*
+  0.000000   36     0       0.000000    0.000000  helpReturnType     ^\t\tReturn type: 
+  0.000000   36     0       0.000000    0.000000  helpHeadline       ^[A-Z.][-A-Z0-9 .,()_']*?\
+  0.000000   36     0       0.000000    0.000000  helpExCommand_Version ^:ve\[rsion]\t\t
+  0.000000   36     0       0.000000    0.000000  helpSectionDelim   ^===.*===$
+  0.000000   36     0       0.000000    0.000000  helpSectionDelim   ^---.*--$
+  0.000000   36     2       0.000000    0.000000  helpHyperTextEntry \*[#-)!+-~]\+\*$
+  0.000000   12     12      0.000000    0.000000  helpBar            |
+  0.000000   10     8       0.000000    0.000000  helpStar           \*
+  0.000000   36     0       0.000000    0.000000  helpNormal         |.*====*|
+  0.000000   36     0       0.000000    0.000000  helpNormal         |||
+  0.000000   36     0       0.000000    0.000000  helpNormal         :|vim:|
+  0.000000   40     4       0.000000    0.000000  helpVim            \<Vim version [0-9][0-9.a-
+  0.000000   36     2       0.000000    0.000000  helpVim            ^\s\+\zsVIM - main help fi
+  0.000000   36     0       0.000000    0.000000  helpVim            ^\s\+VIM REFERENCE
+  0.000000   36     0       0.000000    0.000000  helpVim            ^\s\+VIM USER MANUAL
+  0.000000   36     0       0.000000    0.000000  helpOption         '[a-z]\{2,\}'
+  0.000000   36     0       0.000000    0.000000  helpNormal         'ab'
+  0.000000   38     4       0.000000    0.000000  helpHeader         \s*\zs.\{-}\ze\s\=\~$
+  0.000000   36     0       0.000000    0.000000  helpGraphic        .* \ze`$
+  0.000000   36     0       0.000000    0.000000  helpSpecial        \%(^\|[^!#-)+-{}~\d192-\d2
+  0.000000   36     0       0.000000    0.000000  helpSpecial        \%(^\|[^!#-)+-{}~\d192-\d2
+  0.000000   36     0       0.000000    0.000000  helpSpecial        (N\%([^!#-)+-{}~\d192-\d25
+  0.000000   36     0       0.000000    0.000000  helpSpecial        \[N]
+  0.000000   36     0       0.000000    0.000000  helpSpecial        N  N
+  0.000000   36     0       0.000000    0.000000  helpSpecial        Nth
+  0.000000   36     0       0.000000    0.000000  helpSpecial        N-1
+  0.000000   36     0       0.000000    0.000000  helpSpecial        ] -N\%([^!#-)+-{}~\d192-\d
+  0.000000   36     0       0.000000    0.000000  helpSpecial        +N\%([^!#-)+-{}~\d192-\d25
+
+  0.890000   4514

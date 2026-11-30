@@ -1,0 +1,156 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_win_execute_on_startup()",
+      "Test_win_execute_other_tab()",
+      "Test_win_execute()",
+      "Test_execute_list()",
+      "Test_execute_does_not_change_col()",
+      "Test_win_execute_visual_redraw()",
+      "Test_execute_not_silent()",
+      "Test_win_execute_update_ruler()",
+      "Test_execute_func_with_null()",
+      "Test_win_execute_tabpagewinnr()",
+      "Test_execute_string()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_execute_does_not_change_col()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_execute_does_not_change_col()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_execute_func_with_null()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_execute_func_with_null()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_execute_list()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_execute_list()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_execute_not_silent()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_execute_not_silent()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_execute_string()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_execute_string()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_win_execute()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_win_execute()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_win_execute(): Vim(lcd):E344: Can't find directory \"testdir\" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_win_execute, line 30"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_win_execute_on_startup()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_win_execute_on_startup(): cannot run Vim in a terminal window",
+    "test": "Test_win_execute_on_startup()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_win_execute_other_tab()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_win_execute_other_tab()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_win_execute_tabpagewinnr()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_win_execute_tabpagewinnr()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_win_execute_update_ruler()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_win_execute_update_ruler()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_win_execute_visual_redraw()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_win_execute_visual_redraw()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 1,
+    "pending_errors": [],
+    "done": 11,
+    "skipped": [
+      "SKIPPED Test_win_execute_on_startup(): cannot run Vim in a terminal window"
+    ],
+    "errors": [
+      "Found errors in Test_win_execute():",
+      "Caught exception in Test_win_execute(): Vim(lcd):E344: Can't find directory \"testdir\" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_win_execute, line 30"
+    ],
+    "event": "finish"
+  }
+]

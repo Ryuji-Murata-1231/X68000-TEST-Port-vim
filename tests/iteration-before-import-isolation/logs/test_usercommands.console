@@ -1,0 +1,248 @@
+[0m[H[2J[>5l[24;1H"test_usercommands.vim" [unix] 1316L, 41848B26:10 Executing Test_Ambiguous()
+
+[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[681]..function RunTheTest[65]..Test_Ambiguous:[0m
+[33mline    3:[0m
+[1m[37m[41mE464: Ambiguous use of user-defined command: Do[0m
+[33mline   16:[0m
+[1m[37m[41mDo you demand a shrubbery?: Ni!26:10 Executing Test_CmdCompletion()
+[0m[24;1H[K[24;1H:com -...addr bang bar buffer complete completeopt count keepscript nargs range re
+[23;80Hg[24;1Hister[23;2H"com -addr bang bar buffer complete completeopt count keepscript nargs range re[24;1Hgister[23;3H[24;1H[K[24;1H:com -nargs=0 -...addr bang bar buffer complete completeopt count keepscript nargs
+range register[23;2H"com -nargs=0 -addr bang bar buffer complete completeopt count keepscript nargs[24;1H range register[23;3H[24;2H[K[24;1H:com -nargs=...* + 0 1 ? _:"com -nargs=* + 0 1 ? _:"[24;1H[K[24;1H:com -addr=...arguments buffers lines loaded_buffers other quickfix tabs windows:"com -addr=arguments buffers lines loaded_buffers other quickfix tabs windows:"[24;1H[K[24;1H:com -complete=co...lor command compiler:"com -complete=color command compiler:"[24;1H[K[24;1H:com -newarg=[34m^I[0m:"com -newarg=[34m^I[0m:"[24;1H[K[24;1H:com MyCmd chist...ory:"com MyCmd chistory:"[24;1H[K[24;1H:com Check...AllOf CheckAnyOf CheckAsan CheckCanRunGui CheckClipboardInTerminal Ch
+[23;80He[24;1HckCommand CheckEnglish CheckEnv CheckExecutable CheckFeature CheckFunction Chec
+[23;80Hk[24;1HGithubActions CheckGui CheckIPv6 CheckImageBackend CheckLinux CheckMSWindows Ch
+[23;80He[24;1HckNotAsan CheckNotBSD CheckNotFeature CheckNotGui CheckNotMSWindows CheckNotMac
+CheckNotMacM1 CheckNotOpenBSD CheckNotRoot CheckNotValgrind CheckOption CheckPo
+[23;80Hw[24;1HerShell CheckRunVimInTerminal CheckScreendump CheckTwoClipboards CheckUnix Chec
+[23;80Hk[24;1HX11 CheckX11BasedGui[18;2H"com CheckAllOf CheckAnyOf CheckAsan CheckCanRunGui CheckClipboardInTerminal Ch[19;1HeckCommand CheckEnglish CheckEnv CheckExecutable CheckFeature CheckFunction Chec[20;1HkGithubActions CheckGui CheckIPv6 CheckImageBackend CheckLinux CheckMSWindows Ch[21;1HeckNotAsan CheckNotBSD CheckNotFeature CheckNotGui CheckNotMSWindows CheckNotMac[22;1H CheckNotMacM1 CheckNotOpenBSD CheckNotRoot CheckNotValgrind CheckOption CheckPo[23;1HwerShell CheckRunVimInTerminal CheckScreendump CheckTwoClipboards CheckUnix Chec[24;1HkX11 CheckX11BasedGui[18;3H[24;1H[K[24;1H:com ...DoCmd1 DoCmd2:"com DoCmd1 DoCmd2:"[24;1H[K[24;1H:DoC...md1 DoCmd2:"DoCmd1 DoCmd2:"[24;1H[K[24;1H:delcom DoC...md1 DoCmd2:"delcom DoCmd1 DoCmd2:"[24;1H[K[24;1H:DoCmd1 [34m^I[0m:"DoCmd1 [34m^I[0m:"[24;1H[K[24;1H:delcom DoC...md2:"delcom DoCmd2:"[24;1H[K[24;1H:com DoC...md2:"com DoCmd2:"[24;1H[K[24;1H:delcom DoC...[24;12H[K[24;12H:"delcom DoC:"[24;1H[K[24;1H:com DoC...[24;9H[K[24;9H:"com DoC:"[24;1H[K[24;1H:DoCmd ...mswin xterm:"DoCmd mswin xterm:"[24;1H[K[24;1H:DoCmd ...mswin xterm:"DoCmd mswin xterm:"[24;1H[K[24;1H:DoCmd ...-indentonly:"DoCmd -indentonly:"[24;1H[K[24;1H:DoCmd ...-indentonly:"DoCmd -indentonly:"[24;1H[K[24;1H:DoCmd READM...E.txt:"DoCmd README.txt:"[24;1H[K[24;1H:DoCmd READM...E.txt:"DoCmd README.txt:"[24;1H[K[24;1H:DoCmd BufFor...UserCmd:"DoCmd BufForUserCmd:"[24;1H[K[24;1H:DoCmd BufFor...[24;14H[K[24;14H:"DoCmd BufFor:"[24;1H[K[24;1H:DoCmd BufFor...UserCmd:"DoCmd BufForUserCmd:"[24;1H[K[24;1H:DoCmd BufFor...[24;14H[K[24;14H:"DoCmd BufFor:"[24;1H[K[24;1H:DoCmd ...January February Mars:"DoCmd January February Mars:"[24;1H[K[24;1H:DoCmd ...Monday Tuesday Wednesday:"DoCmd Monday Tuesday Wednesday:"[24;1H[K[24;1H:DoCmd ...Monday Here Tuesday There Wednesday OK:"DoCmd Monday Here Tuesday There Wednesday OK:"[24;1H[K[24;1H:DoCmd mo he...[24;8HMonday Here:"DoCmd Monday Here:"[24;1H[K[24;1H:DoCmd 
+[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[681]..function RunTheTest[65]..Test_CmdCompletion:[0m
+[33mline  122:[0m
+[1m[37m[41mE730: Using a List as a String[0m
+
+:DoCmd [24;1H[K[24;1H:DoCmd 
+[33mline  125:[0m
+[1m[37m[41mE117: Unknown function: CustomComp[0m
+
+:DoCmd [24;1H[K[24;1H:DoCmd ...[24;8H[K[24;8H[24;1H[K[24;1H:DoCmd ...
+[33mline  133:[0m
+[1m[37m[41mE118: Too many arguments for function: min[0m
+:DoCmd [24;1H[K[24;1H
+:DoCmd a\...one[24;11H[K[24;11H
+[23;1H[1m[7mone  two  three  [0m[30m[43mone[0m[23;18H[1m[7m                                                               [0m[24;1H:DoCmd one[23;1H:DoCmd one[23;11H[K[24;1H[K[23;1H[K26:11 Executing Test_CmdErrors()
+[23;1H[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vim[24;1H[681]..function RunTheTest[65]..Test_CmdErrors:[0m
+[33mline    1:[0m
+[1m[37m[41mE183: User defined commands must start with an uppercase letter[0m
+[33mline    2:[0m
+[1m[37m[41mE182: Invalid command name[0m
+[33mline    3:[0m
+[1m[37m[41mE182: Invalid command name[0m
+[33mline    4:[0m
+[1m[37m[41mE841: Reserved name, cannot be used for user defined command[0m
+[33mline    5:[0m
+[1m[37m[41mE175: No attribute specified[0m
+[33mline    6:[0m
+[1m[37m[41mE181: Invalid attribute: xxx[0m
+[33mline    7:[0m
+[1m[37m[41mE179: Argument required for -addr[0m
+[33mline    8:[0m
+[1m[37m[41mE180: Invalid address type value: asdf[0m
+[33mline    9:[0m
+[1m[37m[41mE179: Argument required for -complete[0m
+[33mline   10:[0m
+[1m[37m[41mE180: Invalid complete value: xxx DoCmd :[0m
+[33mline   11:[0m
+[1m[37m[41mE467: Custom completion requires a function argument[0m
+[33mline   12:[0m
+[1m[37m[41mE467: Custom completion requires a function argument[0m
+[33mline   13:[0m
+[1m[37m[41mE468: Completion argument only allowed for custom completion[0m
+[33mline   14:[0m
+[1m[37m[41mE176: Invalid number of arguments[0m
+[33mline   15:[0m
+[1m[37m[41mE177: Count cannot be specified twice[0m
+[33mline   16:[0m
+[1m[37m[41mE178: Invalid default value for count[0m
+[33mline   17:[0m
+[1m[37m[41mE178: Invalid default value for count[0m
+[33mline   19:[0m [31mE1208: -complete used without allowing arguments[0m[24;8H[33m22[0m[24;12H[K[24;12H[31mE1208: -complete used without allowing arguments[0m[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[681]..function RunTheTest[65]..Test_CmdErrors[29]..<SNR>9_CheckScriptFailure[6[0m
+[23;80H[1m[37m[41m][24;1H..script J:/src1/testdir/XScriptFailure1:[0m
+[33mline    2:[0m
+[1m[37m[41mE1208: -complete used without allowing arguments[0m
+[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[681]..function RunTheTest[65]..Test_CmdErrors[35]..<SNR>9_CheckScriptFailure[6[0m
+[23;80H[1m[37m[41m][24;1H..script J:/src1/testdir/XScriptFailure2:[0m
+[33mline    2:[0m
+[1m[37m[41mE1208: -complete used without allowing arguments[0m
+[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[681]..function RunTheTest[65]..Test_CmdErrors:[0m
+[33mline   38:[0m
+[1m[37m[41mE488: Trailing characters: x: DoCmd x[0m
+[33mline   41:[0m
+[1m[37m[41mE471: Argument required: DoCmd[0m
+[33mline   44:[0m
+[1m[37m[41mE471: Argument required: DoCmd[0m
+[33mline   47:[0m
+[1m[37m[41mE471: Argument required: DoCmd[0m
+[33mline   49:[0m
+[1m[37m[41mE174: Command already exists: add ! to replace it: DoCmd :[0m
+[33mline   51:[0m
+[1m[37m[41mE184: No such user-defined command: DoCmd[0m
+[33mline   54:[0m
+[1m[37m[41mE182: Invalid command name[0m
+[33mline   55:[0m
+[1m[37m[41mE183: User defined commands must start with an uppercase letter[0m
+[33mline   56:[0m
+[1m[37m[41mE181: Invalid attribute: xxx26:11 Executing Test_CmdUndefined()
+[0m
+[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[681]..function RunTheTest[65]..Test_CmdUndefined:[0m
+[33mline    1:[0m
+[1m[37m[41mE492: Not an editor command: Doit[0m
+[33mline    7:[0m
+[1m[37m[41mE492: Not an editor command: Dothat[0m
+[33mline    9:[0m
+[1m[37m[41mE492: Not an editor command: Dothat26:11 Executing Test_addr_all()
+[0m"one" [New][24;12H[K[24;2Htwohree" [New]26:11 Executing Test_block_declaration_legacy_script()
+26:11 Executing Test_buflocal_ambiguous_usercmd()
+[24;1H[K[24;1H:TestCmd
+[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[681]..function RunTheTest[65]..Test_buflocal_ambiguous_usercmd:[0m
+[33mline    5:[0m
+[1m[37m[41mE464: Ambiguous use of user-defined command[0m[24;1H[K[24;1H:TestCmd :"TestCmd:"26:12 Executing Test_buflocal_usercmd_cmdwin()
+[24;1H[K[24;1H:[0m[H[2J[2;1H[1m[34m~                                                                               [3;1H~                                                                               [4;1H~                                                                               [5;1H~                                                                               [6;1H~                                                                               [7;1H~                                                                               [8;1H~                                                                               [9;1H~                                                                               [10;1H~                                                                               [11;1H~                                                                               [0m[12;1H[7m[No Name]                                                     0,0-1          All[0m[14;1H[1m[34m~                                                                               [0m[15;1H[7m[No Name]                                                     0,0-1          All[0m[16;1H[1m[34m:[0m"DoCmd Monday Here Tuesday There Wednesday OK
+[1m[34m:[0m"DoCmd Monday Here
+[1m[34m:[0mDoCmd
+[1m[34m:[0mDoCmd one
+[1m[34m:[0mTestCmd
+[1m[34m:[0m"TestCmd
+[1m[34m:[0m
+[1m[7m[Command Line]                                                30,0-1         Bot[>5h[22;2H[>5l
+
+[0m:TestCmd
+[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[681]..function RunTheTest[65]..Test_buflocal_usercmd_cmdwin:[0m
+[33mline    4:[0m
+[1m[37m[41mE11: Invalid in command-line window; :q<CR> closes the window: edit Test[0m[1;1H[K[2;1H[1m[34m~                                                                               [3;1H~                                                                               [4;1H~                                                                               [5;1H~                                                                               [6;1H~                                                                               [7;1H~                                                                               [8;1H~                                                                               [9;1H~                                                                               [10;1H~                                                                               [11;1H~                                                                               [0m[12;1H[7m[No Name]                                                     0,0-1          All[0m[13;1H[K[14;1H[1m[34m~                                                                               [0m[15;1H[7m[No Name]                                                     0,0-1          All[0m[16;1H[1m[34m:[0m"DoCmd Monday Here Tuesday There Wednesday OK[16;47H[K[17;1H[1m[34m:[0m"DoCmd Monday Here[17;20H[K[18;1H[1m[34m:[0mDoCmd [18;8H[K[19;1H[1m[34m:[0mDoCmd one[19;11H[K[20;1H[1m[34m:[0mTestCmd[20;9H[K[21;1H[1m[34m:[0m"TestCmd [21;11H[K[22;1H[1m[34m:[0m[22;2H[K[23;1H[1m[7m[Command Line]                                                30,0-1         Bot[0m[24;1H[K[>5h[22;2H[>5l
+
+:[24;1H[K26:12 Executing Test_cmdmods()
+26:12 Executing Test_comclear_while_listing()
+26:12 Executing Test_command_block_skipped()
+26:12 Executing Test_command_completeopt_escape()
+[24;1H
+line 107: let g:mods = '999verbose'
+:DoCmd ...hello\ world:"DoCmd hello\ world:"[24;1H[K[24;1H:DoCmd ...hello\ world[24;1H[K[24;1H:DoCmd ...foo\\bar:"DoCmd foo\\bar:"[24;1H[K[24;1H:DoCmd ...foo\ bar\\baz:"DoCmd foo\ bar\\baz:"[24;1H[K[24;1H:DoCmd ...foo\[34m^I[0mbar:"DoCmd foo\[34m^I[0mbar:"[24;1H[K[24;1H:DoCmd ...foo\[34m^I[0mbar:"DoCmd foo\[34m^I[0mbar:"[24;1H[K[24;1H:DoCmd ...foo\[34m^I[0mbar[24;1H[K[24;1H:DoCmd ...hello\ world:"DoCmd hello\ world:"[24;1H[K[24;1H:DoCmd ...hello world:"DoCmd hello world:"[24;1H[K[24;1H:DoCmd one...\ value two...\ values[24;1H[K[24;1H:com -completeopt=esc...ape:"com -completeopt=escape:"
+[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[681]..function RunTheTest[65]..Test_command_completeopt_escape:[0m
+[33mline  119:[0m
+[1m[37m[41mE475: Invalid value for argument completeopt[0m
+[33mline  121:[0m
+[1m[37m[41mE179: Argument required for -completeopt[0m
+[33mline  126:[0m
+[1m[37m[41mE1579: -completeopt=escape cannot be used with -nargs=_26:12 Executing Test_command_list()
+26:13 Executing Test_command_list_0()
+[0m
+[35m    Name              Args Address Complete    Definition[0m
+    [34mShortCommand[0m      0[24;48Hecho "ShortCommand"
+    [34mVeryMuchLongerCommand[0m 0[24;48Hecho "VeryMuchLongerCommand"26:13 Executing Test_count_with_quotes()
+
+4 more lines
+[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[681]..function RunTheTest[65]..Test_count_with_quotes:[0m
+[33mline   12:[0m
+[1m[37m[41mE488: Trailing characters: '12: GetCount '12[0m
+[33mline   13:[0m
+[1m[37m[41mE488: Trailing characters: ': GetCount 12'[0m
+[33mline   14:[0m
+[1m[37m[41mE488: Trailing characters: ''2: GetCount 1''2[0m
+[33mline   16:[0m
+[1m[37m[41mE492: Not an editor command: :1'2GetCount26:13 Executing Test_delcommand_buffer()
+[0m
+[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[681]..function RunTheTest[65]..Test_delcommand_buffer:[0m
+[33mline   10:[0m
+[1m[37m[41mE1237: No such user-defined command in current buffer: Global[0m
+[33mline   11:[0m
+[1m[37m[41mE1237: No such user-defined command in current buffer: OneBuffer[0m
+[33mline   16:[0m
+[1m[37m[41mE1237: No such user-defined command in current buffer: Global26:13 Executing Test_f_args()
+26:13 Executing Test_multibyte_in_usercmd()
+[0m[24;53H[K26:13 Executing Test_nargs_underscore_fargs()
+26:13 Executing Test_no_arg()
+26:13 Executing Test_q_args()
+26:14 Executing Test_range_arg()
+[24;1H
+[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[681]..function RunTheTest[65]..Test_range_arg:[0m
+[33mline   15:[0m
+[1m[37m[41mE16: Invalid range: 102TestRangeArg26:14 Executing Test_recursive_define()
+26:14 Executing Test_redefine_on_reload()
+[0m
+Command
+Commandx
+Commandxx
+Commandxxx
+Commandxxxx
+Commandxxxxx
+Commandxxxxxx
+Commandxxxxxxx
+Commandxxxxxxxx
+Commandxxxxxxxxx
+Commandxxxxxxxxxx
+Commandxxxxxxxxxxx
+Commandxxxxxxxxxxxx
+Commandxxxxxxxxxxxxx
+Commandxxxxxxxxxxxxxx
+Commandxxxxxxxxxxxxxxx
+Commandxxxxxxxxxxxxxxxx
+Commandxxxxxxxxxxxxxxxxx
+Commandxxxxxxxxxxxxxxxxxx
+Commandxxxxxxxxxxxxxxxxxxx
+Commandxxxxxxxxxxxxxxxxxxxx
+Commandxxxxxxxxxxxxxxxxxxxxx
+Commandxxxxxxxxxxxxxxxxxxxxxx
+Commandxxxxxxxxxxxxxxxxxxxxxxx
+[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[681]..function RunTheTest[65]..Test_redefine_on_reload[11]..script J:/src1/tes[0m
+[23;80H[1m[37m[41mt[24;1Hdir/Xcommandexists2:[0m
+[33mline    1:[0m
+[1m[37m[41mE174: Command already exists: add ! to replace it: ExistingCommand echo "yes"[0m
+[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[681]..function RunTheTest[65]..Test_redefine_on_reload[20]..script J:/src1/tes[0m
+[23;80H[1m[37m[41mt[24;1Hdir/Xcommandexists:[0m
+[33mline    2:[0m
+[1m[37m[41mE174: Command already exists: add ! to replace it: ExistingCommand echo "no"26:14 Executing Test_reg_arg()
+26:14 Executing Test_use_execute_in_completion()
+[0m[24;1H[K[24;1H:DoExec ...hi[24;11H[K[24;11H:"DoExec hi:"26:14 Executing Test_usercmd_block_normal_in_nested_if()
+26:14 Executing Test_usercmd_custom()
+[24;1H[K[24;1H:TCmd1 ...
+[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[681]..function RunTheTest[65]..Test_usercmd_custom:[0m
+[33mline    5:[0m
+[1m[37m[41mE1303: Custom list completion function does not return a List but a string[0m
+:TCmd1 :"TCmd1:"
+:TCmd2 ...
+[33mline   14:[0m
+[1m[37m[41mE1303: Custom list completion function does not return a List but a dict[0m
+:TCmd2 :"TCmd2:"26:15 Executing Test_usercmd_line_continuation()
+26:15 Executing Test_usercmd_nested_block()
+26:15 Executing Test_usercmd_with_block()
+
+[2, 3, 4]
+[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[681]..function RunTheTest[65]..Test_usercmd_with_block[23]..<SNR>9_CheckScript[0m
+[23;80H[1m[37m[41mF[24;1Hailure[6]..script J:/src1/testdir/XScriptFailure5:[0m
+[33mline    3:[0m
+[1m[37m[41mE1026: Missing }[0m
+hello
+there[24;1H[K[24;1H:EchoCond
+[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[681]..function RunTheTest[65]..Test_usercmd_with_block[62]..<SNR>9_CheckScript[0m
+[23;80H[1m[37m[41mF[24;1Hailure[6]..script J:/src1/testdir/XScriptFailure8:[0m
+[33mline    5:[0m
+[1m[37m[41mE1128: } without {:     }[0m
+{'key': 'value'}
+[33mline    7:[0m
+[1m[37m[41mE171: Missing :endif[0m"test_usercommands.res" [New][24;25H[K[24;25H[New] 0L, 0B written
+[34m^[[0m[1mExecuted 31 tests[24;47Hin   5.660000 seconds[34m^[[0m[0m"messages" [New][24;18H[K[24;12H[K[24;12H[New] 37L, 2480B written[>5h[0m

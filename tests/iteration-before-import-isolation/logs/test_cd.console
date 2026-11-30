@@ -1,0 +1,60 @@
+[0m[H[2J[>5l[24;1H"test_cd.vim" [unix] 490L, 13360B20:31 Executing Test_cd_completion()
+:cd XCompl...Dir1/ XComplDir2/:"cd XComplDir1/ XComplDir2/:"[24;1H[K[24;1H:chdir XCompl...Dir1/ XComplDir2/:"chdir XComplDir1/ XComplDir2/:"[24;1H[K[24;1H:lcd XCompl...Dir1/ XComplDir2/:"lcd XComplDir1/ XComplDir2/:"[24;1H[K[24;1H:lchdir XCompl...Dir1/ XComplDir2/:"lchdir XComplDir1/ XComplDir2/:"[24;1H[K[24;1H:tcd XCompl...Dir1/ XComplDir2/:"tcd XComplDir1/ XComplDir2/:"[24;1H[K[24;1H:tchdir XCompl...Dir1/ XComplDir2/:"tchdir XComplDir1/ XComplDir2/:"[24;1H[K[24;1H:cd XCompl...Dir1/ XComplDir2/ XComplDir3/:"cd XComplDir1/ XComplDir2/ XComplDir3/:"[24;1H[K[24;1H:chdir XCompl...Dir1/ XComplDir2/ XComplDir3/:"chdir XComplDir1/ XComplDir2/ XComplDir3/:"[24;1H[K[24;1H:lcd XCompl...Dir1/ XComplDir2/ XComplDir3/:"lcd XComplDir1/ XComplDir2/ XComplDir3/:"[24;1H[K[24;1H:lchdir XCompl...Dir1/ XComplDir2/ XComplDir3/:"lchdir XComplDir1/ XComplDir2/ XComplDir3/:"[24;1H[K[24;1H:tcd XCompl...Dir1/ XComplDir2/ XComplDir3/:"tcd XComplDir1/ XComplDir2/ XComplDir3/:"[24;1H[K[24;1H:tchdir XCompl...Dir1/ XComplDir2/ XComplDir3/:"tchdir XComplDir1/ XComplDir2/ XComplDir3/:"20:32 Executing Test_cd_from_non_existing_dir()
+20:32 Executing Test_cd_large_path()
+
+[1m[37m[41mError detected while processing command line..script J:/src3/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[681]..function RunTheTest[65]..Test_cd_large_path:[0m
+[33mline    2:[0m
+[1m[37m[41mE344: Can't find directory "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx[0m
+[23;80H[1m[37m[41mx[24;1Hxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx[0m
+[23;80H[1m[37m[41mx[24;1Hxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx[0m
+[23;80H[1m[37m[41mx[24;1Hxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx[0m
+[23;80H[1m[37m[41mx[24;1Hxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx[0m
+[23;80H[1m[37m[41mx[24;1Hxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx[0m
+[23;80H[1m[37m[41mx[24;1Hxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx[0m
+[23;80H[1m[37m[41mx[24;1Hxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx[0m
+[23;80H[1m[37m[41mx[24;1Hxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx[0m
+[23;80H[1m[37m[41mx[24;1Hxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx[0m
+[23;80H[1m[37m[41mx[24;1Hxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx[0m
+[23;80H[1m[37m[41mx[24;1Hxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx[0m
+[23;80H[1m[37m[41mx[24;1Hxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx[0m
+[1m[37m[41mE472: Command failed20:32 Executing Test_cd_minus()
+[0m
+[1m[37m[41mError detected while processing command line..script J:/src3/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[681]..function RunTheTest[65]..Test_cd_minus:[0m
+[33mline   14:[0m
+[1m[37m[41mE344: Can't find directory "/nonexistent" in cdpath[0m
+[1m[37m[41mE472: Command failed[0m[>5h[24;1H[0m[H[2J[>5l[31;1H[1m[37m[41mError detected while processing command line..script J:\src3\testdir\Xscript:[0m
+[33mline    1:[0m
+[1m[37m[41mE186: No previous directory[0m
+[33mline    2:[0m
+[1m[37m[41mE186: No previous directory[0m[>5h[0m20:33 Executing Test_cd_no_arg()
+20:34 Executing Test_cd_preserve_symlinks()
+[24;1H[24;1HƒRƒ}ƒ“ƒh‚Ü‚½‚Íƒtƒ@ƒCƒ‹–¼‚ªˆá‚¢‚Ü‚·
+20:34 Executing Test_cd_preserve_symlinks_other_dir()
+[24;1H[24;1HƒRƒ}ƒ“ƒh‚Ü‚½‚Íƒtƒ@ƒCƒ‹–¼‚ªˆá‚¢‚Ü‚·
+20:34 Executing Test_cd_preserve_symlinks_relative_bufname()
+[>5l[24;1H"J:/src3/testdir/Xcdrel/a/foo.txt" [unix] 1L, 4B[24;36H[K[24;1H<c3/testdir/Xcdrel/a/foo.txt" [unix] 1L, 4B written20:34 Executing Test_cd_shorten_bufname_with_duplicate_slashes()
+"Xexistingdir//foo/bar" [New DIRECTORY][24;40H[K20:34 Executing Test_cd_symlinks()
+[24;40H[>5h[24;40HƒRƒ}ƒ“ƒh‚Ü‚½‚Íƒtƒ@ƒCƒ‹–¼‚ªˆá‚¢‚Ü‚·
+20:34 Executing Test_cd_unknown_dir()
+[>5l[24;3Ha/Xb.txt" [New DIRECTORY][24;28H[K[24;6Ha/Xb.txt" [New DIRECTORY]"Xa/Xb.txt" [24;13H[K[24;13H[unix] 1L, 5B"Xa/Xa/Xb.txt" [New DIRECTORY]20:34 Executing Test_cd_up_and_down()
+20:34 Executing Test_chdir_func()
+
+[1m[37m[41mError detected while processing command line..script J:/src3/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[681]..function RunTheTest[65]..Test_chdir_func:[0m
+[33mline   42:[0m
+[1m[37m[41mE344: Can't find directory "dir-abcd" in cdpath[0m
+[1m[37m[41mE472: Command failed[0m
+[33mline   45:[0m
+[1m[37m[41mE475: Invalid value for argument scope: [0m
+[33mline   46:[0m
+[1m[37m[41mE730: Using a List as a String[0m
+[1m[37m[41mE475: Invalid value for argument scope: 20:35 Executing Test_getcwd_actual_dir()
+[0m
+5 buffers wiped out"file.txt" [New][24;17H[K20:35 Executing Test_lcd_split()
+20:35 Executing Test_lcd_win_execute()
+[24;6H" [New][24;13H[K20:35 Executing Test_prev_dir()
+[24;1H
+Already only one window"test_cd.res" [New][24;20H[K[24;15H[K[24;15H[New] 0L, 0B written
+[34m^[[0m[1mExecuted 17 tests[24;47Hin   4.850000 seconds[34m^[[0m[0m"messages" [New][24;18H[K[24;12H[K[24;12H[New] 29L, 1737B written[>5h[0m

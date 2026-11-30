@@ -1,0 +1,26 @@
+[0m[H[2J[>5l[31;1H"test_swap.vim" [unix] 572L, 16054B32:26 Executing Test_swap_split_win()
+"Xtest.scr" [New][31;13H[K[31;13H[New] 3L, 17B written[31;13H[K[31;13H3L, 17B written[31;13H[New][31;18H[K32:26 Executing Test_swap_symlink()
+32:26 Executing Test_swapchoice()
+[31;1H
+2 buffers wiped out"Xfile5" [31;11H[K[31;10H[unix] 2L, 8B
+File preserved"Xfile5" [31;10H[K[31;10H[readonly][unix] 2L, 8B2 buffers wiped out[31;20H[K[31;1H"Xfile5" [31;11H[K32:26 Executing Test_swapfile_delete()
+[31;10H[unix] 2L, 8B"XswapfileText" [New][31;22H[K[31;17H[K[31;17H[New] 3L, 17B written[31;17H[Krun68 exec error: ÉÅÉCÉìÉÅÉÇÉä(ÉXÅ[ÉpÅ[ÉoÉCÉUóÃàÊ)($00008376)Ç©ÇÁÇÃì«Ç›çûÇ›Ç≈ÉoÉXÉGÉâÅ[Ç™î≠ê∂ÇµÇ‹ÇµÇΩÅB PC=284F00
+** EXECUTED INSTRUCTION HISTORY **
+ADDRESS OPCODE                    MNEMONIC
+-------------------------------------------------------
+$00284f10 0c81 00bf dfff          cmp.l   #$00bfdfff,d1
+$00284f16 6216                    bhi.b   $284F2E
+$00284f18 2208                    move.l  a0,d1
+$00284f1a 0801 0000               btst    #0,d1
+$00284f1e 660e                    bne.b   $284F2E
+$00284f20 43e8 0010               lea.l   16(a0),a1
+$00284f24 b689                    cmp.l   a1,d3
+$00284f26 66d2                    bne.b   $284EFA
+$00284efa 2208                    move.l  a0,d1
+$00284efc 2068 0004               movea.l 4(a0),a0
+ÉAÉhÉåÉXÅF$00284f00
+D0-D7=0000003F,00008372,00000000,3FFFFFFF,004D40B0,00000000,00000007,004E8E0F
+A0-A7=00008372,00008382,004C6468,004E8DF8,002A8D18,004E8E10,004C6820,004C5F20
+  PC=00284F00    SR=0010
+$00284f00 b288                    cmp.l   a0,d1
+(run68)quit

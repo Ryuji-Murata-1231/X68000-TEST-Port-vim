@@ -1,0 +1,899 @@
+[0m[H[2J[>5l[31;1H"test_listdict.vim" [unix] 3036L, 91705BExecuting Test_deep_nested_dict()
+
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_deep_nested_dict:[0m
+line   10:
+[7mE698: Variable nested too deep for making a copy[0m
+line   11:
+[7mE743: Variable nested too deep for (un)lock[0m
+line   12:
+[7mE743: Variable nested too deep for (un)lock[0m
+line   13:
+[7mE724: Variable nested too deep for displaying[0m
+{'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k':
+{'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k':
+{'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k':
+{'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k':
+{'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k':
+{'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k':
+{'k': {'k': {'k': {'k': {E724}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}
+[30;96H}[31;1H}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}Executing Test_deep_nested_dict_list_mixed()
+
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_deep_nested_dict_list_mixed:[0m
+line    6:
+[7mE698: Variable nested too deep for making a copy[0m
+line    7:
+[7mE724: Variable nested too deep for displaying[0m
+line    8:
+[7mE743: Variable nested too deep for (un)lock[0m
+line    9:
+[7mE743: Variable nested too deep for (un)lockExecuting Test_deep_nested_list()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_deep_nested_list:[0m
+line   10:
+[7mE698: Variable nested too deep for making a copy[0m
+line   11:
+[7mE743: Variable nested too deep for (un)lock[0m
+line   12:
+[7mE743: Variable nested too deep for (un)lock[0m
+line   13:
+[7mE724: Variable nested too deep for displaying[0m
+[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[
+[30;96H[[31;1H[[[[{E724}]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]
+[30;96H][31;1H]]]]]]]]]]]]]]Executing Test_deep_nested_listdict_compare()
+Executing Test_deepcopy_null_item()
+Executing Test_dict()
+
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_dict:[0m
+line   25:
+[7mE737: Key already exists: 3[0m
+line   28:
+[7mE721: Duplicate key in Dictionary: "k"[0m
+line   30:
+[7mE722: Missing comma in Dictionary: 'k' : 20}[0m
+line   32:
+[7mE723: Missing end of Dictionary '}': [0m
+line   34:
+[7mE15: Invalid expression: "#{++ : 10}"[0m
+line   36:
+[7mE730: Using a List as a String[0m
+line   38:
+[7mE121: Undefined variable: iExecuting Test_dict_assign()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_dict_assign[18]..<SNR>9_CheckScriptFailure[6]..scri[0m
+[30;96H[7mp[31;1Ht E:/X68_DEV/projects/vim/t/src/testdir3/XScriptFailure13:[0m
+line    2:
+[7mE1203: Dot not allowed after a number: n.key = 3[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_dict_assign[24]..<SNR>9_CheckScriptFailure[6]..scri[0m
+[30;96H[7mp[31;1Ht E:/X68_DEV/projects/vim/t/src/testdir3/XScriptFailure14:[0m
+line    3:
+[7mE1203: Dot not allowed after a number: n.key = 3[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_dict_assign[29]..<SNR>9_CheckDefFailure[6]..script E[0m
+[30;96H[7m:[31;1H/X68_DEV/projects/vim/t/src/testdir3/XdefFailure15[7]..function Func:[0m
+line    3:
+[7mE1141: Indexable type required[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_dict_assign:[0m
+line   32:
+[7mE976: Using a Blob as a StringExecuting Test_dict_big()
+Executing Test_dict_compound_assign_index_once()
+Executing Test_dict_cycle_garbagecollect()
+Executing Test_dict_deepcopy()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_dict_deepcopy[10]..<SNR>9_CheckLegacyAndVim9Failure[0m
+[30;96H[7m[[31;1H24]..<SNR>9_CheckLegacyFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir3/XlegacyFails16[0m
+[30;96H[7m[[31;1H10]..function Func:[0m
+line    7:
+[7mE698: Variable nested too deep for making a copy[0m
+line    8:
+[7mE698: Variable nested too deep for making a copy[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_dict_deepcopy[10]..<SNR>9_CheckLegacyAndVim9Failure[0m
+[30;96H[7m[[31;1H35]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir3/XScriptFailure[0m
+[30;96H[7m1[31;1H8:[0m
+line    8:
+[7mE698: Variable nested too deep for making a copy[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_dict_deepcopy:[0m
+line   23:
+[7mE1212: Bool required for argument 2Executing Test_dict_deepcopy_inner_cycle()
+Executing Test_dict_extend_self_actions()
+Executing Test_dict_func()
+Executing Test_dict_func_arg_alias()
+Executing Test_dict_func_remove()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_dict_func_remove[12]..<SNR>9_CheckLegacyAndVim9Fail[0m
+[30;96H[7mu[31;1Hre[24]..<SNR>9_CheckLegacyFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir3/XlegacyFail[0m
+[30;96H[7ms[31;1H31[5]..function Func:[0m
+line    2:
+[7mE118: Too many arguments for function: remove()[0m
+line    3:
+[7mE118: Too many arguments for function: remove()[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_dict_func_remove[12]..<SNR>9_CheckLegacyAndVim9Fail[0m
+[30;96H[7mu[31;1Hre[35]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir3/XScriptFail[0m
+[30;96H[7mu[31;1Hre33:[0m
+line    3:
+[7mE118: Too many arguments for function: remove()[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_dict_func_remove[18]..<SNR>9_CheckLegacyAndVim9Fail[0m
+[30;96H[7mu[31;1Hre[24]..<SNR>9_CheckLegacyFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir3/XlegacyFail[0m
+[30;96H[7ms[31;1H34[5]..function Func:[0m
+line    2:
+[7mE716: Key not present in Dictionary: "a"[0m
+line    3:
+[7mE716: Key not present in Dictionary: "a"[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_dict_func_remove[18]..<SNR>9_CheckLegacyAndVim9Fail[0m
+[30;96H[7mu[31;1Hre[35]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir3/XScriptFail[0m
+[30;96H[7mu[31;1Hre36:[0m
+line    3:
+[7mE716: Key not present in Dictionary: "a"[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_dict_func_remove[24]..<SNR>9_CheckScriptFailure[6].[0m
+[30;96H[7m.[31;1Hscript E:/X68_DEV/projects/vim/t/src/testdir3/XScriptFailure37:[0m
+line    2:
+[7mE716: Key not present in Dictionary: "a"[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_dict_func_remove[31]..<SNR>9_CheckScriptFailure[6].[0m
+[30;96H[7m.[31;1Hscript E:/X68_DEV/projects/vim/t/src/testdir3/XScriptFailure38:[0m
+line    3:
+[7mE716: Key not present in Dictionary: "a"[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_dict_func_remove[37]..<SNR>9_CheckDefFailure[6]..scr[0m
+[30;96H[7mi[31;1Hpt E:/X68_DEV/projects/vim/t/src/testdir3/XdefFailure39[7]..function Func:[0m
+line    3:
+[7mE1004: White space required before and after '-' at "-b"[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_dict_func_remove[43]..<SNR>9_CheckScriptFailure[6].[0m
+[30;96H[7m.[31;1Hscript E:/X68_DEV/projects/vim/t/src/testdir3/XScriptFailure40:[0m
+line    2:
+[7mE730: Using a List as a String[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_dict_func_remove[49]..<SNR>9_CheckScriptFailure[6].[0m
+[30;96H[7m.[31;1Hscript E:/X68_DEV/projects/vim/t/src/testdir3/XScriptFailure41:[0m
+line    3:
+[7mE1220: String or Number required for argument 2[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_dict_func_remove[54]..<SNR>9_CheckDefExecFailure[7].[0m
+[30;96H[7m.[31;1HFunc:[0m
+line    3:
+[7mE1013: Argument 2: type mismatch, expected string but got list<any>Executing Test_dict_func_remove_in_use()
+Executing Test_dict_identity()
+Executing Test_dict_item_lock_map()
+[0m[31;1H[K[31;1H
+[7mE741: Value is locked: map() argument[0m
+{'a': 299, 'b': 100, 'c': 101}[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_dict_item_lock_map[12]..<SNR>9_CheckTransVim9Succes[0m
+[30;96H[7ms[31;1H[1]..<SNR>9_CheckScriptSuccess[6]..script E:/X68_DEV/projects/vim/t/src/testdir3/XScriptSuccess[0m
+[30;96H[7m4[31;1H9:[0m
+line    4:
+[7mE741: Value is locked: map() argumentExecuting Test_dict_item_lock_unlet()
+Executing Test_dict_item_refcount()
+Executing Test_dict_items_edit_result()
+Executing Test_dict_key_conversion()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_dict_key_conversion:[0m
+line    9:
+[7mE730: Using a List as a String[0m
+line   10:
+[7mE731: Using a Dictionary as a StringExecuting Test_dict_literal_keys()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_dict_literal_keys:[0m
+line    7:
+[7mE15: Invalid expression: "1 || #{a:"Executing Test_dict_lock_extend()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_dict_lock_extend:[0m
+line    3:
+[7mE741: Value is locked: extend() argumentExecuting Test_dict_lock_filter()
+Executing Test_dict_lock_map()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_dict_lock_map[20]..<SNR>9_CheckScriptFailure[6]..sc[0m
+[30;96H[7mr[31;1Hipt E:/X68_DEV/projects/vim/t/src/testdir3/XScriptFailure58[6]..function Delkey:[0m
+line    1:
+[7mE741: Value is lockedExecuting Test_dict_lock_operator()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_dict_lock_operator:[0m
+line    3:
+[7mE741: Value is locked: dExecuting Test_dict_lock_unlet()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_dict_lock_unlet:[0m
+line    3:
+[7mE741: Value is locked: d.aExecuting Test_dict_lockvar_zero_scope_var()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_dict_lockvar_zero_scope_var:[0m
+line    7:
+[7mE1122: Variable is locked: w:x[0m
+[7mE1122: Variable is locked: w:x[0m
+[7mE1122: Variable is locked: w:xExecuting Test_dict_remove_while_listing_vars()
+Executing Test_dict_scope_var_extend()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_dict_scope_var_extend:[0m
+line    1:
+[7mE742: Cannot change value of extend() argumentExecuting Test_dict_scope_var_extend_overwrite()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_dict_scope_var_extend_overwrite[1]..Tfunc2:[0m
+line    1:
+[7mE742: Cannot change value of extend() argumentExecuting Test_dict_scope_var_remove()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_dict_scope_var_remove[1]..Tfunc1:[0m
+line    1:
+[7mE742: Cannot change value of remove() argumentExecuting Test_dict_unlet()
+Executing Test_extendnew_leak()
+Executing Test_for_loop_change_list()
+Executing Test_for_loop_remove_current_item()
+Executing Test_func_arg_list()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_func_arg_list[1]..<SNR>8_arg_list_test:[0m
+line    1:
+[7mE46: Cannot change read-only variable "a:000"[0m
+line    2:
+[7mE742: Cannot change value of a:000[0] = 9[0m
+line    3:
+[7mE742: Cannot change value of a:000[2] = [9, 10][0m
+line    4:
+[7mE742: Cannot change value of a:000[3] = {9 : 10}Executing Test_id_with_dict()
+Executing Test_indexof()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_indexof:[0m
+line   26:
+[7mE15: Invalid expression: ""[0m
+line   29:
+[7mE735: Can only compare Dictionary with Dictionary[0m
+line   30:
+[7mE121: Undefined variable: color[0m
+line   31:
+[7mE1256: String or function required for argument 2[0m
+line   32:
+[7mE1528: List or Tuple or Blob required for argument 1[0m
+line   33:
+[7mE1206: Dictionary required for argument 3[0m
+line   43:
+[7mE728: Using a Dictionary as a Number[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_indexof[48]..TestIdx[1]..command line..script E:/X6[0m
+[30;96H[7m8[31;1H_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_indexof[48]..T[0m
+[30;96H[7me[31;1HstIdx:[0m
+line    1:
+[7mE605: Exception not caught: IdxErrorExecuting Test_indexof_change_list()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_indexof_change_list[2]..<lambda>20:[0m
+line    1:
+[7mE742: Cannot change value of remove() argument[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_indexof_change_list:[0m
+line    4:
+[7mE742: Cannot change value of add() argument[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_indexof_change_list[5]..<lambda>21:[0m
+line    1:
+[7mE742: Cannot change value of remove() argumentExecuting Test_let_lock_list()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_let_lock_list:[0m
+line    3:
+[7mE741: Value is locked: l[0m
+line   11:
+[7mE741: Value is locked: l[0:1][0m
+line   13:
+[7mE741: Value is locked: l[1:2][0m
+line   16:
+[7mE741: Value is locked: l[0:1] = [0, 1][0m
+line   18:
+[7mE741: Value is locked: l[1:2] = [0, 1][0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_let_lock_list[30]..<SNR>9_CheckScriptFailure[6]..sc[0m
+[30;96H[7mr[31;1Hipt E:/X68_DEV/projects/vim/t/src/testdir3/XScriptFailure62[6]..function TryUnletListItem:[0m
+line    1:
+[7mE741: Value is lockedExecuting Test_let_lock_list_items()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_let_lock_list_items:[0m
+line    6:
+[7mE741: Value is locked: l[2] = 10[0m
+line    7:
+[7mE741: Value is locked: l[3] = 20Executing Test_list_add()
+Executing Test_list_assign()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_assign[14]..<SNR>9_CheckScriptFailure[6]..scri[0m
+[30;96H[7mp[31;1Ht E:/X68_DEV/projects/vim/t/src/testdir3/XScriptFailure69:[0m
+line    2:
+[7mE687: Less targets than List items[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_assign[21]..<SNR>9_CheckScriptFailure[6]..scri[0m
+[30;96H[7mp[31;1Ht E:/X68_DEV/projects/vim/t/src/testdir3/XScriptFailure70:[0m
+line    5:
+[7mE687: Less targets than List items[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_assign[22]..<SNR>9_CheckDefExecFailure[7]..Fun[0m
+[30;96H[7mc[31;1H:[0m
+line    5:
+[7mE1093: Expected 2 items but got 4[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_assign[28]..<SNR>9_CheckScriptFailure[6]..scri[0m
+[30;96H[7mp[31;1Ht E:/X68_DEV/projects/vim/t/src/testdir3/XScriptFailure72:[0m
+line    2:
+[7mE688: More targets than List items[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_assign[35]..<SNR>9_CheckScriptFailure[6]..scri[0m
+[30;96H[7mp[31;1Ht E:/X68_DEV/projects/vim/t/src/testdir3/XScriptFailure73:[0m
+line    5:
+[7mE688: More targets than List items[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_assign[36]..<SNR>9_CheckDefExecFailure[7]..Fun[0m
+[30;96H[7mc[31;1H:[0m
+line    5:
+[7mE1093: Expected 2 items but got 1[0m
+line    1:
+[7mE714: List required[0m
+line    2:
+[7mE1093: Expected 2 items but got 0[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_assign[51]..<SNR>9_CheckLegacyAndVim9Failure[3[0m
+[30;96H[7m5[31;1H]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir3/XScriptFailure80[0m
+[30;96H[7m:[0m[31;1H
+line    2:
+[7mE714: List required[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_assign:[0m
+line   57:
+[7mE976: Using a Blob as a StringExecuting Test_list_compare_strict()
+Executing Test_list_copy_nested_sharing()
+Executing Test_list_create()
+Executing Test_list_func_remove()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_func_remove:[0m
+line   32:
+[7mE684: List index out of range: 5[0m
+line   33:
+[7mE684: List index out of range: 5[0m
+line   34:
+[7mE16: Invalid range[0m
+line   35:
+[7mE896: Argument of remove() must be a List, Dictionary or Blob[0m
+line   36:
+[7mE745: Using a List as a Number[0m
+line   40:
+[7mE684: List index out of range: 4[0m
+line   41:
+[7mE684: List index out of range: -5[0m
+line   42:
+[7mE684: List index out of range: 4[0m
+line   43:
+[7mE16: Invalid range[0m
+line   52:
+[7mE684: List index out of range: 0Executing Test_list_func_remove_range_mixed_items()
+Executing Test_list_identity()
+Executing Test_list_index_number_limits()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_index_number_limits:[0m
+line    9:
+[7mE1510: Value too large: 9223372036854775807[0m
+line   10:
+[7mE1510: Value too large: 18446744073709551615Executing Test_list_item_compound_assign()
+Executing Test_list_item_lock_map()
+[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_item_lock_map[8]..<SNR>9_CheckTransLegacySucce[0m
+[30;96H[7ms[31;1Hs[1]..<SNR>9_CheckLegacySuccess[7]..Func:[0m
+line    3:
+[7mE741: Value is locked: map() argument[0m
+[299, 100, 101][31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_item_lock_map[9]..<SNR>9_CheckTransVim9Success[0m
+[30;96H[7m[[31;1H1]..<SNR>9_CheckScriptSuccess[6]..script E:/X68_DEV/projects/vim/t/src/testdir3/XScriptSuccess9[0m
+[30;96H[7m7[31;1H:[0m
+line    4:
+[7mE741: Value is locked: map() argumentExecuting Test_list_items()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_items:[0m
+line    8:
+[7mE1251: List, Tuple, Dictionary, Blob or String required for argument 1Executing Test_list_length_as_index()
+[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_list_length_as_index[14]..<SNR>9_CheckDefAndScriptFa[0m
+[30;96H[7mi[31;1Hlure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir3/XdefFailure1[0m
+[30;96H[7m0[31;1H0[7]..function Func:[0m
+line    3:
+[7mE1012: Type mismatch; expected string but got number[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_length_as_index[14]..<SNR>9_CheckDefAndScriptF[0m
+[30;96H[7ma[31;1Hilure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir3/XScriptF[0m
+[30;96H[7ma[31;1Hilure101:[0m
+line    3:
+[7mE1012: Type mismatch; expected string but got number[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_length_as_index[23]..<SNR>9_CheckScriptFailure[0m
+[30;96H[7m[[31;1H6]..script E:/X68_DEV/projects/vim/t/src/testdir3/XScriptFailure102:[0m
+line    4:
+[7mE1118: Cannot change locked list[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_length_as_index[29]..<SNR>9_CheckScriptFailure[0m
+[30;96H[7m[[31;1H6]..script E:/X68_DEV/projects/vim/t/src/testdir3/XScriptFailure103:[0m
+line    3:
+[7mE1118: Cannot change locked list[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_length_as_index[35]..<SNR>9_CheckDefExecFailur[0m
+[30;96H[7me[31;1H[7]..Func:[0m
+line    4:
+[7mE1118: Cannot change locked list[0m
+line    2:
+[7mE684: List index out of range: 0[0m
+line    4:
+[7mE1012: Type mismatch; expected dict<string> but got dict<blob>[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_length_as_index[82]..<SNR>9_CheckDefExecAndScr[0m
+[30;96H[7mi[31;1HptFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir3/XScr[0m
+[30;96H[7mi[31;1HptFailure113:[0m
+line    4:
+[7mE1012: Type mismatch; expected dict<string> but got dict<blob>[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_length_as_index[92]..<SNR>9_CheckLegacyFailure[0m
+[30;96H[7m[[31;1H6]..script E:/X68_DEV/projects/vim/t/src/testdir3/XlegacyFails114[7]..function Func:[0m
+line    4:
+[7mE684: List index out of range: 0[0m
+line    5:
+[7mE1012: Type mismatch; expected dict<string> but got dict<blob>[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_length_as_index[112]..<SNR>9_CheckDefExecAndSc[0m
+[30;96H[7mr[31;1HiptFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir3/XSc[0m
+[30;96H[7mr[31;1HiptFailure118:[0m
+line    5:
+[7mE1012: Type mismatch; expected dict<string> but got dict<blob>[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_length_as_index[120]..<SNR>9_CheckLegacyFailur[0m
+[30;96H[7me[31;1H[6]..script E:/X68_DEV/projects/vim/t/src/testdir3/XlegacyFails119[6]..function Func:[0m
+line    3:
+[7mE684: List index out of range: 0[0m
+line    4:
+[7mE1012: Type mismatch; expected blob but got number[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_length_as_index[137]..<SNR>9_CheckDefExecAndSc[0m
+[30;96H[7mr[31;1HiptFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir3/XSc[0m
+[30;96H[7mr[31;1HiptFailure123:[0m
+line    4:
+[7mE1012: Type mismatch; expected blob but got number[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_length_as_index[154]..<SNR>9_CheckDefExecAndSc[0m
+[30;96H[7mr[31;1HiptFailure[13]..<SNR>9_CheckDefExecFailure[7]..Func:[0m
+line    4:
+[7mE1012: Type mismatch; expected tuple<string> but got list<string>[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_length_as_index[154]..<SNR>9_CheckDefExecAndSc[0m
+[30;96H[7mr[31;1HiptFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir3/XSc[0m
+[30;96H[7mr[31;1HiptFailure127:[0m
+line    4:
+[7mE1012: Type mismatch; expected tuple<string> but got list<string>[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_length_as_index[171]..<SNR>9_CheckDefExecAndSc[0m
+[30;96H[7mr[31;1HiptFailure[13]..<SNR>9_CheckDefExecFailure[7]..Func:[0m
+line    4:
+[7mE1012: Type mismatch; expected string but got number[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_length_as_index[171]..<SNR>9_CheckDefExecAndSc[0m
+[30;96H[7mr[31;1HiptFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir3/XSc[0m
+[30;96H[7mr[31;1HiptFailure131:[0m
+line    4:
+[7mE1012: Type mismatch; expected string but got number[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_length_as_index[188]..<SNR>9_CheckDefExecAndSc[0m
+[30;96H[7mr[31;1HiptFailure[13]..<SNR>9_CheckDefExecFailure[7]..Func:[0m
+line    4:
+[7mE1012: Type mismatch; expected number but got string[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_length_as_index[188]..<SNR>9_CheckDefExecAndSc[0m
+[30;96H[7mr[31;1HiptFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir3/XSc[0m
+[30;96H[7mr[31;1HiptFailure135:[0m
+line    4:
+[7mE1012: Type mismatch; expected number but got string[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_length_as_index[205]..<SNR>9_CheckDefExecAndSc[0m
+[30;96H[7mr[31;1HiptFailure[13]..<SNR>9_CheckDefExecFailure[7]..Func:[0m
+line    4:
+[7mE1012: Type mismatch; expected float but got string[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_length_as_index[205]..<SNR>9_CheckDefExecAndSc[0m
+[30;96H[7mr[31;1HiptFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir3/XSc[0m
+[30;96H[7mr[31;1HiptFailure139:[0m
+line    4:
+[7mE1012: Type mismatch; expected float but got string[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_length_as_index[222]..<SNR>9_CheckDefExecAndSc[0m
+[30;96H[7mr[31;1HiptFailure[13]..<SNR>9_CheckDefExecFailure[7]..Func:[0m
+line    4:
+[7mE1012: Type mismatch; expected bool but got string[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_length_as_index[222]..<SNR>9_CheckDefExecAndSc[0m
+[30;96H[7mr[31;1HiptFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir3/XSc[0m
+[30;96H[7mr[31;1HiptFailure143:[0m
+line    4:
+[7mE1012: Type mismatch; expected bool but got string[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_length_as_index[248]..<SNR>9_CheckDefExecAndSc[0m
+[30;96H[7mr[31;1HiptFailure[13]..<SNR>9_CheckDefExecFailure[7]..Func:[0m
+line    4:
+[7mE1012: Type mismatch; expected func(...): unknown but got string[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_length_as_index[248]..<SNR>9_CheckDefExecAndSc[0m
+[30;96H[7mr[31;1HiptFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir3/XSc[0m
+[30;96H[7mr[31;1HiptFailure149:[0m
+line    4:
+[7mE1012: Type mismatch; expected func(...): unknown but got stringExecuting Test_list_locked_builtins()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_locked_builtins:[0m
+line    3:
+[7mE741: Value is locked: add() argument[0m
+line    4:
+[7mE741: Value is locked: insert() argument[0m
+line    5:
+[7mE741: Value is locked: remove() argument[0m
+line    6:
+[7mE741: Value is locked: extend() argument[0m
+line    7:
+[7mE741: Value is locked: sort() argument[0m
+line    8:
+[7mE741: Value is locked: uniq() argument[0m
+line    9:
+[7mE741: Value is locked: reverse() argumentExecuting Test_list_locked_var()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_locked_var:[0m
+line   82:
+[7mE488: Trailing characters:  b[0m
+line   84:
+[7mE786: Range not allowed[0m
+line   86:
+[7mE716: Key not present in Dictionary: "a"Executing Test_list_locked_var_unlet()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_locked_var_unlet:[0m
+line   83:
+[7mE741: Value is locked: l[1:2] = [8, 9]Executing Test_list_range_assign()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_range_assign[27]..<SNR>9_CheckLegacyAndVim9Fai[0m
+[30;96H[7ml[31;1Hure[24]..<SNR>9_CheckLegacyFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir3/XlegacyFai[0m
+[30;96H[7ml[31;1Hs156[5]..function Func:[0m
+line    2:
+[7mE684: List index out of range: 2[0m
+line    3:
+[7mE684: List index out of range: 2[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_range_assign[27]..<SNR>9_CheckLegacyAndVim9Fai[0m
+[30;96H[7ml[31;1Hure[35]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir3/XScriptFai[0m
+[30;96H[7ml[31;1Hure158:[0m
+line    3:
+[7mE684: List index out of range: 2[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_range_assign[33]..<SNR>9_CheckLegacyAndVim9Fai[0m
+[30;96H[7ml[31;1Hure[24]..<SNR>9_CheckLegacyFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir3/XlegacyFai[0m
+[30;96H[7ml[31;1Hs159[5]..function Func:[0m
+line    2:
+[7mE684: List index out of range: -5[0m
+line    3:
+[7mE684: List index out of range: -5[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_range_assign[33]..<SNR>9_CheckLegacyAndVim9Fai[0m
+[30;96H[7ml[31;1Hure[35]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir3/XScriptFai[0m
+[30;96H[7ml[31;1Hure161:[0m
+line    3:
+[7mE684: List index out of range: -5[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_list_range_assign[39]..<SNR>9_CheckDefAndScriptFailu[0m
+[30;96H[7mr[31;1He[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir3/XdefFailure162[[0m
+[30;96H[7m7[31;1H]..function Func:[0m
+line    3:
+[7mE1012: Type mismatch; expected list<number> but got list<string>[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_range_assign[39]..<SNR>9_CheckDefAndScriptFail[0m
+[30;96H[7mu[31;1Hre[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir3/XScriptFail[0m
+[30;96H[7mu[31;1Hre163:[0m
+line    3:
+[7mE1012: Type mismatch; expected list<number> but got list<string>Executing Test_list_self_reference()
+Executing Test_list_slice()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_slice:[0m
+line   31:
+[7mE730: Using a List as a String[0m
+line   32:
+[7mE730: Using a List as a StringExecuting Test_list_unlet()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_unlet[52]..<SNR>9_CheckLegacyAndVim9Failure[24[0m
+[30;96H[7m][31;1H..<SNR>9_CheckLegacyFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir3/XlegacyFails172[5[0m
+[30;96H[7m][31;1H..function Func:[0m
+line    2:
+[7mE684: List index out of range: 1[0m
+line    3:
+[7mE684: List index out of range: 1[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_unlet[52]..<SNR>9_CheckLegacyAndVim9Failure[35[0m
+[30;96H[7m][31;1H..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir3/XScriptFailure174[0m
+[30;96H[7m:[0m[31;1H
+line    3:
+[7mE684: List index out of range: 1[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_unlet[58]..<SNR>9_CheckLegacyAndVim9Failure[24[0m
+[30;96H[7m][31;1H..<SNR>9_CheckLegacyFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir3/XlegacyFails175[5[0m
+[30;96H[7m][31;1H..function Func:[0m
+line    2:
+[7mE684: List index out of range: 2[0m
+line    3:
+[7mE684: List index out of range: 2[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_list_unlet[58]..<SNR>9_CheckLegacyAndVim9Failure[35[0m
+[30;96H[7m][31;1H..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir3/XScriptFailure177[0m
+[30;96H[7m:[0m[31;1H
+line    3:
+[7mE684: List index out of range: 2Executing Test_listdict_compare()
+[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_listdict_compare:[0m
+line   13:
+[7mE691: Can only compare List with List[0m[31;1H[K[31;1H
+line   14:
+[7mE692: Invalid operation for List[0m[31;1H[K[31;1H
+line   15:
+[7mE735: Can only compare Dictionary with Dictionary[0m[31;1H[K[31;1H
+line   16:
+[7mE736: Invalid operation for DictionaryExecuting Test_listdict_compare_complex()
+Executing Test_listdict_extend()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_listdict_extend:[0m
+line   47:
+[7mE684: List index out of range: 4[0m
+line   48:
+[7mE684: List index out of range: -4[0m
+line   49:
+[7mE805: Using a Float as a Number[0m
+line   79:
+[7mE737: Key already exists: b[0m
+line   80:
+[7mE730: Using a List as a String[0m
+line   81:
+[7mE475: Invalid argument: xxx[0m
+line   82:
+[7mE475: Invalid argument: 1.2[0m
+line  125:
+[7mE979: Blob index out of range: 4[0m
+line  126:
+[7mE979: Blob index out of range: -1[0m
+line  127:
+[7mE805: Using a Float as a Number[0m
+line  130:
+[7mE741: Value is locked: extend() argument[0m
+line  133:
+[7mE1581: Cannot extend a null blob[0m
+line  134:
+[7mE1581: Cannot extend a null blob[0m
+line  136:
+[7mE896: Argument of extend() must be a List, Dictionary or Blob[0m
+line  137:
+[7mE896: Argument of extend() must be a List, Dictionary or Blob[0m
+line  140:
+[7mE461: Illegal variable name: -!Executing Test_listdict_extendnew()
+Executing Test_listdict_index()
+[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_listdict_index[1]..<SNR>9_CheckLegacyAndVim9Failure[0m
+[30;96H[7m[[31;1H24]..<SNR>9_CheckLegacyFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir3/XlegacyFails19[0m
+[30;96H[7m9[31;1H[4]..function Func:[0m
+line    1:
+[7mE695: Cannot index a Funcref[0m
+line    2:
+[7mE695: Cannot index a FuncrefExecuting Test_lock_var_unlet()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_lock_var_unlet:[0m
+line    3:
+[7mE741: Value is locked: b:testvarExecuting Test_lockvar_script_autoload()
+Executing Test_null_dict()
+Executing Test_null_list()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_null_list:[0m
+line   39:
+[7mE1174: String required for argument 2[0m
+line   40:
+[7mE684: List index out of range: 0[0m
+line   41:
+[7mE684: List index out of range: -1[0m
+line   42:
+[7mE1134: Cannot extend a null listExecuting Test_null_list_add_assign()
+Executing Test_recursive_listdict_compare()
+Executing Test_reduce()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_reduce:[0m
+line   48:
+[7mE998: Reduce of an empty List with no initial value[0m
+line   49:
+[7mE998: Reduce of an empty List with no initial value[0m
+line   50:
+[7mE998: Reduce of an empty Blob with no initial value[0m
+line   51:
+[7mE998: Reduce of an empty Blob with no initial value[0m
+line   52:
+[7mE998: Reduce of an empty String with no initial value[0m
+line   53:
+[7mE998: Reduce of an empty String with no initial value[0m
+line   55:
+[7mE1253: String, List, Tuple or Blob required for argument 1[0m
+line   56:
+[7mE1253: String, List, Tuple or Blob required for argument 1[0m
+line   57:
+[7mE117: Unknown function: Xdoes_not_exist[0m[31;1H[K[31;1H
+line   58:
+[7mE1210: Number required for argument 3[0m
+0
+line   60:
+[7mE1253: String, List, Tuple or Blob required for argument 1[0m
+line   61:
+[7mE1253: String, List, Tuple or Blob required for argument 1[0m
+line   62:
+[7mE1253: String, List, Tuple or Blob required for argument 1[0m
+line   63:
+[7mE1253: String, List, Tuple or Blob required for argument 1[0m
+line   64:
+[7mE1174: String required for argument 3[0m
+line   65:
+[7mE1174: String required for argument 3[0m
+line   66:
+[7mE1174: String required for argument 3[0m
+line   67:
+[7mE1174: String required for argument 3[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_reduce[68]..<lambda>122:[0m
+line    1:
+[7mE121: Undefined variable: a10[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_reduce[69]..<lambda>123:[0m
+line    1:
+[7mE121: Undefined variable: a10[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_reduce[70]..<lambda>124:[0m
+line    1:
+[7mE121: Undefined variable: a10[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_reduce[77]..<lambda>125[1]..EvilRemove:[0m
+line    1:
+[7mE742: Cannot change value of remove() argument[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_reduce[84]..<lambda>126[1]..EvilUnlockRemove:[0m
+line    2:
+[7mE742: Cannot change value of remove() argument[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_reduce:[0m
+line   94:
+[7mE1132: Missing function argument[0m
+0[31;1H[K[31;1H
+line   95:
+[7mE1132: Missing function argument[0m
+0[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_reduce[101]..OuterReduce:[0m
+line    1:
+[7mE1024: Using a Number as a String[0m
+[7mE1132: Missing function argument[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_reduce:[0m
+line  102:
+[7mE117: Unknown function: NoSuchFunc[0m
+0Executing Test_reverse_sort_uniq()
+
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_reverse_sort_uniq:[0m
+line   21:
+[7mE1253: String, List, Tuple or Blob required for argument 1[0m
+line   22:
+[7mE745: Using a List as a Number[0m
+[7mE882: Uniq compare function failed[0m
+line   23:
+[7mE1206: Dictionary required for argument 3[0m
+line   24:
+[7mE700: Unknown function: invalid_func[0m
+line   25:
+[7mE118: Too many arguments for function: min[0m
+[7mE702: Sort compare function failed[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_reverse_sort_uniq[30]..<SNR>9_CheckDefAndScriptFailu[0m
+[30;96H[7mr[31;1He[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir3/XdefFailure212[[0m
+[30;96H[7m6[31;1H]..function Func:[0m
+line    2:
+[7mE1256: String or function required for argument 2[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_reverse_sort_uniq[30]..<SNR>9_CheckDefAndScriptFail[0m
+[30;96H[7mu[31;1Hre[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir3/XScriptFail[0m
+[30;96H[7mu[31;1Hre213:[0m
+line    2:
+[7mE1256: String or function required for argument 2[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_reverse_sort_uniq[35]..<SNR>9_CheckDefAndScriptFailu[0m
+[30;96H[7mr[31;1He[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir3/XdefFailure214[[0m
+[30;96H[7m6[31;1H]..function Func:[0m
+line    2:
+[7mE1256: String or function required for argument 2[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_reverse_sort_uniq[35]..<SNR>9_CheckDefAndScriptFail[0m
+[30;96H[7mu[31;1Hre[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir3/XScriptFail[0m
+[30;96H[7mu[31;1Hre215:[0m
+line    2:
+[7mE1256: String or function required for argument 2Executing Test_scope_dict()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_scope_dict[11]..<SNR>8_check_scope_dict:[0m
+line    7:
+[7mE461: Illegal variable name: a:foo[0m
+line   15:
+[7mE461: Illegal variable name: a:["bar"] = 2[0m
+line   23:
+[7mE742: Cannot change value of extend() argument[0m
+line   31:
+[7mE795: Cannot delete variable a:x[0m
+line   32:
+[7mE742: Cannot change value of remove() argument[0m
+line    7:
+[7mE461: Illegal variable name: v:foo[0m
+line   15:
+[7mE461: Illegal variable name: v:["bar"] = 2[0m
+line   23:
+[7mE742: Cannot change value of extend() argument[0m
+line   34:
+[7mE795: Cannot delete variable v:count[0m
+line   35:
+[7mE742: Cannot change value of remove() argumentExecuting Test_script_local_dict_func()
+Executing Test_str_split()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_str_split:[0m
+line   15:
+[7mE730: Using a List as a String[0m
+line   16:
+[7mE745: Using a List as a NumberExecuting Test_string_items()
+Executing Test_unclosed_nested_dict_parse_time()
+[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_unclosed_nested_dict_parse_time:[0m
+line    3:
+[7mE723: Missing end of Dictionary '}': [0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[699]..function FinishTesting[3]..Delete_Xtest_Files:[0m
+line   12:
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir3/v969521/0"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir3/v969521/1"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir3/v969521/2"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir3/v969521/3"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir3/v969521/4"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir3/v969521/5"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir3/v969521/6"[0m[31;69H[K[31;1H"test.log" [New][31;17H[K[31;12H[K[31;12H[New] 12L, 2033B written
+Executed 82 tests
+4 FAILED:"messages" [New][31;12H[K[31;12H[New] 96L, 4982B written[>5h[0m

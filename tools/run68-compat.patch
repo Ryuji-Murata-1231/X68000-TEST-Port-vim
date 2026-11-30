@@ -1,0 +1,408 @@
+--- a/src/doscall.c
++++ b/src/doscall.c
+@@ -236,6 +236,56 @@
+   }
+ }
+ 
++
++
++#ifdef _WIN32
++static FILEINFO exec_files[NEST_MAX][FILE_MAX];
++static bool DuplicateFinfo(FILEINFO *dest, const FILEINFO *src) {
++  *dest = *src;
++  if (src->is_opened) {
++    if (!DuplicateHandle(GetCurrentProcess(), src->host.handle,
++          GetCurrentProcess(), &dest->host.handle, 0, FALSE,
++          DUPLICATE_SAME_ACCESS)) return false;
++    if (src->onmemory.buffer) {
++      dest->onmemory.buffer = malloc(src->onmemory.length);
++      if (!dest->onmemory.buffer) { CloseHandle(dest->host.handle); return false; }
++      memcpy(dest->onmemory.buffer, src->onmemory.buffer, src->onmemory.length);
++    }
++  }
++  dest->nest = nest_cnt;
++  return true;
++}
++static bool SaveExecFiles(void) {
++  memcpy(exec_files[nest_cnt], finfo, sizeof exec_files[0]);
++  for (int i=0; i<FILE_MAX; ++i) {
++    FILEINFO copy;
++    if (!DuplicateFinfo(&copy, &exec_files[nest_cnt][i])) {
++      for (int j=0; j<i; ++j) if (finfo[j].is_opened) CloseFile(&finfo[j]);
++      memcpy(finfo, exec_files[nest_cnt], sizeof exec_files[0]);
++      return false;
++    }
++    copy.nest = nest_cnt + 1;
++    finfo[i] = copy;
++  }
++  return true;
++}
++static void RestoreExecFiles(void) {
++  for (int i=0; i<HUMAN68K_USER_FILENO_MIN; ++i)
++    if (finfo[i].is_opened) CloseFile(&finfo[i]);
++  memcpy(finfo, exec_files[nest_cnt], sizeof exec_files[0]);
++}
++#endif
++
++static Long exec_rd[NEST_MAX][8], exec_ra[NEST_MAX][7];
++static void SaveExecRegisters(void) {
++  memcpy(exec_rd[nest_cnt], rd, sizeof exec_rd[0]);
++  memcpy(exec_ra[nest_cnt], ra, sizeof exec_ra[0]);
++}
++static void RestoreExecRegisters(void) {
++  memcpy(rd + 1, exec_rd[nest_cnt] + 1, sizeof(Long) * 7);
++  memcpy(ra, exec_ra[nest_cnt], sizeof exec_ra[0]);
++}
++
+ // DOS _EXIT、DOS _EXIT2
+ static bool Exit2(Long exit_code) {
+   Mfree(0);
+@@ -247,6 +297,8 @@
+   sr = mem_get(psp[nest_cnt] + PSP_PARENT_SR, S_WORD);
+   Mfree(psp[nest_cnt] + SIZEOF_MEMBLK);
+   nest_cnt--;
++  RestoreExecRegisters();
++  RestoreExecFiles();
+   pc = nest_pc[nest_cnt];
+   ra[7] = nest_sp[nest_cnt];
+   return false;
+@@ -404,38 +456,19 @@
+       rd[0] = 0;
+       break;
+     case 0x0E: /* CHGDRV */
+-      srt = (short)mem_get(stack_adr, S_WORD);
++      srt = (UWord)mem_get(stack_adr, S_WORD) & 0xff;
+ #ifdef _WIN32
+       {
+-        char drv[3];
+-        sprintf(drv, "%c:", srt + 'A');
+-        if (SetCurrentDirectory(drv)) {
+-          /* When succeeded. */
+-          rd[0] = srt;
+-        }
++        char drive[3]={(char)('A'+srt),':',0};
++        rd[0]=(srt<26 && SetCurrentDirectoryA(drive)) ? 26 : srt;
+       }
+ #else
+-      srt += 1;
+-      int drv = 0;
+-      dos_setdrive(srt, &drv);
+-      rd[0] = drv;
+-
+-#endif
+-      // Verify
+-#ifdef _WIN32
+       {
+-        char drv[512];
+-        BOOL b = GetCurrentDirectoryA(sizeof(drv), drv);
+-        if (b && strlen(drv) != 0 && (drv[0] - 'A') == rd[0]) {
+-          /* OK, nothing to do. */
+-        } else {
+-          rd[0] = -15; /* ドライブ指定誤り */
+-        }
+-      }
+-#else
+-      dos_getdrive(&drv);
+-      srt += 1;
+-      if (srt != drv) rd[0] = -15;
++        int current;
++        dos_setdrive(srt+1,&current);
++        dos_getdrive(&current);
++        rd[0]=(current==srt+1) ? 26 : srt;
++      }
+ #endif
+       break;
+     case 0x0F: /* DRVCTRL(何もしない) */
+@@ -793,6 +826,8 @@
+       mem_set(psp[nest_cnt] + MEMBLK_PARENT, 0xFF, S_BYTE);
+       sr = (short)mem_get(psp[nest_cnt] + PSP_PARENT_SR, S_WORD);
+       nest_cnt--;
++      RestoreExecRegisters();
++      RestoreExecFiles();
+       pc = nest_pc[nest_cnt];
+       ra[7] = nest_sp[nest_cnt];
+       rd[0] = exit_code;
+@@ -867,9 +902,19 @@
+   switch (mode) {
+     case 0:
+       fno = (short)mem_get(stack_adr, S_WORD);
+-      if (fno == 0) return (0x80C1);
+-      if (fno == 1 || fno == 2) return (0x80C2);
+-      return (0);
++      if (fno<0 || fno>=FILE_MAX || !finfo[fno].is_opened) return DOSE_BADF;
++#ifdef _WIN32
++      {
++        if (finfo[fno].is_console) return finfo[fno].mode==0 ? 0x80C1 : 0x80C2;
++        HANDLE handle=finfo[fno].host.handle;
++        DWORD mode;
++        if (GetFileType(handle)!=FILE_TYPE_CHAR) return 0;
++        if (!GetConsoleMode(handle,&mode)) return 0x8004; /* NUL */
++        return finfo[fno].mode==0 ? 0x80C1 : 0x80C2;
++      }
++#else
++      return isatty(fileno(finfo[fno].host.fp)) ? (finfo[fno].mode==0 ? 0x80C1 : 0x80C2) : 0;
++#endif
+     case 6:
+       fno = (short)mem_get(stack_adr, S_WORD);
+       if (fno == 0) return (0xFF); /* 入力可 */
+@@ -898,29 +943,21 @@
+      Long  複写先のハンドルまたはエラーコード
+  */
+ static Long Dup(short org) {
+-  if (org < 5) return (-14);
+-
+-  Long ret = FindFreeFileNo();
+-  if (ret < 0) return -4;  // オープンしているファイルが多すぎる
+-
+-  finfo[ret] = finfo[org];
++  if (org < 0 || org >= FILE_MAX || !finfo[org].is_opened) return DOSE_BADF;
++  Long ret=FindFreeFileNo();
++  if (ret<0) return ret;
++  FILEINFO copy;
++  if (!DuplicateFinfo(&copy,&finfo[org])) return DOSE_NOMEM;
++  finfo[ret]=copy;
+   return ret;
+ }
+-
+-/*
+- 　機能：DOSCALL DUP2を実行する
+- 戻り値：エラーコード
+- */
+ static Long Dup2(short org, short new) {
+-  if (new < 5 || org < 5) return (-14);
+-
+-  if (new >= FILE_MAX) return (-14); /* 無効なパラメータ */
+-
+-  if (finfo[new].is_opened) {
+-    if (Close(new) < 0) return -14;
+-  }
+-
+-  finfo[new] = finfo[org];
++  if (org<0 || org>=FILE_MAX || new<0 || new>=FILE_MAX || !finfo[org].is_opened) return DOSE_BADF;
++  if (org==new) return 0;
++  FILEINFO copy;
++  if (!DuplicateFinfo(&copy,&finfo[org])) return DOSE_NOMEM;
++  if (finfo[new].is_opened) CloseFile(&finfo[new]);
++  finfo[new]=copy;
+   return 0;
+ }
+ 
+@@ -976,7 +1013,7 @@
+  戻り値：エラーコード
+  */
+ static Long Close(short hdl) {
+-  if (hdl <= HUMAN68K_SYSTEM_FILENO_MAX) return DOSE_SUCCESS;
++  if (hdl < 0 || hdl >= FILE_MAX) return DOSE_BADF;
+   if (!finfo[hdl].is_opened) return DOSE_BADF;  // オープンされていない
+   if (!CloseFile(&finfo[hdl]))
+     return DOSE_ILGPARM;  // 無効なパラメータでコールした
+@@ -1075,7 +1112,15 @@
+   Long write_len = 0;
+ 
+   if (!finfo[hdl].is_opened) return -6;  // オープンされていない
+-  if (len == 0) return 0;
++  if (len == 0) {
++#ifdef _WIN32
++    return SetEndOfFile(finfo[hdl].host.handle) ? 0 : -19;
++#else
++    FILE *fp = finfo[hdl].host.fp;
++    if (fflush(fp) != 0) return -19;
++    return ftruncate(fileno(fp), ftell(fp)) == 0 ? 0 : -19;
++#endif
++  }
+ 
+   Span mem = GetReadableMemorySuper(buf, len);
+   if (!mem.bufptr) {
+@@ -1134,6 +1179,20 @@
+    戻り値：
+      エラーコード
+  */
++
++static void SetFilesName(char *buf, const char *name) {
++  const char *dot = strrchr(name, '.');
++  size_t base = dot ? (size_t)(dot - name) : strlen(name);
++  memset(buf + 10, ' ', 11);
++  memcpy(buf + 10, name, base < 8 ? base : 8);
++  if (dot) {
++    size_t ext = strlen(dot + 1);
++    memcpy(buf + 18, dot + 1, ext < 3 ? ext : 3);
++  }
++  strncpy(buf + 30, name, 22);
++  buf[52] = 0;
++}
++
+ static Long Files(Long buf, Long name, short atr) {
+   char* name_ptr = GetStringSuper(name);
+ 
+@@ -1204,8 +1263,11 @@
+   buf_ptr[28] = (unsigned char)((f_data.nFileSizeLow & 0x0000ff00) >> 8);
+   buf_ptr[29] = (unsigned char)(f_data.nFileSizeLow & 0x000000ff);
+   /* PACKEDNAMEをセット */
+-  strncpy(&buf_ptr[30], f_data.cFileName, 22);
+-  buf_ptr[30 + 22] = 0;
++  SetFilesName(buf_ptr, f_data.cFileName);
++  if (strpbrk(name_ptr, "*?") == NULL) {
++    FindClose(handle);
++    *((HANDLE*)&buf_ptr[2]) = INVALID_HANDLE_VALUE;
++  }
+ 
+   return 0;
+ 
+@@ -1316,6 +1378,8 @@
+       b = FindNextFile(handle, &f_data) != FALSE;
+     }
+     if (!b) {
++      FindClose(handle);
++      *((HANDLE*)&buf_ptr[2]) = INVALID_HANDLE_VALUE;
+       return -2;
+     }
+   }
+@@ -1338,8 +1402,7 @@
+   buf_ptr[28] = (unsigned char)((f_data.nFileSizeLow & 0x0000ff00) >> 8);
+   buf_ptr[29] = (unsigned char)(f_data.nFileSizeLow & 0x000000ff);
+   /* PACKEDNAMEをセット */
+-  strncpy(&buf_ptr[30], f_data.cFileName, 22);
+-  buf_ptr[30 + 22] = 0;
++  SetFilesName(buf_ptr, f_data.cFileName);
+ 
+   return 0;
+ 
+@@ -1391,10 +1454,11 @@
+   }
+   i++;
+   if (strlen(&(nbuf[i])) > 18) return (-13);
+-  if (strlen(&(nbuf[i])) > 8) /* 本当はエラーではない */
+-    return (-13);
+   memset(buf_ptr + 67, ' ', 8);
+-  memcpy(buf_ptr + 67, &(nbuf[i]), strlen(&(nbuf[i])));
++  size_t namelen=strlen(nbuf+i);
++  memcpy(buf_ptr+67, nbuf+i, namelen<8 ? namelen : 8);
++  memset(buf_ptr+78, ' ', 10);
++  if (namelen>8) memcpy(buf_ptr+78,nbuf+i+8,namelen-8);
+   nbuf[i] = '\0';
+ 
+   if (wild != 0) mem_set(buf, 0x01, S_BYTE);
+@@ -1417,13 +1481,13 @@
+   /* ドライブ名をセット */
+   UByte drv = 0;
+   if (isalpha(nbuf[0]) && nbuf[1] == ':') {
+-    mem_set(buf + 1, toupper(nbuf[0]) - 'A', S_BYTE);
++    drv = toupper(nbuf[0]) - 'A';
+   }
+ #ifdef _WIN32
+   else {
+     char path[MAX_PATH];
+     GetCurrentDirectory(sizeof(path), path);
+-    UByte drv = path[0] - 'A';
++    drv = path[0] - 'A';
+   }
+ #endif
+   mem_set(buf + 1, drv, S_BYTE);
+@@ -1876,6 +1940,8 @@
+   const ProgramSpec progSpec = {prog_size2, prog_size - prog_size2};
+   BuildPsp(childPsp, envptr, cmd, sr, parentPsp, &progSpec, &hpn);
+ 
++  if (md == 0 && !SaveExecFiles()) { Mfree(child.address); return DOSE_NOMEM; }
++  SaveExecRegisters();
+   nest_pc[nest_cnt] = pc;
+   nest_sp[nest_cnt] = ra[7];
+   ra[0] = childPsp;
+@@ -1902,6 +1968,7 @@
+   char* name_ptr = GetStringSuper(nm);
+   char* cmd_ptr = GetStringSuper(cmd);
+ 
++  cmd_ptr[0] = cmd_ptr[1] = 0;
+   char* p = name_ptr;
+   while (*p != '\0' && *p != ' ') p++;
+   if (*p != '\0') { /* コマンドラインあり */
+@@ -1914,7 +1981,7 @@
+   /* 環境変数pathに従ってファイルを検索し、オープンする。*/
+   FILE* fp = prog_open(name_ptr, env, print);
+   if (fp == NULL) {
+-    return 0;
++    return -2;
+   } else {
+     fclose(fp);
+   }
+@@ -1952,6 +2019,8 @@
+  戻り値：エラーコード等
+  */
+ static void Exec4(Long adr) {
++  if (!SaveExecFiles()) { rd[0]=DOSE_NOMEM; return; }
++  SaveExecRegisters();
+   nest_pc[nest_cnt] = pc;
+   nest_sp[nest_cnt] = ra[7];
+   nest_cnt++;
+--- a/src/line_b.c
++++ b/src/line_b.c
+@@ -118,7 +118,7 @@
+   ans = old - src_data;
+ 
+   /* フラグの変化 */
+-  cmp_conditions(src_data, old, ans, size);
++  cmp_conditions(src_data, old, ans, S_LONG);
+ 
+ #ifdef TEST_CCR
+   check("cmpa", src_data, dest_data, ans, size, before);
+--- a/src/host_win32.c
++++ b/src/host_win32.c
+@@ -122,7 +122,10 @@
+ 
+ // 標準入出力ファイルに関するFINFO構造体の環境依存メンバーを返す。
+ HostFileInfoMember GetStandardHostfile_win32(int fileno) {
+-  HostFileInfoMember hostfile = {fileno_to_handle(fileno)};
++  HANDLE original=fileno_to_handle(fileno), owned=NULL;
++  if (original && original!=INVALID_HANDLE_VALUE)
++    DuplicateHandle(GetCurrentProcess(),original,GetCurrentProcess(),&owned,0,FALSE,DUPLICATE_SAME_ACCESS);
++  HostFileInfoMember hostfile = {owned};
+   return hostfile;
+ }
+ 
+--- a/src/run68.h
++++ b/src/run68.h
+@@ -81,7 +81,7 @@
+ #define VECNO_CRTCRAS 0x4e
+ 
+ #define NEST_MAX 20
+-#define FILE_MAX 20
++#define FILE_MAX 64
+ 
+ #define S_BYTE 0 /* BYTEサイズ */
+ #define S_WORD 1 /* WORDサイズ */
+@@ -169,6 +169,7 @@
+ typedef struct {
+   HostFileInfoMember host;
+   bool is_opened;
++  bool is_console;
+   FileOpenMode mode;
+   unsigned int nest;
+   OnmemoryFileData onmemory;
+--- a/src/run68.c
++++ b/src/run68.c
+@@ -230,7 +230,7 @@
+ 
+ static void init_fileinfo(int fileno, FileOpenMode mode) {
+   HostFileInfoMember hostfile = HOST_GET_STANDARD_HOSTFILE(fileno);
+-  SetFinfo(fileno, hostfile, mode, 0);
++  SetFinfo(fileno, hostfile, mode, 0)->is_console=true;
+ }
+ 
+ // ファイル管理テーブルの初期化
+--- a/src/dos_file.c
++++ b/src/dos_file.c
+@@ -377,6 +377,7 @@
+ 
+   f->host = (HostFileInfoMember){0};
+   f->is_opened = false;
++  f->is_console = false;
+   f->mode = OPENMODE_READ;
+   f->nest = 0;
+   f->onmemory = defaultOnmemoryFileData();
+@@ -389,6 +390,7 @@
+ 
+   f->host = hostfile;
+   f->is_opened = true;
++  f->is_console = false;
+   f->mode = mode;
+   f->nest = nest_cnt;
+   f->onmemory = defaultOnmemoryFileData();

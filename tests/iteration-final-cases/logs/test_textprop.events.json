@@ -1,0 +1,2480 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_prop_in_linebreak()",
+      "Test_props_with_text_after_wraps()",
+      "Test_prop_substitute()",
+      "Test_prop_one_line_window()",
+      "Test_removed_prop_with_text_cleans_up_array()",
+      "Test_text_eol_virtcol()",
+      "Test_props_with_text_after_split_join()",
+      "Test_prop_change_indent()",
+      "Test_delete_line_within_multiline_prop()",
+      "Test_prop_inserts_text_before_linebreak()",
+      "Test_textprop_invalid_highlight()",
+      "Test_prop_undo()",
+      "Test_prop_add()",
+      "Test_textprop_notype_join()",
+      "Test_props_with_text_after_joined()",
+      "Test_prop_spell()",
+      "Test_prop_setbufline()",
+      "Test_emptying_buffer_with_textprop_text()",
+      "Test_props_do_not_affect_byte_offsets()",
+      "Test_props_with_text_after()",
+      "Test_prop_with_text_below_cul()",
+      "Test_textprop_in_empty_popup()",
+      "Test_insert_text_with_padding()",
+      "Test_prop_below_split_line()",
+      "Test_prop_above_with_linebreak()",
+      "Test_props_do_not_affect_byte_offsets_editline()",
+      "Test_prop_inserts_text_before_double_width_wrap()",
+      "Test_prop_find_smaller_len_than_match_col()",
+      "Test_prop_with_text_above_padding()",
+      "Test_prop_with_text_above_screenline_motion()",
+      "Test_proptype_add_remove()",
+      "Test_prop_put()",
+      "Test_find_zerowidth_prop_sol()",
+      "Test_text_prop_list_hl_and_sign_highlight()",
+      "Test_textprop_after_tab()",
+      "Test_props_with_text_empty_line()",
+      "Test_prop_undo_redo_added_across_lines()",
+      "Test_prop_list()",
+      "Test_prop_delete_text()",
+      "Test_prop_with_text_below_after_empty()",
+      "Test_props_with_text_CursorMoved()",
+      "Test_prop_before_tab()",
+      "Test_prop_blockwise_change()",
+      "Test_prop_with_text_above_below_empty()",
+      "Test_textprop_noexpandtab()",
+      "Test_prop_add_over_uint16_max()",
+      "Test_prop_column_zero_error()",
+      "Test_textprop_below_truncated_with_ellipsis()",
+      "Test_text_below_nowrap()",
+      "Test_text_prop_delete_updates()",
+      "Test_props_with_text_after_below_trunc()",
+      "Test_prop_setline()",
+      "Test_textprop_remove_from_buf()",
+      "Test_prop_with_multibyte_below()",
+      "Test_textprop_empty_buffer_next()",
+      "Test_props_with_text_right_align_twice()",
+      "Test_textprop_text_priority()",
+      "Test_prop_inserts_text_showbreak()",
+      "Test_prop_inserts_text_highlight()",
+      "Test_prop_normal_gj_gk_gM_with_outer_virtual_text()",
+      "Test_overlong_textprop_above_crash()",
+      "Test_textprop_materialize_list()",
+      "Test_insert_text_list_mode()",
+      "Test_prop_byte2line()",
+      "Test_insert_text_start_incl()",
+      "Test_prop_open_line()",
+      "Test_prop_with_text_above_virtualedit()",
+      "Test_prop_highlight_in_global_popup()",
+      "Test_prop_line2byte()",
+      "Test_prop_with_text_below_virtualedit()",
+      "Test_prop_inserts_text_normal_gM()",
+      "Test_prop_inserts_text_normal_gj_gk()",
+      "Test_prop_add_remove_buf()",
+      "Test_insert_text_before_virtual_text()",
+      "Test_props_with_text_truncated_just_before_after()",
+      "Test_prop_add_with_text_fails()",
+      "Test_virtual_text_overlap_with_highlight()",
+      "Test_props_with_text_after_wide_char_overflow()",
+      "Test_prop_with_text_below_after_match()",
+      "Test_proptype_global()",
+      "Test_textprop_nesting()",
+      "Test_prop_change()",
+      "Test_textprop_in_quickfix_window()",
+      "Test_prop_shift_block()",
+      "Test_error_when_using_negative_id()",
+      "Test_textprop_in_unloaded_buf()",
+      "Test_prop_with_text_virtualedit_curswant()",
+      "Test_prop_add_many_within_ram()",
+      "Test_virtual_text_in_popup_highlight()",
+      "Test_props_with_text_below_nowrap()",
+      "Test_prop_find2()",
+      "Test_textprop_nowrap_scrolled()",
+      "Test_find_prop_later_in_line()",
+      "Test_long_text_below_with_padding()",
+      "Test_prop_func_invalid_args()",
+      "Test_prop_replace()",
+      "Test_prop_above_with_indent()",
+      "Test_prop_with_text_above_empty()",
+      "Test_prop_inserts_text_lcs_extends()",
+      "Test_textprop_screenshot_various()",
+      "Test_props_with_text_after_truncated_and_ambiwidth_is_double()",
+      "Test_props_with_text_after_truncated()",
+      "Test_props_with_text_after_truncated_not_utf8()",
+      "Test_prop_with_text_below_empty_truncated()",
+      "Test_prop_increment_decrement()",
+      "Test_text_after_nowrap()",
+      "Test_prop_remove()",
+      "Test_prop_with_text_below_rightleft()",
+      "Test_prop_add_delete_line()",
+      "Test_text_eol_long_wrap_smoothscroll()",
+      "Test_prop_clear()",
+      "Test_text_after_nowrap_list()",
+      "Test_prop_inserts_text_visual_block()",
+      "Test_prop_above_with_number()",
+      "Test_prop_remove_vim9()",
+      "Test_proptype_substitute2()",
+      "Test_proptype_substitute3()",
+      "Test_prop_multiline()",
+      "Test_prop_multiple_lines_above()",
+      "Test_prop_above_and_before()",
+      "Test_text_prop_diff_mode()",
+      "Test_props_with_text_after_nowrap()",
+      "Test_props_do_not_affect_byte_offsets_dos()",
+      "Test_prop_add_vim9()",
+      "Test_prop_before_tab_skipcol()",
+      "Test_prop_after_tab()",
+      "Test_prop_after_linebreak()",
+      "Test_textprop_with_syntax()",
+      "Test_prop_splits_data_block()",
+      "Test_props_with_text_above()",
+      "Test_proptype_substitute_join()",
+      "Test_textprop_ins_str()",
+      "Test_textprop_noexpandtab_redraw()",
+      "Test_prop_with_wrap()",
+      "Test_proptype_buf_list()",
+      "Test_virtual_text_get()",
+      "Test_props_with_text_after_and_list()",
+      "Test_modify_text_before_prop()",
+      "Test_props_with_text_after_wide_char_at_end()",
+      "Test_prop_with_multibyte_above()",
+      "Test_textprop_empty_buffer()",
+      "Test_prop_find_with_both_option_enabled()",
+      "Test_prop_with_text_above_nowrap_scroll()",
+      "Test_prop_find_prev_on_same_line()",
+      "Test_textprop_screenshot_visual()",
+      "Test_prop_with_linebreak()",
+      "Test_textprop_backspace_fo_aw()",
+      "Test_prop_add_list()",
+      "Test_prop_find_floating_vtext()",
+      "Test_prop_block_insert()",
+      "Test_prop_highlight_keeps_syntax_state()",
+      "Test_prop_bufnr_zero()",
+      "Test_prop_split_join()",
+      "Test_prop_backspace()",
+      "Test_proptype_buf()",
+      "Test_prop_clear_buf()",
+      "Test_textprop_with_wincolor()",
+      "Test_prop_above_with_tab()",
+      "Test_text_after_wrap_showbreak()",
+      "Test_prop_above_below_smoothscroll()",
+      "Test_textprop_hl_override()",
+      "Test_insert_text_change_arg()",
+      "Test_props_with_text_override()",
+      "Test_prop_clear_virtual_text_cursor()",
+      "Test_prop_find()",
+      "Test_prop_with_text_above_screenpos()",
+      "Test_prop_inserts_text()",
+      "Test_prop_with_text_above_smoothscroll()",
+      "Test_prop_goto_byte()",
+      "Test_prop_insert_multiline()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_delete_line_within_multiline_prop()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_delete_line_within_multiline_prop()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_emptying_buffer_with_textprop_text()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_emptying_buffer_with_textprop_text(): cannot make screendumps",
+    "test": "Test_emptying_buffer_with_textprop_text()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_error_when_using_negative_id()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_error_when_using_negative_id()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_find_prop_later_in_line()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_find_prop_later_in_line()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_find_zerowidth_prop_sol()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_find_zerowidth_prop_sol()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_insert_text_before_virtual_text()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_insert_text_before_virtual_text()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_insert_text_change_arg()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_insert_text_change_arg(): cannot make screendumps",
+    "test": "Test_insert_text_change_arg()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_insert_text_list_mode()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_insert_text_list_mode(): cannot make screendumps",
+    "test": "Test_insert_text_list_mode()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_insert_text_start_incl()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_insert_text_start_incl(): cannot make screendumps",
+    "test": "Test_insert_text_start_incl()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_insert_text_with_padding()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_insert_text_with_padding(): cannot make screendumps",
+    "test": "Test_insert_text_with_padding()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_long_text_below_with_padding()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_long_text_below_with_padding(): cannot make screendumps",
+    "test": "Test_long_text_below_with_padding()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_modify_text_before_prop()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_modify_text_before_prop(): cannot make screendumps",
+    "test": "Test_modify_text_before_prop()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_overlong_textprop_above_crash()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_overlong_textprop_above_crash(): cannot make screendumps",
+    "test": "Test_overlong_textprop_above_crash()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_above_and_before()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_prop_above_and_before(): cannot make screendumps",
+    "test": "Test_prop_above_and_before()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_above_below_smoothscroll()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_prop_above_below_smoothscroll(): cannot make screendumps",
+    "test": "Test_prop_above_below_smoothscroll()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_above_with_indent()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_above_with_indent()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_above_with_linebreak()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_prop_above_with_linebreak(): cannot make screendumps",
+    "test": "Test_prop_above_with_linebreak()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_above_with_number()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_prop_above_with_number(): cannot make screendumps",
+    "test": "Test_prop_above_with_number()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_above_with_tab()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_above_with_tab()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_add()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_add()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_add_delete_line()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_add_delete_line()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_add_list()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_add_list()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_add_many_within_ram()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_add_many_within_ram()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_add_over_uint16_max()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_prop_add_over_uint16_max(): prop_list creates 65535 dictionaries with seven fields plus list entries; their minimum storage plus Vim exceeds 12 MiB",
+    "test": "Test_prop_add_over_uint16_max()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_add_remove_buf()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_add_remove_buf()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_add_vim9()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_add_vim9()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_add_with_text_fails()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_add_with_text_fails()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_after_linebreak()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_prop_after_linebreak(): cannot make screendumps",
+    "test": "Test_prop_after_linebreak()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_after_tab()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_prop_after_tab(): cannot make screendumps",
+    "test": "Test_prop_after_tab()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_backspace()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_backspace()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_before_tab()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_prop_before_tab(): cannot make screendumps",
+    "test": "Test_prop_before_tab()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_before_tab_skipcol()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_prop_before_tab_skipcol(): cannot make screendumps",
+    "test": "Test_prop_before_tab_skipcol()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_below_split_line()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_prop_below_split_line(): cannot make screendumps",
+    "test": "Test_prop_below_split_line()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_block_insert()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_block_insert()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_blockwise_change()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_blockwise_change()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_bufnr_zero()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_bufnr_zero()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_byte2line()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_byte2line()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_change()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_change()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_change_indent()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_change_indent()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_clear()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_clear()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_clear_buf()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_clear_buf()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_clear_virtual_text_cursor()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_clear_virtual_text_cursor()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_column_zero_error()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_column_zero_error()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_delete_text()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_delete_text()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_find()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_find()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_find2()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_find2()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_find_floating_vtext()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_find_floating_vtext()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_find_prev_on_same_line()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_find_prev_on_same_line()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_find_smaller_len_than_match_col()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_find_smaller_len_than_match_col()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_find_with_both_option_enabled()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_find_with_both_option_enabled()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_func_invalid_args()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_func_invalid_args()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_goto_byte()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_goto_byte()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_highlight_in_global_popup()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_prop_highlight_in_global_popup(): cannot run Vim in a terminal window",
+    "test": "Test_prop_highlight_in_global_popup()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_highlight_keeps_syntax_state()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_prop_highlight_keeps_syntax_state(): profile feature missing",
+    "test": "Test_prop_highlight_keeps_syntax_state()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_in_linebreak()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_prop_in_linebreak(): cannot make screendumps",
+    "test": "Test_prop_in_linebreak()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_increment_decrement()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_increment_decrement()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_insert_multiline()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_insert_multiline()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_inserts_text()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_prop_inserts_text(): cannot make screendumps",
+    "test": "Test_prop_inserts_text()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_inserts_text_before_double_width_wrap()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_prop_inserts_text_before_double_width_wrap(): cannot make screendumps",
+    "test": "Test_prop_inserts_text_before_double_width_wrap()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_inserts_text_before_linebreak()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_prop_inserts_text_before_linebreak(): cannot make screendumps",
+    "test": "Test_prop_inserts_text_before_linebreak()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_inserts_text_highlight()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_prop_inserts_text_highlight(): cannot make screendumps",
+    "test": "Test_prop_inserts_text_highlight()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_inserts_text_lcs_extends()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_prop_inserts_text_lcs_extends(): cannot make screendumps",
+    "test": "Test_prop_inserts_text_lcs_extends()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_inserts_text_normal_gM()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_prop_inserts_text_normal_gM(): cannot make screendumps",
+    "test": "Test_prop_inserts_text_normal_gM()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_inserts_text_normal_gj_gk()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_prop_inserts_text_normal_gj_gk(): cannot make screendumps",
+    "test": "Test_prop_inserts_text_normal_gj_gk()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_inserts_text_showbreak()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_prop_inserts_text_showbreak(): cannot make screendumps",
+    "test": "Test_prop_inserts_text_showbreak()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_inserts_text_visual_block()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_prop_inserts_text_visual_block(): cannot make screendumps",
+    "test": "Test_prop_inserts_text_visual_block()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_line2byte()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_line2byte()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_list()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_list()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_multiline()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_multiline()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_multiple_lines_above()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_prop_multiple_lines_above(): cannot make screendumps",
+    "test": "Test_prop_multiple_lines_above()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_normal_gj_gk_gM_with_outer_virtual_text()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_prop_normal_gj_gk_gM_with_outer_virtual_text(): cannot make screendumps",
+    "test": "Test_prop_normal_gj_gk_gM_with_outer_virtual_text()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_one_line_window()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_one_line_window()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_open_line()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_open_line()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_put()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_put()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_remove()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_remove()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_remove_vim9()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_remove_vim9()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_replace()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_replace()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_setbufline()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_setbufline()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_setline()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_setline()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_shift_block()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_shift_block()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_spell()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_spell()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_split_join()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_split_join()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_splits_data_block()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_splits_data_block()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_substitute()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_substitute()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_undo()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_undo()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_undo_redo_added_across_lines()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_undo_redo_added_across_lines()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_with_linebreak()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_prop_with_linebreak(): cannot make screendumps",
+    "test": "Test_prop_with_linebreak()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_with_multibyte_above()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_prop_with_multibyte_above(): cannot make screendumps",
+    "test": "Test_prop_with_multibyte_above()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_with_multibyte_below()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_prop_with_multibyte_below(): cannot make screendumps",
+    "test": "Test_prop_with_multibyte_below()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_with_text_above_below_empty()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_prop_with_text_above_below_empty(): cannot make screendumps",
+    "test": "Test_prop_with_text_above_below_empty()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_with_text_above_empty()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_prop_with_text_above_empty(): cannot make screendumps",
+    "test": "Test_prop_with_text_above_empty()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_with_text_above_nowrap_scroll()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_with_text_above_nowrap_scroll()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_with_text_above_padding()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_prop_with_text_above_padding(): cannot make screendumps",
+    "test": "Test_prop_with_text_above_padding()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_with_text_above_screenline_motion()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_with_text_above_screenline_motion()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_with_text_above_screenpos()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_with_text_above_screenpos()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_with_text_above_smoothscroll()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_with_text_above_smoothscroll()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_with_text_above_virtualedit()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_with_text_above_virtualedit()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_with_text_below_after_empty()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_prop_with_text_below_after_empty(): cannot make screendumps",
+    "test": "Test_prop_with_text_below_after_empty()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_with_text_below_after_match()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_prop_with_text_below_after_match(): cannot make screendumps",
+    "test": "Test_prop_with_text_below_after_match()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_with_text_below_cul()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_prop_with_text_below_cul(): cannot make screendumps",
+    "test": "Test_prop_with_text_below_cul()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_with_text_below_empty_truncated()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_with_text_below_empty_truncated()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_with_text_below_rightleft()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_prop_with_text_below_rightleft(): cannot make screendumps",
+    "test": "Test_prop_with_text_below_rightleft()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_with_text_below_virtualedit()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_with_text_below_virtualedit()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_with_text_virtualedit_curswant()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_prop_with_text_virtualedit_curswant()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_prop_with_wrap()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_prop_with_wrap(): cannot make screendumps",
+    "test": "Test_prop_with_wrap()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_props_do_not_affect_byte_offsets()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_props_do_not_affect_byte_offsets()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_props_do_not_affect_byte_offsets_dos()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_props_do_not_affect_byte_offsets_dos()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_props_do_not_affect_byte_offsets_editline()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_props_do_not_affect_byte_offsets_editline()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_props_with_text_CursorMoved()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_props_with_text_CursorMoved(): cannot make screendumps",
+    "test": "Test_props_with_text_CursorMoved()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_props_with_text_above()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_props_with_text_above(): cannot make screendumps",
+    "test": "Test_props_with_text_above()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_props_with_text_after()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_props_with_text_after(): cannot make screendumps",
+    "test": "Test_props_with_text_after()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_props_with_text_after_and_list()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_props_with_text_after_and_list(): cannot make screendumps",
+    "test": "Test_props_with_text_after_and_list()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_props_with_text_after_below_trunc()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_props_with_text_after_below_trunc(): cannot make screendumps",
+    "test": "Test_props_with_text_after_below_trunc()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_props_with_text_after_joined()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_props_with_text_after_joined(): cannot make screendumps",
+    "test": "Test_props_with_text_after_joined()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_props_with_text_after_nowrap()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_props_with_text_after_nowrap(): cannot make screendumps",
+    "test": "Test_props_with_text_after_nowrap()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_props_with_text_after_split_join()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_props_with_text_after_split_join(): cannot make screendumps",
+    "test": "Test_props_with_text_after_split_join()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_props_with_text_after_truncated()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_props_with_text_after_truncated(): cannot make screendumps",
+    "test": "Test_props_with_text_after_truncated()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_props_with_text_after_truncated_and_ambiwidth_is_double()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_props_with_text_after_truncated_and_ambiwidth_is_double(): cannot make screendumps",
+    "test": "Test_props_with_text_after_truncated_and_ambiwidth_is_double()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_props_with_text_after_truncated_not_utf8()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_props_with_text_after_truncated_not_utf8(): cannot make screendumps",
+    "test": "Test_props_with_text_after_truncated_not_utf8()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_props_with_text_after_wide_char_at_end()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_props_with_text_after_wide_char_at_end(): cannot make screendumps",
+    "test": "Test_props_with_text_after_wide_char_at_end()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_props_with_text_after_wide_char_overflow()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_props_with_text_after_wide_char_overflow(): cannot make screendumps",
+    "test": "Test_props_with_text_after_wide_char_overflow()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_props_with_text_after_wraps()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_props_with_text_after_wraps(): cannot make screendumps",
+    "test": "Test_props_with_text_after_wraps()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_props_with_text_below_nowrap()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_props_with_text_below_nowrap(): cannot make screendumps",
+    "test": "Test_props_with_text_below_nowrap()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_props_with_text_empty_line()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_props_with_text_empty_line(): cannot make screendumps",
+    "test": "Test_props_with_text_empty_line()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_props_with_text_override()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_props_with_text_override(): cannot make screendumps",
+    "test": "Test_props_with_text_override()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_props_with_text_right_align_twice()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_props_with_text_right_align_twice(): cannot make screendumps",
+    "test": "Test_props_with_text_right_align_twice()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_props_with_text_truncated_just_before_after()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_props_with_text_truncated_just_before_after(): cannot make screendumps",
+    "test": "Test_props_with_text_truncated_just_before_after()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_proptype_add_remove()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_proptype_add_remove()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_proptype_buf()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_proptype_buf()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_proptype_buf_list()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_proptype_buf_list()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_proptype_global()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_proptype_global()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_proptype_substitute2()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_proptype_substitute2()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_proptype_substitute3()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_proptype_substitute3()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_proptype_substitute_join()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_proptype_substitute_join()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_removed_prop_with_text_cleans_up_array()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_removed_prop_with_text_cleans_up_array()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_text_after_nowrap()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_text_after_nowrap(): cannot make screendumps",
+    "test": "Test_text_after_nowrap()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_text_after_nowrap_list()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_text_after_nowrap_list(): cannot make screendumps",
+    "test": "Test_text_after_nowrap_list()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_text_after_wrap_showbreak()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_text_after_wrap_showbreak(): cannot make screendumps",
+    "test": "Test_text_after_wrap_showbreak()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_text_below_nowrap()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_text_below_nowrap(): cannot make screendumps",
+    "test": "Test_text_below_nowrap()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_text_eol_long_wrap_smoothscroll()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_text_eol_long_wrap_smoothscroll(): cannot make screendumps",
+    "test": "Test_text_eol_long_wrap_smoothscroll()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_text_eol_virtcol()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_text_eol_virtcol()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_text_prop_delete_updates()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_text_prop_delete_updates(): cannot make screendumps",
+    "test": "Test_text_prop_delete_updates()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_text_prop_diff_mode()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_text_prop_diff_mode(): cannot make screendumps",
+    "test": "Test_text_prop_diff_mode()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_text_prop_list_hl_and_sign_highlight()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_text_prop_list_hl_and_sign_highlight(): cannot make screendumps",
+    "test": "Test_text_prop_list_hl_and_sign_highlight()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_textprop_after_tab()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_textprop_after_tab(): cannot make screendumps",
+    "test": "Test_textprop_after_tab()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_textprop_backspace_fo_aw()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_textprop_backspace_fo_aw()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_textprop_below_truncated_with_ellipsis()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_textprop_below_truncated_with_ellipsis()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_textprop_empty_buffer()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_textprop_empty_buffer()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_textprop_empty_buffer_next()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_textprop_empty_buffer_next()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_textprop_hl_override()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_textprop_hl_override(): cannot make screendumps",
+    "test": "Test_textprop_hl_override()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_textprop_in_empty_popup()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_textprop_in_empty_popup(): cannot make screendumps",
+    "test": "Test_textprop_in_empty_popup()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_textprop_in_quickfix_window()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_textprop_in_quickfix_window()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_textprop_in_unloaded_buf()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_textprop_in_unloaded_buf()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_textprop_ins_str()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_textprop_ins_str()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_textprop_invalid_highlight()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_textprop_invalid_highlight()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_textprop_materialize_list()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_textprop_materialize_list()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_textprop_nesting()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_textprop_nesting(): cannot make screendumps",
+    "test": "Test_textprop_nesting()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_textprop_noexpandtab()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_textprop_noexpandtab()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_textprop_noexpandtab_redraw()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_textprop_noexpandtab_redraw()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_textprop_notype_join()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_textprop_notype_join()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_textprop_nowrap_scrolled()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_textprop_nowrap_scrolled(): cannot make screendumps",
+    "test": "Test_textprop_nowrap_scrolled()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_textprop_remove_from_buf()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_textprop_remove_from_buf()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_textprop_screenshot_various()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_textprop_screenshot_various(): cannot make screendumps",
+    "test": "Test_textprop_screenshot_various()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_textprop_screenshot_visual()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_textprop_screenshot_visual(): cannot make screendumps",
+    "test": "Test_textprop_screenshot_visual()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_textprop_text_priority()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_textprop_text_priority(): cannot make screendumps",
+    "test": "Test_textprop_text_priority()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_textprop_with_syntax()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_textprop_with_syntax(): cannot make screendumps",
+    "test": "Test_textprop_with_syntax()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_textprop_with_wincolor()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_textprop_with_wincolor(): cannot make screendumps",
+    "test": "Test_textprop_with_wincolor()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_virtual_text_get()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_virtual_text_get()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_virtual_text_in_popup_highlight()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_virtual_text_in_popup_highlight(): cannot make screendumps",
+    "test": "Test_virtual_text_in_popup_highlight()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_virtual_text_overlap_with_highlight()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_virtual_text_overlap_with_highlight(): cannot make screendumps",
+    "test": "Test_virtual_text_overlap_with_highlight()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 0,
+    "pending_errors": [],
+    "done": 170,
+    "skipped": [
+      "SKIPPED Test_emptying_buffer_with_textprop_text(): cannot make screendumps",
+      "SKIPPED Test_insert_text_change_arg(): cannot make screendumps",
+      "SKIPPED Test_insert_text_list_mode(): cannot make screendumps",
+      "SKIPPED Test_insert_text_start_incl(): cannot make screendumps",
+      "SKIPPED Test_insert_text_with_padding(): cannot make screendumps",
+      "SKIPPED Test_long_text_below_with_padding(): cannot make screendumps",
+      "SKIPPED Test_modify_text_before_prop(): cannot make screendumps",
+      "SKIPPED Test_overlong_textprop_above_crash(): cannot make screendumps",
+      "SKIPPED Test_prop_above_and_before(): cannot make screendumps",
+      "SKIPPED Test_prop_above_below_smoothscroll(): cannot make screendumps",
+      "SKIPPED Test_prop_above_with_linebreak(): cannot make screendumps",
+      "SKIPPED Test_prop_above_with_number(): cannot make screendumps",
+      "SKIPPED Test_prop_add_over_uint16_max(): prop_list creates 65535 dictionaries with seven fields plus list entries; their minimum storage plus Vim exceeds 12 MiB",
+      "SKIPPED Test_prop_after_linebreak(): cannot make screendumps",
+      "SKIPPED Test_prop_after_tab(): cannot make screendumps",
+      "SKIPPED Test_prop_before_tab(): cannot make screendumps",
+      "SKIPPED Test_prop_before_tab_skipcol(): cannot make screendumps",
+      "SKIPPED Test_prop_below_split_line(): cannot make screendumps",
+      "SKIPPED Test_prop_highlight_in_global_popup(): cannot run Vim in a terminal window",
+      "SKIPPED Test_prop_highlight_keeps_syntax_state(): profile feature missing",
+      "SKIPPED Test_prop_in_linebreak(): cannot make screendumps",
+      "SKIPPED Test_prop_inserts_text(): cannot make screendumps",
+      "SKIPPED Test_prop_inserts_text_before_double_width_wrap(): cannot make screendumps",
+      "SKIPPED Test_prop_inserts_text_before_linebreak(): cannot make screendumps",
+      "SKIPPED Test_prop_inserts_text_highlight(): cannot make screendumps",
+      "SKIPPED Test_prop_inserts_text_lcs_extends(): cannot make screendumps",
+      "SKIPPED Test_prop_inserts_text_normal_gM(): cannot make screendumps",
+      "SKIPPED Test_prop_inserts_text_normal_gj_gk(): cannot make screendumps",
+      "SKIPPED Test_prop_inserts_text_showbreak(): cannot make screendumps",
+      "SKIPPED Test_prop_inserts_text_visual_block(): cannot make screendumps",
+      "SKIPPED Test_prop_multiple_lines_above(): cannot make screendumps",
+      "SKIPPED Test_prop_normal_gj_gk_gM_with_outer_virtual_text(): cannot make screendumps",
+      "SKIPPED Test_prop_with_linebreak(): cannot make screendumps",
+      "SKIPPED Test_prop_with_multibyte_above(): cannot make screendumps",
+      "SKIPPED Test_prop_with_multibyte_below(): cannot make screendumps",
+      "SKIPPED Test_prop_with_text_above_below_empty(): cannot make screendumps",
+      "SKIPPED Test_prop_with_text_above_empty(): cannot make screendumps",
+      "SKIPPED Test_prop_with_text_above_padding(): cannot make screendumps",
+      "SKIPPED Test_prop_with_text_below_after_empty(): cannot make screendumps",
+      "SKIPPED Test_prop_with_text_below_after_match(): cannot make screendumps",
+      "SKIPPED Test_prop_with_text_below_cul(): cannot make screendumps",
+      "SKIPPED Test_prop_with_text_below_rightleft(): cannot make screendumps",
+      "SKIPPED Test_prop_with_wrap(): cannot make screendumps",
+      "SKIPPED Test_props_with_text_CursorMoved(): cannot make screendumps",
+      "SKIPPED Test_props_with_text_above(): cannot make screendumps",
+      "SKIPPED Test_props_with_text_after(): cannot make screendumps",
+      "SKIPPED Test_props_with_text_after_and_list(): cannot make screendumps",
+      "SKIPPED Test_props_with_text_after_below_trunc(): cannot make screendumps",
+      "SKIPPED Test_props_with_text_after_joined(): cannot make screendumps",
+      "SKIPPED Test_props_with_text_after_nowrap(): cannot make screendumps",
+      "SKIPPED Test_props_with_text_after_split_join(): cannot make screendumps",
+      "SKIPPED Test_props_with_text_after_truncated(): cannot make screendumps",
+      "SKIPPED Test_props_with_text_after_truncated_and_ambiwidth_is_double(): cannot make screendumps",
+      "SKIPPED Test_props_with_text_after_truncated_not_utf8(): cannot make screendumps",
+      "SKIPPED Test_props_with_text_after_wide_char_at_end(): cannot make screendumps",
+      "SKIPPED Test_props_with_text_after_wide_char_overflow(): cannot make screendumps",
+      "SKIPPED Test_props_with_text_after_wraps(): cannot make screendumps",
+      "SKIPPED Test_props_with_text_below_nowrap(): cannot make screendumps",
+      "SKIPPED Test_props_with_text_empty_line(): cannot make screendumps",
+      "SKIPPED Test_props_with_text_override(): cannot make screendumps",
+      "SKIPPED Test_props_with_text_right_align_twice(): cannot make screendumps",
+      "SKIPPED Test_props_with_text_truncated_just_before_after(): cannot make screendumps",
+      "SKIPPED Test_text_after_nowrap(): cannot make screendumps",
+      "SKIPPED Test_text_after_nowrap_list(): cannot make screendumps",
+      "SKIPPED Test_text_after_wrap_showbreak(): cannot make screendumps",
+      "SKIPPED Test_text_below_nowrap(): cannot make screendumps",
+      "SKIPPED Test_text_eol_long_wrap_smoothscroll(): cannot make screendumps",
+      "SKIPPED Test_text_prop_delete_updates(): cannot make screendumps",
+      "SKIPPED Test_text_prop_diff_mode(): cannot make screendumps",
+      "SKIPPED Test_text_prop_list_hl_and_sign_highlight(): cannot make screendumps",
+      "SKIPPED Test_textprop_after_tab(): cannot make screendumps",
+      "SKIPPED Test_textprop_hl_override(): cannot make screendumps",
+      "SKIPPED Test_textprop_in_empty_popup(): cannot make screendumps",
+      "SKIPPED Test_textprop_nesting(): cannot make screendumps",
+      "SKIPPED Test_textprop_nowrap_scrolled(): cannot make screendumps",
+      "SKIPPED Test_textprop_screenshot_various(): cannot make screendumps",
+      "SKIPPED Test_textprop_screenshot_visual(): cannot make screendumps",
+      "SKIPPED Test_textprop_text_priority(): cannot make screendumps",
+      "SKIPPED Test_textprop_with_syntax(): cannot make screendumps",
+      "SKIPPED Test_textprop_with_wincolor(): cannot make screendumps",
+      "SKIPPED Test_virtual_text_in_popup_highlight(): cannot make screendumps",
+      "SKIPPED Test_virtual_text_overlap_with_highlight(): cannot make screendumps"
+    ],
+    "errors": [],
+    "event": "finish"
+  }
+]

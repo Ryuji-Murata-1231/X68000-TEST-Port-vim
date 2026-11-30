@@ -1,0 +1,95 @@
+[0m[H[2J[>5l[31;1H"test26.in" [unix] 24L, 421B[1;1HTest for writing and reading a file of over 100 Kbyte
+
+1 line: "This is the start"
+3001 lines: "This is the leader"
+1 line: "This is the middle"
+3001 lines: "This is the trailer"
+1 line: "This is the end"
+
+STARTTEST
+:%d
+aThis is the start
+This is the leader
+This is the middle
+This is the trailer
+This is the end^[kY3000p2GY3000p
+:w! Xtest
+:%d
+:e! Xtest
+:.w! test.out
+3003G:.w >>test.out
+6005G:.w >>test.out
+:qa!
+ENDTEST
+
+[1m~
+~
+~
+~
+~
+~[0m[31;79H1,1[31;93HAll[>5h[1;1H[>5l[31;1H[K[31;1H:s[>5het cp[>5l[>5h[1;1H[>5l[31;1H[K[31;1H:[>5hmap dotest /^STARTTEST^^Mj:set ff=unix cpo-=A^^M:.,/ENDTEST/-1w! Xdotest^^M:set ff& cpo+=A^^Mnj0:s
+[30;96Ho[31;1H! Xdotest^^Mdotest[>5l[0m[1;1HTest for writing and reading a file of over 100 Kbyte[1;54H[K[2;1H[K[3;1H1 line: "This is the start"[3;28H[K[4;1H3001 lines: "This is the leader"[4;33H[K[5;1H1 line: "This is the middle"[5;29H[K[6;1H3001 lines: "This is the trailer"[6;34H[K[7;1H1 line: "This is the end"[7;26H[K[8;1H[K[9;1HSTARTTEST[9;10H[K[10;1H:%d[10;4H[K[11;1HaThis is the start[11;19H[K[12;1HThis is the leader[12;19H[K[13;1HThis is the middle[13;19H[K[14;1HThis is the trailer[14;20H[K[15;1HThis is the end^[kY3000p2GY3000p[15;33H[K[16;1H:w! Xtest[16;10H[K[17;1H:%d[17;4H[K[18;1H:e! Xtest[18;10H[K[19;1H:.w! test.out[19;14H[K[20;1H3003G:.w >>test.out[20;20H[K[21;1H6005G:.w >>test.out[21;20H[K[22;1H:qa![22;5H[K[23;1HENDTEST[23;8H[K[24;1H[K[25;2H[K[25;1H[1m~[0m[26;2H[K[26;1H[1m~[0m[27;2H[K[27;1H[1m~[0m[28;2H[K[28;1H[1m~[0m[29;2H[K[29;1H[1m~[0m[30;2H[K[30;1H[1m~[0m[31;1H[K[>5h[1;1H[>5l[31;1H/^STARTTEST[>5h[9;1H
+[>5l[31;1H[K[31;1H:set ff=unix cpo-=A[>5h[10;1H[>5l[31;1H[K[31;1H:.,/ENDTEST/-1w! Xdotest"Xdotest" [31;11H[K[31;11H[unix format] 13 lines, 196 bytes written[10;1H[>5h[>5l[31;1H[K[31;1H:set ff& cpo+=A[>5h[10;1H[>5l[31;1H/ENDTEST[31;10H[K[31;1H[23;1H[>5h
+[>5l[31;1H[K[31;1H:so! Xdotest[24;1H[>5h[>5l[31;1H[K[31;1H:[>5h%d[>5l[1;1H[K[2;1H[1m~[0m[3;3H[K[3;1H[1m~[0m[4;2H[K[4;1H[1m~[0m[5;3H[K[5;1H[1m~[0m[6;2H[K[6;1H[1m~[0m[7;3H[K[7;1H[1m~
+~[0m[9;2H[K[9;1H[1m~[0m[10;2H[K[10;1H[1m~[0m[11;2H[K[11;1H[1m~[0m[12;2H[K[12;1H[1m~[0m[13;2H[K[13;1H[1m~[0m[14;2H[K[14;1H[1m~[0m[15;2H[K[15;1H[1m~[0m[16;2H[K[16;1H[1m~[0m[17;2H[K[17;1H[1m~[0m[18;2H[K[18;1H[1m~[0m[19;2H[K[19;1H[1m~[0m[20;2H[K[20;1H[1m~[0m[21;2H[K[21;1H[1m~[0m[22;2H[K[22;1H[1m~[0m[23;2H[K[23;1H[1m~
+~[>5h[>5l[0m[31;1H--No lines in buffer--[1;1H[>5h[>5lThis is the start
+This is the leader
+This is the middle
+This is the trailer
+This is the end[>5h[4;15H[>5l[31;1H3000 more lines[31;16H[K[5;13Htrailer
+This is the trailer
+This is the trailer
+This is the trailer
+This is the trailer
+This is the trailer
+This is the trailer
+This is the trailer
+This is the trailer
+This is the trailer
+This is the trailer
+This is the trailer
+This is the trailer
+This is the trailer
+This is the trailer
+This is the trailer
+This is the trailer
+This is the trailer
+This is the trailer
+This is the trailer
+This is the trailer
+This is the trailer
+This is the trailer
+This is the trailer
+This is the trailer
+This is the trailer[>5h[>5l[5;1H[>5h[2;1H[>5l[3;13Hleader[4;13Hleader[4;19H[K[5;13Hleader[5;19H[K[6;13Hleader[6;19H[K[7;13Hleader[7;19H[K[8;13Hleader[8;19H[K[9;13Hleader[9;19H[K[10;13Hleader[10;19H[K[11;13Hleader[11;19H[K[12;13Hleader[12;19H[K[13;13Hleader[13;19H[K[14;13Hleader[14;19H[K[15;13Hleader[15;19H[K[16;13Hleader[16;19H[K[17;13Hleader[17;19H[K[18;13Hleader[18;19H[K[19;13Hleader[19;19H[K[20;13Hleader[20;19H[K[21;13Hleader[21;19H[K[22;13Hleader[22;19H[K[23;13Hleader[23;19H[K[24;13Hleader[24;19H[K[25;13Hleader[25;19H[K[26;13Hleader[26;19H[K[27;13Hleader[27;19H[K[28;13Hleader[28;19H[K[29;13Hleader[29;19H[K[30;13Hleader[30;19H[K[>5h[>5l[3;1H[>5h
+[>5l[31;1H[K[31;1H:[>5hw! Xtest[>5l"Xtest" [31;9H[K[31;9H[New File] 6005 lines, 123097 bytes written[4;1H[>5h[>5l[31;1H[K[31;1H:[>5h%d[>5l[1;1H[K[2;2H[K[2;1H[1m~[0m[3;2H[K[3;1H[1m~[0m[4;2H[K[4;1H[1m~[0m[5;2H[K[5;1H[1m~[0m[6;2H[K[6;1H[1m~[0m[7;2H[K[7;1H[1m~[0m[8;2H[K[8;1H[1m~[0m[9;2H[K[9;1H[1m~[0m[10;2H[K[10;1H[1m~[0m[11;2H[K[11;1H[1m~[0m[12;2H[K[12;1H[1m~[0m[13;2H[K[13;1H[1m~[0m[14;2H[K[14;1H[1m~[0m[15;2H[K[15;1H[1m~[0m[16;2H[K[16;1H[1m~[0m[17;2H[K[17;1H[1m~[0m[18;2H[K[18;1H[1m~[0m[19;2H[K[19;1H[1m~[0m[20;2H[K[20;1H[1m~[0m[21;2H[K[21;1H[1m~[0m[22;2H[K[22;1H[1m~[0m[23;2H[K[23;1H[1m~[0m[24;2H[K[24;1H[1m~[0m[25;2H[K[25;1H[1m~[0m[26;2H[K[26;1H[1m~[0m[27;2H[K[27;1H[1m~[0m[28;2H[K[28;1H[1m~[0m[29;2H[K[29;1H[1m~[0m[30;2H[K[30;1H[1m~[>5h[>5l[0m
+--No lines in buffer--[1;1H[>5h[>5l[31;1H[K[31;1H:[>5he! Xtest[>5l"Xtest" [31;9H[K[31;9H6005 lines, 123097 bytes[1;1HThis is the start
+This is the leader
+This is the leader
+This is the leader
+This is the leader
+This is the leader
+This is the leader
+This is the leader
+This is the leader
+This is the leader
+This is the leader
+This is the leader
+This is the leader
+This is the leader
+This is the leader
+This is the leader
+This is the leader
+This is the leader
+This is the leader
+This is the leader
+This is the leader
+This is the leader
+This is the leader
+This is the leader
+This is the leader
+This is the leader
+This is the leader
+This is the leader
+This is the leader
+This is the leader[>5h[1;1H[>5l[31;1H[K[31;1H:[>5h.w! test.out[>5l"test.out" [31;12H[K[31;12H[New File] 1 line, 19 bytes written[1;1H[>5h[>5l[1;13Hleader[15;13Hmiddle[16;13Htrailer[17;13Htrailer[18;13Htrailer[19;13Htrailer[20;13Htrailer[21;13Htrailer[22;13Htrailer[23;13Htrailer[24;13Htrailer[25;13Htrailer[26;13Htrailer[27;13Htrailer[28;13Htrailer[29;13Htrailer[30;13Htrailer[>5h[15;1H[>5l[31;1H[K[31;1H:[>5h.w >>test.out[>5l"test.out" [31;12H[K[31;12H1 line, 20 bytes appended[15;1H[>5h[>5l[1;13Htrailer[2;13Htrailer[3;13Htrailer[4;13Htrailer[5;13Htrailer[6;13Htrailer[7;13Htrailer[8;13Htrailer[9;13Htrailer[10;13Htrailer[11;13Htrailer[12;13Htrailer[13;13Htrailer[14;13Htrailer[15;13Htrailer[30;13Hend[30;16H[K[>5h[30;1H[>5l[31;1H[K[31;1H:[>5h.w >>test.out[>5l"test.out" [31;12H[K[31;12H1 line, 17 bytes appended[30;1H[>5h[>5l[31;1H[K[31;1H:[>5hqa![>5l[>5h[0m

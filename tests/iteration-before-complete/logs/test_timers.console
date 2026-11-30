@@ -1,0 +1,85 @@
+[0m[H[2J[>5l[31;1H"test_timers.vim" [unix] 576L, 15069B11:56 Executing Test_nocatch_timer_garbage_collect()
+[>5h
+[>5l[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src0/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[56]..Test_nocatch_timer_garbage_collect[22]..CauseAnError:[0m
+line    2:
+[7mE720: Missing colon in Dictionary: , 'bar'}[0m
+[7mPress ENTER or type command to continue[>5h11:56 Executing Test_timer_catch_error()
+11:57 Executing Test_timer_changing_function_list()
+11:57 Executing Test_timer_delete_myself()
+11:57 Executing Test_timer_error_in_timer_callback()
+11:57 Executing Test_timer_errors()
+[0m
+[>5l[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src0/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_timer_errors[4]..WaitForAssert[2]..<SNR>4_WaitForCo[0m
+[30;96H[7mm[31;1Hmon[27]..FuncWithError:[0m
+line    5:
+[7mE492: Not an editor command:   doesnotexist[>5h[0m
+[>5l[7mE492: Not an editor command:   doesnotexist[>5h[0m
+[>5l[7mE492: Not an editor command:   doesnotexist[>5h[0m
+[>5l[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src0/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_timer_errors:[0m
+line    8:
+[7mE1206: Dictionary required for argument 3[0m
+line    9:
+[7mE921: Invalid callback argument[0m
+line   10:
+[7mE1210: Number required for argument 111:58 Executing Test_timer_errors_are_independent()
+[>5h[0m
+[>5l[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src0/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_timer_errors_are_independent[9]..WaitForAssert[2]..[0m
+[30;96H[7m<[31;1HSNR>4_WaitForCommon[27]..FuncWithErrorPattern:[0m
+line    3:
+[7mE492: Not an editor command:     doesnotexist[>5h[0m
+[>5l[7mE492: Not an editor command:     doesnotexist[>5h[0m
+[>5l[7mE492: Not an editor command:     doesnotexist[>5h11:58 Executing Test_timer_ex_mode()
+[>5l[0mEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:sleep 100m
+:vi
+11:58 Executing Test_timer_garbage_collect()
+11:59 Executing Test_timer_getchar_zero()
+11:59 Executing Test_timer_info()
+
+[>5l[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src0/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_timer_info:[0m
+line   21:
+[7mE1210: Number required for argument 1[>5h[1;1H11:59 Executing Test_timer_input_in_timer()
+[31;1H[0m
+[>5l?[>5h[>5l[>5hhello11:59 Executing Test_timer_invalid_callback()
+[>5l?hello[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src0/testd[0m
+[30;96H[7mi[31;1Hr/runtest.vim[646]..function RunTheTest[64]..Test_timer_invalid_callback:[0m
+line    1:
+[7mE921: Invalid callback argument12:00 Executing Test_timer_nonconsecutive_errors()
+[>5h[0m
+[>5l[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src0/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_timer_nonconsecutive_errors[6]..WaitForAssert[2]..<[0m
+[30;96H[7mS[31;1HNR>4_WaitForCommon[27]..FuncWithErrorPattern:[0m
+line    3:
+[7mE492: Not an editor command:     doesnotexist[>5h[0m
+[>5l[7mE492: Not an editor command:     doesnotexist[>5h[0m
+[>5l[7mE492: Not an editor command:     doesnotexist[>5h[0m
+[>5l[7mE492: Not an editor command:     doesnotexist[>5h[0m
+[>5l[7mE492: Not an editor command:     doesnotexist[>5h[0m
+[>5l[7mE492: Not an editor command:     doesnotexist[>5h[0m
+[>5l[7mE492: Not an editor command:     doesnotexist[>5h[0m
+[>5l[7mE492: Not an editor command:     doesnotexist[>5h12:00 Executing Test_timer_oneshot()
+12:00 Executing Test_timer_outputting_message()
+12:01 Executing Test_timer_paused()
+[0m
+[>5l[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src0/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_timer_paused:[0m
+line   30:
+[7mE39: Number expected12:01 Executing Test_timer_peek_and_get_char()
+12:01 Executing Test_timer_repeat_many()
+[>5h12:02 Executing Test_timer_repeat_three()
+[1;1H12:02 Executing Test_timer_restore_count()
+12:02 Executing Test_timer_retain_partial()
+12:02 Executing Test_timer_stop_all_in_callback()
+12:03 Executing Test_timer_stop_in_callback()
+12:03 Executing Test_timer_stopall()
+12:03 Executing Test_timer_stopall_with_popup()
+12:03 Executing Test_timer_using_win_execute_undo_sync()
+[>5l[0m[31;1H2 fewer lines; before #2  1 second ago12:04 Executing Test_timer_with_partial_callback()
+
+2 buffers wiped out[>5h[>5l"test_timers.res" [New][31;19H[K[31;19H[New] 0L, 0B written
+^[[1mExecuted 28 tests[31;47Hin   8.520000 seconds^[[0m"messages" [New][31;18H[K[31;12H[K[31;12H[New] 42L, 2613B written[>5h[0m

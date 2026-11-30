@@ -1,0 +1,29 @@
+
+
+From test_gf.vim:
+Executed Test_gF()
+Executed Test_gf()
+Executed Test_gf_error()
+Executed Test_gf_includeexpr()
+Found swap files: ['./.swp']
+Executed Test_gf_subdirs_wildcard()
+Executed Test_gf_switchbuf()
+Executed Test_gf_url()
+Executed Test_gf_visual()
+Executed Test_gf_with_suffixesadd()
+Executed Test_includeexpr_scriptlocal_func()
+Executed 10 tests
+6 FAILED:
+Found errors in Test_gF():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_gF line 9: Expected 'E37:' but got 'E447: Can''t find file "Xgffile" in path': normal gF
+Caught exception in Test_gF(): Vim(normal):E447: Can't find file "Xgffile" in path @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_gF, line 12
+Found errors in Test_gf_subdirs_wildcard():
+Caught exception in Test_gf_subdirs_wildcard(): Vim(call):E344: Can't find directory "Xtestgf_dir" in cdpath @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_gf_subdirs_wildcard, line 4
+Found errors in Test_gf_switchbuf():
+Caught exception in Test_gf_switchbuf(): Vim(normal):E447: Can't find file "Xtest1" in path @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_gf_switchbuf, line 9
+Found errors in Test_gf_url():
+Caught exception in Test_gf_url(): Vim(wincmd):E303: Unable to open swap file for "demo://remote_file", recovery impossible @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_gf_url, line 35
+Found errors in Test_gf_visual():
+Caught exception in Test_gf_visual(): Vim(normal):E447: Can't find file "Xtest_gf_visual" in path @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_gf_visual, line 7
+Found errors in Test_gf_with_suffixesadd():
+Caught exception in Test_gf_with_suffixesadd(): Vim(call):E344: Can't find directory "Xtestgf_sua_dir" in cdpath @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_gf_with_suffixesadd, line 4

@@ -1,0 +1,78 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_checkpath_errors()",
+      "Test_checkpath1()",
+      "Test_checkpath2()",
+      "Test_checkpath3()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_checkpath1()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_checkpath1()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_checkpath1(): Vim(call):E482: Can't create file Xcheckdir1/dir2/foo.a @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_checkpath1, line 2"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_checkpath2()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_checkpath2()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_checkpath2(): Vim(call):E482: Can't create file Xcheckdir2/dir2/foo.b @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_checkpath2, line 2"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_checkpath3()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_checkpath3()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_checkpath3(): Vim(call):E482: Can't create file Xcheckdir3/dir2/foo.c @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_checkpath3, line 2"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_checkpath_errors()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_checkpath_errors()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 3,
+    "pending_errors": [],
+    "done": 4,
+    "skipped": [],
+    "errors": [
+      "Found errors in Test_checkpath1():",
+      "Caught exception in Test_checkpath1(): Vim(call):E482: Can't create file Xcheckdir1/dir2/foo.a @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_checkpath1, line 2",
+      "Found errors in Test_checkpath2():",
+      "Caught exception in Test_checkpath2(): Vim(call):E482: Can't create file Xcheckdir2/dir2/foo.b @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_checkpath2, line 2",
+      "Found errors in Test_checkpath3():",
+      "Caught exception in Test_checkpath3(): Vim(call):E482: Can't create file Xcheckdir3/dir2/foo.c @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_checkpath3, line 2"
+    ],
+    "event": "finish"
+  }
+]

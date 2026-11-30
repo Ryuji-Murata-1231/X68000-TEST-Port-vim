@@ -1,0 +1,1 @@
+VIM.X -u NONE -i NONE -n A:\VIMTEST.TXT -S A:\KINIT.EX

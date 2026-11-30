@@ -1,0 +1,209 @@
+
+
+From test_startup.vim:
+Executed Test_A_H_arg()
+    Skipped
+Executed Test_D_arg()
+Executed Test_EXINIT()
+Executed Test_E_arg()
+Executed Test_F_arg()
+Executed Test_T_arg()
+Executed Test_VIMINIT()
+Executed Test_V_arg()
+Executed Test_V_file_arg()
+Executed Test_after_comes_later()
+Executed Test_b_arg()
+    Skipped
+Executed Test_background_foreground()
+Executed Test_compatible_args()
+    Skipped
+Executed Test_cq_zero_exmode()
+Executed Test_default_term()
+Executed Test_defaults_error()
+Executed Test_echo_true_in_cmd()
+    Skipped
+Executed Test_echo_wid()
+Executed Test_exrc()
+Executed Test_file_args()
+    Skipped
+Executed Test_font()
+    Skipped
+Executed Test_geometry()
+    Skipped
+Executed Test_gui_startup_size()
+Executed Test_h_arg()
+Executed Test_help_arg()
+    Skipped
+Executed Test_iconic()
+Executed Test_invalid_args()
+Executed Test_io_not_a_terminal()
+Executed Test_issue_3969()
+Executed Test_l_arg()
+    Skipped
+Executed Test_log()
+    Skipped
+Executed Test_log_nonexistent()
+    Skipped
+Executed Test_longopt_prefix_not_accepted()
+Executed Test_m_M_R()
+    Skipped
+Executed Test_missing_vimrc()
+Executed Test_n_arg()
+Executed Test_not_a_term()
+Executed Test_o_arg()
+Executed Test_p_arg()
+Executed Test_pack_in_rtp_when_plugins_run()
+Executed Test_progname()
+Executed Test_progpath()
+Executed Test_q_arg()
+Executed Test_r_arg()
+Executed Test_read_stdin()
+    Skipped
+Executed Test_redirect_Ctrl_C()
+Executed Test_rename_buffer_on_startup()
+    Skipped
+Executed Test_reverse()
+Executed Test_s_arg()
+Executed Test_silent_ex_mode()
+    Skipped
+Executed Test_start_in_minimal_window()
+Executed Test_start_insertmode()
+    Skipped
+Executed Test_start_with_tabs()
+    Skipped
+Executed Test_startup_background()
+    Skipped
+Executed Test_startup_background_handoff()
+    Skipped
+Executed Test_startup_background_wait()
+    Skipped
+Executed Test_startup_background_wait_redirected()
+Executed Test_startup_script()
+    Skipped
+Executed Test_startuptime()
+    Skipped
+Executed Test_stdin_no_newline()
+Executed Test_t_arg()
+Executed Test_too_many_edit_args()
+Executed Test_v_argv()
+Executed Test_version_arg()
+Executed Test_vim_did_init()
+Executed Test_w_arg()
+Executed Test_write_in_vimrc()
+    Skipped
+Executed Test_x_arg()
+Executed Test_zzz_startinsert()
+Executed 69 tests
+44 FAILED:
+Found errors in Test_EXINIT():
+Caught exception in Test_EXINIT(): Vim(call):E484: Can't open file Xtestout @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_EXINIT, line 13
+Found errors in Test_E_arg():
+Caught exception in Test_E_arg(): Vim(call):E484: Can't open file Xtestout @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_E_arg, line 7
+Found errors in Test_F_arg():
+Caught exception in Test_F_arg(): Vim(let):E282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/v968815/0" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_F_arg, line 3
+Found errors in Test_T_arg():
+Caught exception in Test_T_arg(): Vim(let):E484: Can't open file Xtest_T_arg @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_T_arg, line 9
+Found errors in Test_VIMINIT():
+Caught exception in Test_VIMINIT(): Vim(call):E484: Can't open file Xtestout @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_VIMINIT, line 11
+Found errors in Test_V_arg():
+Caught exception in Test_V_arg(): Vim(let):E282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/v968815/1" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_V_arg, line 4
+Found errors in Test_V_file_arg():
+Caught exception in Test_V_file_arg(): Vim(let):E484: Can't open file Xverbosefile @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_V_file_arg, line 2
+Found errors in Test_after_comes_later():
+Caught exception in Test_after_comes_later(): Vim(call):E482: Can't create file Xhere/plugin/here.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_after_comes_later, line 24
+Found errors in Test_b_arg():
+Caught exception in Test_b_arg(): Vim(call):E484: Can't open file Xtestout @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_b_arg, line 6
+Found errors in Test_compatible_args():
+Caught exception in Test_compatible_args(): Vim(let):E484: Can't open file Xtestout @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_compatible_args, line 8
+Found errors in Test_default_term():
+Caught exception in Test_default_term(): Vim(let):E282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/v968815/2" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_default_term, line 7
+Found errors in Test_defaults_error():
+Caught exception in Test_defaults_error(): Vim(let):E282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/v968815/3" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_defaults_error, line 8
+Found errors in Test_echo_true_in_cmd():
+Caught exception in Test_echo_true_in_cmd(): Vim(call):E484: Can't open file Xresult @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_echo_true_in_cmd, line 10
+Found errors in Test_exrc():
+Caught exception in Test_exrc(): Vim(call):E484: Can't open file Xrcdir/Xtestout @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_exrc, line 13
+Found errors in Test_file_args():
+Caught exception in Test_file_args(): Vim(let):E484: Can't open file Xtestout @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_file_args, line 7
+Found errors in Test_h_arg():
+Caught exception in Test_h_arg(): Vim(let):E282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/v968815/4" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_h_arg, line 3
+Found errors in Test_help_arg():
+Caught exception in Test_help_arg(): Vim(let):E484: Can't open file Xtestout @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_help_arg, line 5
+Found errors in Test_invalid_args():
+Caught exception in Test_invalid_args(): Vim(let):E282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/v968815/5" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_invalid_args, line 6
+Found errors in Test_io_not_a_terminal():
+Caught exception in Test_io_not_a_terminal(): Vim(let):E282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/v968815/6" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_io_not_a_terminal, line 5
+Found errors in Test_issue_3969():
+Caught exception in Test_issue_3969(): Vim(let):E282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/v968815/7" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_issue_3969, line 5
+Found errors in Test_l_arg():
+Caught exception in Test_l_arg(): Vim(call):E484: Can't open file Xtestout @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_l_arg, line 7
+Found errors in Test_m_M_R():
+Caught exception in Test_m_M_R(): Vim(let):E484: Can't open file Xtestout @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_m_M_R, line 7
+Found errors in Test_n_arg():
+Caught exception in Test_n_arg(): Vim(call):E484: Can't open file Xtestout @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_n_arg, line 7
+Found errors in Test_not_a_term():
+Caught exception in Test_not_a_term(): Vim(call):E484: Can't open file Xvimout @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_not_a_term, line 14
+Found errors in Test_o_arg():
+Caught exception in Test_o_arg(): Vim(let):E484: Can't open file Xtestout @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_o_arg, line 20
+Found errors in Test_p_arg():
+Caught exception in Test_p_arg(): Vim(let):E484: Can't open file Xtestout @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_p_arg, line 7
+Found errors in Test_pack_in_rtp_when_plugins_run():
+Caught exception in Test_pack_in_rtp_when_plugins_run(): Vim(call):E482: Can't create file Xhere/plugin/here.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_pack_in_rtp_when_plugins_run, line 16
+Found errors in Test_progname():
+Caught exception in Test_progname(): Vim(call):E484: Can't open file Xprogname_out @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_progname, line 69
+Found errors in Test_progpath():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_progpath line 4: Expected '/' but got 'E'
+Found errors in Test_q_arg():
+Caught exception in Test_q_arg(): Vim(let):E484: Can't open file XtestoutQarg @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_q_arg, line 23
+Found errors in Test_r_arg():
+Caught exception in Test_r_arg(): Vim(call):E282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/v968815/8" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_r_arg, line 14
+Found errors in Test_read_stdin():
+Caught exception in Test_read_stdin(): Vim(let):E484: Can't open file Xtestout @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_read_stdin, line 7
+Found errors in Test_rename_buffer_on_startup():
+Caught exception in Test_rename_buffer_on_startup(): Vim(call):E484: Can't open file Xresult @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_rename_buffer_on_startup, line 9
+Found errors in Test_s_arg():
+Caught exception in Test_s_arg(): Vim(let):E282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/v968815/9" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_s_arg, line 5
+Found errors in Test_silent_ex_mode():
+Caught exception in Test_silent_ex_mode(): Vim(let):E282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/v968815/10" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_silent_ex_mode, line 6
+Found errors in Test_start_insertmode():
+Caught exception in Test_start_insertmode(): Vim(call):E484: Can't open file Xtestout @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_start_insertmode, line 9
+Found errors in Test_t_arg():
+Caught exception in Test_t_arg(): Vim(call):E484: Can't open file Xtestout @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_t_arg, line 19
+Found errors in Test_too_many_edit_args():
+Caught exception in Test_too_many_edit_args(): Vim(let):E282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/v968815/11" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_too_many_edit_args, line 4
+Found errors in Test_v_argv():
+Caught exception in Test_v_argv(): Vim(let):E282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/v968815/12" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_v_argv, line 4
+Found errors in Test_version_arg():
+Caught exception in Test_version_arg(): Vim(let):E484: Can't open file Xtestout @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_version_arg, line 5
+Found errors in Test_vim_did_init():
+Caught exception in Test_vim_did_init(): Vim(call):E482: Can't create file Xhere/plugin/here.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_vim_did_init, line 19
+Found errors in Test_w_arg():
+Caught exception in Test_w_arg(): Vim(call):E484: Can't open file Xscriptout @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_w_arg, line 6
+Found errors in Test_write_in_vimrc():
+Caught exception in Test_write_in_vimrc(): Vim(call):E484: Can't open file Xtestout @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_write_in_vimrc, line 8
+Found errors in Test_zzz_startinsert():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_zzz_startinsert line 10: Expected ['foobar123456'] but got ['123456']
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_zzz_startinsert line 21: Expected ['123456foobar'] but got ['123456']
+SKIPPED Test_D_arg(): cannot run Vim in a terminal window
+SKIPPED Test_background_foreground(): cannot start the GUI
+SKIPPED Test_cq_zero_exmode(): channel feature missing
+SKIPPED Test_echo_wid(): cannot start the GUI
+SKIPPED Test_font(): cannot start the GUI
+SKIPPED Test_geometry(): cannot start the GUI
+SKIPPED Test_gui_startup_size(): cannot start the GUI
+SKIPPED Test_iconic(): cannot start the GUI
+SKIPPED Test_log(): channel feature missing
+SKIPPED Test_log_nonexistent(): cannot run Vim in a terminal window
+SKIPPED Test_longopt_prefix_not_accepted(): clientserver feature missing
+SKIPPED Test_missing_vimrc(): cannot run Vim in a terminal window
+SKIPPED Test_redirect_Ctrl_C(): cannot run Vim in a terminal window
+SKIPPED Test_reverse(): cannot start the GUI
+SKIPPED Test_start_in_minimal_window(): cannot run Vim in a terminal window
+SKIPPED Test_start_with_tabs(): cannot make screendumps
+SKIPPED Test_startup_background(): cannot run Vim in a terminal window
+SKIPPED Test_startup_background_handoff(): job feature missing
+SKIPPED Test_startup_background_wait(): cannot run Vim in a terminal window
+SKIPPED Test_startup_background_wait_redirected(): termresponse feature missing
+SKIPPED Test_startuptime(): startuptime feature missing
+SKIPPED Test_stdin_no_newline(): cannot make screendumps
+SKIPPED Test_x_arg(): cannot run Vim in a terminal window

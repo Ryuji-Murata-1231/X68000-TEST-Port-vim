@@ -1,0 +1,658 @@
+[
+  {
+    "file": "test_syntax.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 40.403,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_syntax_idlist_cache_unchanged()",
+          "Test_syntax_after_reload()",
+          "Test_ownsyntax_completion()",
+          "Test_ownsyntax()",
+          "Test_syn_sync()",
+          "Test_syntax_c()",
+          "Test_bg_detection()",
+          "Test_syntax_hangs()",
+          "Test_syn_include_contains_TOP_excluding()",
+          "Test_WinEnter_synstack_synID()",
+          "Test_syn_clear()",
+          "Test_synstack_synIDtrans()",
+          "Test_syntime()",
+          "Test_search_syntax_skip()",
+          "Test_highlight_invalid_arg()",
+          "Test_echohl_completion()",
+          "Test_invalid_name()",
+          "Test_syntax_filetype_syntax()",
+          "Test_syntax_arg_skipped()",
+          "Test_conceal()",
+          "Test_ownsyntax_edit_hidden()",
+          "Test_syn_sync_grouphere_shorter_next_line()",
+          "Test_syn_iskeyword()",
+          "Test_syn_wrong_z_one()",
+          "Test_syntax_after_bufdo()",
+          "Test_syntax_invalid_arg()",
+          "Test_syn_include_contains_TOP()",
+          "Test_syn_contained_transparent()",
+          "Test_syntax_completion()",
+          "Test_syntax_list()",
+          "Test_syntime_completion()",
+          "Test_syntax_foldlevel()",
+          "Test_syn_zsub()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "columns": 80,
+        "test": "Test_WinEnter_synstack_synID()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_WinEnter_synstack_synID()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_bg_detection()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_bg_detection()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_conceal()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_conceal()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_echohl_completion()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_echohl_completion()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_highlight_invalid_arg()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_highlight_invalid_arg()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_invalid_name()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_invalid_name()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_ownsyntax()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_ownsyntax()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_ownsyntax_completion()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_ownsyntax_completion()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_ownsyntax_edit_hidden()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_ownsyntax_edit_hidden()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_search_syntax_skip()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_search_syntax_skip()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_syn_clear()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_syn_clear()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_syn_contained_transparent()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_syn_contained_transparent()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_syn_include_contains_TOP()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_syn_include_contains_TOP()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_syn_include_contains_TOP_excluding()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_syn_include_contains_TOP_excluding()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_syn_iskeyword()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_syn_iskeyword()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_syn_sync()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_syn_sync()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_syn_sync_grouphere_shorter_next_line()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_syn_sync_grouphere_shorter_next_line()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_syn_wrong_z_one()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_syn_wrong_z_one()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_syn_zsub()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_syn_zsub()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_synstack_synIDtrans()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_synstack_synIDtrans()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_syntax_after_bufdo()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_syntax_after_bufdo()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_syntax_after_reload()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_syntax_after_reload()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_syntax_arg_skipped()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_syntax_arg_skipped()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_syntax_c()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_syntax_c(): cannot make screendumps",
+        "test": "Test_syntax_c()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_syntax_completion()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_syntax_completion()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_syntax_filetype_syntax()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_syntax_filetype_syntax()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_syntax_foldlevel()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_syntax_foldlevel()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_syntax_hangs()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_syntax_hangs()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_syntax_idlist_cache_unchanged()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_syntax_idlist_cache_unchanged()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_syntax_invalid_arg()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_syntax_invalid_arg()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_syntax_list()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_syntax_list()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_syntime()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_syntime(): profile feature missing",
+        "test": "Test_syntime()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_syntime_completion()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_syntime_completion(): profile feature missing",
+        "test": "Test_syntime_completion()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 33,
+        "skipped": [
+          "SKIPPED Test_syntax_c(): cannot make screendumps",
+          "SKIPPED Test_syntime(): profile feature missing",
+          "SKIPPED Test_syntime_completion(): profile feature missing"
+        ],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": true,
+    "messages": "\r\n\r\nFrom test_syntax.vim:\r\nExecuted Test_WinEnter_synstack_synID()            in   0.070000 seconds\r\nExecuted Test_bg_detection()                       in   0.070000 seconds\r\nExecuted Test_conceal()                            in   0.280000 seconds\r\nExecuted Test_echohl_completion()                  in   0.070000 seconds\r\nExecuted Test_highlight_invalid_arg()              in   0.080000 seconds\r\nExecuted Test_invalid_name()                       in   0.040000 seconds\r\nExecuted Test_ownsyntax()                          in   3.300000 seconds\r\nExecuted Test_ownsyntax_completion()               in   0.170000 seconds\r\nExecuted Test_ownsyntax_edit_hidden()              in   0.500000 seconds\r\nExecuted Test_search_syntax_skip()                 in   0.270000 seconds\r\nExecuted Test_syn_clear()                          in   0.100000 seconds\r\nExecuted Test_syn_contained_transparent()          in   0.950000 seconds\r\nExecuted Test_syn_include_contains_TOP()           in   0.610000 seconds\r\nExecuted Test_syn_include_contains_TOP_excluding() in   1.260000 seconds\r\nExecuted Test_syn_iskeyword()                      in   0.610000 seconds\r\nExecuted Test_syn_sync()                           in   0.110000 seconds\r\nExecuted Test_syn_sync_grouphere_shorter_next_line() in   0.140000 seconds\r\nExecuted Test_syn_wrong_z_one()                    in   0.170000 seconds\r\nExecuted Test_syn_zsub()                           in   0.730000 seconds\r\nExecuted Test_synstack_synIDtrans()                in   0.760000 seconds\r\nExecuted Test_syntax_after_bufdo()                 in   4.110000 seconds\r\nExecuted Test_syntax_after_reload()                in   0.500000 seconds\r\nExecuted Test_syntax_arg_skipped()                 in   0.470000 seconds\r\n    Skipped\r\nExecuted Test_syntax_c()                           in   0.060000 seconds\r\nExecuted Test_syntax_completion()                  in   0.960000 seconds\r\nExecuted Test_syntax_filetype_syntax()             in   0.180000 seconds\r\nExecuted Test_syntax_foldlevel()                   in   1.640000 seconds\r\nExecuted Test_syntax_hangs()                       in   0.470000 seconds\r\nExecuted Test_syntax_idlist_cache_unchanged()      in  13.190000 seconds\r\nExecuted Test_syntax_invalid_arg()                 in   0.270000 seconds\r\nExecuted Test_syntax_list()                        in   2.130000 seconds\r\n    Skipped\r\nExecuted Test_syntime()                            in   0.060000 seconds\r\n    Skipped\r\nExecuted Test_syntime_completion()                 in   0.050000 seconds\r\nExecuted 33 tests                        in  39.650000 seconds\r\nSKIPPED Test_syntax_c(): cannot make screendumps\r\nSKIPPED Test_syntime(): profile feature missing\r\nSKIPPED Test_syntime_completion(): profile feature missing\r\n"
+  }
+]

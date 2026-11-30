@@ -1,0 +1,106 @@
+[0m[H[2J[>5l[31;1H"test_crypt.vim" [unix] 518L, 17014B23:02 Executing Test_crypt_blowfish()
+"Xtest_uncrypt.txt" [New][31;1H[K[31;1H:X
+Warning: Using a weak encryption method; see :help 'cm'
+Enter encryption key: ******
+Enter same key again: ******
+[30;1H"Xtest_uncrypt.txt" [30;21H[K[30;21H[New][blowfish] 3L, 103B written
+:split Xtest_uncrypt.txt"Xtest_uncrypt.txt" [31;21H[K[31;1HNeed encryption key for "Xtest_uncrypt.txt"
+Warning: Using a weak encryption method; see :help 'cm'
+Enter encryption key: ******
+"Xtest_uncrypt.txt" [blowfish] 3L, 103B23:12 Executing Test_crypt_blowfish2()
+[31;22HNew][31;26H[K[31;1H[K[31;1H:X[31;1H[K[31;1HEnter encryption key: ******[31;1H[K[31;1HEnter same key again: ******
+[30;1H"Xtest_uncrypt.txt" [30;21H[K[30;21H[New][blowfish2] 3L, 103B written
+:split Xtest_uncrypt.txt"Xtest_uncrypt.txt" [31;21H[K[31;1HNeed encryption key for "Xtest_uncrypt.txt"
+Enter encryption key: ******
+"Xtest_uncrypt.txt" [blowfish2] 3L, 103B23:19 Executing Test_crypt_key_mismatch()
+[31;8Hmismatch.txt" [New][31;27H[K[31;1H[K[31;1H:X
+Warning: Using a weak encryption method; see :help 'cm'
+Enter encryption key: ******
+Enter same key again: *******
+Keys don't match!
+Enter encryption key: [31;1H[K23:21 Executing Test_crypt_off_by_one()
+23:21 Executing Test_crypt_set_key_changes_buffer()
+[31;1H"Xtest1.txt" [New][31;1H[K[31;1H:X[31;1H[K[31;1HEnter encryption key: ******[31;1H[K[31;1HEnter same key again: ******
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_crypt_set_key_changes_buffer:[0m
+line    6:
+[7mE37: No write since last change (add ! to override)[0m"Xtest1.txt" [31;14H[K[31;14H[New][blowfish2] 1L, 9B written
+line    9:
+[7mE89: No write since last change for buffer 8 (add ! to override)[0m"Xtest1.txt" [31;14H[K[31;14H[blowfish2] 1L, 9B written[31;1H[K[31;1H:X[31;1H[K[31;1HEnter encryption key: ******[31;1H[K[31;1HEnter same key again: ******
+line   12:
+[7mE89: No write since last change for buffer 8 (add ! to override)[0m"Xtest1.txt" [31;14H[K[31;14H[blowfish2] 1L, 9B written
+line   18:
+[7mE89: No write since last change for buffer 8 (add ! to override)[0m"Xtest1.txt" [31;14H[K[31;14H[blowfish2] 1L, 9B written23:37 Executing Test_crypt_set_key_disallow_append_subtract()
+[31;7H4" [New][31;15H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_crypt_set_key_disallow_append_subtract:[0m
+line    7:
+[7mE474: Invalid argument: key-=foo[0m
+line    8:
+[7mE474: Invalid argument: key-=bar[0m
+line    9:
+[7mE474: Invalid argument: key-=foobar[0m
+line   10:
+[7mE474: Invalid argument: key-=test1[0m
+line   15:
+[7mE474: Invalid argument: key+=test2[0m
+line   16:
+[7mE474: Invalid argument: key^=test323:40 Executing Test_crypt_set_key_segfault()
+23:40 Executing Test_crypt_sodium()
+23:40 Executing Test_crypt_sodium_short_body()
+23:40 Executing Test_crypt_sodium_v2()
+23:40 Executing Test_crypt_sodium_v2_startup()
+23:40 Executing Test_crypt_zip()
+[0m"Xtest_uncrypt.txt" [New][31;26H[K[31;1H[K[31;1H:X
+Warning: Using a weak encryption method; see :help 'cm'
+Enter encryption key: ******
+Enter same key again: ******
+[30;1H"Xtest_uncrypt.txt" [30;21H[K[30;21H[New][crypted] 3L, 103B written
+:split Xtest_uncrypt.txt"Xtest_uncrypt.txt" [31;21H[K[31;1HNeed encryption key for "Xtest_uncrypt.txt"
+Warning: Using a weak encryption method; see :help 'cm'
+Enter encryption key: ******
+"Xtest_uncrypt.txt" [crypted] 3L, 103B23:40 Executing Test_encrypt_xchacha20_missing()
+"Xcrypt_sodium_undo.txt" [New][31;31H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_encrypt_xchacha20_missing:[0m
+line    5:
+[7mE474: Invalid argument: cryptmethod=xchacha20[0m
+line    6:
+[7mE474: Invalid argument: cryptmethod=xchacha20v223:42 Executing Test_head_only_2()
+[0m"Xtest_head.txt" [New][31;23H[K[31;18H[K[31;18H[New] 1L, 17B written[31;1H[K[31;1H:split Xtest_head.txt"Xtest_head.txt" [31;18H[K[31;1HNeed encryption key for "Xtest_head.txt"
+Warning: Using a weak encryption method; see :help 'cm'
+Enter encryption key: ******
+"Xtest_head.txt" [readonly] 1L, 17B23:42 Executing Test_head_only_3()
+[31;19HNew][31;23H[K[31;18H[K[31;18H[New] 1L, 17B written[31;1H[K[31;1H:split Xtest_head.txt"Xtest_head.txt" [31;18H[K[31;1HNeed encryption key for "Xtest_head.txt"
+Enter encryption key: ******
+"Xtest_head.txt" [readonly] 1L, 17B23:42 Executing Test_head_only_4()
+23:42 Executing Test_uncrypt_blowfish()
+[31;8Hstable.txt" [New][31;25H[K[31;20H[K[31;20H[converted][New][noeol][unix] 1L, 80B written[31;1H[K[31;1H:split Xtest_stable.txt"Xtest_stable.txt" [31;20H[K[31;1HNeed encryption key for "Xtest_stable.txt"
+Warning: Using a weak encryption method; see :help 'cm'
+Enter encryption key: ******
+"Xtest_stable.txt" [blowfish][unix] 2L, 27B23:45 Executing Test_uncrypt_blowfish2()
+[31;21HNew][31;25H[K[31;20H[K[31;20H[converted][New][noeol][unix] 1L, 103B written[31;1H[K[31;1H:split Xtest_stable.txt"Xtest_stable.txt" [31;20H[K[31;1HNeed encryption key for "Xtest_stable.txt"
+Enter encryption key: *******
+"Xtest_stable.txt" [blowfish2][unix] 2L, 44B23:48 Executing Test_uncrypt_blowfish2a()
+[31;21HNew][31;25H[K[31;20H[K[31;20H[converted][New][noeol][unix] 1L, 103B written[31;1H[K[31;1H:split Xtest_stable.txt"Xtest_stable.txt" [31;20H[K[31;1HNeed encryption key for "Xtest_stable.txt"
+Enter encryption key: *******
+"Xtest_stable.txt" [blowfish2][unix] 2L, 44B23:51 Executing Test_uncrypt_empty()
+23:51 Executing Test_uncrypt_unknown_method()
+"Xuncrypt_unknown.txt" [New][31;29H[K[31;24H[K[31;24H[converted][New][noeol][unix] 1L, 15B written[31;24H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_uncrypt_unknown_method:[0m
+line    7:
+[7mE821: File is encrypted with unknown method[0m
+"Xuncrypt_unknown.txt" [ILLEGAL BYTE in line 1] 1L, 14B23:51 Executing Test_uncrypt_xchacha20()
+23:51 Executing Test_uncrypt_xchacha20_2()
+23:51 Executing Test_uncrypt_xchacha20_3_persistent_undo()
+23:51 Executing Test_uncrypt_xchacha20_invalid()
+23:51 Executing Test_uncrypt_xchacha20v2()
+23:52 Executing Test_uncrypt_xchacha20v2_2()
+23:52 Executing Test_uncrypt_xchacha20v2_custom()
+23:52 Executing Test_uncrypt_zip()
+"Xtest_stable.txt" [New][31;25H[K[31;20H[K[31;20H[converted][New][noeol][unix] 1L, 45B written[31;1H[K[31;1H:split Xtest_stable.txt"Xtest_stable.txt" [31;20H[K[31;1HNeed encryption key for "Xtest_stable.txt"
+Warning: Using a weak encryption method; see :help 'cm'
+Enter encryption key: ******
+"Xtest_stable.txt" [converted][crypted][unix] 2L, 26B"test_crypt.res" [New][31;23H[K[31;18H[K[31;18H[converted][New] 0L, 0B written
+^[[1mExecuted 29 tests[31;47Hin  50.410000 seconds^[[0m"messages" [New][31;18H[K[31;12H[K[31;12H[converted][New] 63L, 3348B written[>5h[0m

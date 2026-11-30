@@ -1,0 +1,19 @@
+
+
+From test_matchfuzzy.vim:
+Executed Test_matchfuzzy()
+    Skipped
+Executed Test_matchfuzzy_initialized()
+Executed Test_matchfuzzy_limit()
+Executed Test_matchfuzzy_long_candidate_mbyte()
+Executed Test_matchfuzzy_long_multiword_no_overflow()
+Executed Test_matchfuzzy_mbyte()
+Executed Test_matchfuzzy_oversized_candidate()
+Executed Test_matchfuzzy_text_cb_change_list()
+Executed Test_matchfuzzypos()
+Executed Test_matchfuzzypos_mbyte()
+Executed 10 tests
+1 FAILED:
+Found errors in Test_matchfuzzy_oversized_candidate():
+Caught exception in Test_matchfuzzy_oversized_candidate(): Vim(call):E342: Out of memory!  (allocating 16777216 bytes) @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_matchfuzzy_oversized_candidate, line 17
+SKIPPED Test_matchfuzzy_initialized(): cannot run Vim in a terminal window

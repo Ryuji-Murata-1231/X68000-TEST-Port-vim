@@ -1,0 +1,350 @@
+[0m[H[2J[>5l[31;1H"test_xxd.vim" [unix] 854L, 33271B00:00 Executing Test_xxd()
+"XXDfile" [New][unix] 30L, 81B written[>5h[0m
+[>5l30 lines filtered[>5h[0m
+[>5l6 lines filtered[>5h[0m
+[>5l30 lines filtered[>5h[0m
+[>5l3 lines filtered[>5h[0m
+[>5l3 lines filtered[>5h[0m
+[>5l3 lines filtered[>5h[0m
+[>5l3 lines filtered[>5h[0m
+[>5l3 lines filtered[>5h[0m
+[>5l3 lines filtered[>5h[0m
+[>5l4 lines filtered"../../runtime/doc/xxd.1" [unix] 433L, 11814B"Xxd.1" [31;9H[K[31;9H[New][unix] 433L, 11814B written[>5h[31;41H[0m[31;41H[31;1H[0m[31;1H[31;1H[31;1H[>5l[31;3HXDfile" [31;11H[K[31;11H[New][unix] 30L, 81B written[>5h[0m
+[>5l30 lines filtered[>5h[0m
+[>5l6 lines filtered[>5h[0m
+[>5l6 lines filtered[>5h[0m
+[>5l6 lines filtered[>5h[0m
+[>5l6 lines filtered[>5h[0m
+[>5l4 lines filtered[>5h[0m
+[>5l6 lines filtered[>5h[0m
+[>5l6 lines filtered[>5h00:01 Executing Test_xxd_bit_dump()
+[0m
+[>5l2 buffers wiped out[>5hÉRÉ}ÉìÉhÇ‹ÇΩÇÕÉtÉ@ÉCÉãñºÇ™à·Ç¢Ç‹Ç∑
+00:01 Executing Test_xxd_buffer_overflow()
+00:02 Executing Test_xxd_c0_is_def_cols()
+èoóÕÇ™èdï°ÇµÇƒÇ¢Ç‹Ç∑
+00:02 Executing Test_xxd_color()
+[0m
+[31;1H[31;1H[>5l[0m16 more lines[>5h00:02 Executing Test_xxd_color2()
+00:02 Executing Test_xxd_color_bits()
+00:02 Executing Test_xxd_color_outfile_no_color()
+00:02 Executing Test_xxd_color_term_dumb()
+00:02 Executing Test_xxd_color_term_unset()
+00:02 Executing Test_xxd_end_of_options()
+J:\src\xxd.x: random-file-2901257269: No such file or directory
+00:03 Executing Test_xxd_ignore_garbage()
+ÉRÉ}ÉìÉhÇ‹ÇΩÇÕÉtÉ@ÉCÉãñºÇ™à·Ç¢Ç‹Ç∑
+00:03 Executing Test_xxd_little_endian_with_cols()
+00:03 Executing Test_xxd_max_cols()
+[0m
+[>5l2 buffers wiped out[>5hÉRÉ}ÉìÉhÇ‹ÇΩÇÕÉtÉ@ÉCÉãñºÇ™à·Ç¢Ç‹Ç∑
+ÉRÉ}ÉìÉhÇ‹ÇΩÇÕÉtÉ@ÉCÉãñºÇ™à·Ç¢Ç‹Ç∑
+èoóÕÇ™çÏÇÍÇ‹ÇπÇÒ
+00:03 Executing Test_xxd_min_cols()
+[0m
+èoóÕÇ™çÏÇÍÇ‹ÇπÇÒ
+00:03 Executing Test_xxd_null_dereference()
+00:03 Executing Test_xxd_overflow()
+00:03 Executing Test_xxd_patch()
+[0m
+[31;1H[31;1H[31;1H[31;1H[31;1H[31;1H[31;1H[31;1H[31;1H[31;1H[31;1H[31;1H[31;1H[31;1H[31;1H[31;1H[31;1H[31;1H[31;1H[31;1H[31;1H[31;1H[31;1H00:04 Executing Test_xxd_patch_with_bitdump()
+[31;1H[31;1H[31;1H[31;1H[31;1H[31;1H[31;1H[31;1H[31;1H[31;1H[31;1H[31;1H00:04 Executing Test_xxd_plain_one_line()
+[31;1H00:04 Executing Test_xxd_reverse_long_input()
+00:04 Executing Test_xxd_revert_bit_dump()
+èoóÕÇ™çÏÇÍÇ‹ÇπÇÒ
+00:04 Executing Test_xxd_roundtrip_large_bit_dump()
+[0m
+èoóÕÇ™çÏÇÍÇ‹ÇπÇÒ
+00:04 Executing Test_xxd_usage()
+[0m
+Usage:
+       J:\src\xxd.x [options] [infile [outfile]]
+    or
+       J:\src\xxd.x -r [-s [-]offset] [-c cols] [-ps] [infile [outfile]]
+Options:
+    -a          toggle autoskip: A single '*' replaces nul-lines. Default off.
+    -b          binary digit dump (incompatible with -ps). Default hex.
+    -C          capitalize variable names in C include file style (-i).
+    -c cols     format <cols> octets per line. Default 16 (-i: 12, -ps: 30).
+    -E          show characters in EBCDIC. Default ASCII.
+    -e          little-endian dump (incompatible with -ps,-i,-r).
+    -g bytes    number of octets per group in normal output. Default 2 (-e: 4).
+    -h          print this summary.
+    -i          output in C include file style.
+    -t          append terminating zero to C include output (-i).
+    -l len      stop after <len> octets.
+    -n name     set the variable name used in C include output (-i).
+    -o off      add <off> to the displayed file position.
+    -ps         output in postscript plain hexdump style.
+    -r          reverse operation: convert (or patch) hexdump into binary.
+    -r -s off   revert with <off> added to file positions found in hexdump.
+    -d          show offset in decimal instead of hex.
+    -s [+][-]seek  start at <seek> bytes abs. (or +: rel.) infile offset.
+    -u          use upper case hex letters.
+    -R when     colorize the output; <when> can be 'always', 'auto' or 'never'. Default: 'auto'.
+    -v          show version: "xxd 2026-06-16 by Juergen Weigert et al.".
+Usage:
+       J:\src\xxd.x [options] [infile [outfile]]
+    or
+       J:\src\xxd.x -r [-s [-]offset] [-c cols] [-ps] [infile [outfile]]
+Options:
+    -a          toggle autoskip: A single '*' replaces nul-lines. Default off.
+    -b          binary digit dump (incompatible with -ps). Default hex.
+    -C          capitalize variable names in C include file style (-i).
+    -c cols     format <cols> octets per line. Default 16 (-i: 12, -ps: 30).
+    -E          show characters in EBCDIC. Default ASCII.
+    -e          little-endian dump (incompatible with -ps,-i,-r).
+    -g bytes    number of octets per group in normal output. Default 2 (-e: 4).
+    -h          print this summary.
+    -i          output in C include file style.
+    -t          append terminating zero to C include output (-i).
+    -l len      stop after <len> octets.
+    -n name     set the variable name used in C include output (-i).
+    -o off      add <off> to the displayed file position.
+    -ps         output in postscript plain hexdump style.
+    -r          reverse operation: convert (or patch) hexdump into binary.
+    -r -s off   revert with <off> added to file positions found in hexdump.
+    -d          show offset in decimal instead of hex.
+    -s [+][-]seek  start at <seek> bytes abs. (or +: rel.) infile offset.
+    -u          use upper case hex letters.
+    -R when     colorize the output; <when> can be 'always', 'auto' or 'never'. Default: 'auto'.
+    -v          show version: "xxd 2026-06-16 by Juergen Weigert et al.".
+Usage:
+       J:\src\xxd.x [options] [infile [outfile]]
+    or
+       J:\src\xxd.x -r [-s [-]offset] [-c cols] [-ps] [infile [outfile]]
+Options:
+    -a          toggle autoskip: A single '*' replaces nul-lines. Default off.
+    -b          binary digit dump (incompatible with -ps). Default hex.
+    -C          capitalize variable names in C include file style (-i).
+    -c cols     format <cols> octets per line. Default 16 (-i: 12, -ps: 30).
+    -E          show characters in EBCDIC. Default ASCII.
+    -e          little-endian dump (incompatible with -ps,-i,-r).
+    -g bytes    number of octets per group in normal output. Default 2 (-e: 4).
+    -h          print this summary.
+    -i          output in C include file style.
+    -t          append terminating zero to C include output (-i).
+    -l len      stop after <len> octets.
+    -n name     set the variable name used in C include output (-i).
+    -o off      add <off> to the displayed file position.
+    -ps         output in postscript plain hexdump style.
+    -r          reverse operation: convert (or patch) hexdump into binary.
+    -r -s off   revert with <off> added to file positions found in hexdump.
+    -d          show offset in decimal instead of hex.
+    -s [+][-]seek  start at <seek> bytes abs. (or +: rel.) infile offset.
+    -u          use upper case hex letters.
+    -R when     colorize the output; <when> can be 'always', 'auto' or 'never'. Default: 'auto'.
+    -v          show version: "xxd 2026-06-16 by Juergen Weigert et al.".
+Usage:
+       J:\src\xxd.x [options] [infile [outfile]]
+    or
+       J:\src\xxd.x -r [-s [-]offset] [-c cols] [-ps] [infile [outfile]]
+Options:
+    -a          toggle autoskip: A single '*' replaces nul-lines. Default off.
+    -b          binary digit dump (incompatible with -ps). Default hex.
+    -C          capitalize variable names in C include file style (-i).
+    -c cols     format <cols> octets per line. Default 16 (-i: 12, -ps: 30).
+    -E          show characters in EBCDIC. Default ASCII.
+    -e          little-endian dump (incompatible with -ps,-i,-r).
+    -g bytes    number of octets per group in normal output. Default 2 (-e: 4).
+    -h          print this summary.
+    -i          output in C include file style.
+    -t          append terminating zero to C include output (-i).
+    -l len      stop after <len> octets.
+    -n name     set the variable name used in C include output (-i).
+    -o off      add <off> to the displayed file position.
+    -ps         output in postscript plain hexdump style.
+    -r          reverse operation: convert (or patch) hexdump into binary.
+    -r -s off   revert with <off> added to file positions found in hexdump.
+    -d          show offset in decimal instead of hex.
+    -s [+][-]seek  start at <seek> bytes abs. (or +: rel.) infile offset.
+    -u          use upper case hex letters.
+    -R when     colorize the output; <when> can be 'always', 'auto' or 'never'. Default: 'auto'.
+    -v          show version: "xxd 2026-06-16 by Juergen Weigert et al.".
+Usage:
+       J:\src\xxd.x [options] [infile [outfile]]
+    or
+       J:\src\xxd.x -r [-s [-]offset] [-c cols] [-ps] [infile [outfile]]
+Options:
+    -a          toggle autoskip: A single '*' replaces nul-lines. Default off.
+    -b          binary digit dump (incompatible with -ps). Default hex.
+    -C          capitalize variable names in C include file style (-i).
+    -c cols     format <cols> octets per line. Default 16 (-i: 12, -ps: 30).
+    -E          show characters in EBCDIC. Default ASCII.
+    -e          little-endian dump (incompatible with -ps,-i,-r).
+    -g bytes    number of octets per group in normal output. Default 2 (-e: 4).
+    -h          print this summary.
+    -i          output in C include file style.
+    -t          append terminating zero to C include output (-i).
+    -l len      stop after <len> octets.
+    -n name     set the variable name used in C include output (-i).
+    -o off      add <off> to the displayed file position.
+    -ps         output in postscript plain hexdump style.
+    -r          reverse operation: convert (or patch) hexdump into binary.
+    -r -s off   revert with <off> added to file positions found in hexdump.
+    -d          show offset in decimal instead of hex.
+    -s [+][-]seek  start at <seek> bytes abs. (or +: rel.) infile offset.
+    -u          use upper case hex letters.
+    -R when     colorize the output; <when> can be 'always', 'auto' or 'never'. Default: 'auto'.
+    -v          show version: "xxd 2026-06-16 by Juergen Weigert et al.".
+Usage:
+       J:\src\xxd.x [options] [infile [outfile]]
+    or
+       J:\src\xxd.x -r [-s [-]offset] [-c cols] [-ps] [infile [outfile]]
+Options:
+    -a          toggle autoskip: A single '*' replaces nul-lines. Default off.
+    -b          binary digit dump (incompatible with -ps). Default hex.
+    -C          capitalize variable names in C include file style (-i).
+    -c cols     format <cols> octets per line. Default 16 (-i: 12, -ps: 30).
+    -E          show characters in EBCDIC. Default ASCII.
+    -e          little-endian dump (incompatible with -ps,-i,-r).
+    -g bytes    number of octets per group in normal output. Default 2 (-e: 4).
+    -h          print this summary.
+    -i          output in C include file style.
+    -t          append terminating zero to C include output (-i).
+    -l len      stop after <len> octets.
+    -n name     set the variable name used in C include output (-i).
+    -o off      add <off> to the displayed file position.
+    -ps         output in postscript plain hexdump style.
+    -r          reverse operation: convert (or patch) hexdump into binary.
+    -r -s off   revert with <off> added to file positions found in hexdump.
+    -d          show offset in decimal instead of hex.
+    -s [+][-]seek  start at <seek> bytes abs. (or +: rel.) infile offset.
+    -u          use upper case hex letters.
+    -R when     colorize the output; <when> can be 'always', 'auto' or 'never'. Default: 'auto'.
+    -v          show version: "xxd 2026-06-16 by Juergen Weigert et al.".
+Usage:
+       J:\src\xxd.x [options] [infile [outfile]]
+    or
+       J:\src\xxd.x -r [-s [-]offset] [-c cols] [-ps] [infile [outfile]]
+Options:
+    -a          toggle autoskip: A single '*' replaces nul-lines. Default off.
+    -b          binary digit dump (incompatible with -ps). Default hex.
+    -C          capitalize variable names in C include file style (-i).
+    -c cols     format <cols> octets per line. Default 16 (-i: 12, -ps: 30).
+    -E          show characters in EBCDIC. Default ASCII.
+    -e          little-endian dump (incompatible with -ps,-i,-r).
+    -g bytes    number of octets per group in normal output. Default 2 (-e: 4).
+    -h          print this summary.
+    -i          output in C include file style.
+    -t          append terminating zero to C include output (-i).
+    -l len      stop after <len> octets.
+    -n name     set the variable name used in C include output (-i).
+    -o off      add <off> to the displayed file position.
+    -ps         output in postscript plain hexdump style.
+    -r          reverse operation: convert (or patch) hexdump into binary.
+    -r -s off   revert with <off> added to file positions found in hexdump.
+    -d          show offset in decimal instead of hex.
+    -s [+][-]seek  start at <seek> bytes abs. (or +: rel.) infile offset.
+    -u          use upper case hex letters.
+    -R when     colorize the output; <when> can be 'always', 'auto' or 'never'. Default: 'auto'.
+    -v          show version: "xxd 2026-06-16 by Juergen Weigert et al.".
+Usage:
+       J:\src\xxd.x [options] [infile [outfile]]
+    or
+       J:\src\xxd.x -r [-s [-]offset] [-c cols] [-ps] [infile [outfile]]
+Options:
+    -a          toggle autoskip: A single '*' replaces nul-lines. Default off.
+    -b          binary digit dump (incompatible with -ps). Default hex.
+    -C          capitalize variable names in C include file style (-i).
+    -c cols     format <cols> octets per line. Default 16 (-i: 12, -ps: 30).
+    -E          show characters in EBCDIC. Default ASCII.
+    -e          little-endian dump (incompatible with -ps,-i,-r).
+    -g bytes    number of octets per group in normal output. Default 2 (-e: 4).
+    -h          print this summary.
+    -i          output in C include file style.
+    -t          append terminating zero to C include output (-i).
+    -l len      stop after <len> octets.
+    -n name     set the variable name used in C include output (-i).
+    -o off      add <off> to the displayed file position.
+    -ps         output in postscript plain hexdump style.
+    -r          reverse operation: convert (or patch) hexdump into binary.
+    -r -s off   revert with <off> added to file positions found in hexdump.
+    -d          show offset in decimal instead of hex.
+    -s [+][-]seek  start at <seek> bytes abs. (or +: rel.) infile offset.
+    -u          use upper case hex letters.
+    -R when     colorize the output; <when> can be 'always', 'auto' or 'never'. Default: 'auto'.
+    -v          show version: "xxd 2026-06-16 by Juergen Weigert et al.".
+Usage:
+       J:\src\xxd.x [options] [infile [outfile]]
+    or
+       J:\src\xxd.x -r [-s [-]offset] [-c cols] [-ps] [infile [outfile]]
+Options:
+    -a          toggle autoskip: A single '*' replaces nul-lines. Default off.
+    -b          binary digit dump (incompatible with -ps). Default hex.
+    -C          capitalize variable names in C include file style (-i).
+    -c cols     format <cols> octets per line. Default 16 (-i: 12, -ps: 30).
+    -E          show characters in EBCDIC. Default ASCII.
+    -e          little-endian dump (incompatible with -ps,-i,-r).
+    -g bytes    number of octets per group in normal output. Default 2 (-e: 4).
+    -h          print this summary.
+    -i          output in C include file style.
+    -t          append terminating zero to C include output (-i).
+    -l len      stop after <len> octets.
+    -n name     set the variable name used in C include output (-i).
+    -o off      add <off> to the displayed file position.
+    -ps         output in postscript plain hexdump style.
+    -r          reverse operation: convert (or patch) hexdump into binary.
+    -r -s off   revert with <off> added to file positions found in hexdump.
+    -d          show offset in decimal instead of hex.
+    -s [+][-]seek  start at <seek> bytes abs. (or +: rel.) infile offset.
+    -u          use upper case hex letters.
+    -R when     colorize the output; <when> can be 'always', 'auto' or 'never'. Default: 'auto'.
+    -v          show version: "xxd 2026-06-16 by Juergen Weigert et al.".
+Usage:
+       J:\src\xxd.x [options] [infile [outfile]]
+    or
+       J:\src\xxd.x -r [-s [-]offset] [-c cols] [-ps] [infile [outfile]]
+Options:
+    -a          toggle autoskip: A single '*' replaces nul-lines. Default off.
+    -b          binary digit dump (incompatible with -ps). Default hex.
+    -C          capitalize variable names in C include file style (-i).
+    -c cols     format <cols> octets per line. Default 16 (-i: 12, -ps: 30).
+    -E          show characters in EBCDIC. Default ASCII.
+    -e          little-endian dump (incompatible with -ps,-i,-r).
+    -g bytes    number of octets per group in normal output. Default 2 (-e: 4).
+    -h          print this summary.
+    -i          output in C include file style.
+    -t          append terminating zero to C include output (-i).
+    -l len      stop after <len> octets.
+    -n name     set the variable name used in C include output (-i).
+    -o off      add <off> to the displayed file position.
+    -ps         output in postscript plain hexdump style.
+    -r          reverse operation: convert (or patch) hexdump into binary.
+    -r -s off   revert with <off> added to file positions found in hexdump.
+    -d          show offset in decimal instead of hex.
+    -s [+][-]seek  start at <seek> bytes abs. (or +: rel.) infile offset.
+    -u          use upper case hex letters.
+    -R when     colorize the output; <when> can be 'always', 'auto' or 'never'. Default: 'auto'.
+    -v          show version: "xxd 2026-06-16 by Juergen Weigert et al.".
+Usage:
+       J:\src\xxd.x [options] [infile [outfile]]
+    or
+       J:\src\xxd.x -r [-s [-]offset] [-c cols] [-ps] [infile [outfile]]
+Options:
+    -a          toggle autoskip: A single '*' replaces nul-lines. Default off.
+    -b          binary digit dump (incompatible with -ps). Default hex.
+    -C          capitalize variable names in C include file style (-i).
+    -c cols     format <cols> octets per line. Default 16 (-i: 12, -ps: 30).
+    -E          show characters in EBCDIC. Default ASCII.
+    -e          little-endian dump (incompatible with -ps,-i,-r).
+    -g bytes    number of octets per group in normal output. Default 2 (-e: 4).
+    -h          print this summary.
+    -i          output in C include file style.
+    -t          append terminating zero to C include output (-i).
+    -l len      stop after <len> octets.
+    -n name     set the variable name used in C include output (-i).
+    -o off      add <off> to the displayed file position.
+    -ps         output in postscript plain hexdump style.
+    -r          reverse operation: convert (or patch) hexdump into binary.
+    -r -s off   revert with <off> added to file positions found in hexdump.
+    -d          show offset in decimal instead of hex.
+    -s [+][-]seek  start at <seek> bytes abs. (or +: rel.) infile offset.
+    -u          use upper case hex letters.
+    -R when     colorize the output; <when> can be 'always', 'auto' or 'never'. Default: 'auto'.
+    -v          show version: "xxd 2026-06-16 by Juergen Weigert et al.".
+00:05 Executing Test_xxd_version()
+xxd 2026-06-16 by Juergen Weigert et al.
+[>5l[0m"test.log" [New][31;12H[K[31;12H[New] 37L, 4522B written
+[34m^[[0m[1mExecuted 25 tests[31;47Hin   5.490000 seconds[34m^[[0m[0m
+11 FAILED:"messages" [New][31;12H[K[31;12H[New] 78L, 6929B written[>5h[0m

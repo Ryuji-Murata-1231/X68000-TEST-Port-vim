@@ -1,0 +1,80 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_xdg_rc_detection()",
+      "Test_xdg_version()",
+      "Test_xdg_runtime_files()",
+      "Test_zzz_xdg_runtime_files()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_xdg_rc_detection()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_xdg_rc_detection()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_xdg_rc_detection(): Vim(let):E484: Can't open file XMY_VIMRC @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_xdg_rc_detection, line 9"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_xdg_runtime_files()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_xdg_runtime_files()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_xdg_runtime_files(): Vim(call):E482: Can't create file E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/XfakeHOME/.vimrc @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_xdg_runtime_files, line 42"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_xdg_version()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_xdg_version()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_xdg_version line 9: Pattern '\\\\~/\\\\.config/vim/vimrc' does not match ' 3rd user vimrc file: \"$XDG_CONFIG_HOME/vim/vimrc\"'"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_zzz_xdg_runtime_files()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_zzz_xdg_runtime_files(): cannot start the GUI",
+    "test": "Test_zzz_xdg_runtime_files()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 3,
+    "pending_errors": [],
+    "done": 4,
+    "skipped": [
+      "SKIPPED Test_zzz_xdg_runtime_files(): cannot start the GUI"
+    ],
+    "errors": [
+      "Found errors in Test_xdg_rc_detection():",
+      "Caught exception in Test_xdg_rc_detection(): Vim(let):E484: Can't open file XMY_VIMRC @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_xdg_rc_detection, line 9",
+      "Found errors in Test_xdg_runtime_files():",
+      "Caught exception in Test_xdg_runtime_files(): Vim(call):E482: Can't create file E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/XfakeHOME/.vimrc @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_xdg_runtime_files, line 42",
+      "Found errors in Test_xdg_version():",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_xdg_version line 9: Pattern '\\\\~/\\\\.config/vim/vimrc' does not match ' 3rd user vimrc file: \"$XDG_CONFIG_HOME/vim/vimrc\"'"
+    ],
+    "event": "finish"
+  }
+]

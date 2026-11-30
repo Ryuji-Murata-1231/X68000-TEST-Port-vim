@@ -1,0 +1,34 @@
+
+
+From test_stat.vim:
+    Skipped
+Executed Test_autoread_fast()
+Executed Test_autoread_file_deleted()
+Executed Test_checktime()
+    Skipped
+Executed Test_checktime_fast()
+Executed Test_existent_directory()
+Executed Test_existent_file()
+Executed Test_getfsize_symlink()
+Executed Test_getftype()
+Executed Test_nonexistent_file()
+    Skipped
+Executed Test_nonexistent_file_win32()
+    Skipped
+Executed Test_win32_symlink_dir()
+Executed 11 tests
+3 FAILED:
+Found errors in Test_autoread_file_deleted():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_autoread_file_deleted line 13: Expected 'changed' but got 'original'
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_autoread_file_deleted line 23: Pattern 'E211:' does not match ''
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_autoread_file_deleted line 24: Expected 'changed' but got 'original'
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_autoread_file_deleted line 33: Expected 'recreated' but got 'original'
+Found errors in Test_getfsize_symlink():
+Caught exception in Test_getfsize_symlink(): Vim(call):E482: Can't create file XsizeTarget/file @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_getfsize_symlink, line 5
+Found errors in Test_getftype():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_getftype line 9: Expected 'link' but got ''
+Caught exception in Test_getftype(): Vim(for):E282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/v968855/0" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_getftype, line 18
+SKIPPED Test_autoread_fast(): nanotime feature missing
+SKIPPED Test_checktime_fast(): nanotime feature missing
+SKIPPED Test_nonexistent_file_win32(): only works on MS-Windows
+SKIPPED Test_win32_symlink_dir(): only works on MS-Windows

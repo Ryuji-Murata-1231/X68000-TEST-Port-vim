@@ -1,0 +1,23 @@
+
+
+From test_marks.vim:
+Executed Test_Incr_Marks()
+Executed Test_Restore_DelMark()
+Executed Test_delmarks()
+Executed Test_file_mark()
+Executed Test_getmarklist()
+Executed Test_jump_mark_autocmd()
+Executed Test_lockmarks_with_put()
+Executed Test_mark_error()
+Executed Test_mark_formatprg_on_empty()
+Executed Test_marks_cmd()
+Executed Test_marks_cmd_multibyte()
+Executed Test_marks_k_cmd()
+Executed Test_previous_jump_mark()
+Executed Test_setpos()
+Executed 14 tests
+2 FAILED:
+Found errors in Test_mark_formatprg_on_empty():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_mark_formatprg_on_empty line 13: gqG on empty buffer should not fail: Vim(!):E485: Can't read file E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/v968476/1
+Found errors in Test_setpos():
+Caught exception in Test_setpos(): Vim:E492: Not an editor command:     call setpos(mark, [0, 2, 1, 0]) @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_setpos, line 24

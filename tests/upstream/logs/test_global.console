@@ -1,0 +1,41 @@
+[0m[H[2J[>5l[31;1H"test_global.vim" [unix] 156L, 4079BExecuting Test_global_empty_pattern()
+Executing Test_global_error()
+
+Pattern not found: hello
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_global_error:[0m
+line    1:
+[7mE10: \ should be followed by /, ? or &[0m
+line    2:
+[7mE148: Regular expression missing from :global[0m
+line    3:
+[7mE54: Unmatched \([0m
+[7mE476: Invalid commandExecuting Test_global_newline()
+Executing Test_global_print()
+Executing Test_global_question_delimiter()
+Executing Test_global_set_clipboard()
+Executing Test_global_wrong_delimiter()
+[0m
+Pattern found in every line: foo\|bar
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_global_wrong_delimiter:[0m
+line    1:
+[7mE146: Regular expressions can't be delimited by lettersExecuting Test_interrupt_global()
+Executing Test_nested_global()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_nested_global:[0m
+line    3:
+[7mE147: Cannot do :global recursive with a rangeExecuting Test_yank_put_clipboard()
+[0m3 more lines[31;13H[K[31;1H6
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[699]..function FinishTesting[3]..Delete_Xtest_Files:[0m
+line   12:
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968423/0"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968423/1"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968423/2"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968423/3"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968423/4"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968423/5"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968423/6"[0m[31;69H[K[31;1H"test_global.res" [New][31;24H[K[31;19H[K[31;19H[New] 0L, 0B written
+Executed 10 tests"messages" [New][31;17H[K[31;12H[K[31;12H[New] 18L, 566B written[>5h[0m

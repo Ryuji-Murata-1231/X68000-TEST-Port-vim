@@ -1,0 +1,26 @@
+
+
+From test_textprop2.vim:
+Executed Test_multiline_prop_delete_first_line()
+Executed Test_multiline_prop_delete_last_line()
+Executed Test_multiline_prop_delete_penultimate_line()
+Executed Test_multiline_prop_partial_remove_first_using_clear()
+Executed Test_multiline_prop_partial_remove_last_using_clear()
+Executed Test_multiline_prop_partial_remove_last_using_remove()
+Executed Test_multiline_prop_partial_remove_penultimate_using_clear()
+Executed Test_multiline_prop_partial_remove_penultimate_using_remove()
+Executed Test_multiline_substitute_del_lines_drops_virt_text_props()
+Executed Test_subst_adjusts_marks()
+Executed Test_text_deletion_of_end_to_sol_adjusts_multiline_property()
+Executed Test_text_deletion_of_start_to_eol_adjusts_multiline_property()
+Executed Test_text_deletion_removes_inline_virtual_text()
+Executed Test_textprop_undo_bad_prop_count()
+Executed Test_textprop_undo_bad_vtext_offset()
+Executed 15 tests
+2 FAILED:
+Found errors in Test_textprop_undo_bad_prop_count():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_textprop_undo_bad_prop_count line 17: Expected 'AAAA' but got 'QQQQQQQQ'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_textprop_undo_bad_prop_count line 26: command did not fail: call prop_list(1)
+Found errors in Test_textprop_undo_bad_vtext_offset():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_textprop_undo_bad_vtext_offset line 26: Expected 'AAAA' but got 'QQQQQQQQ'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_textprop_undo_bad_vtext_offset line 33: command did not fail: call prop_list(1)

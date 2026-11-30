@@ -1,0 +1,41 @@
+
+
+From test_statusline.vim:
+Executed Test_caught_error_in_statusline()
+Executed Test_statusline()
+Executed Test_statusline_after_split_vsplit()
+Executed Test_statusline_click_handler()
+Executed Test_statusline_click_linebreak_still_works()
+Executed Test_statusline_click_multiline()
+Executed Test_statusline_click_multiple_regions()
+Executed Test_statusline_click_option_validation()
+Executed Test_statusline_click_region_extends_to_end()
+Executed Test_statusline_empty()
+    Skipped
+Executed Test_statusline_highlight_group_cleared()
+    Skipped
+Executed Test_statusline_highlight_truncate()
+Executed Test_statusline_in_sandbox()
+Executed Test_statusline_mbyte_fillchar()
+    Skipped
+Executed Test_statusline_removed_group()
+    Skipped
+Executed Test_statusline_showcmd()
+Executed Test_statusline_showcmd_cmd_mapping()
+Executed 17 tests
+3 FAILED:
+Found errors in Test_statusline():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_statusline line 28: Pattern '^52888,CE98\\s*$' does not match ',\[  occurs 95 times]'
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_statusline line 30: Pattern '^43889,AB71\\s*$' does not match ',\[  occurs 95 times]'
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_statusline line 32: Pattern '^43889,AB71\\s*$' does not match ',\[  occurs 95 times]'
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_statusline line 41: Pattern '/testdir/Xstatusline\\s*$' does not match 'E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/Xstatusline\[  occurs 28 times]'
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_statusline line 80: Pattern '^\\[Help\\],HLP\\s*$' does not match ',\[  occurs 95 times]'
+Caught exception in Test_statusline(): Vim:E492: Not an editor command:   normal! 500zb @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_statusline, line 129
+Found errors in Test_statusline_after_split_vsplit():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_statusline_after_split_vsplit line 10: Expected '3' but got '2'
+Found errors in Test_statusline_in_sandbox():
+Caught exception in Test_statusline_in_sandbox(): Vim(call):E482: Can't create file Xsandboxstatusline_write @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_statusline_in_sandbox[52]..Check_statusline_in_sandbox, line 7
+SKIPPED Test_statusline_highlight_group_cleared(): cannot make screendumps
+SKIPPED Test_statusline_highlight_truncate(): cannot make screendumps
+SKIPPED Test_statusline_removed_group(): cannot make screendumps
+SKIPPED Test_statusline_showcmd(): cannot make screendumps

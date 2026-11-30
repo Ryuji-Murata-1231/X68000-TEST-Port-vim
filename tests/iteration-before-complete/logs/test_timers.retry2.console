@@ -1,0 +1,79 @@
+[0m[H[2J[>5l[31;1H"test_timers.vim" [unix] 576L, 15069B02:19 Executing Test_timer_catch_error()
+[>5h[1;1H02:19 Executing Test_timer_changing_function_list()
+02:19 Executing Test_timer_delete_myself()
+02:20 Executing Test_timer_error_in_timer_callback()
+02:20 Executing Test_timer_errors()
+[31;1H
+[>5l[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_timer_errors[4]..WaitForAssert[2]..<SNR>4_WaitForCom[0m
+[30;96H[7mm[31;1Hon[27]..FuncWithError:[0m
+line    5:
+[7mE492: Not an editor command:   doesnotexist[>5h[0m
+[>5l[7mE492: Not an editor command:   doesnotexist[>5h[0m
+[>5l[7mE492: Not an editor command:   doesnotexist[>5h[0m
+[>5l[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_timer_errors:[0m
+line    8:
+[7mE1206: Dictionary required for argument 3[0m
+line    9:
+[7mE921: Invalid callback argument[0m
+line   10:
+[7mE1210: Number required for argument 102:20 Executing Test_timer_errors_are_independent()
+[>5h[0m
+[>5l[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_timer_errors_are_independent[9]..WaitForAssert[2]..<[0m
+[30;96H[7mS[31;1HNR>4_WaitForCommon[27]..FuncWithErrorPattern:[0m
+line    3:
+[7mE492: Not an editor command:     doesnotexist[>5h[0m
+[>5l[7mE492: Not an editor command:     doesnotexist[>5h[0m
+[>5l[7mE492: Not an editor command:     doesnotexist[>5h02:20 Executing Test_timer_ex_mode()
+[>5l[0mEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:sleep 100m
+:vi
+02:20 Executing Test_timer_garbage_collect()
+02:21 Executing Test_timer_getchar_zero()
+02:21 Executing Test_timer_info()
+
+[>5l[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_timer_info:[0m
+line   21:
+[7mE1210: Number required for argument 1[>5h[1;1H02:21 Executing Test_timer_input_in_timer()
+[31;1H[0m
+[>5l?[>5h[>5l[>5hhello02:21 Executing Test_timer_invalid_callback()
+[>5l?hello[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdi[0m
+[30;96H[7mr[31;1H/runtest.vim[646]..function RunTheTest[64]..Test_timer_invalid_callback:[0m
+line    1:
+[7mE921: Invalid callback argument02:21 Executing Test_timer_nonconsecutive_errors()
+[>5h[0m
+[>5l[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_timer_nonconsecutive_errors[6]..WaitForAssert[2]..<S[0m
+[30;96H[7mN[31;1HR>4_WaitForCommon[27]..FuncWithErrorPattern:[0m
+line    3:
+[7mE492: Not an editor command:     doesnotexist[>5h[0m
+[>5l[7mE492: Not an editor command:     doesnotexist[>5h[0m
+[>5l[7mE492: Not an editor command:     doesnotexist[>5h[0m
+[>5l[7mE492: Not an editor command:     doesnotexist[>5h[0m
+[>5l[7mE492: Not an editor command:     doesnotexist[>5h[0m
+[>5l[7mE492: Not an editor command:     doesnotexist[>5h[0m
+[>5l[7mE492: Not an editor command:     doesnotexist[>5h[0m
+[>5l[7mE492: Not an editor command:     doesnotexist[>5h02:22 Executing Test_timer_oneshot()
+02:22 Executing Test_timer_outputting_message()
+02:22 Executing Test_timer_paused()
+[0m
+[>5l[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_timer_paused:[0m
+line   30:
+[7mE39: Number expected02:22 Executing Test_timer_peek_and_get_char()
+02:23 Executing Test_timer_repeat_many()
+[>5h02:23 Executing Test_timer_repeat_three()
+[1;1H02:23 Executing Test_timer_restore_count()
+02:23 Executing Test_timer_retain_partial()
+02:23 Executing Test_timer_stop_all_in_callback()
+02:24 Executing Test_timer_stop_in_callback()
+02:24 Executing Test_timer_stopall()
+02:24 Executing Test_timer_stopall_with_popup()
+02:24 Executing Test_timer_using_win_execute_undo_sync()
+[>5l[0m[31;1H2 fewer lines; before #2  0 seconds ago02:25 Executing Test_timer_with_partial_callback()
+
+2 buffers wiped out[>5h[>5l"test_timers.res" [New][31;19H[K[31;19H[New] 0L, 0B written
+^[[1mExecuted 27 tests[31;47Hin   6.370000 seconds^[[0m"messages" [New][31;18H[K[31;12H[K[31;12H[New] 43L, 2655B written[>5h[0m

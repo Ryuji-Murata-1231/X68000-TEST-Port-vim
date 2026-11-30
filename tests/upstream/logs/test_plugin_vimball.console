@@ -1,0 +1,84 @@
+[0m[H[2J[>5l[31;1H[7mE303: Unable to open swap file for "test_plugin_vimball.vim", recovery impossible[0m"test_plugin_vimball.vim" [31;27H[KExecuting Test_vimball_VimballRecord_filenames()
+[31;27H[unix] 126L, 3484B"XVimball/Xtest.txt" [unix] 2L, 18B"Xtest.vmb" [31;13H[K[31;13H[New][unix] 7L, 104B written
+Vimball<Xtest.vmb> created"Xtest.vmb" [31;13H[K[31;13H[unix] 7L, 104B[0m[H[2J[1;1H" Vimball Archiver by Charles E. Campbell
+UseVimball
+finish
+[7m+--  4 lines: XVimball/Xtest.txt ---------------------------------------------------------------[0m[5;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[1m[7mXtest.vmb                                                                                       [0m[17;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7m[No Name]                                                                                       [>5h[1;1H[0m[>5l[31;1H***vimball*** Source this file to extract it! (:so %)
+[1mVimball Archive[0m
+(Vimball) Forbidding .VimballRecord filename, aborting...Executing Test_vimball_basic()
+"XVimball/Xtest.txt"[31;22H[K[31;22H[unix] 2L, 18B"Xtest.vmb" [31;13H[K[31;13H[New][unix] 7L, 104B written
+Vimball<Xtest.vmb> created"Xtest.vmb" [31;13H[K[31;13H[unix] 7L, 104B
+[1mVimball Archive[0m
+extracted <XVimball/Xtest.txt>: 2 lines
+wrote E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XVimball/Xtest.txt
+Executing Test_vimball_evil_filenames()
+"XVimball/Xtest.txt" [unix] 2L, 18B"Xtest.vmb" [31;13H[K[31;13H[New][unix] 7L, 104B written
+Vimball<Xtest.vmb> created"Xtest.vmb" [31;13H[K[31;13H[unix] 7L, 104B
+[1mVimball Archive[0m
+(Vimball) Forbidding strange filename: 'pwn')/Xtest.txt', aborting...Executing Test_vimball_path_traversal()
+[31;69H[K[31;1H"XVimball/Xtest.txt"[31;22H[K[31;22H[unix] 2L, 18B"Xtest.vmb" [31;13H[K[31;13H[New][unix] 7L, 104B written
+Vimball<Xtest.vmb> created"Xtest.vmb" [31;13H[K[31;13H[unix] 7L, 104B
+[1mVimball Archive[0m
+(Vimball) Path Traversal Attack detected, aborting...Executing Test_vimball_path_traversal_drive_letter()
+"XVimball/Xtest.txt" [31;22H[K[31;22H[unix] 2L, 18B"Xtest.vmb" [31;13H[K[31;13H[New][unix] 7L, 104B written
+Vimball<Xtest.vmb> created"Xtest.vmb" [31;13H[K[31;13H[unix] 7L, 104B
+[1mVimball Archive[0m
+(Vimball) Path Traversal Attack detected, aborting...
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[699]..function FinishTesting[3]..Delete_Xtest_Files:[0m
+line   12:
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968583/0"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968583/1"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968583/2"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968583/3"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968583/4"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968583/5"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968583/6"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968583/7"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968583/8"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968583/9"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968583/10"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968583/11"[0m[31;69H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[699]..function FinishTesting:[0m
+line   10:
+[7mE325: ATTENTION[0m
+Found a swap file by the name ".test_plugin_vimball.res.swp"
+[31;11Howned by: human68k   dated: Sun Nov 29 16:09:44 2026
+[31;10H[cannot be read]
+While opening file "test_plugin_vimball.res"
+      CANNOT BE FOUND
+(1) Another program may be editing the same file.  If this is the case,
+    be careful not to end up with two different instances of the same
+    file when making changes.  Quit, or continue with caution.
+(2) An edit session for this file crashed.
+    If this is the case, use ":recover" or "vim -r test_plugin_vimball.res"
+    to recover the changes (see ":help recovery").
+    If you did this already, delete the swap file ".test_plugin_vimball.res.swp"
+    to avoid this message.
+
+[1mSwap file ".test_plugin_vimball.res.swp" already exists![0m
+[1m[O]pen Read-Only, (E)dit anyway, (R)ecover, (D)elete it, (Q)uit, (A)bort: [>5h

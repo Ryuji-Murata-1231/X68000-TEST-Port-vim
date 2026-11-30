@@ -1,0 +1,214 @@
+{
+  "date": "2026-11-30",
+  "timezone": "Asia/Tokyo",
+  "status": "PASS_WITH_SETTING",
+  "environment": "XM6 TypeG 3.38 / EXPERT / 10 MHz / 12 MiB / Human68k 3.02 / ASK68K 3.02",
+  "vim_version": "9.2.1428",
+  "upstream_commit": "afbacaf4176261df7fb95e46610b6b26d3429860",
+  "vim_x_sha256": "c2e520f1016e1cab8ecdb00c5a7e3c19c42981e92adfd75d5e258218474d83d6",
+  "method": {
+    "native_input": "XM6 software keyboard clicks and ASK68K conversion",
+    "body_and_search_and_both_substitute_words": "newly typed via ASK68K",
+    "mappings": false,
+    "initialization_script": false,
+    "autocmd": false,
+    "input_key_script": false,
+    "clipboard": false,
+    "key_log": "Vim -w output log, not -s script input"
+  },
+  "backup_issue": {
+    "default_write": "E509 on first overwrite",
+    "old_disk_contents_preserved": true,
+    "workaround": ":set bex=.bak",
+    "force_write_used": false,
+    "source_fixed": false,
+    "scope": "Observed on A: WindrvXM; general backup naming root cause not traced"
+  },
+  "checkpoints": [
+    {
+      "file": "N01.TXT",
+      "bytes": 16,
+      "encoding": "cp932",
+      "newline": "CRLF",
+      "text": "日本語\r\n日本語\r\n",
+      "sha256": "a1aee50d2a800b8e88c09401bfc20d25aebaf9ce9b0133dc2c2e22ee4007d0a0",
+      "status": "PASS"
+    },
+    {
+      "file": "BEFORE.TXT",
+      "bytes": 16,
+      "encoding": "cp932",
+      "newline": "CRLF",
+      "text": "日本語\r\n日本語\r\n",
+      "sha256": "a1aee50d2a800b8e88c09401bfc20d25aebaf9ce9b0133dc2c2e22ee4007d0a0",
+      "status": "PASS"
+    },
+    {
+      "file": "N02.TXT",
+      "bytes": 12,
+      "encoding": "cp932",
+      "newline": "CRLF",
+      "text": "国語\r\n国語\r\n",
+      "sha256": "751e9e31c367cbb6bd4806e11ae0f49908c9b7347bb0daf7ea7e7b44314a3232",
+      "status": "PASS"
+    },
+    {
+      "file": "N03.TXT",
+      "bytes": 16,
+      "encoding": "cp932",
+      "newline": "CRLF",
+      "text": "日本語\r\n日本語\r\n",
+      "sha256": "a1aee50d2a800b8e88c09401bfc20d25aebaf9ce9b0133dc2c2e22ee4007d0a0",
+      "status": "PASS"
+    },
+    {
+      "file": "N04.TXT",
+      "bytes": 12,
+      "encoding": "cp932",
+      "newline": "CRLF",
+      "text": "国語\r\n国語\r\n",
+      "sha256": "751e9e31c367cbb6bd4806e11ae0f49908c9b7347bb0daf7ea7e7b44314a3232",
+      "status": "PASS"
+    },
+    {
+      "file": "N05.TXT",
+      "bytes": 12,
+      "encoding": "cp932",
+      "newline": "CRLF",
+      "text": "国語\r\n国語\r\n",
+      "sha256": "751e9e31c367cbb6bd4806e11ae0f49908c9b7347bb0daf7ea7e7b44314a3232",
+      "status": "PASS"
+    },
+    {
+      "file": "OUT.TXT",
+      "bytes": 12,
+      "encoding": "cp932",
+      "newline": "CRLF",
+      "text": "国語\r\n国語\r\n",
+      "sha256": "751e9e31c367cbb6bd4806e11ae0f49908c9b7347bb0daf7ea7e7b44314a3232",
+      "status": "PASS"
+    }
+  ],
+  "key_record": {
+    "bytes": 96,
+    "sha256": "e290d0904709c18b9a1c29099d3fcf87d86901fb0dc9bfaeb2f99f1aa3e6a861",
+    "command_sequence": "PASS",
+    "ignored_internal_events": 1,
+    "ignored_code": "80 fd 35 = K_IGNORE"
+  },
+  "screenshots": [
+    {
+      "file": "xm6-nomap-backup-error.jpg",
+      "sha256": "a72b97dbc8371d2bbc1a0c12434f3ec41df75d6b8358ea22b7d9a6d9af160c77"
+    },
+    {
+      "file": "xm6-nomap-backup-setting.jpg",
+      "sha256": "6255f57bebfc2e2224ad302d066f76eee4d9758b44bb8c11be4708e057f1f5e0"
+    },
+    {
+      "file": "xm6-nomap-body-conversion2.jpg",
+      "sha256": "6d6909dbeb7c03f86ec4b9e5b0a854661bf22c070071ff3bf05f5dd25c514853"
+    },
+    {
+      "file": "xm6-nomap-body-reading1.jpg",
+      "sha256": "925962a56f068c7061244a8af122ad1cfa419d3a5102eab7bf4d63a935be6d6d"
+    },
+    {
+      "file": "xm6-nomap-body-reading2.jpg",
+      "sha256": "dec32219727457b970933ad06a38b8bc60c02ccb7b300c0af98910eeeee5a743"
+    },
+    {
+      "file": "xm6-nomap-body-saved.jpg",
+      "sha256": "61bc84b875ce2369b0c32bd7bc1bdd0c83135656009681ecb41cd19418552e86"
+    },
+    {
+      "file": "xm6-nomap-empty.jpg",
+      "sha256": "2a8a35e7523dc59548357156e8fec2122bc78f8cae8a891c0cd831e16f0fd133"
+    },
+    {
+      "file": "xm6-nomap-finished.jpg",
+      "sha256": "a11d77733c616414ac8c2f1e47175f6554499127c1f39173feb01131d05de0fb"
+    },
+    {
+      "file": "xm6-nomap-no-input-command-mapping.jpg",
+      "sha256": "49a0daf42d74667ed6b3337a4520cbbca3e0455aed06ea7464fda1ffa2159a77"
+    },
+    {
+      "file": "xm6-nomap-no-normal-mapping.jpg",
+      "sha256": "691f79793ae168c3144c5688e1af9e73a90915a8d6a9cfd1ced003c3f3e1975d"
+    },
+    {
+      "file": "xm6-nomap-redo-saved.jpg",
+      "sha256": "859b0c6f53829260be901f67bdef8cfe5afa305284f37b4b5a3db2297caaefea"
+    },
+    {
+      "file": "xm6-nomap-redone.jpg",
+      "sha256": "79653096bc41638a91ed5f32464be3cd013c054f4f01aba011a8e392b78290cb"
+    },
+    {
+      "file": "xm6-nomap-reopened-saved.jpg",
+      "sha256": "859b0c6f53829260be901f67bdef8cfe5afa305284f37b4b5a3db2297caaefea"
+    },
+    {
+      "file": "xm6-nomap-reopened.jpg",
+      "sha256": "c19f8923934464ba6f2ab19d7378ee8b8a01c4a2b617c18b8d9a95978484fa2a"
+    },
+    {
+      "file": "xm6-nomap-replaced-saved.jpg",
+      "sha256": "6d3280fb861979ea076b5ea11602966981950f46134fd604b9ad0d247f962430"
+    },
+    {
+      "file": "xm6-nomap-replaced.jpg",
+      "sha256": "f62c6575d3b5453d4316c865195bec8a5fa5905e31e459254a01b6970c0fdc19"
+    },
+    {
+      "file": "xm6-nomap-replacement-conversion.jpg",
+      "sha256": "8dc4e1241b9025ede9b16b8f0a5722dc2982dc06c8024cf9f80a4307474b923b"
+    },
+    {
+      "file": "xm6-nomap-replacement-reading.jpg",
+      "sha256": "83bae7d2e08c68764264d4d28ffe4feee4e6c1bc783d5bb62c6b4a55c34d9e97"
+    },
+    {
+      "file": "xm6-nomap-search-command.jpg",
+      "sha256": "fb4625f81b9f7e6e19dfba527df6f25eddf543b5e23757edd49ef06e29962a17"
+    },
+    {
+      "file": "xm6-nomap-search-conversion.jpg",
+      "sha256": "9cd1fc29fb5324aa2170a8c7f606afc87be463cff2dee18ef088aab465bfa42a"
+    },
+    {
+      "file": "xm6-nomap-search-first.jpg",
+      "sha256": "60d0637d387364718163a6c1967f69b879bd739863ed50926abce61e93294895"
+    },
+    {
+      "file": "xm6-nomap-search-next.jpg",
+      "sha256": "4e845e6cbdbbfee21a27479d447382a772009e5596b2b6470fbb9bc1efbd3994"
+    },
+    {
+      "file": "xm6-nomap-search-reading.jpg",
+      "sha256": "14848cbccda3990ba5a2ae38c0683e25794466f151b681490beadb23631b8216"
+    },
+    {
+      "file": "xm6-nomap-substitute-command.jpg",
+      "sha256": "8a085ae943649a0c8dd540e71fb375f89e40fe6f5d818d94460fb5af322ddc17"
+    },
+    {
+      "file": "xm6-nomap-substitute-search-reading.jpg",
+      "sha256": "801196080e7466ceed652ecae8901e8939810d5d5d7c957868aba0ff8ffa2747"
+    },
+    {
+      "file": "xm6-nomap-undo-saved.jpg",
+      "sha256": "18be7ecf283d1eee48cd2a441ee0c95302ebffea60620ca79da3684181776e67"
+    },
+    {
+      "file": "xm6-nomap-undone.jpg",
+      "sha256": "55b4af16dfecb0a526117a65d2f2464050260cd41dac85353e6baa628de07022"
+    }
+  ],
+  "limits": [
+    "Two short CP932 lines, not a cross-line regular expression",
+    "Not physical hardware or other IMEs",
+    "No source rebuild or upstream suite rerun in this validation"
+  ]
+}

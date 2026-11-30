@@ -1,0 +1,25 @@
+
+
+From test_swap.vim:
+Test_missing_dir() matches $TEST_SKIP_PAT
+Test_missing_swap_file() matches $TEST_SKIP_PAT
+Test_no_swap_file() matches $TEST_SKIP_PAT
+Test_preserve() matches $TEST_SKIP_PAT
+Test_swap_auto_delete() matches $TEST_SKIP_PAT
+    Skipped
+Executed Test_swap_directory()                     in   0.080000 seconds
+    Skipped
+Executed Test_swap_group()                         in   0.060000 seconds
+    Skipped
+Executed Test_swap_prompt_splitwin()               in   0.060000 seconds
+Executed Test_swap_recover()                       in   3.740000 seconds
+Filtered 5 tests with $TEST_FILTER and $TEST_SKIP_PAT
+Executed 4 tests                         in  49.910000 seconds
+1 FAILED:
+Found errors in Test_swap_recover_ext():
+Test timed out: Test_swap_recover_ext() after 45 seconds
+
+Test caused Vim to exit: Test_swap_recover_ext()
+SKIPPED Test_swap_directory(): only works on Unix
+SKIPPED Test_swap_group(): only works on Unix
+SKIPPED Test_swap_prompt_splitwin(): cannot run Vim in a terminal window

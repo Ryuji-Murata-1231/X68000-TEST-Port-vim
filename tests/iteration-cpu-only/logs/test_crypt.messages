@@ -1,0 +1,73 @@
+
+
+From test_crypt.vim:
+Executed Test_crypt_blowfish()
+Executed Test_crypt_blowfish2()
+Executed Test_crypt_key_mismatch()
+    Skipped
+Executed Test_crypt_off_by_one()
+Executed Test_crypt_set_key_changes_buffer()
+Executed Test_crypt_set_key_disallow_append_subtract()
+    Skipped
+Executed Test_crypt_set_key_segfault()
+    Skipped
+Executed Test_crypt_sodium()
+    Skipped
+Executed Test_crypt_sodium_short_body()
+    Skipped
+Executed Test_crypt_sodium_v2()
+    Skipped
+Executed Test_crypt_sodium_v2_startup()
+Executed Test_crypt_zip()
+Executed Test_encrypt_xchacha20_missing()
+Executed Test_head_only_2()
+Executed Test_head_only_3()
+    Skipped
+Executed Test_head_only_4()
+Executed Test_uncrypt_blowfish()
+Executed Test_uncrypt_blowfish2()
+Executed Test_uncrypt_blowfish2a()
+    Skipped
+Executed Test_uncrypt_empty()
+Executed Test_uncrypt_unknown_method()
+    Skipped
+Executed Test_uncrypt_xchacha20()
+    Skipped
+Executed Test_uncrypt_xchacha20_2()
+    Skipped
+Executed Test_uncrypt_xchacha20_3_persistent_undo()
+    Skipped
+Executed Test_uncrypt_xchacha20_invalid()
+    Skipped
+Executed Test_uncrypt_xchacha20v2()
+    Skipped
+Executed Test_uncrypt_xchacha20v2_2()
+    Skipped
+Executed Test_uncrypt_xchacha20v2_custom()
+Executed Test_uncrypt_zip()
+Executed 29 tests
+3 FAILED:
+Found errors in Test_crypt_key_mismatch():
+command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_crypt_key_mismatch[3]..SwapExists Autocommands for "*"..function HandleSwapExists line 13: Unexpected swap file: .Xtest_mismatch.txt.swp
+Caught exception in Test_crypt_key_mismatch(): Vim(split):E303: Unable to open swap file for "Xtest_mismatch.txt", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_crypt_key_mismatch, line 3
+Found errors in Test_encrypt_xchacha20_missing():
+command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_encrypt_xchacha20_missing[4]..SwapExists Autocommands for "*"..function HandleSwapExists line 13: Unexpected swap file: .Xcrypt_sodium_undo.txt.swp
+Caught exception in Test_encrypt_xchacha20_missing(): Vim(split):E303: Unable to open swap file for "Xcrypt_sodium_undo.txt", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_encrypt_xchacha20_missing, line 4
+Found errors in Test_uncrypt_unknown_method():
+command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_uncrypt_unknown_method[1]..SwapExists Autocommands for "*"..function HandleSwapExists line 13: Unexpected swap file: .Xuncrypt_unknown.txt.swp
+Caught exception in Test_uncrypt_unknown_method(): Vim(split):E303: Unable to open swap file for "Xuncrypt_unknown.txt", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_uncrypt_unknown_method, line 1
+SKIPPED Test_crypt_off_by_one(): sodium feature missing
+SKIPPED Test_crypt_set_key_segfault(): sodium feature missing
+SKIPPED Test_crypt_sodium(): sodium feature missing
+SKIPPED Test_crypt_sodium_short_body(): sodium feature missing
+SKIPPED Test_crypt_sodium_v2(): sodium feature missing
+SKIPPED Test_crypt_sodium_v2_startup(): sodium feature missing
+SKIPPED Test_head_only_4(): sodium feature missing
+SKIPPED Test_uncrypt_empty(): sodium feature missing
+SKIPPED Test_uncrypt_xchacha20(): sodium feature missing
+SKIPPED Test_uncrypt_xchacha20_2(): sodium feature missing
+SKIPPED Test_uncrypt_xchacha20_3_persistent_undo(): sodium feature missing
+SKIPPED Test_uncrypt_xchacha20_invalid(): sodium feature missing
+SKIPPED Test_uncrypt_xchacha20v2(): sodium feature missing
+SKIPPED Test_uncrypt_xchacha20v2_2(): sodium feature missing
+SKIPPED Test_uncrypt_xchacha20v2_custom(): sodium feature missing

@@ -1,0 +1,122 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_modeline_syntax_fails()",
+      "Test_modeline_version()",
+      "Test_modeline_strict_off()",
+      "Test_modeline_nomodeline_skips_trailing_modelines()",
+      "Test_modeline_disable()",
+      "Test_modeline_strict_blocked()",
+      "Test_modeline_nowrap_lcs_extends()",
+      "Test_modeline_colon()",
+      "Test_modeline_keymap_fails()",
+      "Test_modeline_nomodeline_with_modelinestrict()",
+      "Test_modeline_default()",
+      "Test_modeline_fails_always()",
+      "Test_modeline_setoption_verbose()",
+      "Test_modeline_strict_cannot_be_set_from_modeline()",
+      "Test_modeline_keymap()",
+      "Test_modeline_diff_buffer()",
+      "Test_modeline_complete_uses_sandbox()",
+      "Test_modeline_strict_allowed()",
+      "Test_modeline_filetype()",
+      "Test_modeline_filetype_fails()",
+      "Test_modeline_fails_modelineexpr()",
+      "Test_modeline_syntax()",
+      "Test_modeline_invalid()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_modeline_colon()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_modeline_colon()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_modeline_complete_uses_sandbox()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_modeline_complete_uses_sandbox()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_modeline_complete_uses_sandbox(): Vim(call):E482: Can't create file Xmodeline_complete_attack @ command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_modeline_complete_uses_sandbox, line 24"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_modeline_default()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_modeline_default()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_modeline_default line 4: Expected 1 but got 0",
+      "command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_modeline_default line 8: Expected 1 but got 0"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_modeline_diff_buffer()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_modeline_diff_buffer()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_modeline_disable()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_modeline_disable()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_modeline_fails_always()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_modeline_fails_always()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_modeline_fails_always(): Vim(call):E482: Can't create file Xmodeline_fails_backupdir @ command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_modeline_fails_always[1]..<SNR>8_modeline_fails, line 7"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_modeline_fails_modelineexpr()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_modeline_fails_modelineexpr()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_modeline_fails_modelineexpr(): Vim(call):E482: Can't create file Xmodeline_fails_complete @ command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_modeline_fails_modelineexpr[2]..<SNR>8_modeline_fails, line 7"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_modeline_filetype()",
+    "event": "begin"
+  }
+]

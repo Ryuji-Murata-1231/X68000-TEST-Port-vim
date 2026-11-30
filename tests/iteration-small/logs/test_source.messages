@@ -1,0 +1,14 @@
+
+
+From test_source.vim:
+Executed Test_source_buffer()                      in   0.160000 seconds
+Executed Test_source_buffer_line_after_long_line() in   1.590000 seconds
+Executed Test_source_buffer_long_line()            in   0.250000 seconds
+Executed Test_source_buffer_vim9()                 in   0.170000 seconds
+Executed Test_source_buffer_with_NUL_char()        in   0.050000 seconds
+Filtered 11 tests with $TEST_FILTER and $TEST_SKIP_PAT
+Executed 5 tests                         in   3.070000 seconds
+1 FAILED:
+Found errors in Test_source_buffer():
+command line..script L:/src21/testdir/runtest.vim[666]..function RunTheTest[65]..Test_source_buffer line 269: Expected ':source buffer=3' but got 'L::source buffer=3'
+command line..script L:/src21/testdir/runtest.vim[666]..function RunTheTest[65]..Test_source_buffer line 270: Expected ':source buffer=3' but got 'L::source buffer=3'

@@ -1,0 +1,2920 @@
+[
+  {
+    "file": "test20.in",
+    "old_style": true,
+    "exit_code": 0,
+    "elapsed": 3.782,
+    "passed_raw_bytes": false,
+    "passed": true,
+    "expected_sha256": "e504be9b401622d6ca4c6340e82e15d063238a25ee25ef21a6dded1048ac183f",
+    "actual_sha256": "2340892e22a4dca2d1feb85c5ac1bdad43014c801776126257226e3b189066e7"
+  },
+  {
+    "file": "test24.in",
+    "old_style": true,
+    "exit_code": 0,
+    "elapsed": 3.773,
+    "passed_raw_bytes": false,
+    "passed": true,
+    "expected_sha256": "189c08b022441b34370664d3733aa571475d99290aad31464a167a528c3a994c",
+    "actual_sha256": "9ae322bd596ac026ab23d6bf9ea3955afd91b29c7471e54d5fe181a27206d3b7"
+  },
+  {
+    "file": "test28.in",
+    "old_style": true,
+    "exit_code": 0,
+    "elapsed": 3.037,
+    "passed_raw_bytes": false,
+    "passed": true,
+    "expected_sha256": "6fdf50c981417569cd38168b635c5790d455d0e9653d78a369f8d84a978bba9f",
+    "actual_sha256": "6cc6a965799cc58b49e7ee0452da452f67ac71b55a7da1c306e749b7d585df77"
+  },
+  {
+    "file": "test_assert.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 5.869,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_test_option_not_set()",
+          "Test_assert_notequal()",
+          "Test_assert_wrong_arg_emsg_off()",
+          "Test_assert_exception()",
+          "Test_assert_false()",
+          "Test_user_is_happy()",
+          "Test_match()",
+          "Test_assert_equal_dict()",
+          "Test_notmatch()",
+          "Test_assert_equal_typed()",
+          "Test_assert_true()",
+          "Test_zz_quit_detected()",
+          "Test_test_alloc_fail()",
+          "Test_mouse_position()",
+          "Test_assert_fails_in_timer()",
+          "Test_assert_fails_in_try_block()",
+          "Test_assert_nobeep()",
+          "Test_override()",
+          "Test_assert_equal()",
+          "Test_assert_fail_fails()",
+          "Test_assert_inrange()",
+          "Test_assert_with_msg()",
+          "Test_assert_equalfile()",
+          "Test_assert_beeps()",
+          "Test_compare_fail()",
+          "Test_wrong_error_type()",
+          "Test_assert_report()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_assert_beeps()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_assert_beeps()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_assert_equal()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_assert_equal()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_assert_equal_dict()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_assert_equal_dict()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_assert_equal_typed()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_assert_equal_typed()",
+        "skipped": false,
+        "errors": [
+          "Caught exception in Test_assert_equal_typed(): Vim(call):E484: Can't open file Xerrors @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_assert_equal_typed, line 7"
+        ],
+        "event": "end"
+      },
+      {
+        "test": "Test_assert_equalfile()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_assert_equalfile()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_assert_exception()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_assert_exception()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_assert_fail_fails()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_assert_fail_fails()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_assert_fails_in_timer()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_assert_fails_in_timer(): cannot run Vim in a terminal window",
+        "test": "Test_assert_fails_in_timer()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_assert_fails_in_try_block()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_assert_fails_in_try_block()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_assert_false()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_assert_false()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_assert_inrange()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_assert_inrange()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_assert_nobeep()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_assert_nobeep()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_assert_notequal()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_assert_notequal()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_assert_report()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_assert_report()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_assert_true()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_assert_true()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_assert_with_msg()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_assert_with_msg()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_assert_wrong_arg_emsg_off()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_assert_wrong_arg_emsg_off()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_compare_fail()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_compare_fail()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_match()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_match()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_mouse_position()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_mouse_position()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_notmatch()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_notmatch()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_override()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_override()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_test_alloc_fail()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_test_alloc_fail()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_test_option_not_set()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_test_option_not_set()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_user_is_happy()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_user_is_happy()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_wrong_error_type()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_wrong_error_type()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_zz_quit_detected()",
+        "event": "begin"
+      },
+      {
+        "fail": 1,
+        "pending_errors": [],
+        "done": 26,
+        "skipped": [
+          "SKIPPED Test_assert_fails_in_timer(): cannot run Vim in a terminal window"
+        ],
+        "errors": [
+          "Found errors in Test_assert_equal_typed():",
+          "Caught exception in Test_assert_equal_typed(): Vim(call):E484: Can't open file Xerrors @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_assert_equal_typed, line 7"
+        ],
+        "event": "finish"
+      }
+    ],
+    "res": false,
+    "messages": "\r\n\r\nFrom test_assert.vim:\r\nExecuted Test_assert_beeps()\r\nExecuted Test_assert_equal()\r\nExecuted Test_assert_equal_dict()\r\nExecuted Test_assert_equal_typed()\r\nExecuted Test_assert_equalfile()\r\nExecuted Test_assert_exception()\r\nExecuted Test_assert_fail_fails()\r\n    Skipped\r\nExecuted Test_assert_fails_in_timer()\r\nExecuted Test_assert_fails_in_try_block()\r\nExecuted Test_assert_false()\r\nExecuted Test_assert_inrange()\r\nExecuted Test_assert_nobeep()\r\nExecuted Test_assert_notequal()\r\nExecuted Test_assert_report()\r\nExecuted Test_assert_true()\r\nExecuted Test_assert_with_msg()\r\nExecuted Test_assert_wrong_arg_emsg_off()\r\nExecuted Test_compare_fail()\r\nExecuted Test_match()\r\nExecuted Test_mouse_position()\r\nExecuted Test_notmatch()\r\nExecuted Test_override()\r\nExecuted Test_test_alloc_fail()\r\nExecuted Test_test_option_not_set()\r\nExecuted Test_user_is_happy()\r\nExecuted Test_wrong_error_type()\r\nExecuted 26 tests\r\n1 FAILED:\r\nFound errors in Test_assert_equal_typed():\r\nCaught exception in Test_assert_equal_typed(): Vim(call):E484: Can't open file Xerrors @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_assert_equal_typed, line 7\r\nSKIPPED Test_assert_fails_in_timer(): cannot run Vim in a terminal window\r\n",
+    "test.log": "\r\n\r\nFrom test_assert.vim:\r\nFound errors in Test_assert_equal_typed():\r\nCaught exception in Test_assert_equal_typed(): Vim(call):E484: Can't open file Xerrors @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_assert_equal_typed, line 7\r\n"
+  },
+  {
+    "file": "test_backspace_opt.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 4.624,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_backspace_number_value()",
+          "Test_backspace_ctrl_u()",
+          "Test_backspace_option()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_backspace_ctrl_u()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_backspace_ctrl_u()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_backspace_number_value()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_backspace_number_value()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_backspace_option()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_backspace_option()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 3,
+        "skipped": [],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": false,
+    "messages": "\r\n\r\nFrom test_backspace_opt.vim:\r\nExecuted Test_backspace_ctrl_u()\r\nFound swap files: ['./.swp']\r\nExecuted Test_backspace_number_value()\r\nExecuted Test_backspace_option()\r\nExecuted 3 tests\r\n"
+  },
+  {
+    "file": "test_behave.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 1.351,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_behave_error()",
+          "Test_behave_completion()",
+          "Test_behave()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_behave()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_behave()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_behave_completion()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_behave_completion()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_behave_error()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_behave_error()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 3,
+        "skipped": [],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": true,
+    "messages": "\r\n\r\nFrom test_behave.vim:\r\nExecuted Test_behave()\r\nExecuted Test_behave_completion()\r\nExecuted Test_behave_error()\r\nExecuted 3 tests\r\n"
+  },
+  {
+    "file": "test_buffer.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 13.179,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_split_window_in_BufLeave_from_tab_sbuffer()",
+          "Test_buffer_statusmsg()",
+          "Test_buflist_browse()",
+          "Test_sball_with_count()",
+          "Test_bdel_with_confirm()",
+          "Test_buf_pattern_invalid()",
+          "Test_badd_options()",
+          "Test_split_window_in_BufLeave_from_switching_buffer()",
+          "Test_buffer_switch_to_name_with_percent()",
+          "Test_switch_to_previously_viewed_buffer()",
+          "Test_goto_buf_with_confirm()",
+          "Test_bwipe_during_save()",
+          "Test_bdelete_cmd()",
+          "Test_buffer_scheme()",
+          "Test_buffer_switchbuf()",
+          "Test_buffer_edit_altfile()",
+          "Test_buffer_maxmem()",
+          "Test_bnext_bprev_help()",
+          "Test_buffer_sbuf_cleanup()",
+          "Test_bdelete_skip_closing_bufs()",
+          "Test_balt()",
+          "Test_bunload_with_offset()",
+          "Test_load_buf_with_text_locked()",
+          "Test_dialog_changed_keep_modified_on_write_fail()",
+          "Test_bufadd_autocmd_bwipe()",
+          "Test_wipe_other_buffers_in_WinLeave_from_bwipe()",
+          "Test_buflist_alloc_failure()",
+          "Test_buffer_error()",
+          "Test_closed_buffer_still_in_window()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_badd_options()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_badd_options()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_balt()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_balt()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_bdel_with_confirm()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_bdel_with_confirm(): only works on Unix",
+        "test": "Test_bdel_with_confirm()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_bdelete_cmd()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_bdelete_cmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_bdelete_skip_closing_bufs()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_bdelete_skip_closing_bufs()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_bnext_bprev_help()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_bnext_bprev_help()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_buf_pattern_invalid()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_buf_pattern_invalid()",
+        "skipped": false,
+        "errors": [
+          "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_buf_pattern_invalid[5]..SwapExists Autocommands for \"*\"..function HandleSwapExists line 13: Unexpected swap file: .00000000000000000000000000.swp",
+          "Caught exception in Test_buf_pattern_invalid(): Vim(vsplit):E303: Unable to open swap file for \"00000000000000000000000000\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_buf_pattern_invalid, line 5"
+        ],
+        "event": "end"
+      },
+      {
+        "test": "Test_bufadd_autocmd_bwipe()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_bufadd_autocmd_bwipe()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_buffer_edit_altfile()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_buffer_edit_altfile()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_buffer_error()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_buffer_error()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_buffer_maxmem()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_buffer_maxmem()",
+        "skipped": false,
+        "errors": [
+          "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_buffer_maxmem[8]..SwapExists Autocommands for \"*\"..function HandleSwapExists line 13: Unexpected swap file: .test_eval_stuff.vim.swp",
+          "Caught exception in Test_buffer_maxmem(): Vim(edit):E303: Unable to open swap file for \"test_eval_stuff.vim\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_buffer_maxmem, line 8"
+        ],
+        "event": "end"
+      },
+      {
+        "test": "Test_buffer_sbuf_cleanup()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_buffer_sbuf_cleanup()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_buffer_scheme()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_buffer_scheme(): only works on MS-Windows",
+        "test": "Test_buffer_scheme()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_buffer_statusmsg()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_buffer_statusmsg()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_buffer_switch_to_name_with_percent()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_buffer_switch_to_name_with_percent(): only works on MS-Windows",
+        "test": "Test_buffer_switch_to_name_with_percent()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_buffer_switchbuf()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_buffer_switchbuf()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_buflist_alloc_failure()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_buflist_alloc_failure()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_buflist_browse()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_buflist_browse()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_bunload_with_offset()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_bunload_with_offset()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_bwipe_during_save()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_bwipe_during_save()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_closed_buffer_still_in_window()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_closed_buffer_still_in_window()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_dialog_changed_keep_modified_on_write_fail()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_dialog_changed_keep_modified_on_write_fail(): only works on Unix",
+        "test": "Test_dialog_changed_keep_modified_on_write_fail()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_goto_buf_with_confirm()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_goto_buf_with_confirm(): only works on Unix",
+        "test": "Test_goto_buf_with_confirm()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_load_buf_with_text_locked()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_load_buf_with_text_locked()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_sball_with_count()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_sball_with_count()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_split_window_in_BufLeave_from_switching_buffer()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_split_window_in_BufLeave_from_switching_buffer()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_split_window_in_BufLeave_from_tab_sbuffer()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_split_window_in_BufLeave_from_tab_sbuffer()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_switch_to_previously_viewed_buffer()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_switch_to_previously_viewed_buffer()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_wipe_other_buffers_in_WinLeave_from_bwipe()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_wipe_other_buffers_in_WinLeave_from_bwipe()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 2,
+        "pending_errors": [],
+        "done": 29,
+        "skipped": [
+          "SKIPPED Test_bdel_with_confirm(): only works on Unix",
+          "SKIPPED Test_buffer_scheme(): only works on MS-Windows",
+          "SKIPPED Test_buffer_switch_to_name_with_percent(): only works on MS-Windows",
+          "SKIPPED Test_dialog_changed_keep_modified_on_write_fail(): only works on Unix",
+          "SKIPPED Test_goto_buf_with_confirm(): only works on Unix"
+        ],
+        "errors": [
+          "Found errors in Test_buf_pattern_invalid():",
+          "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_buf_pattern_invalid[5]..SwapExists Autocommands for \"*\"..function HandleSwapExists line 13: Unexpected swap file: .00000000000000000000000000.swp",
+          "Caught exception in Test_buf_pattern_invalid(): Vim(vsplit):E303: Unable to open swap file for \"00000000000000000000000000\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_buf_pattern_invalid, line 5",
+          "Found errors in Test_buffer_maxmem():",
+          "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_buffer_maxmem[8]..SwapExists Autocommands for \"*\"..function HandleSwapExists line 13: Unexpected swap file: .test_eval_stuff.vim.swp",
+          "Caught exception in Test_buffer_maxmem(): Vim(edit):E303: Unable to open swap file for \"test_eval_stuff.vim\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_buffer_maxmem, line 8"
+        ],
+        "event": "finish"
+      }
+    ],
+    "res": false,
+    "messages": "\r\n\r\nFrom test_buffer.vim:\r\nExecuted Test_badd_options()\r\nExecuted Test_balt()\r\n    Skipped\r\nExecuted Test_bdel_with_confirm()\r\nExecuted Test_bdelete_cmd()\r\nExecuted Test_bdelete_skip_closing_bufs()\r\nExecuted Test_bnext_bprev_help()\r\nExecuted Test_buf_pattern_invalid()\r\nExecuted Test_bufadd_autocmd_bwipe()\r\nExecuted Test_buffer_edit_altfile()\r\nExecuted Test_buffer_error()\r\nExecuted Test_buffer_maxmem()\r\nExecuted Test_buffer_sbuf_cleanup()\r\n    Skipped\r\nExecuted Test_buffer_scheme()\r\nExecuted Test_buffer_statusmsg()\r\n    Skipped\r\nExecuted Test_buffer_switch_to_name_with_percent()\r\nExecuted Test_buffer_switchbuf()\r\nExecuted Test_buflist_alloc_failure()\r\nExecuted Test_buflist_browse()\r\nExecuted Test_bunload_with_offset()\r\nExecuted Test_bwipe_during_save()\r\nExecuted Test_closed_buffer_still_in_window()\r\n    Skipped\r\nExecuted Test_dialog_changed_keep_modified_on_write_fail()\r\n    Skipped\r\nExecuted Test_goto_buf_with_confirm()\r\nExecuted Test_load_buf_with_text_locked()\r\nExecuted Test_sball_with_count()\r\nExecuted Test_split_window_in_BufLeave_from_switching_buffer()\r\nExecuted Test_split_window_in_BufLeave_from_tab_sbuffer()\r\nExecuted Test_switch_to_previously_viewed_buffer()\r\nExecuted Test_wipe_other_buffers_in_WinLeave_from_bwipe()\r\nExecuted 29 tests\r\n2 FAILED:\r\nFound errors in Test_buf_pattern_invalid():\r\ncommand line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_buf_pattern_invalid[5]..SwapExists Autocommands for \"*\"..function HandleSwapExists line 13: Unexpected swap file: .00000000000000000000000000.swp\r\nCaught exception in Test_buf_pattern_invalid(): Vim(vsplit):E303: Unable to open swap file for \"00000000000000000000000000\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_buf_pattern_invalid, line 5\r\nFound errors in Test_buffer_maxmem():\r\ncommand line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_buffer_maxmem[8]..SwapExists Autocommands for \"*\"..function HandleSwapExists line 13: Unexpected swap file: .test_eval_stuff.vim.swp\r\nCaught exception in Test_buffer_maxmem(): Vim(edit):E303: Unable to open swap file for \"test_eval_stuff.vim\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_buffer_maxmem, line 8\r\nSKIPPED Test_bdel_with_confirm(): only works on Unix\r\nSKIPPED Test_buffer_scheme(): only works on MS-Windows\r\nSKIPPED Test_buffer_switch_to_name_with_percent(): only works on MS-Windows\r\nSKIPPED Test_dialog_changed_keep_modified_on_write_fail(): only works on Unix\r\nSKIPPED Test_goto_buf_with_confirm(): only works on Unix\r\n",
+    "test.log": "\r\n\r\nFrom test_buffer.vim:\r\nFound errors in Test_buf_pattern_invalid():\r\ncommand line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_buf_pattern_invalid[5]..SwapExists Autocommands for \"*\"..function HandleSwapExists line 13: Unexpected swap file: .00000000000000000000000000.swp\r\nCaught exception in Test_buf_pattern_invalid(): Vim(vsplit):E303: Unable to open swap file for \"00000000000000000000000000\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_buf_pattern_invalid, line 5\r\nFound errors in Test_buffer_maxmem():\r\ncommand line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_buffer_maxmem[8]..SwapExists Autocommands for \"*\"..function HandleSwapExists line 13: Unexpected swap file: .test_eval_stuff.vim.swp\r\nCaught exception in Test_buffer_maxmem(): Vim(edit):E303: Unable to open swap file for \"test_eval_stuff.vim\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_buffer_maxmem, line 8\r\n"
+  },
+  {
+    "file": "test_cdo.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 4.919,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_cdo()",
+          "Test_ldo()",
+          "Test_cdo_print()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_cdo()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_cdo()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_cdo_print()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_cdo_print()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_ldo()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_ldo()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 3,
+        "skipped": [],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": true,
+    "messages": "\r\n\r\nFrom test_cdo.vim:\r\nExecuted Test_cdo()\r\nExecuted Test_cdo_print()\r\nExecuted Test_ldo()\r\nExecuted 3 tests\r\n"
+  },
+  {
+    "file": "test_charsearch.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 4.668,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_charsearch_hkmap()",
+          "Test_charsearch_composing_char()",
+          "Test_csearch_virtualedit()",
+          "Test_charsearch()",
+          "Test_charsearch_latin1()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_charsearch()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_charsearch()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_charsearch_composing_char()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_charsearch_composing_char()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_charsearch_hkmap()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_charsearch_hkmap()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_charsearch_latin1()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_charsearch_latin1()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_csearch_virtualedit()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_csearch_virtualedit()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 5,
+        "skipped": [],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": false,
+    "messages": "\r\n\r\nFrom test_charsearch.vim:\r\nExecuted Test_charsearch()\r\nExecuted Test_charsearch_composing_char()\r\nExecuted Test_charsearch_hkmap()\r\nExecuted Test_charsearch_latin1()\r\nExecuted Test_csearch_virtualedit()\r\nExecuted 5 tests\r\n"
+  },
+  {
+    "file": "test_cjk_linebreak.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 6.615,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_cjk_linebreak_after_rigorous()",
+          "Test_cjk_linebreak_join_punct()",
+          "Test_cjk_linebreak_before()",
+          "Test_cjk_linebreak_after()",
+          "Test_cjk_linebreak_nobetween()",
+          "Test_cjk_linebreak_before_rigorous()",
+          "Test_cjk_linebreak_nobetween_rigorous()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_cjk_linebreak_after()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_cjk_linebreak_after()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_cjk_linebreak_after_rigorous()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_cjk_linebreak_after_rigorous()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_cjk_linebreak_before()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_cjk_linebreak_before()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_cjk_linebreak_before_rigorous()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_cjk_linebreak_before_rigorous()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_cjk_linebreak_join_punct()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_cjk_linebreak_join_punct()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_cjk_linebreak_nobetween()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_cjk_linebreak_nobetween()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_cjk_linebreak_nobetween_rigorous()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_cjk_linebreak_nobetween_rigorous()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 7,
+        "skipped": [],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": false,
+    "messages": "\r\n\r\nFrom test_cjk_linebreak.vim:\r\nExecuted Test_cjk_linebreak_after()\r\nExecuted Test_cjk_linebreak_after_rigorous()\r\nExecuted Test_cjk_linebreak_before()\r\nExecuted Test_cjk_linebreak_before_rigorous()\r\nExecuted Test_cjk_linebreak_join_punct()\r\nExecuted Test_cjk_linebreak_nobetween()\r\nExecuted Test_cjk_linebreak_nobetween_rigorous()\r\nExecuted 7 tests\r\n"
+  },
+  {
+    "file": "test_cmd_lists.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 10.651,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_cmd_lists()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_cmd_lists()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_cmd_lists()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 1,
+        "skipped": [],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": false,
+    "messages": "\r\n\r\nFrom test_cmd_lists.vim:\r\nExecuted Test_cmd_lists()\r\nExecuted 1 test\r\n"
+  },
+  {
+    "file": "test_command_count.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 6.163,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_command_count_0()",
+          "Test_command_count_1()",
+          "Test_command_count_3()",
+          "Test_command_count_4()",
+          "Test_command_count_2()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_command_count_0()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_command_count_0()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_command_count_1()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_command_count_1()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_command_count_2()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_command_count_2()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_command_count_3()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_command_count_3()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_command_count_4()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_command_count_4()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 5,
+        "skipped": [],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": false,
+    "messages": "\r\n\r\nFrom test_command_count.vim:\r\nExecuted Test_command_count_0()\r\nExecuted Test_command_count_1()\r\nExecuted Test_command_count_2()\r\nExecuted Test_command_count_3()\r\nExecuted Test_command_count_4()\r\nExecuted 5 tests\r\n"
+  },
+  {
+    "file": "test_conceal.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 5.094,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_conceal_wrapped_cursorline_wincolor_rightleft()",
+          "Test_conceal_linebreak()",
+          "Test_conceal_double_width_wrap()",
+          "Test_conceal_with_cursorline()",
+          "Test_conceal_two_windows()",
+          "Test_conceal_virtualedit_after_eol()",
+          "Test_conceal_double_width()",
+          "Test_conceal_virtualedit_after_eol_rightleft()",
+          "Test_conceal_wrapped_cursorline_wincolor()",
+          "Test_conceal_resize_term()",
+          "Test_conceal_eol()",
+          "Test_conceal_with_cursorcolumn()",
+          "Test_conceal_cursor_pos()",
+          "Test_conceal_mouse_click()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_conceal_cursor_pos()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_conceal_cursor_pos()",
+        "skipped": false,
+        "errors": [
+          "Caught exception in Test_conceal_cursor_pos(): Vim(call):E482: Can't create file XTest_conceal_curpos @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_conceal_cursor_pos, line 82"
+        ],
+        "event": "end"
+      },
+      {
+        "test": "Test_conceal_double_width()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_conceal_double_width(): cannot make screendumps",
+        "test": "Test_conceal_double_width()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_conceal_double_width_wrap()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_conceal_double_width_wrap(): cannot make screendumps",
+        "test": "Test_conceal_double_width_wrap()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_conceal_eol()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_conceal_eol()",
+        "skipped": false,
+        "errors": [
+          "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_conceal_eol line 17: Expected not equal to 2"
+        ],
+        "event": "end"
+      },
+      {
+        "test": "Test_conceal_linebreak()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_conceal_linebreak(): cannot make screendumps",
+        "test": "Test_conceal_linebreak()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_conceal_mouse_click()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_conceal_mouse_click()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_conceal_resize_term()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_conceal_resize_term(): cannot make screendumps",
+        "test": "Test_conceal_resize_term()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_conceal_two_windows()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_conceal_two_windows(): cannot make screendumps",
+        "test": "Test_conceal_two_windows()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_conceal_virtualedit_after_eol()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_conceal_virtualedit_after_eol(): cannot make screendumps",
+        "test": "Test_conceal_virtualedit_after_eol()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_conceal_virtualedit_after_eol_rightleft()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_conceal_virtualedit_after_eol_rightleft(): rightleft feature missing",
+        "test": "Test_conceal_virtualedit_after_eol_rightleft()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_conceal_with_cursorcolumn()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_conceal_with_cursorcolumn(): cannot make screendumps",
+        "test": "Test_conceal_with_cursorcolumn()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_conceal_with_cursorline()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_conceal_with_cursorline(): cannot make screendumps",
+        "test": "Test_conceal_with_cursorline()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_conceal_wrapped_cursorline_wincolor()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_conceal_wrapped_cursorline_wincolor(): cannot make screendumps",
+        "test": "Test_conceal_wrapped_cursorline_wincolor()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_conceal_wrapped_cursorline_wincolor_rightleft()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_conceal_wrapped_cursorline_wincolor_rightleft(): rightleft feature missing",
+        "test": "Test_conceal_wrapped_cursorline_wincolor_rightleft()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 2,
+        "pending_errors": [],
+        "done": 14,
+        "skipped": [
+          "SKIPPED Test_conceal_double_width(): cannot make screendumps",
+          "SKIPPED Test_conceal_double_width_wrap(): cannot make screendumps",
+          "SKIPPED Test_conceal_linebreak(): cannot make screendumps",
+          "SKIPPED Test_conceal_resize_term(): cannot make screendumps",
+          "SKIPPED Test_conceal_two_windows(): cannot make screendumps",
+          "SKIPPED Test_conceal_virtualedit_after_eol(): cannot make screendumps",
+          "SKIPPED Test_conceal_virtualedit_after_eol_rightleft(): rightleft feature missing",
+          "SKIPPED Test_conceal_with_cursorcolumn(): cannot make screendumps",
+          "SKIPPED Test_conceal_with_cursorline(): cannot make screendumps",
+          "SKIPPED Test_conceal_wrapped_cursorline_wincolor(): cannot make screendumps",
+          "SKIPPED Test_conceal_wrapped_cursorline_wincolor_rightleft(): rightleft feature missing"
+        ],
+        "errors": [
+          "Found errors in Test_conceal_cursor_pos():",
+          "Caught exception in Test_conceal_cursor_pos(): Vim(call):E482: Can't create file XTest_conceal_curpos @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_conceal_cursor_pos, line 82",
+          "Found errors in Test_conceal_eol():",
+          "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_conceal_eol line 17: Expected not equal to 2"
+        ],
+        "event": "finish"
+      }
+    ],
+    "res": false,
+    "messages": "\r\n\r\nFrom test_conceal.vim:\r\nExecuted Test_conceal_cursor_pos()\r\n    Skipped\r\nExecuted Test_conceal_double_width()\r\n    Skipped\r\nExecuted Test_conceal_double_width_wrap()\r\nExecuted Test_conceal_eol()\r\n    Skipped\r\nExecuted Test_conceal_linebreak()\r\nExecuted Test_conceal_mouse_click()\r\n    Skipped\r\nExecuted Test_conceal_resize_term()\r\n    Skipped\r\nExecuted Test_conceal_two_windows()\r\n    Skipped\r\nExecuted Test_conceal_virtualedit_after_eol()\r\n    Skipped\r\nExecuted Test_conceal_virtualedit_after_eol_rightleft()\r\n    Skipped\r\nExecuted Test_conceal_with_cursorcolumn()\r\n    Skipped\r\nExecuted Test_conceal_with_cursorline()\r\n    Skipped\r\nExecuted Test_conceal_wrapped_cursorline_wincolor()\r\n    Skipped\r\nExecuted Test_conceal_wrapped_cursorline_wincolor_rightleft()\r\nExecuted 14 tests\r\n2 FAILED:\r\nFound errors in Test_conceal_cursor_pos():\r\nCaught exception in Test_conceal_cursor_pos(): Vim(call):E482: Can't create file XTest_conceal_curpos @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_conceal_cursor_pos, line 82\r\nFound errors in Test_conceal_eol():\r\ncommand line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_conceal_eol line 17: Expected not equal to 2\r\nSKIPPED Test_conceal_double_width(): cannot make screendumps\r\nSKIPPED Test_conceal_double_width_wrap(): cannot make screendumps\r\nSKIPPED Test_conceal_linebreak(): cannot make screendumps\r\nSKIPPED Test_conceal_resize_term(): cannot make screendumps\r\nSKIPPED Test_conceal_two_windows(): cannot make screendumps\r\nSKIPPED Test_conceal_virtualedit_after_eol(): cannot make screendumps\r\nSKIPPED Test_conceal_virtualedit_after_eol_rightleft(): rightleft feature missing\r\nSKIPPED Test_conceal_with_cursorcolumn(): cannot make screendumps\r\nSKIPPED Test_conceal_with_cursorline(): cannot make screendumps\r\nSKIPPED Test_conceal_wrapped_cursorline_wincolor(): cannot make screendumps\r\nSKIPPED Test_conceal_wrapped_cursorline_wincolor_rightleft(): rightleft feature missing\r\n",
+    "test.log": "\r\n\r\nFrom test_conceal.vim:\r\nFound errors in Test_conceal_cursor_pos():\r\nCaught exception in Test_conceal_cursor_pos(): Vim(call):E482: Can't create file XTest_conceal_curpos @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_conceal_cursor_pos, line 82\r\nFound errors in Test_conceal_eol():\r\ncommand line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_conceal_eol line 17: Expected not equal to 2\r\n"
+  },
+  {
+    "file": "test_crypt.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 66.177,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_uncrypt_zip()",
+          "Test_uncrypt_xchacha20v2()",
+          "Test_uncrypt_unknown_method()",
+          "Test_uncrypt_blowfish2a()",
+          "Test_head_only_4()",
+          "Test_crypt_blowfish2()",
+          "Test_uncrypt_empty()",
+          "Test_crypt_sodium()",
+          "Test_uncrypt_xchacha20_3_persistent_undo()",
+          "Test_crypt_key_mismatch()",
+          "Test_crypt_sodium_v2()",
+          "Test_uncrypt_blowfish()",
+          "Test_uncrypt_xchacha20v2_custom()",
+          "Test_crypt_sodium_v2_startup()",
+          "Test_crypt_off_by_one()",
+          "Test_head_only_2()",
+          "Test_crypt_set_key_changes_buffer()",
+          "Test_crypt_set_key_segfault()",
+          "Test_crypt_blowfish()",
+          "Test_encrypt_xchacha20_missing()",
+          "Test_uncrypt_blowfish2()",
+          "Test_uncrypt_xchacha20_2()",
+          "Test_crypt_set_key_disallow_append_subtract()",
+          "Test_uncrypt_xchacha20_invalid()",
+          "Test_uncrypt_xchacha20v2_2()",
+          "Test_head_only_3()",
+          "Test_uncrypt_xchacha20()",
+          "Test_crypt_sodium_short_body()",
+          "Test_crypt_zip()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_crypt_blowfish()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_crypt_blowfish()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_crypt_blowfish2()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_crypt_blowfish2()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_crypt_key_mismatch()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_crypt_key_mismatch()",
+        "skipped": false,
+        "errors": [
+          "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_crypt_key_mismatch[3]..SwapExists Autocommands for \"*\"..function HandleSwapExists line 13: Unexpected swap file: .Xtest_mismatch.txt.swp",
+          "Caught exception in Test_crypt_key_mismatch(): Vim(split):E303: Unable to open swap file for \"Xtest_mismatch.txt\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_crypt_key_mismatch, line 3"
+        ],
+        "event": "end"
+      },
+      {
+        "test": "Test_crypt_off_by_one()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_crypt_off_by_one(): sodium feature missing",
+        "test": "Test_crypt_off_by_one()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_crypt_set_key_changes_buffer()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_crypt_set_key_changes_buffer()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_crypt_set_key_disallow_append_subtract()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_crypt_set_key_disallow_append_subtract()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_crypt_set_key_segfault()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_crypt_set_key_segfault(): sodium feature missing",
+        "test": "Test_crypt_set_key_segfault()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_crypt_sodium()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_crypt_sodium(): sodium feature missing",
+        "test": "Test_crypt_sodium()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_crypt_sodium_short_body()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_crypt_sodium_short_body(): sodium feature missing",
+        "test": "Test_crypt_sodium_short_body()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_crypt_sodium_v2()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_crypt_sodium_v2(): sodium feature missing",
+        "test": "Test_crypt_sodium_v2()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_crypt_sodium_v2_startup()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_crypt_sodium_v2_startup(): sodium feature missing",
+        "test": "Test_crypt_sodium_v2_startup()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_crypt_zip()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_crypt_zip()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_encrypt_xchacha20_missing()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_encrypt_xchacha20_missing()",
+        "skipped": false,
+        "errors": [
+          "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_encrypt_xchacha20_missing[4]..SwapExists Autocommands for \"*\"..function HandleSwapExists line 13: Unexpected swap file: .Xcrypt_sodium_undo.txt.swp",
+          "Caught exception in Test_encrypt_xchacha20_missing(): Vim(split):E303: Unable to open swap file for \"Xcrypt_sodium_undo.txt\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_encrypt_xchacha20_missing, line 4"
+        ],
+        "event": "end"
+      },
+      {
+        "test": "Test_head_only_2()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_head_only_2()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_head_only_3()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_head_only_3()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_head_only_4()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_head_only_4(): sodium feature missing",
+        "test": "Test_head_only_4()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_uncrypt_blowfish()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_uncrypt_blowfish()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_uncrypt_blowfish2()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_uncrypt_blowfish2()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_uncrypt_blowfish2a()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_uncrypt_blowfish2a()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_uncrypt_empty()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_uncrypt_empty(): sodium feature missing",
+        "test": "Test_uncrypt_empty()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_uncrypt_unknown_method()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_uncrypt_unknown_method()",
+        "skipped": false,
+        "errors": [
+          "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_uncrypt_unknown_method[1]..SwapExists Autocommands for \"*\"..function HandleSwapExists line 13: Unexpected swap file: .Xuncrypt_unknown.txt.swp",
+          "Caught exception in Test_uncrypt_unknown_method(): Vim(split):E303: Unable to open swap file for \"Xuncrypt_unknown.txt\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_uncrypt_unknown_method, line 1"
+        ],
+        "event": "end"
+      },
+      {
+        "test": "Test_uncrypt_xchacha20()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_uncrypt_xchacha20(): sodium feature missing",
+        "test": "Test_uncrypt_xchacha20()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_uncrypt_xchacha20_2()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_uncrypt_xchacha20_2(): sodium feature missing",
+        "test": "Test_uncrypt_xchacha20_2()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_uncrypt_xchacha20_3_persistent_undo()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_uncrypt_xchacha20_3_persistent_undo(): sodium feature missing",
+        "test": "Test_uncrypt_xchacha20_3_persistent_undo()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_uncrypt_xchacha20_invalid()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_uncrypt_xchacha20_invalid(): sodium feature missing",
+        "test": "Test_uncrypt_xchacha20_invalid()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_uncrypt_xchacha20v2()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_uncrypt_xchacha20v2(): sodium feature missing",
+        "test": "Test_uncrypt_xchacha20v2()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_uncrypt_xchacha20v2_2()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_uncrypt_xchacha20v2_2(): sodium feature missing",
+        "test": "Test_uncrypt_xchacha20v2_2()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_uncrypt_xchacha20v2_custom()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_uncrypt_xchacha20v2_custom(): sodium feature missing",
+        "test": "Test_uncrypt_xchacha20v2_custom()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_uncrypt_zip()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_uncrypt_zip()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 3,
+        "pending_errors": [],
+        "done": 29,
+        "skipped": [
+          "SKIPPED Test_crypt_off_by_one(): sodium feature missing",
+          "SKIPPED Test_crypt_set_key_segfault(): sodium feature missing",
+          "SKIPPED Test_crypt_sodium(): sodium feature missing",
+          "SKIPPED Test_crypt_sodium_short_body(): sodium feature missing",
+          "SKIPPED Test_crypt_sodium_v2(): sodium feature missing",
+          "SKIPPED Test_crypt_sodium_v2_startup(): sodium feature missing",
+          "SKIPPED Test_head_only_4(): sodium feature missing",
+          "SKIPPED Test_uncrypt_empty(): sodium feature missing",
+          "SKIPPED Test_uncrypt_xchacha20(): sodium feature missing",
+          "SKIPPED Test_uncrypt_xchacha20_2(): sodium feature missing",
+          "SKIPPED Test_uncrypt_xchacha20_3_persistent_undo(): sodium feature missing",
+          "SKIPPED Test_uncrypt_xchacha20_invalid(): sodium feature missing",
+          "SKIPPED Test_uncrypt_xchacha20v2(): sodium feature missing",
+          "SKIPPED Test_uncrypt_xchacha20v2_2(): sodium feature missing",
+          "SKIPPED Test_uncrypt_xchacha20v2_custom(): sodium feature missing"
+        ],
+        "errors": [
+          "Found errors in Test_crypt_key_mismatch():",
+          "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_crypt_key_mismatch[3]..SwapExists Autocommands for \"*\"..function HandleSwapExists line 13: Unexpected swap file: .Xtest_mismatch.txt.swp",
+          "Caught exception in Test_crypt_key_mismatch(): Vim(split):E303: Unable to open swap file for \"Xtest_mismatch.txt\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_crypt_key_mismatch, line 3",
+          "Found errors in Test_encrypt_xchacha20_missing():",
+          "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_encrypt_xchacha20_missing[4]..SwapExists Autocommands for \"*\"..function HandleSwapExists line 13: Unexpected swap file: .Xcrypt_sodium_undo.txt.swp",
+          "Caught exception in Test_encrypt_xchacha20_missing(): Vim(split):E303: Unable to open swap file for \"Xcrypt_sodium_undo.txt\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_encrypt_xchacha20_missing, line 4",
+          "Found errors in Test_uncrypt_unknown_method():",
+          "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_uncrypt_unknown_method[1]..SwapExists Autocommands for \"*\"..function HandleSwapExists line 13: Unexpected swap file: .Xuncrypt_unknown.txt.swp",
+          "Caught exception in Test_uncrypt_unknown_method(): Vim(split):E303: Unable to open swap file for \"Xuncrypt_unknown.txt\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_uncrypt_unknown_method, line 1"
+        ],
+        "event": "finish"
+      }
+    ],
+    "res": false,
+    "messages": "\r\n\r\nFrom test_crypt.vim:\r\nExecuted Test_crypt_blowfish()\r\nExecuted Test_crypt_blowfish2()\r\nExecuted Test_crypt_key_mismatch()\r\n    Skipped\r\nExecuted Test_crypt_off_by_one()\r\nExecuted Test_crypt_set_key_changes_buffer()\r\nExecuted Test_crypt_set_key_disallow_append_subtract()\r\n    Skipped\r\nExecuted Test_crypt_set_key_segfault()\r\n    Skipped\r\nExecuted Test_crypt_sodium()\r\n    Skipped\r\nExecuted Test_crypt_sodium_short_body()\r\n    Skipped\r\nExecuted Test_crypt_sodium_v2()\r\n    Skipped\r\nExecuted Test_crypt_sodium_v2_startup()\r\nExecuted Test_crypt_zip()\r\nExecuted Test_encrypt_xchacha20_missing()\r\nExecuted Test_head_only_2()\r\nExecuted Test_head_only_3()\r\n    Skipped\r\nExecuted Test_head_only_4()\r\nExecuted Test_uncrypt_blowfish()\r\nExecuted Test_uncrypt_blowfish2()\r\nExecuted Test_uncrypt_blowfish2a()\r\n    Skipped\r\nExecuted Test_uncrypt_empty()\r\nExecuted Test_uncrypt_unknown_method()\r\n    Skipped\r\nExecuted Test_uncrypt_xchacha20()\r\n    Skipped\r\nExecuted Test_uncrypt_xchacha20_2()\r\n    Skipped\r\nExecuted Test_uncrypt_xchacha20_3_persistent_undo()\r\n    Skipped\r\nExecuted Test_uncrypt_xchacha20_invalid()\r\n    Skipped\r\nExecuted Test_uncrypt_xchacha20v2()\r\n    Skipped\r\nExecuted Test_uncrypt_xchacha20v2_2()\r\n    Skipped\r\nExecuted Test_uncrypt_xchacha20v2_custom()\r\nExecuted Test_uncrypt_zip()\r\nExecuted 29 tests\r\n3 FAILED:\r\nFound errors in Test_crypt_key_mismatch():\r\ncommand line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_crypt_key_mismatch[3]..SwapExists Autocommands for \"*\"..function HandleSwapExists line 13: Unexpected swap file: .Xtest_mismatch.txt.swp\r\nCaught exception in Test_crypt_key_mismatch(): Vim(split):E303: Unable to open swap file for \"Xtest_mismatch.txt\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_crypt_key_mismatch, line 3\r\nFound errors in Test_encrypt_xchacha20_missing():\r\ncommand line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_encrypt_xchacha20_missing[4]..SwapExists Autocommands for \"*\"..function HandleSwapExists line 13: Unexpected swap file: .Xcrypt_sodium_undo.txt.swp\r\nCaught exception in Test_encrypt_xchacha20_missing(): Vim(split):E303: Unable to open swap file for \"Xcrypt_sodium_undo.txt\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_encrypt_xchacha20_missing, line 4\r\nFound errors in Test_uncrypt_unknown_method():\r\ncommand line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_uncrypt_unknown_method[1]..SwapExists Autocommands for \"*\"..function HandleSwapExists line 13: Unexpected swap file: .Xuncrypt_unknown.txt.swp\r\nCaught exception in Test_uncrypt_unknown_method(): Vim(split):E303: Unable to open swap file for \"Xuncrypt_unknown.txt\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_uncrypt_unknown_method, line 1\r\nSKIPPED Test_crypt_off_by_one(): sodium feature missing\r\nSKIPPED Test_crypt_set_key_segfault(): sodium feature missing\r\nSKIPPED Test_crypt_sodium(): sodium feature missing\r\nSKIPPED Test_crypt_sodium_short_body(): sodium feature missing\r\nSKIPPED Test_crypt_sodium_v2(): sodium feature missing\r\nSKIPPED Test_crypt_sodium_v2_startup(): sodium feature missing\r\nSKIPPED Test_head_only_4(): sodium feature missing\r\nSKIPPED Test_uncrypt_empty(): sodium feature missing\r\nSKIPPED Test_uncrypt_xchacha20(): sodium feature missing\r\nSKIPPED Test_uncrypt_xchacha20_2(): sodium feature missing\r\nSKIPPED Test_uncrypt_xchacha20_3_persistent_undo(): sodium feature missing\r\nSKIPPED Test_uncrypt_xchacha20_invalid(): sodium feature missing\r\nSKIPPED Test_uncrypt_xchacha20v2(): sodium feature missing\r\nSKIPPED Test_uncrypt_xchacha20v2_2(): sodium feature missing\r\nSKIPPED Test_uncrypt_xchacha20v2_custom(): sodium feature missing\r\n",
+    "test.log": "\r\n\r\nFrom test_crypt.vim:\r\nFound errors in Test_crypt_key_mismatch():\r\ncommand line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_crypt_key_mismatch[3]..SwapExists Autocommands for \"*\"..function HandleSwapExists line 13: Unexpected swap file: .Xtest_mismatch.txt.swp\r\nCaught exception in Test_crypt_key_mismatch(): Vim(split):E303: Unable to open swap file for \"Xtest_mismatch.txt\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_crypt_key_mismatch, line 3\r\nFound errors in Test_encrypt_xchacha20_missing():\r\ncommand line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_encrypt_xchacha20_missing[4]..SwapExists Autocommands for \"*\"..function HandleSwapExists line 13: Unexpected swap file: .Xcrypt_sodium_undo.txt.swp\r\nCaught exception in Test_encrypt_xchacha20_missing(): Vim(split):E303: Unable to open swap file for \"Xcrypt_sodium_undo.txt\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_encrypt_xchacha20_missing, line 4\r\nFound errors in Test_uncrypt_unknown_method():\r\ncommand line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_uncrypt_unknown_method[1]..SwapExists Autocommands for \"*\"..function HandleSwapExists line 13: Unexpected swap file: .Xuncrypt_unknown.txt.swp\r\nCaught exception in Test_uncrypt_unknown_method(): Vim(split):E303: Unable to open swap file for \"Xuncrypt_unknown.txt\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_uncrypt_unknown_method, line 1\r\n"
+  },
+  {
+    "file": "test_curswant.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 1.244,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_curswant()",
+          "Test_normal_gm()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_curswant()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_curswant()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_normal_gm()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_normal_gm(): cannot run Vim in a terminal window",
+        "test": "Test_normal_gm()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 2,
+        "skipped": [
+          "SKIPPED Test_normal_gm(): cannot run Vim in a terminal window"
+        ],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": true,
+    "messages": "\r\n\r\nFrom test_curswant.vim:\r\nExecuted Test_curswant()\r\n    Skipped\r\nExecuted Test_normal_gm()\r\nExecuted 2 tests\r\nSKIPPED Test_normal_gm(): cannot run Vim in a terminal window\r\n"
+  },
+  {
+    "file": "test_digraph.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 9.795,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_digraphs_option()",
+          "Test_loadkeymap_error()",
+          "Test_digraph_cmndline()",
+          "Test_digraphs_output()",
+          "Test_entering_digraph()",
+          "Test_digraph_get_function_encode()",
+          "Test_digraph_getlist_function()",
+          "Test_digraph_setlist_function()",
+          "Test_digraph_get_function()",
+          "Test_digraph_set_function()",
+          "Test_show_digraph()",
+          "Test_loadkeymap()",
+          "Test_digraph_angle_bracket_patch()",
+          "Test_loadkeymap_skipped()",
+          "Test_show_digraph_cp1251()",
+          "Test_digraphs()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_digraph_angle_bracket_patch()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_digraph_angle_bracket_patch()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_digraph_cmndline()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_digraph_cmndline()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_digraph_get_function()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_digraph_get_function()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_digraph_get_function_encode()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_digraph_get_function_encode(): iconv feature missing",
+        "test": "Test_digraph_get_function_encode()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_digraph_getlist_function()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_digraph_getlist_function()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_digraph_set_function()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_digraph_set_function()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_digraph_setlist_function()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_digraph_setlist_function()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_digraphs()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_digraphs()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_digraphs_option()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_digraphs_option()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_digraphs_output()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_digraphs_output()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_entering_digraph()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_entering_digraph(): cannot run Vim in a terminal window",
+        "test": "Test_entering_digraph()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_loadkeymap()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_loadkeymap(): keymap feature missing",
+        "test": "Test_loadkeymap()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_loadkeymap_error()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_loadkeymap_error(): keymap feature missing",
+        "test": "Test_loadkeymap_error()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_loadkeymap_skipped()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_loadkeymap_skipped(): keymap feature missing",
+        "test": "Test_loadkeymap_skipped()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_show_digraph()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_show_digraph()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_show_digraph_cp1251()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_show_digraph_cp1251()",
+        "skipped": false,
+        "errors": [
+          "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_show_digraph_cp1251 line 4: Expected '\\n<�>  <|z>  <M-z>  250,  Hex fa,  Oct 372, Digr =''' but got '\\n<''>  39,  Hex 27,  Octal 047'"
+        ],
+        "event": "end"
+      },
+      {
+        "fail": 1,
+        "pending_errors": [],
+        "done": 16,
+        "skipped": [
+          "SKIPPED Test_digraph_get_function_encode(): iconv feature missing",
+          "SKIPPED Test_entering_digraph(): cannot run Vim in a terminal window",
+          "SKIPPED Test_loadkeymap(): keymap feature missing",
+          "SKIPPED Test_loadkeymap_error(): keymap feature missing",
+          "SKIPPED Test_loadkeymap_skipped(): keymap feature missing"
+        ],
+        "errors": [
+          "Found errors in Test_show_digraph_cp1251():",
+          "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_show_digraph_cp1251 line 4: Expected '\\n<�>  <|z>  <M-z>  250,  Hex fa,  Oct 372, Digr =''' but got '\\n<''>  39,  Hex 27,  Octal 047'"
+        ],
+        "event": "finish"
+      }
+    ],
+    "res": false,
+    "messages": "\r\n\r\nFrom test_digraph.vim:\r\nExecuted Test_digraph_angle_bracket_patch()\r\nExecuted Test_digraph_cmndline()\r\nExecuted Test_digraph_get_function()\r\n    Skipped\r\nExecuted Test_digraph_get_function_encode()\r\nExecuted Test_digraph_getlist_function()\r\nExecuted Test_digraph_set_function()\r\nExecuted Test_digraph_setlist_function()\r\nExecuted Test_digraphs()\r\nExecuted Test_digraphs_option()\r\nExecuted Test_digraphs_output()\r\n    Skipped\r\nExecuted Test_entering_digraph()\r\n    Skipped\r\nExecuted Test_loadkeymap()\r\n    Skipped\r\nExecuted Test_loadkeymap_error()\r\n    Skipped\r\nExecuted Test_loadkeymap_skipped()\r\nExecuted Test_show_digraph()\r\nExecuted Test_show_digraph_cp1251()\r\nExecuted 16 tests\r\n1 FAILED:\r\nFound errors in Test_show_digraph_cp1251():\r\ncommand line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_show_digraph_cp1251 line 4: Expected '\\n<�>  <|z>  <M-z>  250,  Hex fa,  Oct 372, Digr =''' but got '\\n<''>  39,  Hex 27,  Octal 047'\r\nSKIPPED Test_digraph_get_function_encode(): iconv feature missing\r\nSKIPPED Test_entering_digraph(): cannot run Vim in a terminal window\r\nSKIPPED Test_loadkeymap(): keymap feature missing\r\nSKIPPED Test_loadkeymap_error(): keymap feature missing\r\nSKIPPED Test_loadkeymap_skipped(): keymap feature missing\r\n",
+    "test.log": "\r\n\r\nFrom test_digraph.vim:\r\nFound errors in Test_show_digraph_cp1251():\r\ncommand line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_show_digraph_cp1251 line 4: Expected '\\n<�>  <|z>  <M-z>  250,  Hex fa,  Oct 372, Digr =''' but got '\\n<''>  39,  Hex 27,  Octal 047'\r\n"
+  },
+  {
+    "file": "test_erasebackword.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 4.634,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_erasebackword()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_erasebackword()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_erasebackword()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 1,
+        "skipped": [],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": false,
+    "messages": "\r\n\r\nFrom test_erasebackword.vim:\r\nExecuted Test_erasebackword()\r\nExecuted 1 test\r\n"
+  },
+  {
+    "file": "test_ex_equal.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 1.149,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_ex_equal()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_ex_equal()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_ex_equal()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 1,
+        "skipped": [],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": true,
+    "messages": "\r\n\r\nFrom test_ex_equal.vim:\r\nExecuted Test_ex_equal()\r\nExecuted 1 test\r\n"
+  },
+  {
+    "file": "test_excmd.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 8.586,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_read_cmd()",
+          "Test_append_cmd()",
+          "Test_buffers_lastused()",
+          "Test_language_cmd()",
+          "Test_append_cmd_skipped()",
+          "Test_filetype_cmd()",
+          "Test_winsize_cmd()",
+          "Test_using_zero_in_range()",
+          "Test_mode_cmd()",
+          "Test_file_cmd()",
+          "Test_print_cmd()",
+          "Test_redir_cmd_readonly()",
+          "Test_sandbox()",
+          "Test_verbose_cmd()",
+          "Test_run_excmd_with_text_locked()",
+          "Test_drop_modified_file()",
+          "Test_confirm_write_ro()",
+          "Test_insert_cmd()",
+          "Test_confirm_q_wq()",
+          "Test_insert_cmd_empty_buf()",
+          "Test_command_not_implemented_E319()",
+          "Test_append_cmd_empty_buf()",
+          "Test_range_error()",
+          "Test_confirm_cmd_cancel()",
+          "Test_change_cmd()",
+          "Test_write_after_rename()",
+          "Test_ex_address_range_overflow()",
+          "Test_redir_cmd()",
+          "Test_drop_cmd()",
+          "Test_confirm_cmd()",
+          "Test_copy()",
+          "Test_address_line_overflow()",
+          "Test_not_break_expression_register()",
+          "Test_confirm_write_partial_file()",
+          "Test_sleep_cmd()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_address_line_overflow()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_address_line_overflow(): only works with 64 bit long ints",
+        "test": "Test_address_line_overflow()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_append_cmd()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_append_cmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_append_cmd_empty_buf()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_append_cmd_empty_buf(): cannot run Vim in a terminal window",
+        "test": "Test_append_cmd_empty_buf()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_append_cmd_skipped()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_append_cmd_skipped()",
+        "skipped": false,
+        "errors": [
+          "Caught exception in Test_append_cmd_skipped(): Vim(call):E482: Can't create file Xappend_skipped_vim9 @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_append_cmd_skipped, line 42"
+        ],
+        "event": "end"
+      },
+      {
+        "test": "Test_buffers_lastused()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_buffers_lastused()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_change_cmd()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_change_cmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_command_not_implemented_E319()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_command_not_implemented_E319()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_confirm_cmd()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_confirm_cmd(): cannot run Vim in a terminal window",
+        "test": "Test_confirm_cmd()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_confirm_cmd_cancel()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_confirm_cmd_cancel(): cannot run Vim in a terminal window",
+        "test": "Test_confirm_cmd_cancel()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_confirm_q_wq()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_confirm_q_wq(): cannot run Vim in a terminal window",
+        "test": "Test_confirm_q_wq()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_confirm_write_partial_file()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_confirm_write_partial_file(): cannot run Vim in a terminal window",
+        "test": "Test_confirm_write_partial_file()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_confirm_write_ro()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_confirm_write_ro(): cannot run Vim in a terminal window",
+        "test": "Test_confirm_write_ro()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_copy()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_copy()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_drop_cmd()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_drop_cmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_drop_modified_file()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_drop_modified_file(): cannot make screendumps",
+        "test": "Test_drop_modified_file()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_ex_address_range_overflow()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_ex_address_range_overflow()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_file_cmd()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_file_cmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_filetype_cmd()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_filetype_cmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_insert_cmd()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_insert_cmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_insert_cmd_empty_buf()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_insert_cmd_empty_buf(): cannot run Vim in a terminal window",
+        "test": "Test_insert_cmd_empty_buf()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_language_cmd()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_language_cmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_mode_cmd()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_mode_cmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_not_break_expression_register()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_not_break_expression_register()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_print_cmd()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_print_cmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_range_error()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_range_error()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_read_cmd()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_read_cmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_redir_cmd()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_redir_cmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_redir_cmd_readonly()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_redir_cmd_readonly()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_run_excmd_with_text_locked()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_run_excmd_with_text_locked()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_sandbox()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_sandbox()",
+        "skipped": false,
+        "errors": [
+          "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_sandbox[1]..Sandbox_tests line 8: Expected 'E48:' but got 'E117: Unknown function: timer_start': call timer_start(100, '')"
+        ],
+        "event": "end"
+      },
+      {
+        "test": "Test_sleep_cmd()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_sleep_cmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_using_zero_in_range()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_using_zero_in_range()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_verbose_cmd()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_verbose_cmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_winsize_cmd()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_winsize_cmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_write_after_rename()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_write_after_rename()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 2,
+        "pending_errors": [],
+        "done": 35,
+        "skipped": [
+          "SKIPPED Test_address_line_overflow(): only works with 64 bit long ints",
+          "SKIPPED Test_append_cmd_empty_buf(): cannot run Vim in a terminal window",
+          "SKIPPED Test_confirm_cmd(): cannot run Vim in a terminal window",
+          "SKIPPED Test_confirm_cmd_cancel(): cannot run Vim in a terminal window",
+          "SKIPPED Test_confirm_q_wq(): cannot run Vim in a terminal window",
+          "SKIPPED Test_confirm_write_partial_file(): cannot run Vim in a terminal window",
+          "SKIPPED Test_confirm_write_ro(): cannot run Vim in a terminal window",
+          "SKIPPED Test_drop_modified_file(): cannot make screendumps",
+          "SKIPPED Test_insert_cmd_empty_buf(): cannot run Vim in a terminal window"
+        ],
+        "errors": [
+          "Found errors in Test_append_cmd_skipped():",
+          "Caught exception in Test_append_cmd_skipped(): Vim(call):E482: Can't create file Xappend_skipped_vim9 @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_append_cmd_skipped, line 42",
+          "Found errors in Test_sandbox():",
+          "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_sandbox[1]..Sandbox_tests line 8: Expected 'E48:' but got 'E117: Unknown function: timer_start': call timer_start(100, '')"
+        ],
+        "event": "finish"
+      }
+    ],
+    "res": false,
+    "messages": "\r\n\r\nFrom test_excmd.vim:\r\n    Skipped\r\nExecuted Test_address_line_overflow()\r\nExecuted Test_append_cmd()\r\n    Skipped\r\nExecuted Test_append_cmd_empty_buf()\r\nExecuted Test_append_cmd_skipped()\r\nExecuted Test_buffers_lastused()\r\nExecuted Test_change_cmd()\r\nExecuted Test_command_not_implemented_E319()\r\n    Skipped\r\nExecuted Test_confirm_cmd()\r\n    Skipped\r\nExecuted Test_confirm_cmd_cancel()\r\n    Skipped\r\nExecuted Test_confirm_q_wq()\r\n    Skipped\r\nExecuted Test_confirm_write_partial_file()\r\n    Skipped\r\nExecuted Test_confirm_write_ro()\r\nExecuted Test_copy()\r\nExecuted Test_drop_cmd()\r\n    Skipped\r\nExecuted Test_drop_modified_file()\r\nExecuted Test_ex_address_range_overflow()\r\nExecuted Test_file_cmd()\r\nExecuted Test_filetype_cmd()\r\nExecuted Test_insert_cmd()\r\n    Skipped\r\nExecuted Test_insert_cmd_empty_buf()\r\nExecuted Test_language_cmd()\r\nExecuted Test_mode_cmd()\r\nExecuted Test_not_break_expression_register()\r\nExecuted Test_print_cmd()\r\nExecuted Test_range_error()\r\nExecuted Test_read_cmd()\r\nExecuted Test_redir_cmd()\r\nExecuted Test_redir_cmd_readonly()\r\nExecuted Test_run_excmd_with_text_locked()\r\nExecuted Test_sandbox()\r\nExecuted Test_sleep_cmd()\r\nExecuted Test_using_zero_in_range()\r\nExecuted Test_verbose_cmd()\r\nExecuted Test_winsize_cmd()\r\nExecuted Test_write_after_rename()\r\nExecuted 35 tests\r\n2 FAILED:\r\nFound errors in Test_append_cmd_skipped():\r\nCaught exception in Test_append_cmd_skipped(): Vim(call):E482: Can't create file Xappend_skipped_vim9 @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_append_cmd_skipped, line 42\r\nFound errors in Test_sandbox():\r\ncommand line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_sandbox[1]..Sandbox_tests line 8: Expected 'E48:' but got 'E117: Unknown function: timer_start': call timer_start(100, '')\r\nSKIPPED Test_address_line_overflow(): only works with 64 bit long ints\r\nSKIPPED Test_append_cmd_empty_buf(): cannot run Vim in a terminal window\r\nSKIPPED Test_confirm_cmd(): cannot run Vim in a terminal window\r\nSKIPPED Test_confirm_cmd_cancel(): cannot run Vim in a terminal window\r\nSKIPPED Test_confirm_q_wq(): cannot run Vim in a terminal window\r\nSKIPPED Test_confirm_write_partial_file(): cannot run Vim in a terminal window\r\nSKIPPED Test_confirm_write_ro(): cannot run Vim in a terminal window\r\nSKIPPED Test_drop_modified_file(): cannot make screendumps\r\nSKIPPED Test_insert_cmd_empty_buf(): cannot run Vim in a terminal window\r\n",
+    "test.log": "\r\n\r\nFrom test_excmd.vim:\r\nFound errors in Test_append_cmd_skipped():\r\nCaught exception in Test_append_cmd_skipped(): Vim(call):E482: Can't create file Xappend_skipped_vim9 @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_append_cmd_skipped, line 42\r\nFound errors in Test_sandbox():\r\ncommand line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_sandbox[1]..Sandbox_tests line 8: Expected 'E48:' but got 'E117: Unknown function: timer_start': call timer_start(100, '')\r\n"
+  },
+  {
+    "file": "test_exists_autocmd.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 4.319,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_AutoCommands()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_AutoCommands()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_AutoCommands()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 1,
+        "skipped": [],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": false,
+    "messages": "\r\n\r\nFrom test_exists_autocmd.vim:\r\nExecuted Test_AutoCommands()\r\nExecuted 1 test\r\n"
+  },
+  {
+    "file": "test_expand_func.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 5.743,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_expand_SID()",
+          "Test_expand()",
+          "Test_expand_sflnum()",
+          "Test_expand_wildignore()",
+          "Test_expand_sfile_and_stack()",
+          "Test_expand_slnum()",
+          "Test_expand_long_str()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_expand()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expand()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expand_SID()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expand_SID()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expand_long_str()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expand_long_str()",
+        "skipped": false,
+        "errors": [
+          "Caught exception in Test_expand_long_str(): Vim(call):E339: Pattern too long @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_expand_long_str, line 2"
+        ],
+        "event": "end"
+      },
+      {
+        "test": "Test_expand_sfile_and_stack()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expand_sfile_and_stack()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expand_sflnum()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expand_sflnum()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expand_slnum()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expand_slnum()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expand_wildignore()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expand_wildignore()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 1,
+        "pending_errors": [],
+        "done": 7,
+        "skipped": [],
+        "errors": [
+          "Found errors in Test_expand_long_str():",
+          "Caught exception in Test_expand_long_str(): Vim(call):E339: Pattern too long @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_expand_long_str, line 2"
+        ],
+        "event": "finish"
+      }
+    ],
+    "res": false,
+    "messages": "\r\n\r\nFrom test_expand_func.vim:\r\nExecuted Test_expand()\r\nExecuted Test_expand_SID()\r\nExecuted Test_expand_long_str()\r\nExecuted Test_expand_sfile_and_stack()\r\nExecuted Test_expand_sflnum()\r\nExecuted Test_expand_slnum()\r\nExecuted Test_expand_wildignore()\r\nExecuted 7 tests\r\n1 FAILED:\r\nFound errors in Test_expand_long_str():\r\nCaught exception in Test_expand_long_str(): Vim(call):E339: Pattern too long @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_expand_long_str, line 2\r\n",
+    "test.log": "\r\n\r\nFrom test_expand_func.vim:\r\nFound errors in Test_expand_long_str():\r\nCaught exception in Test_expand_long_str(): Vim(call):E339: Pattern too long @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_expand_long_str, line 2\r\n"
+  },
+  {
+    "file": "test_file_size.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 5.176,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_File_Read_Write()",
+          "Test_File_Size()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_File_Read_Write()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_File_Read_Write()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_File_Size()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_File_Size(): cksum program not executable",
+        "test": "Test_File_Size()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 2,
+        "skipped": [
+          "SKIPPED Test_File_Size(): cksum program not executable"
+        ],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": false,
+    "messages": "\r\n\r\nFrom test_file_size.vim:\r\nExecuted Test_File_Read_Write()\r\n    Skipped\r\nExecuted Test_File_Size()\r\nExecuted 2 tests\r\nSKIPPED Test_File_Size(): cksum program not executable\r\n"
+  }
+]

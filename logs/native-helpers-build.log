@@ -1,0 +1,9 @@
+m68k-xelf-gcc -m68000 -O2 -g -Wall -Wextra -ffunction-sections -fdata-sections -o tools/cat.x tools/nativefs.c
+tools/nativefs.c: In function 'main':
+tools/nativefs.c:60:33: error: conflicting types for '__fd_list'; have 'struct fdent[]'
+   60 |             extern struct fdent __fd_list[];
+      |                                 ^~~~~~~~~
+tools/nativefs.c:55:29: note: previous declaration of '__fd_list' with type 'struct fdent[]'
+   55 |         extern struct fdent __fd_list[];
+      |                             ^~~~~~~~~
+make: *** [Makefile:37: tools/cat.x] Error 1

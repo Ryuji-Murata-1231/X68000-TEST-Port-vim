@@ -1,0 +1,794 @@
+[0m[H[2J[>5l[24;1H"test_cmdline.vim" [unix] 6115L, 227927B21:13 Executing Test_CmdlineLeave_vchar_keys()
+:echo[24;1H[K[24;1H:echo[24;1H[K[24;1H:echo[24;1H[K[24;1H:echo[24;1H[K[24;1H:echo[24;1H[K[24;1H:echo21:13 Executing Test_breaklist_args_fails()
+
+[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_breaklist_args_fails:[0m
+[33mline    2:[0m
+[1m[37m[41mE488: Trailing characters: extra: :breaklist extra21:14 Executing Test_buffer_completion()
+[0m"Xbuf_complete/Foobar.c" [New][24;31H[K[24;16HMyFoobar.c" [New]"AFoobar.h" [New][24;18H[K[24;1H[K[24;1H:b Foo...:b Xbuf_complete/Foobar.c Xbuf_complete/MyFoobar.c AFoobar.h:"b Xbuf_complete/Foobar.c Xbuf_complete/MyFoobar.c AFoobar.h:""Xbuf_complete/MyFoobar.c" [New DIRECTORY][24;43H[K[24;16HFoobar.c" [New DIRECTORY][24;41H[K21:14 Executing Test_buffers_lastused()
+[24;2Hbufa" [New][24;13H[K[24;5Hbc[24;1H[K[24;1H:b ...bufb[23;1H[1m[7mbufb  bufa  bufc  [0m[30m[43mbufb[0m[23;19H[1m[7m                                                              [24;8H[0m"[24;1H[K[24;1H=execute('let X=getcmdline()'):b bufb[24;8H[K[24;8H[24;1H[K[24;1H:b ...bufb[23;1H[1m[7mbufb[0m[30m[43mbufb[0m[23;19H[1m[7m                                                              [24;8H[23;1Hbufb[0m[23;7H[30m[43mbufa[0m[23;19H[1m[7m                                                              [0m[24;7Ha"[24;1H[K[24;1H=execute('let X=getcmdline()'):b bufa[24;8H[K[24;8H[24;1H[K[24;1H:b ...bufb[23;7H[1m[7mbufa[0m[30m[43mbufb[0m[23;19H[1m[7m                                                              [24;8H[23;1Hbufb[0m[23;7H[30m[43mbufa[0m[23;19H[1m[7m                                                              [0m[24;7Ha[23;7H[1m[7mbufa[0m[23;13H[30m[43mbufc[0m[23;19H[1m[7m                                                              [0m[24;7Hc"[24;1H[K[24;1H=execute('let X=getcmdline()'):b bufc[24;8H[K[24;8H[24;1H[K[24;1H"other" [New][24;1H[K[24;1H:b ...bufb[23;13H[1m[7mbufc  other[0m[30m[43mbufb[0m[23;26H[1m[7m                                                       [24;8H[0m"[24;1H[K[24;1H=execute('let X=getcmdline()'):b bufb[24;8H[K[24;8H[24;1H[K[24;1H:b ...bufb[23;1H[1m[7mbufb[0m[30m[43mbufb[0m[23;26H[1m[7m                                                       [24;8H[23;1Hbufb[0m[23;7H[30m[43mbufa[0m[23;26H[1m[7m                                                       [0m[24;7Ha"[24;1H[K[24;1H=execute('let X=getcmdline()'):b bufa[24;8H[K[24;8H[24;1H[K[24;1H:b ...bufb[23;7H[1m[7mbufa[0m[30m[43mbufb[0m[23;26H[1m[7m                                                       [24;8H[23;1Hbufb[0m[23;7H[30m[43mbufa[0m[23;26H[1m[7m                                                       [0m[24;7Ha[23;7H[1m[7mbufa[0m[23;13H[30m[43mbufc[0m[23;26H[1m[7m                                                       [0m[24;7Hc"[24;1H[K[24;1H=execute('let X=getcmdline()'):b bufc[24;8H[K[24;8H[24;1H[K21:14 Executing Test_cd_bslash_completion_windows()
+[24;1H2 buffers wiped out21:14 Executing Test_changing_cmdheight()
+21:14 Executing Test_cmd_backtick()
+21:14 Executing Test_cmd_bang()
+21:15 Executing Test_cmd_bang_E135()
+
+5 buffers wiped out[>5h[>5l[0m"help.txt" [24;12H[K21:15 Executing Test_cmd_bang_args()
+21:15 Executing Test_cmd_map_cmdlineChanged()
+[24;12H[readonly][unix] 259L, 9700B
+[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_cmd_bang_E135:[0m
+[33mline    7:[0m
+[1m[37m[41mE135: *Filter* Autocommands must not change current buffer[0m
+3 buffers wiped out[24;1H[K[24;1H:ls
+ 17 %a   "[No Name]"[24;41Hline 1[24;2H[K[24;1H:a"[24;3H[K[24;3Hb21:16 Executing Test_cmdcomplete_info()
+No abbreviation found[24;70H:[24;1H[K[24;1H:h echom"eval.txt" [readonly][unix] 5553L, 198592B[24;70H:[24;1H[K[24;1H:h echoms...:h :echomsg[24;12H[K[24;12H[24;70H:[24;1H[K[24;1H:h echom...:h :echom[24;10H[K[24;10H
+[23;1H[1m[7m:echom  :echomsg  [0m[30m[43m:echom[0m[23;19H[1m[7m                                                              [0m[24;1H:h :echom[23;1H:h :echom[23;10H[K[24;1H[K[23;1H[24;70H:[24;70H[K[24;1H:h echom...:h :echom[24;10H[K[24;10H
+[23;1H[1m[7m:echom  :echomsg  [0m[30m[43m:echom[0m[23;19H[1m[7m                                                              [0m[24;1H:h :echom[23;1H[1m[7m:echom[0m[23;9H[30m[43m:echomsg[0m[23;19H[1m[7m                                                              [0m[24;10Hsg[23;1H:h :echomsg[23;12H[K[24;1H[K[23;1H[24;70H:[24;70H[K[24;1H:h echom...:h :echom[24;10H[K[24;10H
+[23;1H[1m[7m:echom  :echomsg  [0m[30m[43m:echom[0m[23;19H[1m[7m                                                              [0m[24;1H:h :echom[23;1H[1m[7m:echom[0m[23;9H[30m[43m:echomsg[0m[23;19H[1m[7m                                                              [0m[24;10Hsg[23;9H[1m[7m:echomsg                                                                [0m[24;4Hechom[24;9H[K[24;9H[23;1H:h echom[23;9H[K[24;1H[K[23;1H[24;70H:[24;70H[K[24;1H:h echoms...:h :echomsg[24;12H[K[24;12H[24;70H:[24;1H[K[24;1H:h echom...:h :echom[24;10H[K[24;10H[22;3H[30m[47m :echom         [0m
+:h[30m[45m :echomsg       [24;10H[0m[24;70H:[24;1H[K[24;1H:h echom...:h :echom[24;10H[K[24;10H[22;10H[30m[47m         [0m[23;12H[30m[45m       [24;10H[22;3H :echom         [0m
+:h[30m[47m :echomsg       [0m[24;10Hsg[24;70H:[24;1H[K[24;1H:h echom...:h :echom[24;10H[K[24;10H[22;3H[30m[47m :echom         [0m
+:h[30m[45m :echomsg       [24;10H[22;3H :echom         [0m
+:h[30m[47m :echomsg       [0m[24;10Hsg[22;10H[30m[45m         
+[0m:h[30m[45m :echomsg       [0m
+:h echom[24;9H[K[24;9H[24;70H:[24;1H[K[24;1H:h echom"eval.txt" [readonly][unix] 5553L, 198592B[24;70H:[24;1H[K[24;1H:h echoms"[24;1H[K[24;1H=wildtrigger()[-1]:h echoms[24;10H[K[24;10H:h :echomsg[24;70H:[24;1H[K[24;1H:h echom"[24;1H[K[24;1H=wildtrigger()[-1]:h echom[24;9H[K[24;9H:h :echom
+[23;1H[1m[7m:echom  :echomsg  [0m[30m[43m:echom[0m[23;19H[1m[7m                                                              [0m[24;1H:h :echom[23;1H:h :echom[23;10H[K[24;1H[K[23;1H[24;70H:[24;70H[K[24;1H:h echom"[24;1H[K[24;1H=wildtrigger()[-1]:h echom[24;9H[K[24;9H:h :echom
+[23;1H[1m[7m:echom  :echomsg  [0m[30m[43m:echom[0m[23;19H[1m[7m                                                              [0m[24;1H:h :echom[23;1H[1m[7m:echom[0m[23;9H[30m[43m:echomsg[0m[23;19H[1m[7m                                                              [0m[24;10Hsg[23;1H:h :echomsg[23;12H[K[24;1H[K[23;1H[24;70H:[24;70H[K[24;1H:h echom"[24;1H[K[24;1H=wildtrigger()[-1]:h echom[24;9H[K[24;9H:h :echom
+[23;1H[1m[7m:echom  :echomsg  [0m[30m[43m:echom[0m[23;19H[1m[7m                                                              [0m[24;1H:h :echom[23;1H[1m[7m:echom[0m[23;9H[30m[43m:echomsg[0m[23;19H[1m[7m                                                              [0m[24;10Hsg[23;9H[1m[7m:echomsg                                                                [0m[24;4Hechom[24;9H[K[24;9H[23;1H:h echom[23;9H[K[24;1H[K[23;1H[24;70H:[24;70H[K[24;1H:h echoms"[24;1H[K[24;1H=wildtrigger()[-1]:h echoms[24;10H[K[24;10H:h :echomsg[24;70H:[24;1H[K[24;1H:h echom"[24;1H[K[24;1H=wildtrigger()[-1]:h echom[24;9H[K[24;9H:h :echom[22;3H[30m[47m :echom         [0m
+:h[30m[45m :echomsg       [24;10H[0m[24;70H:[24;1H[K[24;1H:h echom"[24;1H[K[24;1H=wildtrigger()[-1]:h echom[24;9H[K[24;9H:h :echom[22;10H[30m[47m         [0m[23;12H[30m[45m       [24;10H[22;3H :echom         [0m
+:h[30m[47m :echomsg       [0m[24;10Hsg[24;70H:[24;1H[K[24;1H:h echom"[24;1H[K[24;1H=wildtrigger()[-1]:h echom[24;9H[K[24;9H:h :echom[22;3H[30m[47m :echom         [0m
+:h[30m[45m :echomsg       [24;10H[22;3H :echom         [0m
+:h[30m[47m :echomsg       [0m[24;10Hsg[22;10H[30m[45m         
+[0m:h[30m[45m :echomsg       [0m
+:h echom[24;9H[K[24;9H[24;70H:[24;1H[K[24;1H:"[24;1H[K[24;1H=wildtrigger()[-1]:[24;2H[K[24;2H[24;70H:[24;1H[K[24;1H: "[24;1H[K[24;1H=wildtrigger()[-1]: [24;3H[K[24;3H[24;70H:[24;1H[K[24;1H:22"[24;1H[K[24;1H=wildtrigger()[-1]:22[24;4H[K[24;4H21:45 Executing Test_cmdheight_tabline()
+21:45 Executing Test_cmdline_changed()
+[24;70H:[24;1H[K[24;1H:echomsg...[24;9H[K[24;9H[24;1H[K[24;70H:[24;70H[K[24;1H:echomsg"[24;1H[K[24;1H=wildtrigger()[-1]:echomsg[24;9H[K[24;9H[24;1H[K[24;70H:[24;70H[K[24;1H:ech...o[24;6H[K[24;6H
+[23;1H[1m[7mecho  echoconsole  echoerr  echohl  echomsg  echon  echowindow  [0m[30m[43mecho[0m[23;65H[1m[7m                [0m[24;1H:echo[23;1H:echo[23;6H[K[24;1H[K[23;1H[K[24;70H:[24;70H[K[24;1H:ech"[24;1H[K[24;1H=wildtrigger()[-1]:ech[24;5H[K[24;5Ho
+[23;1H[1m[7mecho  echoconsole  echoerr  echohl  echomsg  echon  echowindow  [0m[30m[43mecho[0m[23;65H[1m[7m                [0m[24;1H:echo[23;1H:echo[23;6H[K[24;1H[K[23;1H[K[24;70H:[24;70H[K[24;1H:ech...[24;5H[K[24;5H
+[23;1H[1m[7mecho  echoconsole  echoerr  echohl  echomsg  echon  echowindow                  [0m[24;1H:ech[23;1H:ech[23;5H[K[24;1H[K[23;1H[K[24;70H:[24;70H[K[24;1H:ech"[24;1H[K[24;1H=wildtrigger()[-1]:ech[24;5H[K[24;5H
+[23;1H[1m[7mecho  echoconsole  echoerr  echohl  echomsg  echon  echowindow                  [0m[24;1H:ech[23;1H:ech[23;5H[K[24;1H[K[23;1H[K[24;70H:[24;70H[K[24;1H:Test abc...AbC[24;10H[K[24;10H[24;1H[K[24;70H:[24;70H[K[24;1H:Test abc"[24;1H[K[24;1H=wildtrigger()[-1]:Test abc[24;10H[K[24;10HAbC[24;1H[K21:45 Executing Test_cmdline_compl_env_var_wildcard()
+21:45 Executing Test_cmdline_complete_argopt()
+[24;1H:edit ++ff zz...ileformat= zz:"edit ++fileformat= zz:"[24;1H[K[24;1H:split ++enc=latin1 Xaaa...aa.txt:"split ++enc=latin1 Xaaaaa.txt:"21:46 Executing Test_cmdline_complete_bang()
+21:46 Executing Test_cmdline_complete_bang_cmd_argument()
+[24;1H[K[24;1H:!vim test_cmdline....vim:"!vim test_cmdline.vim:"[24;1H[K[24;1H:!vim test_cmdline....vim:"!vim test_cmdline.vim:"21:46 Executing Test_cmdline_complete_breakadd()
+[24;1H[K[24;1H:breakadd ...expr file func here:"breakadd expr file func here:"[24;1H[K[24;1H:breakadd ...expr
+[23;1H[1m[7mexpr  file  func  here  [0m[30m[43mexpr[0m[23;25H[1m[7m                                                        [0m[24;1H:breakadd expr[23;1H:breakadd expr[23;15H[K[24;1H[K[23;2H"breakadd expr:"
+:breakadd    ...expr
+[23;1H[1m[7mexpr  file  func  here  [0m[30m[43mexpr[0m[23;25H[1m[7m                                                        [0m[24;1H:breakadd    expr[23;1H:breakadd    expr[23;18H[K[24;1H[K[23;2H"breakadd    expr:"
+:breakadd he...re[24;15H[K[24;15H:"breakadd here:"[24;1H[K[24;1H:breakadd    he...re[24;18H[K[24;18H:"breakadd    here:"[24;1H[K[24;1H:breakadd abc...[24;14H[K[24;14H:"breakadd abc:"[24;1H[K[24;1H:breakadd file Xsc...ript:"breakadd file Xscript:"[24;1H[K[24;1H:breakadd   file   Xsc...ript:"breakadd   file   Xscript:"[24;1H[K[24;1H:breakadd file 20 Xsc...ript:"breakadd file 20 Xscript:"[24;1H[K[24;1H:breakadd   file   20   Xsc...ript:"breakadd   file   20   Xscript:"[24;1H[K[24;1H:breakadd file 20x Xsc[34m^I[0m:"breakadd file 20x Xsc[34m^I[0m:"[24;1H[K[24;1H:breakadd file 20[34m^I[0m:"breakadd file 20[34m^I[0m:"[24;1H[K[24;1H:breakadd file 20x[34m^I[0m:"breakadd file 20x[34m^I[0m:"[24;1H[K[24;1H:breakadd file Xscript  ...[24;25H[K[24;25H:"breakadd file Xscript:"[24;1H[K[24;1H:breakadd file X1B2C3...[24;22H[K[24;22H:"breakadd file X1B2C3:"
+:breakadd func Xbr...eak_func:"breakadd func Xbreak_func:"[24;1H[K[24;1H:breakadd    func    Xbr...eak_func:"breakadd    func    Xbreak_func:"[24;1H[K[24;1H:breakadd func 20 Xbr...eak_func:"breakadd func 20 Xbreak_func:"[24;1H[K[24;1H:breakadd   func   20   Xbr...eak_func:"breakadd   func   20   Xbreak_func:"[24;1H[K[24;1H:breakadd func 20x Xbr[34m^I[0m:"breakadd func 20x Xbr[34m^I[0m:"[24;1H[K[24;1H:breakadd func 20[34m^I[0m:"breakadd func 20[34m^I[0m:"[24;1H[K[24;1H:breakadd func 20x[34m^I[0m:"breakadd func 20x[34m^I[0m:"[24;1H[K[24;1H:breakadd func Xbreak_func  ...[24;29H[K[24;29H:"breakadd func Xbreak_func:"[24;1H[K[24;1H:breakadd func X1B2C3...[24;22H[K[24;22H:"breakadd func X1B2C3:"[24;1H[K[24;1H:breakadd expr Xtest..._var:"breakadd expr Xtest_var:"[24;1H[K[24;1H:breakadd    expr    Xtest..._var:"breakadd    expr    Xtest_var:"[24;1H[K[24;1H:breakadd expr Xtest_var  ...[24;27H[K[24;27H:"breakadd expr Xtest_var:"[24;1H[K[24;1H:breakadd expr X1B2C3...[24;22H[K[24;22H:"breakadd expr X1B2C3:"[24;1H[K[24;1H:breakadd here Xtest...[24;21H[K[24;21H:"breakadd here Xtest:"[24;1H[K[24;1H:breakadd   here   Xtest...[24;25H[K[24;25H:"breakadd   here   Xtest:"[24;1H[K[24;1H:breakadd here ...[24;16H[K[24;16H:"breakadd here:"21:47 Executing Test_cmdline_complete_breakdel()
+[24;1H[K[24;1H:breakdel ...file func here:"breakdel file func here:"[24;1H[K[24;1H:breakdel ...file
+[23;1H[1m[7mfile  func  here  [0m[30m[43mfile[0m[23;19H[1m[7m                                                              [0m[24;1H:breakdel file[23;1H:breakdel file[23;15H[K[24;1H[K[23;2H"breakdel file:"
+:breakdel    ...file
+[23;1H[1m[7mfile  func  here  [0m[30m[43mfile[0m[23;19H[1m[7m                                                              [0m[24;1H:breakdel    file[23;1H:breakdel    file[23;18H[K[24;1H[K[23;2H"breakdel    file:"
+:breakdel he...re[24;15H[K[24;15H:"breakdel here:"[24;1H[K[24;1H:breakdel    he...re[24;18H[K[24;18H:"breakdel    here:"[24;1H[K[24;1H:breakdel abc...[24;14H[K[24;14H:"breakdel abc:"[24;1H[K[24;1H:breakdel file Xsc...ript:"breakdel file Xscript:"[24;1H[K[24;1H:breakdel   file   Xsc...ript:"breakdel   file   Xscript:"[24;1H[K[24;1H:breakdel file 20 Xsc...ript:"breakdel file 20 Xscript:"[24;1H[K[24;1H:breakdel   file   20   Xsc...ript:"breakdel   file   20   Xscript:"[24;1H[K[24;1H:breakdel file 20x Xsc[34m^I[0m:"breakdel file 20x Xsc[34m^I[0m:"[24;1H[K[24;1H:breakdel file 20[34m^I[0m:"breakdel file 20[34m^I[0m:"[24;1H[K[24;1H:breakdel file 20x[34m^I[0m:"breakdel file 20x[34m^I[0m:"[24;1H[K[24;1H:breakdel file Xscript  ...[24;25H[K[24;25H:"breakdel file Xscript:"[24;1H[K[24;1H:breakdel file X1B2C3...[24;22H[K[24;22H:"breakdel file X1B2C3:"
+:breakdel func Xbr...eak_func:"breakdel func Xbreak_func:"[24;1H[K[24;1H:breakdel   func   Xbr...eak_func:"breakdel   func   Xbreak_func:"[24;1H[K[24;1H:breakdel func 20 Xbr...eak_func:"breakdel func 20 Xbreak_func:"[24;1H[K[24;1H:breakdel   func   20   Xbr...eak_func:"breakdel   func   20   Xbreak_func:"[24;1H[K[24;1H:breakdel func 20x Xbr[34m^I[0m:"breakdel func 20x Xbr[34m^I[0m:"[24;1H[K[24;1H:breakdel func 20[34m^I[0m:"breakdel func 20[34m^I[0m:"[24;1H[K[24;1H:breakdel func 20x[34m^I[0m:"breakdel func 20x[34m^I[0m:"[24;1H[K[24;1H:breakdel func Xbreak_func  ...[24;29H[K[24;29H:"breakdel func Xbreak_func:"[24;1H[K[24;1H:breakdel func X1B2C3...[24;22H[K[24;22H:"breakdel func X1B2C3:"[24;1H[K[24;1H:breakdel here Xtest...[24;21H[K[24;21H:"breakdel here Xtest:"[24;1H[K[24;1H:breakdel   here   Xtest...[24;25H[K[24;25H:"breakdel   here   Xtest:"[24;1H[K[24;1H:breakdel here ...[24;16H[K[24;16H:"breakdel here:"21:48 Executing Test_cmdline_complete_dlist()
+[24;1H[K[24;1H:dlist 10 /pat/ a[34m^A[0m:"dlist 10 /pat/ a[34m^A[0m:"[24;1H[K[24;1H:dlist 10 /pat/ [34m^I[0m:"dlist 10 /pat/ [34m^I[0m:"[24;1H[K[24;1H:dlist 10 /pa\t/[34m^I[0m:"dlist 10 /pa\t/[34m^I[0m:"[24;1H[K[24;1H:dlist 10 /pat\[34m^I[0m:"dlist 10 /pat\[34m^I[0m:"[24;1H[K[24;1H:dlist 10 /pat/ | chist...ory:"dlist 10 /pat/ | chistory:"21:48 Executing Test_cmdline_complete_env_variable()
+[24;1H[K[24;1H:edit $X_VIM_TEST_COMPLETE_E...NV[24;31H[K[24;31H:"edit $X_VIM_TEST_COMPLETE_ENV:"21:48 Executing Test_cmdline_complete_expression()
+[24;1H[K[24;1H:exe SomeV...ar[24;13H[K[24;13H:"exe SomeVar:"[24;1H[K[24;1H:exe foo SomeV...ar[24;17H[K[24;17H:"exe foo SomeVar:"[24;1H[K[24;1H:echo SomeV...ar[24;14H[K[24;14H:"echo SomeVar:"[24;1H[K[24;1H:echo foo SomeV...ar[24;18H[K[24;18H:"echo foo SomeVar:"[24;1H[K[24;1H:echon SomeV...ar[24;15H[K[24;15H:"echon SomeVar:"[24;1H[K[24;1H:echon foo SomeV...ar[24;19H[K[24;19H:"echon foo SomeVar:"[24;1H[K[24;1H:echomsg SomeV...ar[24;17H[K[24;17H:"echomsg SomeVar:"[24;1H[K[24;1H:echomsg foo SomeV...ar[24;21H[K[24;21H:"echomsg foo SomeVar:"[24;1H[K[24;1H:echoerr SomeV...ar[24;17H[K[24;17H:"echoerr SomeVar:"[24;1H[K[24;1H:echoerr foo SomeV...ar[24;21H[K[24;21H:"echoerr foo SomeVar:"[24;1H[K[24;1H:echoconsole SomeV...ar[24;21H[K[24;21H:"echoconsole SomeVar:"[24;1H[K[24;1H:echoconsole foo SomeV...ar[24;25H[K[24;25H:"echoconsole foo SomeVar:"[24;1H[K[24;1H:echowindow SomeV...ar[24;20H[K[24;20H:"echowindow SomeVar:"[24;1H[K[24;1H:echowindow foo SomeV...ar[24;24H[K[24;24H:"echowindow foo SomeVar:"21:49 Executing Test_cmdline_complete_findfunc_dict()
+21:49 Executing Test_cmdline_complete_languages()
+[24;1H[K[24;1H:language ...C POSIX collate ctype messages time:"language C POSIX collate ctype messages time:"[24;1H[K[24;1H:language messages ...C POSIX:"language messages C POSIX:"[24;1H[K[24;1H:language ctype ...C POSIX:"language ctype C POSIX:"[24;1H[K[24;1H:language time ...C POSIX:"language time C POSIX:"[24;1H[K[24;1H:language collate ...C POSIX:"language collate C POSIX:"21:50 Executing Test_cmdline_complete_scriptnames()
+[24;1H[K[24;1H:script ...J:/src1/testdir/portinit.vim
+[23;1H[1m[7mJ:/src1/testdir/portinit.vim  J:/src1/testdir/runtest.vim  >[0m[30m[43mJ:/src1/testdir/portinit.vim[0m[23;61H[1m[7m                    [0m[24;1H:script J:/src1/testdir/portinit.vim[23;1H[1m[7mJ:/src1/testdir/portinit.vim[23;61H                    [0m[24;9H[K[24;9H[23;1H[1m[7m< J:/src1/testdir/util/vim9.vim  J:/src1/testdir/Xa1b2c3.vim[0m[23;34H[30m[43mJ:/src1/testdir/Xa1b2c3.vim[0m[23;63H[1m[7m                  [0m[24;9HJ:/src1/testdir/Xa1b2c3.vim[23;1H:script J:/src1/testdir/Xa1b2c3.vim[23;36H[K[24;1H[K[23;2H"script J:/src1/testdir/Xa1b2c3.vim:"
+:script    ...J:/src1/testdir/portinit.vim
+[23;1H[1m[7mJ:/src1/testdir/portinit.vim  J:/src1/testdir/runtest.vim  >[0m[30m[43mJ:/src1/testdir/portinit.vim[0m[23;61H[1m[7m                    [0m[24;1H:script    J:/src1/testdir/portinit.vim[23;1H[1m[7mJ:/src1/testdir/portinit.vim[23;61H                    [0m[24;12H[K[24;12H[23;1H[1m[7m< J:/src1/testdir/util/vim9.vim  J:/src1/testdir/Xa1b2c3.vim[0m[23;34H[30m[43mJ:/src1/testdir/Xa1b2c3.vim[0m[23;63H[1m[7m                  [0m[24;12HJ:/src1/testdir/Xa1b2c3.vim[23;1H:script    J:/src1/testdir/Xa1b2c3.vim[23;39H[K[24;1H[K[23;2H"script    J:/src1/testdir/Xa1b2c3.vim:"
+:script b2c3...[24;13H[K[24;13H:"script b2c3:"[24;1H[K[24;1H:script 2[34m^I[0m:"script 2[34m^I[0m:"[24;1H[K[24;1H:script ...J:/src1/testdir/portinit.vim
+[23;1H[1m[7mJ:/src1/testdir/portinit.vim  J:/src1/testdir/runtest.vim  >[0m[30m[43mJ:/src1/testdir/portinit.vim[0m[23;61H[1m[7m                    [0m[24;1H:script J:/src1/testdir/portinit.vim[23;1H[1m[7mJ:/src1/testdir/portinit.vim[23;61H                    [0m[24;9H[K[24;9H[23;1H[1m[7m< J:/src1/testdir/util/vim9.vim  J:/src1/testdir/Xa1b2c3.vim[0m[23;34H[30m[43mJ:/src1/testdir/Xa1b2c3.vim[0m[23;63H[1m[7m                  [0m[24;9HJ:/src1/testdir/Xa1b2c3.vim[23;1H:script J:/src1/testdir/Xa1b2c3.vim[23;36H[K[24;1H[K[23;36H ...[23;37H[K[23;37H:"script J:/src1/testdir/Xa1b2c3.vim:"
+:script ...J:/src1/testdir/portinit.vim
+[23;1H[1m[7mJ:/src1/testdir/portinit.vim  J:/src1/testdir/runtest.vim  >[0m[30m[43mJ:/src1/testdir/portinit.vim[0m[23;61H[1m[7m                    [0m[24;1H:script J:/src1/testdir/portinit.vim[23;1H[1m[7mJ:/src1/testdir/portinit.vim[23;61H                    [0m[24;9H[K[24;9H[23;1H:script [23;9H[K[24;1H[K[23;2H"script:"
+:script ...J:/src1/testdir/portinit.vim
+[23;1H[1m[7mJ:/src1/testdir/portinit.vim  J:/src1/testdir/runtest.vim  >[0m[30m[43mJ:/src1/testdir/portinit.vim[0m[23;61H[1m[7m                    [0m[24;1H:script J:/src1/testdir/portinit.vim[23;1H[1m[7mJ:/src1/testdir/portinit.vim[23;61H                    [0m[24;9H[K[24;9H[23;1H[1m[7m< J:/src1/testdir/util/vim9.vim  J:/src1/testdir/Xa1b2c3.vim[0m[23;34H[30m[43mJ:/src1/testdir/Xa1b2c3.vim[0m[23;63H[1m[7m                  [0m[24;9HJ:/src1/testdir/Xa1b2c3.vim[23;1H:script J:/src1/testdir/Xa1b2c3.vim[23;36H[K[24;1H[K[23;1H"J:/src1/testdir/Xa1b2c3.vim" [23;31H[K[23;31H[unix] 1L, 10B21:50 Executing Test_cmdline_complete_shellcmdline()
+21:50 Executing Test_cmdline_complete_shellcmdline_argument()
+
+:MyCmd vim test_cmdline....vim:"MyCmd vim test_cmdline.vim:"[24;1H[K[24;1H:MyCmd vim nonexistentfile...[24;27H[K[24;27H:"MyCmd vim nonexistentfile:"[24;1H[K[24;1H:MyCmd vim ...AGENTS.md
+[23;1H[1m[7mAGENTS.md  AGENTS_AREAS.md  commondumps.vim  crash/  dotest.in  dumps/  >[0m[30m[43mAGENTS.md[0m[23;74H[1m[7m       [0m[24;1H:MyCmd vim AGENTS.md[23;1H:MyCmd vim AGENTS.md[23;21H[K[24;1H[K[23;2H"MyCmd vim AGENTS.md:"
+:MyCmd vim ...AGENTS.md
+[23;1H[1m[7mAGENTS.md  AGENTS_AREAS.md  commondumps.vim  crash/  dotest.in  dumps/  >[0m[30m[43mAGENTS.md[0m[23;74H[1m[7m       [0m[24;1H:MyCmd vim AGENTS.md[23;1H:MyCmd vim AGENTS.md[23;21H[K[24;1H[K[23;21H ...AGENTS.md[1m[7mAGENTS.md  AGENTS_AREAS.md  commondumps.vim  crash/  dotest.in  dumps/  >[0m[30m[43mAGENTS.md[0m[23;74H[1m[7m       [0m[24;1H:MyCmd vim AGENTS.md AGENTS.md[23;1H:MyCmd vim AGENTS.md AGENTS.md[23;31H[K[24;1H[K[23;2H"MyCmd vim AGENTS.md AGENTS.md:"
+:MyCmd vim ...AGENTS.md
+[23;1H[1m[7mAGENTS.md  AGENTS_AREAS.md  commondumps.vim  crash/  dotest.in  dumps/  >[0m[30m[43mAGENTS.md[0m[23;74H[1m[7m       [0m[24;1H:MyCmd vim AGENTS.md[23;1H:MyCmd vim AGENTS.md[23;21H[K[24;1H[K[23;21H ...AGENTS.md[1m[7mAGENTS.md  AGENTS_AREAS.md  commondumps.vim  crash/  dotest.in  dumps/  >[0m[30m[43mAGENTS.md[0m[23;74H[1m[7m       [0m[24;1H:MyCmd vim AGENTS.md AGENTS.md[23;1H[1m[7mAGENTS.md[0m[23;12H[30m[43mAGENTS_AREAS.md[0m[23;74H[1m[7m       [0m[24;28H_AREAS.md[23;1H:MyCmd vim AGENTS.md AGENTS_AREAS.md[23;37H[K[24;1H[K[23;2H"MyCmd vim AGENTS.md AGENTS_AREAS.md:"
+:MyCmd vim test_cmdline....vim:"MyCmd vim test_cmdline.vim:"[24;1H[K[24;1H:MyCmd vim nonexistentfile...[24;27H[K[24;27H:"MyCmd vim nonexistentfile:"[24;1H[K[24;1H:MyCmd vim ...AGENTS.md
+[23;1H[1m[7mAGENTS.md  AGENTS_AREAS.md  commondumps.vim  crash/  dotest.in  dumps/  >[0m[30m[43mAGENTS.md[0m[23;74H[1m[7m       [0m[24;1H:MyCmd vim AGENTS.md[23;1H:MyCmd vim AGENTS.md[23;21H[K[24;1H[K[23;2H"MyCmd vim AGENTS.md:"
+:MyCmd vim ...AGENTS.md
+[23;1H[1m[7mAGENTS.md  AGENTS_AREAS.md  commondumps.vim  crash/  dotest.in  dumps/  >[0m[30m[43mAGENTS.md[0m[23;74H[1m[7m       [0m[24;1H:MyCmd vim AGENTS.md[23;1H:MyCmd vim AGENTS.md[23;21H[K[24;1H[K[23;21H ...AGENTS.md[1m[7mAGENTS.md  AGENTS_AREAS.md  commondumps.vim  crash/  dotest.in  dumps/  >[0m[30m[43mAGENTS.md[0m[23;74H[1m[7m       [0m[24;1H:MyCmd vim AGENTS.md AGENTS.md[23;1H:MyCmd vim AGENTS.md AGENTS.md[23;31H[K[24;1H[K[23;2H"MyCmd vim AGENTS.md AGENTS.md:"
+:MyCmd vim ...AGENTS.md
+[23;1H[1m[7mAGENTS.md  AGENTS_AREAS.md  commondumps.vim  crash/  dotest.in  dumps/  >[0m[30m[43mAGENTS.md[0m[23;74H[1m[7m       [0m[24;1H:MyCmd vim AGENTS.md[23;1H:MyCmd vim AGENTS.md[23;21H[K[24;1H[K[23;21H ...AGENTS.md[1m[7mAGENTS.md  AGENTS_AREAS.md  commondumps.vim  crash/  dotest.in  dumps/  >[0m[30m[43mAGENTS.md[0m[23;74H[1m[7m       [0m[24;1H:MyCmd vim AGENTS.md AGENTS.md[23;1H[1m[7mAGENTS.md[0m[23;12H[30m[43mAGENTS_AREAS.md[0m[23;74H[1m[7m       [0m[24;28H_AREAS.md[23;1H:MyCmd vim AGENTS.md AGENTS_AREAS.md[23;37H[K[24;1H[K[23;2H"MyCmd vim AGENTS.md AGENTS_AREAS.md:"22:01 Executing Test_cmdline_complete_substitute()
+
+:s | [34m^I[0m:"s | [34m^I[0m:"[24;1H[K[24;1H:s/ | [34m^I[0m:"s/ | [34m^I[0m:"[24;1H[K[24;1H:s/one | [34m^I[0m:"s/one | [34m^I[0m:"[24;1H[K[24;1H:s/one/ | [34m^I[0m:"s/one/ | [34m^I[0m:"[24;1H[K[24;1H:s/one/two | [34m^I[0m:"s/one/two | [34m^I[0m:"[24;1H[K[24;1H:s/one/two/ | chist...ory:"s/one/two/ | chistory:"[24;1H[K[24;1H:s/one/two/g [34m^I[0m:"s/one/two/g [34m^I[0m:"[24;1H[K[24;1H:s/one/two/g | chist...ory:"s/one/two/g | chistory:"[24;1H[K[24;1H:s/one/t\/ | [34m^I[0m:"s/one/t\/ | [34m^I[0m:"[24;1H[K[24;1H:s/one/t"o/ | chist...ory:"s/one/t"o/ | chistory:"[24;1H[K[24;1H:s/one/t|o/ | chist...ory:"s/one/t|o/ | chistory:"[24;1H[K[24;1H:&[34m^I[0m:"&[34m^I22:01 Executing Test_cmdline_complete_substitute_short()
+[0m[24;1H[K[24;1H:sc [34m^I[0m:"sc [34m^I[0m:"[24;1H[K[24;1H:sce [34m^I[0m:"sce [34m^I[0m:"[24;1H[K[24;1H:scg [34m^I[0m:"scg [34m^I[0m:"[24;1H[K[24;1H:sci [34m^I[0m:"sci [34m^I[0m:"[24;1H[K[24;1H:scI [34m^I[0m:"scI [34m^I[0m:"[24;1H[K[24;1H:scn [34m^I[0m:"scn [34m^I[0m:"[24;1H[K[24;1H:scp [34m^I[0m:"scp [34m^I[0m:"[24;1H[K[24;1H:scl [34m^I[0m:"scl [34m^I[0m:"[24;1H[K[24;1H:sgc [34m^I[0m:"sgc [34m^I[0m:"[24;1H[K[24;1H:sge [34m^I[0m:"sge [34m^I[0m:"[24;1H[K[24;1H:sg [34m^I[0m:"sg [34m^I[0m:"[24;1H[K[24;1H:sgi [34m^I[0m:"sgi [34m^I[0m:"[24;1H[K[24;1H:sgI [34m^I[0m:"sgI [34m^I[0m:"[24;1H[K[24;1H:sgn [34m^I[0m:"sgn [34m^I[0m:"[24;1H[K[24;1H:sgp [34m^I[0m:"sgp [34m^I[0m:"[24;1H[K[24;1H:sgl [34m^I[0m:"sgl [34m^I[0m:"[24;1H[K[24;1H:sgr [34m^I[0m:"sgr [34m^I[0m:"[24;1H[K[24;1H:sic [34m^I[0m:"sic [34m^I[0m:"[24;1H[K[24;1H:sie [34m^I[0m:"sie [34m^I[0m:"[24;1H[K[24;1H:si [34m^I[0m:"si [34m^I[0m:"[24;1H[K[24;1H:siI [34m^I[0m:"siI [34m^I[0m:"[24;1H[K[24;1H:sin [34m^I[0m:"sin [34m^I[0m:"[24;1H[K[24;1H:sip [34m^I[0m:"sip [34m^I[0m:"[24;1H[K[24;1H:sir [34m^I[0m:"sir [34m^I[0m:"[24;1H[K[24;1H:sIc [34m^I[0m:"sIc [34m^I[0m:"[24;1H[K[24;1H:sIe [34m^I[0m:"sIe [34m^I[0m:"[24;1H[K[24;1H:sIg [34m^I[0m:"sIg [34m^I[0m:"[24;1H[K[24;1H:sIi [34m^I[0m:"sIi [34m^I[0m:"[24;1H[K[24;1H:sI [34m^I[0m:"sI [34m^I[0m:"[24;1H[K[24;1H:sIn [34m^I[0m:"sIn [34m^I[0m:"[24;1H[K[24;1H:sIp [34m^I[0m:"sIp [34m^I[0m:"[24;1H[K[24;1H:sIl [34m^I[0m:"sIl [34m^I[0m:"[24;1H[K[24;1H:sIr [34m^I[0m:"sIr [34m^I[0m:"[24;1H[K[24;1H:src [34m^I[0m:"src [34m^I[0m:"[24;1H[K[24;1H:srg [34m^I[0m:"srg [34m^I[0m:"[24;1H[K[24;1H:sri [34m^I[0m:"sri [34m^I[0m:"[24;1H[K[24;1H:srI [34m^I[0m:"srI [34m^I[0m:"[24;1H[K[24;1H:srn [34m^I[0m:"srn [34m^I[0m:"[24;1H[K[24;1H:srp [34m^I[0m:"srp [34m^I[0m:"[24;1H[K[24;1H:srl [34m^I[0m:"srl [34m^I[0m:"[24;1H[K[24;1H:sr [34m^I[0m:"sr [34m^I[0m:"22:02 Executing Test_cmdline_complete_user_cmd()
+[24;1H[K[24;1H:Foo ...blue
+[23;1H[1m[7mblue  catppuccin  darkblue  default  delek  desert  elflord  evening  habamax  >[0m[23;1H[30m[43mblue[0m
+:Foo blue[23;1H:Foo blue[23;10H[K[24;1H[K[23;2H"Foo blue:"
+:Foo b...lue:"Foo blue:"[24;1H[K[24;1H:Foo a b...lue:"Foo a blue:"[24;1H[K[24;1H:Foo b\...[24;8H[K[24;8H:"Foo b\:"[24;1H[K[24;1H:Foo b\x...[24;9H[K[24;9H:"Foo b\x:"[0m[H[2J[2;1H[1m[34m~                                                                               [3;1H~                                                                               [4;1H~                                                                               [5;1H~                                                                               [6;1H~                                                                               [7;1H~                                                                               [8;1H~                                                                               [9;1H~                                                                               [10;1H~                                                                               [11;1H~                                                                               [12;1H~                                                                               [13;1H~                                                                               [14;1H~                                                                               [15;1H~                                                                               [16;1H~                                                                               [17;1H~                                                                               [18;1H~                                                                               [19;1H~                                                                               [20;1H~                                                                               [21;1H~                                                                               [22;1H~                                                                               [23;1H~                                                                               [0m[24;63H0,0-1[24;77HAll[7;32HVIM - Vi IMproved[9;33Hversion 9.2.1428[10;29Hby Bram Moolenaar et al.[11;19HVim is open source and freely distributable[13;29HSponsor Vim development![14;18Htype  :help sponsor[34m<Enter>[0m    for information [16;18Htype  :q[34m<Enter>[0m               to exit         [17;18Htype  :help[34m<Enter>[0m  or  [34m<F1>[0m  for on-line help[18;18Htype  :help version9[34m<Enter>[0m   for version info[>5h[1;1H[>5l[24;63H[K[24;1H:Foo...One:"FooOne:"[24;1H[K[24;1H:Foo...One[24;5H[K[24;5HTwo:"FooTwo:"22:02 Executing Test_cmdline_complete_user_cmd_k_with_ignorecase()
+22:02 Executing Test_cmdline_complete_user_func()
+[24;1H[K[24;1H:func Test_cmdline_complete_user..._cmd[23;1H[1m[7mTest_cmdline_complete_user_cmd  >[0m[30m[43mTest_cmdline_complete_user_cmd[0m[23;34H[1m[7m                                               [24;37H[0m:"func Test_cmdline_complete_user_cmd:"[24;1H[K[24;1H:func s:ScriptL...[24;7H<SNR>8_ScriptLocalFunction:"func <SNR>8_ScriptLocalFunction:"[24;1H[K[24;1H:echo g:Test_cmdline_complete_user_f...unc():"echo g:Test_cmdline_complete_user_func():"[24;1H[K[24;1H:echo g:...AfterTheTest([23;1H[1m[7mg:AfterTheTest(  g:AssertException(  g:Call_cmd_funcs()  >[0m[30m[43mg:AfterTheTest([24;22H[0m:"echo g:AfterTheTest(:"
+:call Test_cmdline_complete_user..._cmd()
+[23;1H[1m[7mTest_cmdline_complete_user_cmd()  >[0m[30m[43mTest_cmdline_complete_user_cmd()[0m[23;36H[1m[7m                                             [0m[24;1H:call Test_cmdline_complete_user_cmd()[23;1H:call Test_cmdline_complete_user_cmd()[23;39H[K[24;1H[K[23;2H"call Test_cmdline_complete_user_cmd():"22:03 Executing Test_cmdline_complete_user_names()
+22:03 Executing Test_cmdline_complete_various()
+
+: :|"[34m^A[0m:" :|"[34m^A[0m:"[24;1H[K[24;1H:1,2"[34m^A[0m:"1,2"[34m^A[0m:"[24;1H[K[24;1H:/foo[/]bar\/baz/num...ber:"/foo[/]bar\/baz/number:"[24;1H[K[24;1H:?foo[?]bar\?baz?num...ber:"?foo[?]bar\?baz?number:"[24;1H[K[24;1H:ka[34m^A[0m:"ka[34m^A[0m:"[24;1H[K[24;1H:kee edi...t[24;10H[K[24;10H:"kee edit:"[24;1H[K[24;1H:sI [34m^A[0m:"sI [34m^A[0m:"
+J:/src1/testdir/Xcwdir[24;1H[K[24;1H:w >> ...Xfile1:"w >> Xfile1:"[24;1H[K[24;1H:w !invalid_xyz_cmd...[24;20H[K[24;20H:"w !invalid_xyz_cmd:"[24;1H[K[24;1H:r !invalid_xyz_cmd...[24;20H[K[24;20H:"r !invalid_xyz_cmd:"[24;1H[K[24;1H:>>>[34m^A[0m:">>>[34m^A[0m:"[24;1H[K[24;1H:<<<[34m^A[0m:"<<<[34m^A[0m:"[24;1H[K[24;1H:buffer +/pat Xabc...[24;19H[K[24;19H:"buffer +/pat Xabc:"[24;1H[K[24;1H:buffer +/pat[34m^A[0m:"buffer +/pat[34m^A[0m:"[24;1H[K[24;1H:ls " comment[34m^A[0m:"ls " comment[34m^A[0m:"[24;1H[K[24;1H:ls | ls...[24;9H[K[24;9H:"ls | ls:"[24;1H[K[24;1H:ls ^[34m^V[0ma[34m^A[0m:"ls [34m^V[0ma[34m^A[0m:"[24;1H[K[24;1H:all abc[34m^A[0m:"all abc[34m^A[0m:"[24;1H[K[24;1H:horizontal wincm...d[24;19H[K[24;19H:"horizontal wincmd:"[24;1H[K[24;1H:topleft new...[24;13H[K[24;13H:"topleft new:"[24;1H[K[24;1H:vim9 call strle...n([24;19H[K[24;19H:"vim9 call strlen(:"[24;1H[K[24;1H:legac call strle...n([24;20H[K[24;20H:"legac call strlen(:"[24;1H[K[24;1H:disas deb...ug[24;13H[K[24;13H:"disas debug:"[24;1H[K[24;1H:disas pro...file:"disas profile:"[24;1H[K[24;1H:disas debug Test_cmdline_complete_var...ious:"disas debug Test_cmdline_complete_various:"[24;1H[K[24;1H:disas profile Test_cmdline_complete_var...ious:"disas profile Test_cmdline_complete_various:"[24;1H[K[24;1H:disas Test_cmdline_complete_var...ious:"disas Test_cmdline_complete_various:"[24;1H[K[24;1H:disas s:WeirdF...[24;8H<SNR>8_WeirdFunc:"disas <SNR>8_WeirdFunc:"[24;1H[K[24;1H:disas ...AfterTheTest
+[23;1H[1m[7mAfterTheTest  AssertException  Call_cmd_funcs  CanRunVimInTerminal  >[0m[30m[43mAfterTheTest[0m[23;70H[1m[7m           [23;1HAfterTheTest[0m
+:disas [23;1H[1m[7m< <SNR>8_ReadCmdlineInfo  <SNR>8_ScriptLocalFunction  <SNR>8_WeirdFunc[0m[23;55H[30m[43m<SNR>8_WeirdFunc[0m[24;8H<SNR>8_WeirdFunc[23;1H:disas <SNR>8_WeirdFunc[23;24H[K[24;1H[K[23;2H"disas <SNR>8_WeirdFunc:"
+:disas debug ...AfterTheTest
+[23;1H[1m[7mAfterTheTest  AssertException  Call_cmd_funcs  CanRunVimInTerminal  >[0m[30m[43mAfterTheTest[0m[23;70H[1m[7m           [23;1HAfterTheTest[0m
+:disas debug [23;1H[1m[7m< <SNR>8_ReadCmdlineInfo  <SNR>8_ScriptLocalFunction  <SNR>8_WeirdFunc[0m[23;55H[30m[43m<SNR>8_WeirdFunc[0m[24;14H<SNR>8_WeirdFunc[23;1H:disas debug <SNR>8_WeirdFunc[23;30H[K[24;1H[K[23;2H"disas debug <SNR>8_WeirdFunc:"
+:match Search /pat/[34m^A[0m:"match Search /pat/[34m^A[0m:"[24;1H[K[24;1H:doautocmd User MyCmd a.c[34m^A[0m:"doautocmd User MyCmd a.c[34m^A[0m:"[24;1H[K[24;1H:doautocmd BufNew,BufEn...ter:"doautocmd BufNew,BufEnter:"[24;1H[K[24;1H:doautocmd BufEnter Xvarfi...le1 Xvarfile2:"doautocmd BufEnter Xvarfile1 Xvarfile2:"[24;1H[K[24;1H:augroup X...Test.test:"augroup XTest.test:"[24;1H[K[24;1H:au X...Test.test:"au XTest.test:"[24;1H[K[24;1H:au XTest.test...[24;15H[K[24;15H:"au XTest.test:"[24;1H[K[24;1H:au BufEnter *.py[34m^I[0m:"au BufEnter *.py[34m^I[0m:"[24;1H[K[24;1H:au BufEnter * ++once setl filety...pe[24;36H[K[24;36H:"au BufEnter * ++once setl filetype:"[24;1H[K[24;1H:au BufEnter * ++nested ++once setl filety...pe[24;45H[K[24;45H:"au BufEnter * ++nested ++once setl filetype:"[24;1H[K[24;1H:au BufEnter * nested setl filety...pe[24;36H[K[24;36H:"au BufEnter * nested setl filetype:"[24;1H[K[24;1H:unlet one two...[24;15H[K[24;15H:"unlet one two:"[24;1H[K[24;1H:bdel a b c...[24;12H[K[24;12H:"bdel a b c:"[24;1H[K[24;1H:mapclear ...<buffer>:"mapclear <buffer>:"[24;1H[K[24;1H:MyCmd Te...st.:"MyCmd Test.:"[24;1H[K[24;1H:MyCmd <F...3> <F4>:"MyCmd <F3> <F4>:"[24;1H[K[24;1H:set path=Xa\\\ b...\\\ c/:"set path=Xa\\\ b\\\ c/:"[24;1H[K[24;1H:set dir=Xa\ b...\ c/:"set dir=Xa\ b\ c/:"[24;1H[K[24;1H:set dictionary=Xcomma\,foo...bar.txt:"set dictionary=Xcomma\,foobar.txt:"[24;1H[K[24;1H:set tags=Xcomma\\,foo...[24;18H,foobar.txt:"set tags=Xcomma\,foobar.txt:"[24;1H[K[24;1H:set tags=Xcomma\\\,foo...[24;24H[K[24;24H:"set tags=Xcomma\\\,foo:"[24;1H[K[24;1H:set tags=Xcomma\\,foo...[24;18H,foobar.txt:"set tags=Xcomma\,foobar.txt:"[24;1H[K[24;1H:set makeprg=Xcomma,foo...bar.txt:"set makeprg=Xcomma,foobar.txt:"[24;1H[K[24;1H:py3... py3do py3file:"py3 py3do py3file:"[24;1H[K[24;1H:vim9...cmd vim9script:"vim9cmd vim9script:"[24;1H[K[24;1H:redir @" | cwin...dow:"redir @" | cwindow:"[24;1H[K[24;1H:e `a1b2c...[24;10H[K[24;10H:"e `a1b2c:"[24;1H[K[24;1H:language dummy [34m^I[0m:"language dummy [34m^I[0m:"[24;1H[K[24;1H:g/a\xb/clearj...umps:"g/a\xb/clearjumps:"[24;1H[K[24;1H:TCmd :"TCmd:"[24;1H[K[24;1H:1,10 | chist...ory:"1,10 | chistory:"[24;1H[K[24;1H:g/a/chist...ory:"g/a/chistory:"[24;1H[K[24;1H:g/a\/chist[34m^I[0m:"g/a\/chist[34m^I[0m:"[24;1H[K[24;1H:g/a\xb/clearj...umps:"g/a\xb/clearjumps:"[24;1H[K[24;1H:chist...ory[24;1H[K[24;1H:py3f...ile:"py3file:"22:04 Executing Test_cmdline_complete_wildoptions()
+"help.txt" [readonly][unix] 259L, 9700B[24;1H[K[24;1H:tag /...! !! # #{} $ $HOME $HOME-use $HOME-windows $MYGVIMRC $MYVIMDIR $MYVIMRC $N
+[23;80Ho[24;1HDefaultCurrentDirectoryInExePath $VIM $VIM-use $VIMRUNTIME $VIM_CLIENTSERVER $V
+[23;80HI[24;1HM_POSIX $XDG_CONFIG_HOME $quote % %:. %:8 %:S %:e %:gs %:h %:p %:r %:s %:t %:~
+[23;80H&[24;2H' '' '( ') '. '0 '< '> 'A '[ '] '^ 'a 'ac' 'acd' 'acl' 'act' 'ai' 'akm' 'al' '
+[23;80Ha[24;1Hleph' 'allowrevins' 'altkeymap' 'ambiwidth' 'ambw' 'anti' 'antialias' 'ap' 'ar'
+'arab' 'arabic' 'arabicshape' 'ari' 'arshape' 'as' 'asd' 'autochdir' 'autocompl
+[23;80He[24;1Hte' 'autocompletedelay' 'autocompletetimeout' 'autoindent' 'autoprint' 'autorea
+[23;80Hd[24;1H' 'autosave' 'autoshelldir' 'autowrite' 'autowriteall' 'aw' 'awa' 'b:context_ig
+[23;80Hn[24;1Hore_makefile' 'b:context_include' 'b:mp_metafun' 'background' 'backspace' 'back
+[23;80Hu[24;1Hp' 'backupcopy' 'backupdir' 'backupext' 'backupskip' 'balloondelay' 'ballooneva
+[23;80Hl[24;1H' 'balloonevalterm' 'balloonexpr' 'bdir' 'bdlay' 'beautify' 'belloff' 'beval' '
+[23;80Hb[24;1Hevalterm' 'bex' 'bexpr' 'bf' 'bg' 'bh' 'bin' 'binary' 'biosk' 'bioskey' 'bk' 'b
+[23;80Hk[24;1Hc' 'bl' 'bo' 'bomb' 'breakat' 'breakindent' 'breakindentopt' 'bri' 'briopt' 'br
+[23;80Hk[24;1H' 'browsedir' 'bs' 'bsdir' 'bsk' 'bt' 'bufhidden' 'buflisted' 'buftype' 'casema
+[23;80Hp[24;1H' 'cb' 'cc' 'ccv' 'cd' 'cdh' 'cdhome' 'cdpath' 'cedit' 'cf' 'cfc' 'cfu' 'ch' 'c
+[23;80Hh[24;1Haracter' 'charconvert' 'chi' 'chistory' 'ci' 'cia' 'cin' 'cindent' 'cink' 'cink
+[23;80He[24;1Hys' 'cino' 'cinoptions' 'cinscopedecls' 'cinsd' 'cinw' 'cinwords' 'clipboard' '
+[23;80Hc[24;1Hlipmethod' 'cm' 'cmdheight' 'cmdwinheight' 'cmp' 'cms' 'co' 'cocu' 'cole' 'colo
+[23;80Hr[24;1Hcolumn' 'columns' 'com' 'comments' 'commentstring' 'compatible' 'complete' 'com
+[23;80Hp[24;1Hletefunc' 'completefuzzycollect' 'completeitemalign' 'completeopt' 'completepop
+[23;80Hu[24;1Hp' 'completeslash' 'completetimeout' 'concealcursor' 'conceallevel' 'confirm' '
+[23;80Hc[24;1Honsk' 'conskey' 'copyindent' 'cot' 'cp' 'cpm' 'cpo' 'cpoptions' 'cpp' 'cpt' 'cr
+[23;80Hb[24;1H' 'cryptmethod' 'cscopepathcomp' 'cscopeprg' 'cscopequickfix' 'cscoperelative'
+[23;80H'[24;1Hcscopetag' 'cscopetagorder' 'cscopeverbose' 'csl' 'cspc' 'csprg' 'csqf' 'csre' [1;2H"tag ! !! # #{} $ $HOME $HOME-use $HOME-windows $MYGVIMRC $MYVIMDIR $MYVIMRC $N[2;1HoDefaultCurrentDirectoryInExePath $VIM $VIM-use $VIMRUNTIME $VIM_CLIENTSERVER $V[3;1HIM_POSIX $XDG_CONFIG_HOME $quote % %:. %:8 %:S %:e %:gs %:h %:p %:r %:s %:t %:~ [4;1H& ' '' '( ') '. '0 '< '> 'A '[ '] '^ 'a 'ac' 'acd' 'acl' 'act' 'ai' 'akm' 'al' '[5;1Haleph' 'allowrevins' 'altkeymap' 'ambiwidth' 'ambw' 'anti' 'antialias' 'ap' 'ar'[6;1H 'arab' 'arabic' 'arabicshape' 'ari' 'arshape' 'as' 'asd' 'autochdir' 'autocompl[7;1Hete' 'autocompletedelay' 'autocompletetimeout' 'autoindent' 'autoprint' 'autorea[8;1Hd' 'autosave' 'autoshelldir' 'autowrite' 'autowriteall' 'aw' 'awa' 'b:context_ig[9;1Hnore_makefile' 'b:context_include' 'b:mp_metafun' 'background' 'backspace' 'back[10;1Hup' 'backupcopy' 'backupdir' 'backupext' 'backupskip' 'balloondelay' 'ballooneva[11;1Hl' 'balloonevalterm' 'balloonexpr' 'bdir' 'bdlay' 'beautify' 'belloff' 'beval' '[12;1Hbevalterm' 'bex' 'bexpr' 'bf' 'bg' 'bh' 'bin' 'binary' 'biosk' 'bioskey' 'bk' 'b[13;1Hkc' 'bl' 'bo' 'bomb' 'breakat' 'breakindent' 'breakindentopt' 'bri' 'briopt' 'br[14;1Hk' 'browsedir' 'bs' 'bsdir' 'bsk' 'bt' 'bufhidden' 'buflisted' 'buftype' 'casema[15;1Hp' 'cb' 'cc' 'ccv' 'cd' 'cdh' 'cdhome' 'cdpath' 'cedit' 'cf' 'cfc' 'cfu' 'ch' 'c[16;1Hharacter' 'charconvert' 'chi' 'chistory' 'ci' 'cia' 'cin' 'cindent' 'cink' 'cink[17;1Heys' 'cino' 'cinoptions' 'cinscopedecls' 'cinsd' 'cinw' 'cinwords' 'clipboard' '[18;1Hclipmethod' 'cm' 'cmdheight' 'cmdwinheight' 'cmp' 'cms' 'co' 'cocu' 'cole' 'colo[19;1Hrcolumn' 'columns' 'com' 'comments' 'commentstring' 'compatible' 'complete' 'com[20;1Hpletefunc' 'completefuzzycollect' 'completeitemalign' 'completeopt' 'completepop[21;1Hup' 'completeslash' 'completetimeout' 'concealcursor' 'conceallevel' 'confirm' '[22;1Hconsk' 'conskey' 'copyindent' 'cot' 'cp' 'cpm' 'cpo' 'cpoptions' 'cpp' 'cpt' 'cr[23;1Hb' 'cryptmethod' 'cscopepathcomp' 'cscopeprg' 'cscopequickfix' 'cscoperelative' [24;1H'cscopetag' 'cscopetagorder' 'cscopeverbose' 'csl' 'cspc' 'csprg' 'csqf' 'csre'[1;3H[24;1H[K[24;1H:tag /...! !! # #{} $ $HOME $HOME-use $HOME-windows $MYGVIMRC $MYVIMDIR $MYVIMRC $N
+[23;80Ho[24;1HDefaultCurrentDirectoryInExePath $VIM $VIM-use $VIMRUNTIME $VIM_CLIENTSERVER $V
+[23;80HI[24;1HM_POSIX $XDG_CONFIG_HOME $quote % %:. %:8 %:S %:e %:gs %:h %:p %:r %:s %:t %:~
+[23;80H&[24;2H' '' '( ') '. '0 '< '> 'A '[ '] '^ 'a 'ac' 'acd' 'acl' 'act' 'ai' 'akm' 'al' '
+[23;80Ha[24;1Hleph' 'allowrevins' 'altkeymap' 'ambiwidth' 'ambw' 'anti' 'antialias' 'ap' 'ar'
+'arab' 'arabic' 'arabicshape' 'ari' 'arshape' 'as' 'asd' 'autochdir' 'autocompl
+[23;80He[24;1Hte' 'autocompletedelay' 'autocompletetimeout' 'autoindent' 'autoprint' 'autorea
+[23;80Hd[24;1H' 'autosave' 'autoshelldir' 'autowrite' 'autowriteall' 'aw' 'awa' 'b:context_ig
+[23;80Hn[24;1Hore_makefile' 'b:context_include' 'b:mp_metafun' 'background' 'backspace' 'back
+[23;80Hu[24;1Hp' 'backupcopy' 'backupdir' 'backupext' 'backupskip' 'balloondelay' 'ballooneva
+[23;80Hl[24;1H' 'balloonevalterm' 'balloonexpr' 'bdir' 'bdlay' 'beautify' 'belloff' 'beval' '
+[23;80Hb[24;1Hevalterm' 'bex' 'bexpr' 'bf' 'bg' 'bh' 'bin' 'binary' 'biosk' 'bioskey' 'bk' 'b
+[23;80Hk[24;1Hc' 'bl' 'bo' 'bomb' 'breakat' 'breakindent' 'breakindentopt' 'bri' 'briopt' 'br
+[23;80Hk[24;1H' 'browsedir' 'bs' 'bsdir' 'bsk' 'bt' 'bufhidden' 'buflisted' 'buftype' 'casema
+[23;80Hp[24;1H' 'cb' 'cc' 'ccv' 'cd' 'cdh' 'cdhome' 'cdpath' 'cedit' 'cf' 'cfc' 'cfu' 'ch' 'c
+[23;80Hh[24;1Haracter' 'charconvert' 'chi' 'chistory' 'ci' 'cia' 'cin' 'cindent' 'cink' 'cink
+[23;80He[24;1Hys' 'cino' 'cinoptions' 'cinscopedecls' 'cinsd' 'cinw' 'cinwords' 'clipboard' '
+[23;80Hc[24;1Hlipmethod' 'cm' 'cmdheight' 'cmdwinheight' 'cmp' 'cms' 'co' 'cocu' 'cole' 'colo
+[23;80Hr[24;1Hcolumn' 'columns' 'com' 'comments' 'commentstring' 'compatible' 'complete' 'com
+[23;80Hp[24;1Hletefunc' 'completefuzzycollect' 'completeitemalign' 'completeopt' 'completepop
+[23;80Hu[24;1Hp' 'completeslash' 'completetimeout' 'concealcursor' 'conceallevel' 'confirm' '
+[23;80Hc[24;1Honsk' 'conskey' 'copyindent' 'cot' 'cp' 'cpm' 'cpo' 'cpoptions' 'cpp' 'cpt' 'cr
+[23;80Hb[24;1H' 'cryptmethod' 'cscopepathcomp' 'cscopeprg' 'cscopequickfix' 'cscoperelative'
+[23;80H'[24;1Hcscopetag' 'cscopetagorder' 'cscopeverbose' 'csl' 'cspc' 'csprg' 'csqf' 'csre' [1;2H"tag ! !! # #{} $ $HOME $HOME-use $HOME-windows $MYGVIMRC $MYVIMDIR $MYVIMRC $N[2;1HoDefaultCurrentDirectoryInExePath $VIM $VIM-use $VIMRUNTIME $VIM_CLIENTSERVER $V[3;1HIM_POSIX $XDG_CONFIG_HOME $quote % %:. %:8 %:S %:e %:gs %:h %:p %:r %:s %:t %:~ [4;1H& ' '' '( ') '. '0 '< '> 'A '[ '] '^ 'a 'ac' 'acd' 'acl' 'act' 'ai' 'akm' 'al' '[5;1Haleph' 'allowrevins' 'altkeymap' 'ambiwidth' 'ambw' 'anti' 'antialias' 'ap' 'ar'[6;1H 'arab' 'arabic' 'arabicshape' 'ari' 'arshape' 'as' 'asd' 'autochdir' 'autocompl[7;1Hete' 'autocompletedelay' 'autocompletetimeout' 'autoindent' 'autoprint' 'autorea[8;1Hd' 'autosave' 'autoshelldir' 'autowrite' 'autowriteall' 'aw' 'awa' 'b:context_ig[9;1Hnore_makefile' 'b:context_include' 'b:mp_metafun' 'background' 'backspace' 'back[10;1Hup' 'backupcopy' 'backupdir' 'backupext' 'backupskip' 'balloondelay' 'ballooneva[11;1Hl' 'balloonevalterm' 'balloonexpr' 'bdir' 'bdlay' 'beautify' 'belloff' 'beval' '[12;1Hbevalterm' 'bex' 'bexpr' 'bf' 'bg' 'bh' 'bin' 'binary' 'biosk' 'bioskey' 'bk' 'b[13;1Hkc' 'bl' 'bo' 'bomb' 'breakat' 'breakindent' 'breakindentopt' 'bri' 'briopt' 'br[14;1Hk' 'browsedir' 'bs' 'bsdir' 'bsk' 'bt' 'bufhidden' 'buflisted' 'buftype' 'casema[15;1Hp' 'cb' 'cc' 'ccv' 'cd' 'cdh' 'cdhome' 'cdpath' 'cedit' 'cf' 'cfc' 'cfu' 'ch' 'c[16;1Hharacter' 'charconvert' 'chi' 'chistory' 'ci' 'cia' 'cin' 'cindent' 'cink' 'cink[17;1Heys' 'cino' 'cinoptions' 'cinscopedecls' 'cinsd' 'cinw' 'cinwords' 'clipboard' '[18;1Hclipmethod' 'cm' 'cmdheight' 'cmdwinheight' 'cmp' 'cms' 'co' 'cocu' 'cole' 'colo[19;1Hrcolumn' 'columns' 'com' 'comments' 'commentstring' 'compatible' 'complete' 'com[20;1Hpletefunc' 'completefuzzycollect' 'completeitemalign' 'completeopt' 'completepop[21;1Hup' 'completeslash' 'completetimeout' 'concealcursor' 'conceallevel' 'confirm' '[22;1Hconsk' 'conskey' 'copyindent' 'cot' 'cp' 'cpm' 'cpo' 'cpoptions' 'cpp' 'cpt' 'cr[23;1Hb' 'cryptmethod' 'cscopepathcomp' 'cscopeprg' 'cscopequickfix' 'cscoperelative' [24;1H'cscopetag' 'cscopetagorder' 'cscopeverbose' 'csl' 'cspc' 'csprg' 'csqf' 'csre'[1;3H22:06 Executing Test_cmdline_complete_with_space()
+[24;1H[K[24;1H:badd foo b...\ bar:"badd foo\ bar:"22:06 Executing Test_cmdline_composing_chars()
+[24;1H[K[24;1H:"^う^ ゔ22:06 Executing Test_cmdline_ctrl_g()
+[24;1H[K[24;1H:[24;1H[K[24;1H:set im[24;1H[K[24;1H:[24;1H[K[24;1H:set noim22:06 Executing Test_cmdline_del_utf8()
+[24;1H[K[24;1H:""[24;3H[K[24;3H⒌[24;4H,,:",[24;5H[K[24;3H[24;1H[K[24;1H:""[24;3H[K[24;3Haa̳,,:",[24;5H[K[24;3H[24;1H[K[24;1H:""[24;3H[K[24;3Hβ[24;4Hβ̳[24;4H,,:",[24;5H[K[24;3H22:07 Executing Test_cmdline_edit()
+[24;1H[K[24;1H:one two[24;2H[K[24;2Hone two[24;6H[K[24;6H[24;2H[K[24;2Hfour[24;5H[K[24;5H[24;4H[K[24;4H[24;3H[K[24;3H[24;2H[K[24;2Hfive:tfive:twfiveofive five:otwo five:ontwo five:onetwo five:one two five:one two  fivet fiveh fiver fivee fivee five fiveffiveofiveufiverfive fivefive six:"one two three four five six:"[24;30H seven22:07 Executing Test_cmdline_edit_rightleft()
+22:07 Executing Test_cmdline_expand_cur_alt_file()
+
+<.com/file.txt" [Not edited] --No lines in buffer--[24;1H[K[24;1H:e %...http://some.com/file.txt:"e http://some.com/file.txt:""another" [New][24;16H[K[24;1H[K[24;1H:e #...http://some.com/file.txt:"e http://some.com/file.txt:""http://some.com/file.txt" [New DIRECTORY]22:07 Executing Test_cmdline_expand_home()
+[24;1H[K[24;1H:e ~/...Xfile1 ~/Xfile2:"e ~/Xfile1 ~/Xfile2:"22:07 Executing Test_cmdline_expand_special()
+
+J:/src1/testdir
+[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_cmdline_expand_special:[0m
+[33mline    2:[0m
+[1m[37m[41mE194: No alternate file name to substitute for '#': e #[0m
+[33mline    3:[0m
+[1m[37m[41mE495: No autocommand file name to substitute for "<afile>": e <afile>[0m
+[33mline    4:[0m
+[1m[37m[41mE496: No autocommand buffer number to substitute for "<abuf>": e <abuf>[0m
+[33mline    5:[0m
+[1m[37m[41mE497: No autocommand match name to substitute for "<amatch>": e <amatch>[0m[24;53H[K[24;1H"Xfile.cpp" [24;13H[K[24;13H0L, 0B[24;1H[K[24;1H:e %:r...:e Xfile.cpp Xfile.java:"e Xfile.cpp Xfile.java:"22:07 Executing Test_cmdline_expr()
+
+2 buffers wiped out[24;1H[K[24;1H:abc:[24;1H[K[24;1H="\"hello":"hello[24;8H[K[24;2H[24;1H[K[24;1H:[24;1H[K[24;1H=invalid
+[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_cmdline_expr:[0m
+[33mline    6:[0m
+[1m[37m[41mE121: Undefined variable: invalid[0m
+:[24;1H[K[24;1H:"e [34m^\^Y22:07 Executing Test_cmdline_expr_register()
+[0m::":"e:":"22:07 Executing Test_cmdline_inputmethod()
+[24;1H[K[24;1H:"abc[24;1H[K[24;1H:"abc[24;1H[K[24;1H/abc[24;1H[K[24;1H/abc[31msearch hit BOTTOM, continuing at TOP[0m[24;1H[K[24;1H/abc[24;1H[K[24;1H/abc[24;1H[K[24;1H/abc22:08 Executing Test_cmdline_keymap_ctrl_hat()
+22:08 Executing Test_cmdline_overstrike()
+[31msearch hit BOTTOM, continuing at TOP[0m2 buffers wiped out[24;20H[K[24;1H[K[24;1H:"01234:"0a1234b12341cd[24;1H[K[24;1H:"01234:"0a1234b12341cdefgh[24;1H[K[24;1H:"01234:"a01234:"ab012340cd3e4f4:"01234:"0a1234b12341cd[24;1H[K[24;1H:"01234:"0a1234b12341cdefgh[24;1H[K[24;1H:"01234:"a01234:"ab012340cd3e4f4[24;1H[K[24;1H:"テキストエディタ:"[24;5Haキストエディタ[24;6Hbキストエディタ[24;7H[24;9Hcトエディタ [24;10Hdエディタ [24;11H22:08 Executing Test_cmdline_paste()
+[24;1H[K[24;1H:abc "[24;6H[K[24;6Hdef ghi:"abc def ghi:"[24;1H[K[24;1H:aaa "[24;6H[K[24;6Hasdf bbb:"aaa asdf bbb:"[24;1H[K[24;1H:aaa "[24;6H[K[24;6H/tmp/some bbb:"aaa /tmp/some bbb:"[24;1H[K[24;1H:aaa "[24;6H[K[24;6Hasdf.x /tmp/some verylongword a;b-c*d  bbb:"aaa asdf.x /tmp/some verylongword a;b-c*d  bbb:"[24;1H[K[24;1H:aaa veryl"[24;11H[K[24;11Hongword bbb:"aaa verylongword bbb:"[24;1H[K[24;1H:aaa "[24;6H[K[24;6Ha;b-c*d bbb:"aaa a;b-c*d bbb:"[24;1H[K[24;1H:[24;1H[K[24;1H=toupper(getline(1)):ASDF.X /TMP/SOME VERYLONGWORD A;B-C*D :"ASDF.X /TMP/SOME VERYLONGWORD A;B-C*D:"[24;1H[K[24;1H:file "[24;7H[K[24;7HXtestfile"Xtestfile" [Not edited] --No lines in buffer--[24;1H[K[24;1H:"one"[24;6H[K[24;6Htwo[24;1H[K[24;1H:""[24;3H[K[24;3Hxy[24;4H[K[24;4Hz[24;1H[K[24;1H:""xy[34m^H[0mz[24;1H[K[24;1H:""xy[34m^H[0mz[24;1H[K[24;1H:""[24;1H[K[24;1H=@a:"[24;3H[K[24;3Hxy^z[24;1H[K[24;1H:""[24;1H[K[24;1H=@a=@xy[34m^V[0mz:"[24;8H[24;1H[K[24;1H:"[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H:[24;1H[K22:08 Executing Test_cmdline_redraw_tabline()
+22:08 Executing Test_cmdline_remove_char()
+[24;1H:abc defef[24;8H[K[24;6H:"abc ef:"[24;1H[K[24;1H:abc defdef[24;8H[K[24;5H:"abcdef:"[24;1H[K[24;1H:abc def ghighi[24;10H[K[24;6H:"abc ghi:"[24;1H[K[24;1H:abc def:def[24;6H[K[24;2H"def[24;1H[K[24;1H: [24;1H[K[24;1H:abc defef[24;8H[K[24;6H:"abc ef:"[24;1H[K[24;1H:abc defdef[24;8H[K[24;5H:"abcdef:"[24;1H[K[24;1H:abc def ghighi[24;10H[K[24;6H:"abc ghi:"[24;1H[K[24;1H:abc def:def[24;6H[K[24;2H"def[24;1H[K[24;1H: 22:08 Executing Test_cmdline_revins()
+22:09 Executing Test_cmdline_search_range()
+
+[31msearch hit BOTTOM, continuing at TOP[0m[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_cmdline_search_range:[0m
+[33mline   18:[0m
+[1m[37m[41mE486: Pattern not found: apple22:09 Executing Test_cmdline_wildignorecase()
+22:09 Executing Test_cmdline_write_alternatefile()
+22:09 Executing Test_cmdlineclear_tabenter()
+22:09 Executing Test_complete_autoload_error()
+[0m
+"foo.txt" [Modified][Not edited] 2 lines --50%--
+"foo.txt-A" [Not edited] --No lines in buffer--
+"foo-B.txt" [Not edited] --No lines in buffer--
+"foo-B" [Not edited] --No lines in buffer--
+[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_cmdline_write_alternatefile:[0m
+[33mline   12:[0m
+[1m[37m[41mE95: Buffer with this name already exists[0m
+"foo-B.txt" [Not edited] --No lines in buffer--
+"foo-B-A" [Not edited] --No lines in buffer--
+4 buffers wiped out[24;1H[K[24;1H:Cmd ...
+[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_complete_autoload_error[20]..<SNR>10_Check[0m
+[23;80H[1m[37m[41mS[24;1HcriptFailure[6]..script J:/src1/testdir/XScriptFailure1[5]..J:/src1/testdir/Xdi[0m
+[23;80H[1m[37m[41mr[24;1H/autoload/script.vim:[0m
+[33mline    5:[0m
+[1m[37m[41mE121: Undefined variable: this[0m
+:Cmd match[24;1H[K22:09 Executing Test_complete_list()
+[24;1H:e test
+test.ok[24;25Htest_ex_mode.vim[24;49Htest_pyx3.vim
+test.out[24;25Htest_ex_undo.vim[24;49Htest_quickfix.vim
+test10.in[24;25Htest_ex_z.vim[24;49Htest_quotestar.vim
+test10.ok[24;25Htest_filechanged.vim    test_random.vim
+test20.in[24;25Htest_filecopy.vim[24;49Htest_recover.vim
+test20.ok[24;25Htest_fileformat.vim     test_regexp_latin.vim
+test21.in[24;25Htest_filetype.vim[24;49Htest_regexp_utf8.vim
+test21.ok[24;25Htest_file_perm.vim      test_registers.vim
+test22.in[24;25Htest_file_size.vim      test_reltime.vim
+test22.ok[24;25Htest_filter_cmd.vim     test_remote.vim
+test23.in[24;25Htest_filter_map.vim     test_rename.vim
+test23.ok[24;25Htest_findfile.vim[24;49Htest_restricted.vim
+test24.in[24;25Htest_find_complete.vim  test_retab.vim
+test24.ok[24;25Htest_fixeol.vim[24;49Htest_ruby.vim
+test25.in[24;25Htest_flatten.vim[24;49Htest_scriptnames.vim
+test25.ok[24;25Htest_float_func.vim     test_scrollbind.vim
+test26.in[24;25Htest_fnameescape.vim    test_scroll_opt.vim
+test26.ok[24;25Htest_fnamemodify.vim    test_search.vim
+test27.in[24;25Htest_fold.vim[24;49Htest_searchpos.vim
+test27.ok[24;25Htest_format.vim[24;49Htest_search_stat.vim
+test28.in[24;25Htest_functions.vim      test_selectmode.vim
+test28.ok[24;25Htest_ga.vim[24;49Htest_set.vim
+test29.in[24;25Htest_getcwd.vim[24;49Htest_sha256.vim
+test29.ok[24;25Htest_gettext.vim[24;49Htest_shell.vim
+test77a.com[24;25Htest_gettext_make.vim   test_shift.vim
+test77a.in[24;25Htest_gettext_utf8.vim   test_shortpathname.vim
+test77a.ok[24;25Htest_getvar.vim[24;49Htest_short_sleep.py
+[34mtestluaplugin/[0m[24;25Htest_gf.vim[24;49Htest_signals.vim
+test_alot.vim[24;25Htest_glob2regpat.vim    test_signs.vim
+test_alot_latin.vim     test_global.vim[24;49Htest_sleep.vim
+test_alot_utf8.vim      test_gn.vim[24;49Htest_smartindent.vim
+test_arabic.vim[24;25Htest_goto.vim[24;49Htest_sort.vim
+test_arglist.vim[24;25Htest_gui.vim[24;49Htest_sound.vim
+test_assert.vim[24;25Htest_gui_init.vim[24;49Htest_source.vim
+test_autochdir.vim      test_hardcopy.vim[24;49Htest_source_utf8.vim
+test_autocmd.res[24;25Htest_help.vim[24;49Htest_spell.vim
+test_autocmd.vim[24;25Htest_help_tagjump.vim   test_spellfile.vim
+test_autoload.vim[24;25Htest_hide.vim[24;49Htest_spellrare.vim
+test_backspace_opt.vim  test_highlight.vim      test_spell_utf8.vim
+test_backup.res[24;25Htest_history.vim[24;49Htest_stacktrace.vim
+test_backup.vim[24;25Htest_hlsearch.vim[24;49Htest_startup.vim
+test_balloon.vim[24;25Htest_image.vim[24;49Htest_startup_utf8.vim
+test_balloon_gui.vim    test_iminsert.vim[24;49Htest_stat.vim
+test_behave.vim[24;25Htest_increment.vim      test_statusline.vim
+test_bench_regexp.vim   test_indent.vim[24;49Htest_statuslineopt.vim
+test_blob.vim[24;25Htest_input.vim[24;49Htest_substitute.vim
+test_blockedit.vim      test_ins_complete.vim   test_suspend.vim
+test_breakindent.vim    test_interrupt.vim      test_swap.vim
+test_buffer.vim[24;25Htest_job_fails.vim      test_syntax.vim
+test_bufline.res[24;25Htest_join.vim[24;49Htest_syn_attr.vim
+test_bufline.vim[24;25Htest_json.vim[24;49Htest_system.vim
+test_bufwintabinfo.vim  test_jumplist.vim[24;49Htest_tab.vim
+test_cd.vim[24;25Htest_lambda.vim[24;49Htest_tabline.vim
+test_cdo.vim[24;25Htest_langmap.vim[24;49Htest_tabpage.vim
+test_changedtick.vim    test_largefile.vim      test_tabpanel.vim
+test_changelist.vim     test_let.vim[24;49Htest_tagcase.vim
+test_channel.py[24;25Htest_lineending.vim     test_tagfunc.vim
+test_channel.vim[24;25Htest_lispindent.vim     test_tagjump.vim
+test_channel_6.py[24;25Htest_listchars.vim      test_taglist.vim
+test_channel_dap.py     test_listdict.vim[24;49Htest_tcl.vim
+test_channel_lsp.py     test_listener.vim[24;49Htest_termcodes.vim
+test_channel_pipe.py    test_listlbr.vim[24;49Htest_termencoding.vim
+test_channel_unix.py    test_listlbr_utf8.vim   test_terminal.vim
+test_channel_write.py   test_lua.vim[24;49Htest_terminal2.vim
+test_charsearch.vim     test_makeencoding.py    test_terminal3.vim
+test_checkpath.vim      test_makeencoding.vim   test_terminal_fail.vim
+test_cindent.vim[24;25Htest_mapping.vim[24;49Htest_textformat.vim
+test_cjk_linebreak.vim  test_map_functions.vim  test_textobjects.vim
+test_clientserver.vim   test_marks.vim[24;49Htest_textprop.vim
+test_clipmethod.vim     test_match.vim[24;49Htest_textprop2.vim
+test_close_count.vim    test_matchfuzzy.vim     test_timers.vim
+test_cmdline.vim[24;25Htest_memory_usage.vim   test_true_false.vim
+test_cmdmods.vim[24;25Htest_menu.vim[24;49Htest_trycatch.vim
+test_cmdwin.vim[24;25Htest_messages.vim[24;49Htest_tuple.vim
+test_cmd_lists.vim      test_method.vim[24;49Htest_undo.vim
+test_codestyle.vim      test_mksession.vim      test_uniq.vim
+test_command_count.vim  test_modeless.vim[24;49Htest_unlet.vim
+test_comments.vim[24;25Htest_modeline.vim[24;49Htest_usercommands.vim
+test_comparators.vim    test_move.vim[24;49Htest_user_func.vim
+test_compiler.vim[24;25Htest_mswin_event.vim    test_utf8.vim
+test_conceal.vim[24;25Htest_mzscheme.vim[24;49Htest_vartabs.vim
+test_const.vim[24;25Htest_netbeans.py[24;49Htest_version.vim
+test_cpoptions.vim      test_netbeans.vim[24;49Htest_vim9_assign.vim
+test_crash.vim[24;25Htest_normal.vim[24;49Htest_vim9_builtin.vim
+test_crypt.vim[24;25Htest_number.vim[24;49Htest_vim9_class.vim
+test_cscope.vim[24;25Htest_options.vim[24;49Htest_vim9_cmd.vim
+test_cursorline.vim     test_options_all.vim    test_vim9_enum.vim
+test_cursor_func.vim    test_packadd.vim[24;49Htest_vim9_expr.vim
+test_curswant.vim[24;25Htest_partial.vim[24;49Htest_vim9_fails.vim
+test_debugger.vim[24;25Htest_paste.vim[24;49Htest_vim9_func.vim
+test_delete.vim[24;25Htest_perl.vim[24;49Htest_vim9_generics.vim
+test_diffmode.vim[24;25Htest_plugin_glvs.vim    test_vim9_import.vim
+test_digraph.vim[24;25Htest_plugin_gnat.vim    test_vim9_python3.vim
+test_display.vim[24;25Htest_plugin_man.vim     test_vim9_script.vim
+test_edit.vim[24;25Htest_plugin_netrw.vim   test_viminfo.vim
+test_environ.vim[24;25Htest_plugin_osc52.vim   test_vimscript.vim
+test_erasebackword.vim  test_plugin_tar.vim     test_virtualedit.vim
+test_escaped_glob.vim   test_plugin_tohtml.vim  test_visual.vim
+test_eval_stuff.vim     test_plugin_tutor.vim   test_wayland.vim
+test_excmd.vim[24;25Htest_plugin_zip.vim     test_winbar.vim
+test_execute_func.vim   test_plus_arg_edit.vim  test_winbuf_close.vim
+test_exec_while_if.vim  test_popup.vim[24;49Htest_windows_home.vim
+test_exists.vim[24;25Htest_popupwin.vim[24;49Htest_window_cmd.vim
+test_exit.vim[24;25Htest_preview.vim[24;49Htest_window_id.vim
+test_expand.vim[24;25Htest_profile.vim[24;49Htest_winfixbuf.vim
+test_expand_func.vim    test_prompt_buffer.vim  test_wnext.vim
+test_expr.vim[24;25Htest_put.vim[24;49Htest_wordcount.vim
+test_expr_utf8.vim      test_python2.vim[24;49Htest_writefile.vim
+test_ex_delete.vim      test_python3.vim[24;49Htest_xdg.vim
+test_ex_equal.vim[24;25Htest_pyx2.vim[24;49Htest_xxd.vim
+:e test"test" [New][24;1H[K[24;1H:chistory [34m^D[0m:"chistory [34m^D[0m:"[24;1H[K[24;1H:e Xtest/
+a.c  a.h
+:e Xtest/:"e Xtest/:"[24;1H[K[24;1H:e Xtes?/
+Xtest/a.c  Xtest/a.h
+:e Xtes?/:"e Xtes?/:"[24;1H[K[24;1H:e Xtes*/
+Xtest/a.c  Xtest/a.h
+:e Xtes*/:"e Xtes*/:"[24;1H[K[24;1H:e Xtes[/
+:e Xtes[/:"e Xtes[/:"22:11 Executing Test_complete_tab()
+[24;1H[K[24;1H:e Xtest...file"Xtestfile" [unix] 1L, 9B[24;1H[K[24;1H:e %...Xtestfile"Xtestfile" [unix] 1L, 9B22:11 Executing Test_complete_user_cmd()
+[24;1H[K[24;1H:Foo...Bar:"FooBar:"22:11 Executing Test_complete_wildmenu()
+[24;1H[K[24;1H:e Xwilddir1/...Xdir2/
+[23;1H[1m[7mXdir2/  Xtestfile1  Xtestfile2  [0m[30m[43mXdir2/[0m[23;33H[1m[7m                                                [0m[24;1H:e Xwilddir1/Xdir2/[23;1H[1m[7mXdir2/[0m[23;9H[30m[43mXtestfile1[0m[23;33H[1m[7m                                                [0m[24;15Htestfile1[23;1H:e Xwilddir1/Xtestfile1[23;24H[K[24;1H[K[23;1H"Xwilddir1/Xtestfile1" [unix] 1L, 10B
+:e Xwilddir1/...Xdir2/
+[23;1H[1m[7mXdir2/  Xtestfile1  Xtestfile2  [0m[30m[43mXdir2/[0m[23;33H[1m[7m                                                [0m[24;1H:e Xwilddir1/Xdir2/[23;1H[1m[7mXdir2/[0m[23;9H[30m[43mXtestfile1[0m[23;33H[1m[7m                                                [0m[24;15Htestfile1[23;9H[1m[7mXtestfile1[0m[23;21H[30m[43mXtestfile2[0m[23;33H[1m[7m                                                [0m[24;23H2[23;1H:e Xwilddir1/Xtestfile2[23;24H[K[24;1H[K[23;1H"Xwilddir1/Xtestfile2" [unix] 1L, 10B
+:e Xwilddir1/Xtest...file1
+[23;1H[1m[7mXtestfile1  Xtestfile2  [0m[30m[43mXtestfile1[0m[23;25H[1m[7m                                                        [23;1HXtestfile1[23;25H                                                        [0m[24;1H:e Xwilddir1/Xtest[23;13H[30m[43mXtestfile2[0m[23;25H[1m[7m                                                        [0m[24;19Hfile2[23;1H:e Xwilddir1/Xtestfile2[23;24H[K[24;1H[K[23;1H"Xwilddir1/Xtestfile2" [unix] 1L, 10B
+:e Xwilddir1/Xtest...file1
+[23;1H[1m[7mXtestfile1  Xtestfile2  [0m[30m[43mXtestfile1[0m[23;25H[1m[7m                                                        [23;1HXtestfile1[23;25H                                                        [0m[24;1H:e Xwilddir1/Xtest[23;13H[30m[43mXtestfile2[0m[23;25H[1m[7m                                                        [0m[24;19Hfile2[23;13H[1m[7mXtestfile2[0m[30m[43mXtestfile1[0m[23;25H[1m[7m                                                        [0m[24;23H1[23;1H:e Xwilddir1/Xtestfile1[23;24H[K[24;1H[K[23;1H"Xwilddir1/Xtestfile1" [unix] 1L, 10B
+:e Xwilddir1/...Xdir2/
+[23;1H[1m[7mXdir2/  Xtestfile1  Xtestfile2  [0m[30m[43mXdir2/[0m[23;33H[1m[7m                                                [0m[24;1H:e Xwilddir1/Xdir2/[23;1H[1m[7mXdir2/[0m[23;9H[30m[43mXtestfile1[0m[23;33H[1m[7m                                                [0m[24;15Htestfile1[23;1H:e Xwilddir1/Xtestfile1[23;24H[K[24;1H[K[23;1H"Xwilddir1/Xtestfile1" [unix] 1L, 10B
+:e Xwilddir1/...Xdir2/
+[23;1H[1m[7mXdir2/  Xtestfile1  Xtestfile2  [0m[30m[43mXdir2/[0m[23;33H[1m[7m                                                [0m[24;1H:e Xwilddir1/Xdir2/[23;1H[1m[7mXdir2/[0m[23;9H[30m[43mXtestfile1[0m[23;33H[1m[7m                                                [0m[24;15Htestfile1[23;9H[1m[7mXtestfile1[0m[23;21H[30m[43mXtestfile2[0m[23;33H[1m[7m                                                [0m[24;23H2[23;1H:e Xwilddir1/Xtestfile2[23;24H[K[24;1H[K[23;1H"Xwilddir1/Xtestfile2" [unix] 1L, 10B
+:e Xwilddir1/...Xdir2/
+[23;1H[1m[7mXdir2/  Xtestfile1  Xtestfile2  [0m[30m[43mXdir2/[0m[23;33H[1m[7m                                                [0m[24;1H:e Xwilddir1/Xdir2/[23;1H[1m[7mXdir2/[0m[23;9H[30m[43mXtestfile1[0m[23;33H[1m[7m                                                [0m[24;15Htestfile1[23;9H[1m[7mXtestfile1[0m[23;21H[30m[43mXtestfile2[0m[23;33H[1m[7m                                                [0m[24;23H2[23;21H[1m[7mXtestfile2[0m[23;9H[30m[43mXtestfile1[0m[23;33H[1m[7m                                                [0m[24;23H1[23;1H:e Xwilddir1/Xtestfile1[23;24H[K[24;1H[K[23;1H"Xwilddir1/Xtestfile1" [unix] 1L, 10B
+:e Xwilddir1/...Xdir2/
+[23;1H[1m[7mXdir2/  Xtestfile1  Xtestfile2  [0m[30m[43mXdir2/[0m[23;33H[1m[7m                                                [0m[24;1H:e Xwilddir1/Xdir2/[23;1H:e Xwilddir1/Xdir2/[23;20H[K[24;1H[K[23;20H...Xtestfile3[1m[7mXtestfile3  Xtestfile4  [0m[30m[43mXtestfile3[0m[23;25H[1m[7m                                                        [0m[24;1H:e Xwilddir1/Xdir2/Xtestfile3[23;1H:e Xwilddir1/Xdir2/Xtestfile3[23;30H[K[24;1H[K[23;1H"Xwilddir1/Xdir2/Xtestfile3" [unix] 1L, 10B
+:e Xwilddir1/...Xdir2/
+[23;1H[1m[7mXdir2/  Xtestfile1  Xtestfile2  [0m[30m[43mXdir2/[0m[23;33H[1m[7m                                                [0m[24;1H:e Xwilddir1/Xdir2/[23;1H:e Xwilddir1/Xdir2/[23;20H[K[24;1H[K[23;20H...Xtestfile3[1m[7mXtestfile3  Xtestfile4  [0m[30m[43mXtestfile3[0m[23;25H[1m[7m                                                        [0m[24;1H:e Xwilddir1/Xdir2/Xtestfile3[23;1H:e Xwilddir1/Xdir2/Xtestfile3[23;30H[K[24;1H[K[23;30H...[23;20H[K[23;20H[1m[7mXdir2/  Xtestfile1  Xtestfile2  [0m[30m[43mXdir2/[0m[23;33H[1m[7m                                                [0m[24;1H:e Xwilddir1/Xdir2/[23;1H[1m[7mXdir2/[0m[23;9H[30m[43mXtestfile1[0m[23;33H[1m[7m                                                [0m[24;15Htestfile1[23;1H:e Xwilddir1/Xtestfile1[23;24H[K[24;1H[K[23;1H"Xwilddir1/Xtestfile1" [unix] 1L, 10B
+:e Xwilddir1/...Xdir2/
+[23;1H[1m[7mXdir2/  Xtestfile1  Xtestfile2  [0m[30m[43mXdir2/[0m[23;33H[1m[7m                                                [0m[24;1H:e Xwilddir1/Xdir2/[23;1H:e Xwilddir1/Xdir2/[23;20H[K[24;1H[K[23;20H...Xtestfile3[1m[7mXtestfile3  Xtestfile4  [0m[30m[43mXtestfile3[0m[23;25H[1m[7m                                                        [0m[24;1H:e Xwilddir1/Xdir2/Xtestfile3[23;1H[1m[7mXtestfile3[0m[23;13H[30m[43mXtestfile4[0m[23;25H[1m[7m                                                        [0m[24;29H4[23;1H:e Xwilddir1/Xdir2/Xtestfile4[23;30H[K[24;1H[K[23;1H"Xwilddir1/Xdir2/Xtestfile4" [unix] 1L, 10B
+:e Xwilddir1/...Xdir2/
+[23;1H[1m[7mXdir2/  Xtestfile1  Xtestfile2  [0m[30m[43mXdir2/[0m[23;33H[1m[7m                                                [0m[24;1H:e Xwilddir1/Xdir2/[23;1H:e Xwilddir1/Xdir2/[23;20H[K[24;1H[K[23;20H...Xtestfile3[1m[7mXtestfile3  Xtestfile4  [0m[30m[43mXtestfile3[0m[23;25H[1m[7m                                                        [0m[24;1H:e Xwilddir1/Xdir2/Xtestfile3[23;1H[1m[7mXtestfile3[0m[23;13H[30m[43mXtestfile4[0m[23;25H[1m[7m                                                        [0m[24;29H4[23;1H:e Xwilddir1/Xdir2/Xtestfile4[23;30H[K[24;1H[K[23;30H...[23;20H[K[23;20H[1m[7mXdir2/  Xtestfile1  Xtestfile2  [0m[30m[43mXdir2/[0m[23;33H[1m[7m                                                [0m[24;1H:e Xwilddir1/Xdir2/[23;1H[1m[7mXdir2/[0m[23;9H[30m[43mXtestfile1[0m[23;33H[1m[7m                                                [0m[24;15Htestfile1[23;1H:e Xwilddir1/Xtestfile1[23;24H[K[24;1H[K[23;1H"Xwilddir1/Xtestfile1" [unix] 1L, 10B[0m[H[2J[1;1Htestfile1
+[1m[34m~                                                                               [3;1H~                                                                               [4;1H~                                                                               [5;1H~                                                                               [6;1H~                                                                               [7;1H~                                                                               [8;1H~                                                                               [9;1H~                                                                               [10;1H~                                                                               [11;1H~                                                                               [12;1H~                                                                               [13;1H~                                                                               [14;1H~                                                                               [15;1H~                                                                               [16;1H~                                                                               [17;1H~                                                                               [18;1H~                                                                               [19;1H~                                                                               [20;1H~                                                                               [21;1H~                                                                               [22;1H~                                                                               [23;1H~                                                                               [0m[24;63H1,1[24;77HAll[>5h[>5l[24;63H[K[24;1H:e Xwilddir1/...Xdir2/[23;1H[1m[7mXdir2/  Xtestfile1  Xtestfile2  [0m[30m[43mXdir2/[0m[23;33H[1m[7m                                                [24;20H[0mx:"e Xwilddir1/Xdir2/x:"
+J:/src1/testdir/Xwilddir1/Xdir2[24;1H[K[24;1H:e ../...Xdir2/
+[23;1H[1m[7mXdir2/  Xtestfile1  Xtestfile2  [0m[30m[43mXdir2/[0m[23;33H[1m[7m                                                [0m[24;1H:e ../Xdir2/[23;1H[1m[7mXdir2/[0m[23;9H[30m[43mXtestfile1[0m[24;8Htestfile1[23;1H:e ../Xtestfile1[23;17H[K[24;1H[K[23;17H...:e Xtestfile3[23;14H[K[23;14H[1m[7mXtestfile3  Xtestfile4  [0m[30m[43mXtestfile3[0m[23;25H[1m[7m                                                        [0m[24;1H:e Xtestfile3... Xtestfile4[23;1H:e Xtestfile3 Xtestfile4[23;25H[K[24;1H[K[23;2H"e Xtestfile3 Xtestfile4:"
+J:/src1/testdir[24;1H[K[24;1H:cd Xwilddir...1/[24;15H[K[24;15H0:"cd Xwilddir1/0:"[24;1H[K[24;1H:e Xwilddir1/...Xdir2/
+[23;1H[1m[7mXdir2/  Xtestfile1  Xtestfile2  [0m[30m[43mXdir2/[0m[23;33H[1m[7m                                                [0m[24;1H:e Xwilddir1/Xdir2/[23;1H:e Xwilddir1/Xdir2/[23;20H[K[24;1H[K[23;20H1:"e Xwilddir1/Xdir2/1:"
+:sign ...define
+[23;1H[1m[7mdefine  jump  list  place  undefine  unplace  [0m[30m[43mdefine[0m[23;47H[1m[7m                                  [0m[24;1H:sign define[23;1H:sign define[23;13H[K[24;1H[K[23;13He...[23;13H[K[23;13H:"sign define:"
+:sign ...define
+[23;1H[1m[7mdefine  jump  list  place  undefine  unplace  [0m[30m[43mdefine[0m[23;47H[1m[7m                                  [0m[24;1H:sign define[23;1H:sign define[23;13H[K[24;1H[K[23;2HTestWildMenuu...[23;14H[K[23;14H:"TestWildMenu:"
+:sign un zz...define zz
+[23;1H[1m[7mundefine  unplace  [0m[30m[43mundefine[0m[23;20H[1m[7m                                                             [0m[24;1H:sign undefine zz...[24;9H zz[24;12H[K[24;9H[23;1H:sign un zz[23;12H[K[24;1H[K[23;9H  zzy zzy zz:"sign un yy zz:"
+:sign un zz...define zz
+[23;1H[1m[7mundefine  unplace  [0m[30m[43mundefine[0m[23;20H[1m[7m                                                             [0m[24;1H:sign undefine zz[23;1H[1m[7mundefine[0m[23;11H[30m[43munplace[0m[24;9Hplace z[24;17H[K[24;14H... zz[23;1H:sign unplace zz[23;17H[K[24;1H[K[23;14H  zzy zzy zz:"sign unplace yy zz:"
+:sign un...define
+[23;1H[1m[7mundefine  unplace  [0m[30m[43mundefine[0m[23;20H[1m[7m                                                             [0m[24;1H:sign undefine[23;1H[1m[7mundefine[0m[24;9H[K[24;9H...define unplace[23;1H:sign undefine unplace[23;23H[K[24;1H[K[23;23H[34m^Y[0m:"sign undefine unplace[34m^Y[0m:"
+:sign un...define
+[23;1H[1m[7mundefine  unplace  [0m[30m[43mundefine[0m[23;20H[1m[7m                                                             [0m[24;1H:sign undefine... unplace[23;1H:sign undefine unplace[23;23H[K[24;1H[K[23;23H[34m^Y[0m:"sign undefine unplace[34m^Y[0m:"
+:sign un...define
+[23;1H[1m[7mundefine  unplace  [0m[30m[43mundefine[0m[23;20H[1m[7m                                                             [0m[24;1H:sign undefine[23;1H[1m[7mundefine[0m[23;11H[30m[43munplace[0m[24;9Hplace[24;14H[K[24;14H...[24;9Hdefine unplace[23;1H:sign undefine unplace[23;23H[K[24;1H[K[23;23H[34m^Y[0m:"sign undefine unplace[34m^Y[0m:"22:12 Executing Test_completion_filetypecmd()
+
+4 buffers wiped out[24;1H[K[24;1H:filetype ...detect indent off on plugin:"filetype detect indent off on plugin:"[24;1H[K[24;1H:filetype det...ect:"filetype detect:"[24;1H[K[24;1H:filetype plugin ...indent off on:"filetype plugin indent off on:"[24;1H[K[24;1H:filetype indent ...off on plugin:"filetype indent off on plugin:"[24;1H[K[24;1H:filetype i...ndent:"filetype indent:"[24;1H[K[24;1H:filetype p...lugin:"filetype plugin:"[24;1H[K[24;1H:filetype o...ff on:"filetype off on:"[24;1H[K[24;1H:filetype indent of...f[24;21H[K[24;21H:"filetype indent off:"[24;1H[K[24;1H:filetype plugin...[24;17H[K[24;17H:"filetype plugin:"[24;1H[K[24;1H:filetype plugin indent...[24;24H[K[24;24H:"filetype plugin indent:"22:12 Executing Test_custom_complete_autoload()
+[24;1H[K[24;1H:MyCmd ...oneA oneB oneC:"MyCmd oneA oneB oneC:"22:12 Executing Test_custom_completion()
+[24;1H[K[24;1H:Test1 "[24;1H[K[24;1H=Check_custom_completion():Test1 [24;8H[K[24;8H[24;1H[K[24;1H:Test2 "[24;1H[K[24;1H=Check_customlist_completion():Test2 [24;8H[K[24;8H[24;1H[K[24;1H[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_custom_completion:[0m
+[33mline   24:[0m
+[1m[37m[41mE475: Invalid argument: custom[0m
+[33mline   25:[0m
+[1m[37m[41mE475: Invalid argument: customlist22:12 Executing Test_custom_completion_with_glob()
+[0m[24;1H[K[24;1H:TestGlobComplete ...Xglob1[23;1H[1m[7mXglob1  Xglob2  [0m[30m[43mXglob1[0m[23;17H[1m[7m                                                                [24;25H[0m ...Xglob1[23;1H[1m[7mXglob1[0m[30m[43mXglob1[24;32H[0m[23;1H[1m[7mXglob1[0m[23;9H[30m[43mXglob2[0m[24;31H2 ...Xglob1[23;9H[1m[7mXglob2[0m[30m[43mXglob1[24;39H[0m[23;1H[1m[7mXglob1[0m[24;33H[K[24;33H;:"TestGlobComplete Xglob1 Xglob2 ;:"22:13 Executing Test_customlist_dict_completion()
+[24;1H[K[24;1H:DictCmd a...pple[23;1H[1m[7mapple  banana  carrot  plain[0m[30m[43mapple[24;15H[0m:"DictCmd apple:"
+:DictAbbrCmd ...apple:"DictAbbrCmd apple:"22:13 Executing Test_customlist_dict_completion_info_popup()
+22:13 Executing Test_ex_command_completion()
+22:13 Executing Test_expand_during_cmdline_completion()
+[24;1H[K[24;1H:sign ...define
+[23;1H[1m[7mdefine  jump  list  place  undefine  unplace  [0m[30m[43mdefine[0m[23;47H[1m[7m                                  [0m[24;1H:sign define[23;1H[1m[7mdefine[0m[23;9H[30m[43mjump[0m[24;7Hjump[24;11H[K[24;11H[23;9H[1m[7mjump[0m[23;15H[30m[43mlist[0m[24;7Hlist[23;15H[1m[7mlist[0m[23;21H[30m[43mplace[0m[24;7Hplace[23;1H:sign place[23;12H[K[24;1H[K[23;2H"sign place:"22:14 Executing Test_expand_star_star()
+
+:find a/**/fileXname...[24;9Hb/c/fileXname[24;22H[K[24;22H"a/b/c/fileXname" [24;19H[K[24;19H[unix] 1L, 9B22:14 Executing Test_fullcommand()
+22:15 Executing Test_fuzzy_completion_abbr()
+[24;1H[K[24;1H:iabbr wait...[24;8H<nowait>:"iabbr <nowait>:"[24;1H[K[24;1H:iabbr fcl...WaitForCompletion:"iabbr WaitForCompletion:"[24;1H[K[24;1H:iabbr a1z...[24;11H[K[24;11H[34m^I[0m:"iabbr a1z[34m^I[0m:"22:15 Executing Test_fuzzy_completion_arglist()
+[24;1H[K[24;1H:argdel cge...[24;12H[K[24;12H:"argdel cge:"[24;1H[K[24;1H:argdel cge...hange.py charge.py:"argdel change.py charge.py:"22:15 Executing Test_fuzzy_completion_autocmd()
+
+4 buffers wiped out[24;1H[K[24;1H:augroup mfg...[24;13H[K[24;13H:"augroup mfg:"[24;1H[K[24;1H:augroup My*p...FuzzyGroup:"augroup MyFuzzyGroup:"[24;1H[K[24;1H:augroup mfg...MyFuzzyGroup:"augroup MyFuzzyGroup:"[24;1H[K[24;1H:augroup My*p...[24;14H[K[24;14H:"augroup My*p:"22:15 Executing Test_fuzzy_completion_autocmd_event()
+[24;1H[K[24;1H:autocmd BWout...[24;15H[K[24;15H:"autocmd BWout:"[24;1H[K[24;1H:autocmd BWout...[24;11HufWipeout:"autocmd BufWipeout:"22:15 Executing Test_fuzzy_completion_behave()
+[24;1H[K[24;1H:behave xm...[24;11H[K[24;11H:"behave xm:"[24;1H[K[24;1H:behave xt*m...erm[24;14H[K[24;14H:"behave xterm:"[24;1H[K[24;1H:behave xm...term:"behave xterm:"[24;1H[K[24;1H:behave xt*m...[24;13H[K[24;13H:"behave xt*m:"[24;1H[K[24;1H:behave win
+mswin
+:behave win:"behave win:"22:16 Executing Test_fuzzy_completion_bufname()
+"SomeRandomFileWithLetters.txt" [New][24;1H[K[24;1H:b SRFWL...[24;9H[K[24;9H:"b SRFWL:"[24;1H[K[24;1H:b S*FileWithLetters.txt...:b SomeRandomFileWithLetters.txt:"b SomeRandomFileWithLetters.txt:"[24;1H[K[24;1H:b SRFWL...:b SomeRandomFileWithLetters.txt:"b SomeRandomFileWithLetters.txt:"[24;1H[K[24;1H:b S*FileWithLetters.txt...[24;25H[K[24;25H:"b S*FileWithLetters.txt:"22:16 Executing Test_fuzzy_completion_bufname_fullpath()
+22:16 Executing Test_fuzzy_completion_cmd_alnum()
+
+2 buffers wiped out[24;1H[K[24;1H:foo2...:Foo2Bar:"Foo2Bar:"[24;1H[K[24;1H:foo...:Foo2Bar
+[23;1H[1m[7mFoo2Bar  foldopen  foldclose  folddoopen  folddoclosed  [0m[30m[43mFoo2Bar[0m[23;57H[1m[7m                        [0m[24;1H:Foo2Bar[23;1H:Foo2Bar[23;9H[K[24;1H[K[23;2H"Foo2Bar:"
+:bar...:Foo2Bar
+[23;1H[1m[7mFoo2Bar  nbstart  abclear  cabclear  iabclear  CheckTwoClipboards  >[0m[30m[43mFoo2Bar[0m[23;69H[1m[7m            [0m[24;1H:Foo2Bar[23;1H:Foo2Bar[23;9H[K[24;1H[K[23;2H"Foo2Bar:"22:16 Executing Test_fuzzy_completion_cmd_k()
+
+:killkill[34m^I[0m:"killkill[34m^I[0m:"[24;1H[K[24;1H:killkill...:KillKillKill:"KillKillKill:"22:16 Executing Test_fuzzy_completion_cmd_sort_results()
+[24;1H[K[24;1H:T123fo...rmat T123TestFOrmat T123FendingOff T123fendoff T123goformat:"T123format T123TestFOrmat T123FendingOff T123fendoff T123goformat:"22:16 Executing Test_fuzzy_completion_cmdname()
+[24;1H[K[24;1H:sbwin...[24;7H[K[24;7H:"sbwin:"[24;1H[K[24;1H:sbr*d...ewind:"sbrewind:"[24;1H[K[24;1H:sbwin...:sbrewind:"sbrewind:"[24;1H[K[24;1H:sbr*d...[24;7H[K[24;7H:"sbr*d:"22:17 Executing Test_fuzzy_completion_cscope()
+22:17 Executing Test_fuzzy_completion_custom_func()
+[24;1H[K[24;1H:Fuzzy fo...rmat:"Fuzzy format:"[24;1H[K[24;1H:Fuzzy xy...[24;10H[K[24;10H:"Fuzzy xy:"[24;1H[K[24;1H:Fuzzy ttt...[24;11H[K[24;11H:"Fuzzy ttt:"[24;1H[K[24;1H:Fuzzy ...format goformat TestFOrmat fendoff state:"Fuzzy format goformat TestFOrmat fendoff state:"[24;1H[K[24;1H:Fuzzy fo...rmat TestFOrmat goformat fendoff:"Fuzzy format TestFOrmat goformat fendoff:"[24;1H[K[24;1H:Fuzzy xy...[24;10H[K[24;10H:"Fuzzy xy:"[24;1H[K[24;1H:Fuzzy ttt...TestFOrmat:"Fuzzy TestFOrmat:"22:17 Executing Test_fuzzy_completion_diff()
+"SomeBuffer" [New]"OtherBuffer" [New][24;1H[K[24;1H:diffget sbuf...[24;14H[K[24;14H:"diffget sbuf:"[24;1H[K[24;1H:diffput sbuf...[24;14H[K[24;14H:"diffput sbuf:"[24;1H[K[24;1H:diffget sbuf...[24;10HSomeBuffer:"diffget SomeBuffer:"[24;1H[K[24;1H:diffput sbuf...[24;10HSomeBuffer:"diffput SomeBuffer:"22:18 Executing Test_fuzzy_completion_env()
+
+3 buffers wiped out[24;1H[K[24;1H:echo $VUT...[24;11H[K[24;11H:"echo $VUT:"[24;1H[K[24;1H:echo $VUT...IMRUNTIME:"echo $VIMRUNTIME:"22:18 Executing Test_fuzzy_completion_expr()
+[24;1H[K[24;1H:let c = ppc...[24;13H[K[24;13H:"let c = ppc:"[24;1H[K[24;1H:let c = ppc...PerPlaceCount
+[23;1H[1m[7mPerPlaceCount  prop_clear(  popup_clear(  popup_close(  >[0m[30m[43mPerPlaceCount[0m[23;58H[1m[7m                       [0m[24;1H:let c = PerPlaceCount[23;1H:let c = PerPlaceCount[23;23H[K[24;1H[K[23;2H"let c = PerPlaceCount:"22:18 Executing Test_fuzzy_completion_history()
+
+:history dg...[24;12H[K[24;12H:"history dg:"[24;1H[K[24;1H:history se*h...arch[24;16H[K[24;16H:"history search:"[24;1H[K[24;1H:history dg...ebug:"history debug:"[24;1H[K[24;1H:history se*h...[24;14H[K[24;14H:"history se*h:"22:18 Executing Test_fuzzy_completion_hlgroup()
+[24;1H[K[24;1H:highlight SKey...[24;16H[K[24;16H:"highlight SKey:"[24;1H[K[24;1H:highlight Sp*Key...[24;14HecialKey:"highlight SpecialKey:"[24;1H[K[24;1H:highlight SKey...pecialKey:"highlight SpecialKey:"[24;1H[K[24;1H:highlight Sp*Key...[24;18H[K[24;18H:"highlight Sp*Key:"22:19 Executing Test_fuzzy_completion_in_middle()
+[24;1H[K[24;1H:set ildar wrap...:set wildchar wildcharm wrap:"set wildchar wildcharm wrap:"[24;1H[K[24;1H:args ++odng zz...[24;9Hencoding= zz:"args ++encoding= zz:"22:19 Executing Test_fuzzy_completion_lang()
+22:19 Executing Test_fuzzy_completion_mapclear()
+[24;1H[K[24;1H:mapclear buf...[24;14H[K[24;14H:"mapclear buf:"[24;1H[K[24;1H:mapclear buf...<buffer>:"mapclear <buffer>:"22:19 Executing Test_fuzzy_completion_mapname()
+[24;1H[K[24;1H:cnoremap <ex...pr> <esc> ...[24;24H[K[24;24H[34m^I[0m:"cnoremap <expr> <esc> [34m^I[0m:"[24;1H[K[24;1H:nmap MLM...<Plug>MyLongMap:"nmap <Plug>MyLongMap:"[24;1H[K[24;1H:nmap MLM ...[24;11H[K[24;11H[34m^I[0m:"nmap MLM [34m^I[0m:"[24;1H[K[24;1H:nmap <F2> one two ...[24;20H[K[24;20H[34m^I[0m:"nmap <F2> one two [34m^I[0m:"[24;1H[K[24;1H:nmap MLM...<Plug>MyLongMap:"nmap <Plug>MyLongMap:"[24;1H[K[24;1H:nmap ABC...[24;10H[K[24;10H[34m^I[0m:"nmap ABC[34m^I[0m:"[24;1H[K[24;1H:nmap <Plug>fo...rmat <Plug>TestFOrmat <Plug>FendingOff <Plug>fendoff <Plug>goform
+[23;80Ha[24;1Ht[23;2H"nmap <Plug>format <Plug>TestFOrmat <Plug>FendingOff <Plug>fendoff <Plug>goform[24;1Hat[23;3H22:19 Executing Test_fuzzy_completion_menu()
+[24;1H[K[24;1H:menu pup...[24;10H[K[24;10H:"menu pup:"[24;1H[K[24;1H:menu pup...PopUp.:"menu PopUp.:"22:20 Executing Test_fuzzy_completion_messages()
+[24;1H[K[24;1H:messages clr...[24;14H[K[24;14H:"messages clr:"[24;1H[K[24;1H:messages clr...ear[24;16H[K[24;16H:"messages clear:"22:20 Executing Test_fuzzy_completion_option()
+[24;1H[K[24;1H:set brkopt...[24;12H[K[24;12H:"set brkopt:"[24;1H[K[24;1H:set brkopt...[24;8Heakindentopt:"set breakindentopt:"[24;1H[K[24;1H:set fixeol...ndofline:"set fixendofline:"[24;1H[K[24;1H:set fixeol...ndofline:"set fixendofline:"22:20 Executing Test_fuzzy_completion_sign()
+[24;1H[K[24;1H:sign ufe...[24;10H[K[24;10H:"sign ufe:"[24;1H[K[24;1H:sign ufe...ndefine:"sign undefine:"22:20 Executing Test_fuzzy_completion_syntax_cmd()
+[24;1H[K[24;1H:syntax kwd...[24;12H[K[24;12H:"syntax kwd:"[24;1H[K[24;1H:syntax kwd...eyword
+[23;1H[1m[7mkeyword  iskeyword  [0m[30m[43mkeyword[0m[23;21H[1m[7m                                                            [0m[24;1H:syntax keyword[23;1H:syntax keyword[23;16H[K[24;1H[K[23;2H"syntax keyword:"22:20 Executing Test_fuzzy_completion_syntax_group()
+
+:syntax list mpar...[24;18H[K[24;18H:"syntax list mpar:"[24;1H[K[24;1H:syntax list mpar...[24;14HMatchParen:"syntax list MatchParen:"22:21 Executing Test_fuzzy_completion_syntime()
+22:21 Executing Test_fuzzy_completion_term_option()
+[24;1H[K[24;1H:set t_E...C[24;10H[K[24;10H
+[23;1H[1m[7mt_EC  t_EI  t_ES  [0m[30m[43mt_EC[0m[23;19H[1m[7m                                                              [0m[24;1H:set t_EC[23;1H:set t_EC[23;10H[K[24;1H[K[23;2H"set t_EC:"
+:set <t_E...C>[24;12H[K[24;12H
+[23;1H[1m[7m<t_EC>  <t_EI>  <t_ES>  [0m[30m[43m<t_EC>[0m[23;25H[1m[7m                                                        [0m[24;1H:set <t_EC>[23;1H:set <t_EC>[23;12H[K[24;1H[K[23;2H"set <t_EC>:"
+:set t_E...C[24;10H[K[24;10H
+[23;1H[1m[7mt_EC  t_EI  t_ES  t_BE  t_IE  t_TE  [0m[30m[43mt_EC[0m[23;37H[1m[7m                                            [0m[24;1H:set t_EC[23;1H:set t_EC[23;10H[K[24;1H[K[23;2H"set t_EC:"
+:set <t_E...C>[24;12H[K[24;12H
+[23;1H[1m[7m<t_EC>  <t_EI>  <t_ES>  <t_BE>  <t_IE>  <t_TE>  [0m[30m[43m<t_EC>[0m[23;49H[1m[7m                                [0m[24;1H:set <t_EC>[23;1H:set <t_EC>[23;12H[K[24;1H[K[23;2H"set <t_EC>:"22:21 Executing Test_fuzzy_completion_userdefined_cmd()
+
+:MsFeat...[24;8H[K[24;8H:"MsFeat:"[24;1H[K[24;1H:MsFeat...:MissingFeature:"MissingFeature:"22:21 Executing Test_fuzzy_completion_userdefined_func()
+[24;1H[K[24;1H:call Test_f_u_f...[24;17H[K[24;17H:"call Test_f_u_f:"[24;1H[K[24;1H:call Test_f_u_f...[24;13Huzzy_completion_userdefined_func()
+[23;1H[1m[7mTest_fuzzy_completion_userdefined_func()  >[0m[30m[43mTest_fuzzy_completion_userdefined_func()[0m[23;44H[1m[7m                                     [0m[24;1H:call Test_fuzzy_completion_userdefined_func()[23;1H:call Test_fuzzy_completion_userdefined_func()[23;47H[K[24;1H[K[23;2H"call Test_fuzzy_completion_userdefined_func():"22:21 Executing Test_fuzzy_completion_userdefined_snr_func()
+
+:call sendmail...[24;7HSendSomemail() S1e2n3dmail() <SNR>8_Sendmail() <SNR>10_CheckSourceLegacyA
+[23;80Hn[24;1HdVim9Failure( <SNR>10_CheckLegacyAndVim9Failure([23;2H"call SendSomemail() S1e2n3dmail() <SNR>8_Sendmail() <SNR>10_CheckSourceLegacyA[24;1HndVim9Failure( <SNR>10_CheckLegacyAndVim9Failure([23;3H22:22 Executing Test_fuzzy_completion_userdefined_var()
+[24;1H[K[24;1H:let SVar...[24;10H[K[24;10H:"let SVar:"[24;1H[K[24;1H:let SVar...omeVariable:"let SomeVariable:"22:22 Executing Test_getcmdtype_getcmdprompt()
+[24;1H[K[24;1H:MyCmd a"[24;1H[K[24;1H=Check_cmdline(':'):MyCmd a[24;9H[K[24;9H[24;1H[K[24;1H:debug echo 'test'Entering Debug mode.  Type "cont" to continue.command line..script J:/src1/testdir/runtest.vim[696]..function RunTheTest[65].
+[23;80H.[24;1HTest_getcmdtype_getcmdpromptline 7: echo 'test'[24;20H[K[24;1H
+>let cmdtype = "[24;1H[K[24;1H=string(getcmdtype())>let cmdtype = [24;16H[K[24;16H'>'
+>conttest[24;5H[K[24;1H[K[24;1H/MyCmd a"[24;1H[K[24;1H=Check_cmdline('/')/MyCmd a[24;9H[K[24;9H[24;1H[K[24;1H?MyCmd a"[24;1H[K[24;1H=Check_cmdline('?')?MyCmd a[24;9H[K[24;9H[24;1H[K[24;1H:call input('Answer?')[24;1H[K[24;1HAnswer?MyCmd a"[24;1H[K[24;1H=Check_cmdline('@')Answer?MyCmd a[24;15H[K[24;15H[24;1H[K[24;1H:insert
+MyCmd a"[24;1H[K[24;1H=Check_cmdline('-')MyCmd a[24;8H[K[24;8H[24;1H[K[24;1H=MyCmd a[24;1H[K[24;1H:call input('Answer?')[24;1H[K[24;1HAnswer?a[24;1H[K[24;1H:[24;1H[K[24;1H:call input('Cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+[23;80Hc[24;1Hccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+[23;80Hc[24;1Hccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+[23;80Hc[24;1Hccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+[23;80Hc[24;1Hccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+[23;80Hc[24;1Hccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+[23;80Hc[24;1Hccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+[23;80Hc[24;1Hccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+[23;80Hc[24;1Hccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+[23;80Hc[24;1Hccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+[23;80Hc[24;1Hccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+[23;80Hc[24;1Hccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+[23;80Hc[24;1Hcccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccxy
+[23;80Hz[24;1H')[24;1H[K[24;1HCcccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+[23;80Hc[24;1Hccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+[23;80Hc[24;1Hccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+[23;80Hc[24;1Hccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+[23;80Hc[24;1Hccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+[23;80Hc[24;1Hccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+[23;80Hc[24;1Hccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+[23;80Hc[24;1Hccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+[23;80Hc[24;1Hccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+[23;80Hc[24;1Hccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+[23;80Hc[24;1Hccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+[23;80Hc[24;1Hccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+[23;80Hc[24;1Hccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccxyz[24;1H[K[24;1H:call input("Msg1\nMessage2\nAns?")[24;1H[K[24;1HMsg1
+Message2
+Ans?b22:22 Executing Test_getcompletion()
+"a.c" [New][24;1H[K[24;1H:sign list 
+Testing
+:sign list [24;1H[K[24;1H
+"a~b" [New]
+[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_getcompletion:[0m
+[33mline  269:[0m
+[1m[37m[41mE866: (NFA regexp) Misplaced @[0m
+[33mline  270:[0m
+[1m[37m[41mE475: Invalid argument: burp[0m
+[33mline  271:[0m
+[1m[37m[41mE1174: String required for argument 222:34 Executing Test_getcompletion_usercmd()
+22:34 Executing Test_getcompletion_wildoptions()
+22:34 Executing Test_getcompletiontype()
+[0m
+3 buffers wiped out
+[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_getcompletiontype:[0m
+[33mline    1:[0m
+[1m[37m[41mE119: Not enough arguments for function: getcompletiontype[0m
+[33mline    2:[0m
+[1m[37m[41mE1174: String required for argument 1[0m
+[33mline   14:[0m
+[1m[37m[41mE730: Using a List as a String22:34 Executing Test_highlight_completion()
+[0m[24;1H[K[24;1H:hi ...Aardig[23;1H[1m[7mAardig  Added  ColorColumn  Comment  ComplMatchIns  Conceal  CurSearch  >[0m[30m[43mAardig[0m[23;74H[1m[7m       [24;11H[0m:"hi Aardig:"[24;1H[K[24;1H:hi default ...Aardig[23;1H[1m[7mAardig[0m[30m[43mAardig[24;19H[0m:"hi default Aardig:"[24;1H[K[24;1H:hi d...DiffAdd[23;1H[1m[7mDiffAdd  DiffChange  DiffDelete  DiffText  DiffTextAdd  Directory  default[0m[30m[43mDiffAdd[0m[1m[7mDiffAdd[0m
+:hi d[24;6H[K[24;6H[23;68H[30m[43mdefault[0m[24;6Hefault:"hi default:"[24;1H[K[24;1H:hi default link Aa...rdig:"hi default link Aardig:"[24;1H[K[24;1H:hi c...ColorColumn[23;1H[1m[7mColorColumn  Comment  ComplMatchIns  Conceal  CurSearch  CursorColumn  >[0m[30m[43mColorColumn[0m[23;73H[1m[7m  ColorColumn[0m
+:hi c[24;6H[K[24;6H[23;1H[1m[7m< CursorLine  CursorLineFold  CursorLineNr  CursorLineSign  clear  [0m[23;61H[30m[43mclear[0m[23;68H[1m[7m     [0m[24;6Hlear:"hi clear:"[24;1H[K[24;1H:hi clear Aa...rdig:"hi clear Aardig:"[24;1H[K[24;1H:hi clear Aardig Aard[34m^I[0m:"hi clear Aardig Aard[34m^I[0m:"[24;1H[K[24;1H:hi li...LineNr[23;1H[1m[7mLineNr  LineNrAbove  LineNrBelow  link  [0m[30m[43mLineNr[0m[23;41H[1m[7m                         LineNr[0m
+:hi l[24;7H[K[24;7H[23;35H[30m[43mlink[0m[24;7Hnk:"hi link:"[24;1H[K[24;1H:hi link Aa...rdig:"hi link Aardig:"[24;1H[K[24;1H:hi link Aardig Aard...ig[24;23H[K[24;23H:"hi link Aardig Aardig:"[24;1H[K[24;1H:hi link Aardig Aardig Aard[34m^I[0m:"hi link Aardig Aardig Aard[34m^I[0m:"[24;1H[K[24;1H:hi link NON...onText:"hi link NonText:"[24;1H[K[24;1H:hi link Aardig NON...E[24;21H[K[24;21H[23;1H[1m[7mNONE  NonText  [0m[30m[43mNONE[0m[23;16H[1m[7m                       [24;21H[0m:"hi link Aardig NONE:"22:35 Executing Test_highlight_easter_egg()
+[24;1H[K[24;1H:hi Ni [34mN I !  [0m[24;12H[K[24;12H[34mN I !  [0m[24;16H[K[24;16H[34mN I !  [0m[24;20H[K[24;20H[34mN I !  [0m[24;24H[K[24;24H[34mN I !  [0m[24;28H[K[24;28H[34mN I !  [0m[24;32H[K[24;32H[34mN I !  [0m[24;36H[K[24;36H[34mN I !  [0m[24;40H[K[24;40H[34mN I !  [0m[24;44H[K[24;44H[34mN I !  [0m[24;48H[K[24;47H[K[24;46H[K[24;45H[K[24;44H[K[24;43H[K[24;42H[K[24;41H[K[24;40H[K[24;39H[K[24;38H[K[24;37H[K[24;36H[K[24;35H[K[24;34H[K[24;33H[K[24;32H[K[24;31H[K[24;30H[K[24;29H[K[24;28H[K[24;27H[K[24;26H[K[24;25H[K[24;24H[K[24;23H[K[24;22H[K[24;21H[K[24;20H[K[24;19H[K[24;18H[K[24;17H[K[24;16H[K[24;15H[K[24;14H[K[24;13H[K[24;12H[K[24;11H[K[24;10H[K[24;9H[K[24;8H[K[24;8H[34m^I[0m:"hi Ni [34m^I[0m:"22:36 Executing Test_highlight_group_completion()
+22:36 Executing Test_illegal_address1()
+22:36 Executing Test_illegal_address2()
+
+2 buffers wiped out"Xtest.vim" [24;13H[K[24;13H[unix] 5L, 14B22:36 Executing Test_interrupt_compl()
+
+2 buffers wiped out[24;1H[K[24;1H:Tcmd tw...[24;9H[K[24;9H[24;1H[K[24;1H:Tcmd tw
+:Tcmd tw:"Tcmd tw:"22:36 Executing Test_lnum_and_pattern_as_range()
+22:36 Executing Test_long_error_message()
+[>5h22:36 Executing Test_long_line_noselect()
+22:36 Executing Test_map_completion()
+[>5l[24;1H[K[24;1H:map <unique> <si...lent>:"map <unique> <silent>:"[24;1H[K[24;1H:map <script> <un...ique>:"map <script> <unique>:"[24;1H[K[24;1H:map <expr> <sc...ript>:"map <expr> <script>:"[24;1H[K[24;1H:map <buffer> <e...xpr>:"map <buffer> <expr>:"[24;1H[K[24;1H:map <nowait> <b...uffer>:"map <nowait> <buffer>:"[24;1H[K[24;1H:map <special> <no...wait>:"map <special> <nowait>:"[24;1H[K[24;1H:map <silent> <sp...ecial>:"map <silent> <special>:"[24;1H[K[24;1H:map ,...f[24;8H[K[24;8H:"map ,f:"[24;1H[K[24;1H:map ,...f[24;8H[K[24;8Hg:"map ,g:"[24;1H[K[24;1H:map <L...eft>:"map <Left>:"[24;1H[K[24;1H:map <A-Left>...[24;14H[K[24;14H[34m^I[0m:"map <A-Left>[34m^I[0m:"[24;1H[K[24;1H:map <M-Left>...x[24;15H[K[24;15H:"map <M-Left>x:"[24;1H[K[24;1H:map <L...eft>:"map <Left>:"[24;1H[K[24;1H:map <M...[24;8H[K[24;8H[34m^I[0m:"map <M[34m^I[0m:"[24;1H[K[24;1H:map ^[34m^V[0m<M...iddle>x:"map [34m^V[0m<Middle>x:"[24;1H[K[24;1H:map <F6>x f6x[24;1H[K[24;1H:map <L...eft>:"map <Left>:"[24;1H[K[24;1H:map <F6>...x[24;11H[K[24;11H:"map <F6>x:"[24;1H[K[24;1H:unmap <F6>x[24;1H[K[24;1H:map <L...eft>:"map <Left>:"[24;1H[K[24;1H:map <L...eft>:"map <Left>:"[24;1H[K[24;1H:map \\%(...
+[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_map_completion:[0m
+[33mline   75:[0m
+[1m[37m[41mE53: Unmatched \%([0m
+:map \\%([34m^I[0m:"map \\%([34m^I[0m:"22:37 Executing Test_mark_from_line_zero()
+
+[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_mark_from_line_zero:[0m
+[33mline    4:[0m
+[1m[37m[41mE20: Mark not set22:37 Executing Test_match_completion()
+[0m[24;1H[K[24;1H:match ...Aardig:"match Aardig:"[24;1H[K[24;1H:match NON...E[24;12H[K[24;12H:"match NONE:"[24;1H[K[24;1H:match | chist...ory:"match | chistory:"22:37 Executing Test_multibyte_expression()
+:"[>5h[24;3H=ٷ
+22:37 Executing Test_noselect_expand_env_var()
+22:37 Executing Test_pattern_address_with_command()
+22:37 Executing Test_pum_scroll_noselect()
+22:37 Executing Test_range_complete()
+[24;1H
+[>5ltwo - foo/bar/baz
+three - foo?bar?baz[24;70H:[24;1H[K[24;1H:%s/a...b[24;7H[K[24;7H[24;1H[K[24;70H:[24;70H[K[24;1H:vim9cmd :%s/a...b[24;16H[K[24;16H[24;1H[K[24;70H:[24;70H[K[24;1H:%s/a...b[24;7H[K[24;7H[24;1H[K[24;70H:[24;70H[K[24;1H:vim9cmd :%s/a...b[24;16H[K[24;16H[24;1H[K[24;70H:[24;70H[K[24;1H:%s/a"[24;1H[K[24;1H=wildtrigger()[-1]:%s/a[24;6H[K[24;6Hb[24;1H[K[24;70H:[24;70H[K[24;1H:vim9cmd :%s/a"[24;1H[K[24;1H=wildtrigger()[-1]:vim9cmd :%s/a[24;15H[K[24;15Hb[24;1H[K[24;70H:[24;70H[K[24;1H:%s/[34m^Z[0m[24;1H[K[24;70H:[24;70H[K[24;1H:1,2s/a...b[24;9H[K[24;9H[24;1H[K[24;70H:[24;70H[K[24;1H:1,2g/a...b[24;9H[K[24;9H[24;1H[K[24;70H:[24;70H[K[24;1H:.,+2s/a...b[24;10H[K[24;10H[24;1H[K[24;70H:[24;70H[K[24;1H:1,s/b...[24;7H[K[24;7H[24;1H[K[24;1H[31msearch hit BOTTOM, continuing at TOP[0m[24;70H:[24;1H[K[24;1H:\?,4s/a[31msearch hit TOP, continuing at BOTTOM[0m:\?,4s/a[24;9H[K[24;9H[31msearch hit TOP, continuing at BOTTOM[0m...:\?,4s/a[24;9H[K[24;9H[24;1H[K[24;70H:[24;70H[K[24;1H:1,\&s/a[31msearch hit BOTTOM, continuing at TOP[0m:1,\&s/a[24;9H[K[24;9H[31msearch hit BOTTOM, continuing at TOP[0m...:1,\&s/ab[24;10H[K[24;10H[24;1H[K[24;70Hma  :[24;70H[K[24;1H:'a,$s/a...[24;9H[K[24;9H[24;1H[K[24;70H3/[24;70H[K[24;1H/a...[24;3H[K[24;3H[24;1H[K22:38 Executing Test_read_shellcmd()
+22:38 Executing Test_recalling_cmdline()
+[24;1H:virtuem[24;5H[K[24;5Hrtue[24;4H[K[24;4H[24;1H[K[24;1H:viemacs:vogue:emacs:vi[24;4H[K[24;4H[24;1H[K[24;1H:viemacs:vogue:emacs:vi[24;4H[K[24;4H[24;1H[K[24;1H:viemacs:vogue:emacs:vi[24;4H[K[24;4H[24;1H[K[24;1H:viemacs:vogue:emacs:vi[24;4H[K[24;4H[24;1H[K[24;1H/virtuem[24;5H[K[24;5Hrtue[24;4H[K[24;4H[24;1H[K[24;1H/viemacs/vogue/emacs/vi[24;4H[K[24;4H[24;1H[K[24;1H/viemacs/vogue/emacs/vi[24;4H[K[24;4H[24;1H[K[24;1H/viemacs/vogue/emacs/vi[24;4H[K[24;4H[24;1H[K[24;1H/viemacs/vogue/emacs/vi[24;4H[K[24;4H[24;1H[K[24;1H:"[24;1H[K[24;1H=virtuem[24;5H[K[24;5Hrtue[24;4H[K[24;4H[24;1H[K[24;1H:[24;1H[K[24;1H:"[24;1H[K[24;1H=viemacs=vogue=emacs=vi[24;4H[K[24;4H[24;1H[K[24;1H:[24;1H[K[24;1H:"[24;1H[K[24;1H=viemacs=vogue=emacs=vi[24;4H[K[24;4H[24;1H[K[24;1H:[24;1H[K[24;1H:"[24;1H[K[24;1H=viemacs=vogue=emacs=vi[24;4H[K[24;4H[24;1H[K[24;1H:[24;1H[K[24;1H:"[24;1H[K[24;1H=viemacs=vogue=emacs=vi[24;4H[K[24;4H[24;1H[K[24;1H:[24;1H[K[24;1H:call input('')[24;1H[K[24;1Hvirtuevim[24;4H[K[24;4Hrtue[24;3H[K[24;3H[24;1H[K[24;1H:call input('')[24;1H[K[24;1Hviemacsvogueemacsvi[24;3H[K[24;3H[24;1H[K[24;1H:call input('')[24;1H[K[24;1Hviemacsvogueemacsvi[24;3H[K[24;3H[24;1H[K[24;1H:call input('')[24;1H[K[24;1Hviemacsvogueemacsvi[24;3H[K[24;3H[24;1H[K[24;1H:call input('')[24;1H[K[24;1Hviemacsvogueemacsvi[24;3H[K[24;3H22:38 Executing Test_recalling_cmdline_with_mappings()
+[24;1H[K[24;1H:echo 'foo'foo[24;4H[K[24;1H[K[24;1H:echo 'bar'bar[24;4H[K[24;1H[K[24;1H:echo 'baz'baz[24;4H[K[24;1H[K[24;1H:echo 'baz'[24;1H[K[24;1H:echo 'bar'foo'[>5h[>5l[>5h[>5lfoo[24;4H[K[24;1H[K[24;1H:echo 'foo'[24;1H[K[24;1H:let @a=":echo 'zzz'\<cr>"[24;1H[K[24;1H:norm @a[24;1H[K[24;1H:echo 'zzz'22:39 Executing Test_recursive_register()
+zzz[24;4H[K[24;1H[K[24;1H/"[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H="[24;2H[K[24;2H[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H=[24;1H[K[24;1H/[24;1H[K22:39 Executing Test_redraw_in_autocmd()
+22:39 Executing Test_redrawstatus_in_autocmd()
+22:39 Executing Test_redrawtabpanel_error()
+[24;1H
+[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_redrawtabpanel_error:[0m
+[33mline    2:[0m
+[1m[37m[41mE1547: This version of Vim does not support :redrawtabpanel22:39 Executing Test_report_error_with_composing()
+22:39 Executing Test_rulerformat_empty()
+[0m[H[2J[2;1H[1m[34m~                                                                               [3;1H~                                                                               [4;1H~                                                                               [5;1H~                                                                               [6;1H~                                                                               [7;1H~                                                                               [8;1H~                                                                               [9;1H~                                                                               [10;1H~                                                                               [11;1H~                                                                               [12;1H~                                                                               [13;1H~                                                                               [14;1H~                                                                               [15;1H~                                                                               [16;1H~                                                                               [17;1H~                                                                               [18;1H~                                                                               [19;1H~                                                                               [20;1H~                                                                               [21;1H~                                                                               [22;1H~                                                                               [23;1H~                                                                               [>5h[1;1H[0m22:40 Executing Test_rulerformat_function()
+22:40 Executing Test_rulerformat_position()
+22:40 Executing Test_rulerformat_redrawstatus()
+[>5l[0m[H[2J[2;1H[1m[34m~                                                                               [3;1H~                                                                               [4;1H~                                                                               [5;1H~                                                                               [6;1H~                                                                               [7;1H~                                                                               [8;1H~                                                                               [9;1H~                                                                               [10;1H~                                                                               [11;1H~                                                                               [12;1H~                                                                               [13;1H~                                                                               [14;1H~                                                                               [15;1H~                                                                               [16;1H~                                                                               [17;1H~                                                                               [18;1H~                                                                               [19;1H~                                                                               [20;1H~                                                                               [21;1H~                                                                               [22;1H~                                                                               [23;1H~                                                                               [0m[24;60Hcount: 1[>5h[1;1H[>5l[24;67H2[>5h22:40 Executing Test_screenpos_and_completion()
+[>5l[24;60H[K[24;1H:let a[6, 7, 'var', 'a']:"let a[6, 7, 'var', 'a']:"[24;1H[K[24;1H:quit [6, 7, '', '']:"quit [6, 7, '', '']:"[24;1H[K[24;1H:nosuchcommand [15, 16, '', '']:"nosuchcommand [15, 16, '', '']:"[24;1H[K[24;1H:sign un...defineplace[24;14H[K[24;14H[24;9H[K[24;9H[24;1H[K22:40 Executing Test_search_complete()
+[24;70H/[24;70H[K[24;1H/x[34m^I[0m[31msearch hit BOTTOM, continuing at TOP[0m[24;70Hgg  2j  /[24;1H[K[24;1H/t...he[24;5H[K[24;5H[24;1H[K[24;70Hgg  2j  ?[24;70H[K[24;1H?t...hese[24;1H[K[24;70Hgg  /[24;70H[K[24;1H/the...se[24;7H[K[24;7H[24;70Hgg  /[24;1H[K[24;1H/the...se[24;7H[K[24;7Hthe[24;70Hgg  /[24;1H[K[24;1H/the...se[24;7H[K[24;7Hthe[24;5H[K[24;5Htherere[24;7H[K[24;7H[24;5H[K[24;5H[24;70HG ?[24;1H[K[24;1H?the...re[24;7H[K[24;7H[24;70HG ?[24;1H[K[24;1H?the...re[24;7H[K[24;7H[24;5H[K[24;5Hsethe[24;5H[K[24;5Hthere[24;70Hgg  2j  /[24;1H[K[24;1H/\<t...hethere[24;1H[K[24;70Hgg  2j  ?[24;70H[K[24;1H?\<t...hese[24;1H[K[24;70Hgg  2j  /[24;70H[K[24;1H/\v<t...hethere[24;1H[K[24;70Hgg  2j  ?[24;70H[K[24;1H?\v<th...ese[24;1H[K[24;70Hgg  2j  /[24;70H[K[24;1H/t...he[24;5H[K[24;5H[24;1H[K[24;70Hgg  2j  ?[24;70H[K[24;1H?t...hese[24;1H[K[24;70Hgg  /[24;70H[K[24;1H/the...se[24;7H[K[24;7H[24;70Hgg  /[24;1H[K[24;1H/the...se[24;7H[K[24;7Hthe[24;70Hgg  /[24;1H[K[24;1H/the...se[24;7H[K[24;7Hthe[24;5H[K[24;5Htherere[24;7H[K[24;7H[24;5H[K[24;5H[24;70HG ?[24;1H[K[24;1H?the...re[24;7H[K[24;7H[24;70HG ?[24;1H[K[24;1H?the...re[24;7H[K[24;7H[24;5H[K[24;5Hsethe[24;5H[K[24;5Hthere[24;70Hgg  2j  /[24;1H[K[24;1H/\<t...hethere[24;1H[K[24;70Hgg  2j  ?[24;70H[K[24;1H?\<t...hese[24;1H[K[24;70Hgg  2j  /[24;70H[K[24;1H/\v<t...hethere[24;1H[K[24;70Hgg  2j  ?[24;70H[K[24;1H?\v<th...ese[24;1H[K[24;70Hgg  2j  /[24;70H[K[24;1H/t"[24;1H[K[24;1H=wildtrigger()[-1]/t[24;3H[K[24;3Hhe[24;1H[K[24;70Hgg  2j  ?[24;70H[K[24;1H?t"[24;1H[K[24;1H=wildtrigger()[-1]?t[24;3H[K[24;3Hhese[24;1H[K[24;70Hgg  /[24;70H[K[24;1H/the"[24;1H[K[24;1H=wildtrigger()[-1]/the[24;5H[K[24;5Hse[24;70Hgg  /[24;1H[K[24;1H/the"[24;1H[K[24;1H=wildtrigger()[-1]/the[24;5H[K[24;5Hsethe[24;70Hgg  /[24;1H[K[24;1H/the"[24;1H[K[24;1H=wildtrigger()[-1]/the[24;5H[K[24;5Hsethe[24;5H[K[24;5Htherere[24;7H[K[24;7H[24;5H[K[24;5H[24;70HG ?[24;1H[K[24;1H?the"[24;1H[K[24;1H=wildtrigger()[-1]?the[24;5H[K[24;5Hre[24;70HG ?[24;1H[K[24;1H?the"[24;1H[K[24;1H=wildtrigger()[-1]?the[24;5H[K[24;5Hre[24;5H[K[24;5Hsethe[24;5H[K[24;5Hthere[24;70Hgg  2j  /[24;1H[K[24;1H/\<t"[24;1H[K[24;1H=wildtrigger()[-1]/\<t[24;5H[K[24;5Hhethere[24;1H[K[24;70Hgg  2j  ?[24;70H[K[24;1H?\<t"[24;1H[K[24;1H=wildtrigger()[-1]?\<t[24;5H[K[24;5Hhese[24;1H[K[24;70Hgg  2j  /[24;70H[K[24;1H/\v<t"[24;1H[K[24;1H=wildtrigger()[-1]/\v<t[24;6H[K[24;6Hhethere[24;1H[K[24;70Hgg  2j  ?[24;70H[K[24;1H?\v<th"[24;1H[K[24;1H=wildtrigger()[-1]?\v<th[24;7H[K[24;7Hese[24;1H[K[24;70Hgg  /[24;70H[K[24;1H/the...se[24;7H[K[24;7Hthe[24;70Hgg  /[24;1H[K[24;1H/the...se[24;7H[K[24;7Hthe[24;70HG ?[24;1H[K[24;1H?the...re[24;7H[K[24;7Hthere[24;5H[K[24;5H[24;70HG ?[24;1H[K[24;1H?the...re[24;7H[K[24;7Hthere[24;5H[K[24;5H[24;70H/[24;1H[K[24;1H/the...there[24;1H[K[24;70H/[24;70H[K[24;1H/[24;1H[K[24;70H/[24;70H[K[24;1H/the...there[24;1H[K[24;70H/[24;70H[K[24;1H/the/...[24;6H[K[24;6H[24;1H[K[24;70H/[24;70H[K[24;1H/the/2...[24;7H[K[24;7H[24;1H[K[24;70H/[24;70H[K[24;1H/the/-3...[24;8H[K[24;8H[24;1H[K[24;70H/[24;70H[K[24;1H/the\/...[24;7H[K[24;7H[24;1H[K[24;70H?[24;70H[K[24;1H?the?...[24;6H[K[24;6H[24;1H[K[24;70H?[24;70H[K[24;1H?the?2...[24;7H[K[24;7H[24;1H[K[24;70H?[24;70H[K[24;1H?the?-3...[24;8H[K[24;8H[24;1H[K[24;70H?[24;70H[K[24;1H?the\\?...[24;8H[K[24;8H[24;1H[K[24;70Hgg  /[24;70H[K[24;1H/th...ese[24;1H[K[24;70Hgg  /[24;70H[K[24;1H/f...oo[24;5H[K[24;5H[24;1H[K[24;70H/[24;70H[K[24;1H/foo...[24;5H[K[24;5H[24;1H[K[24;70Hgg  /[24;70H[K[24;1H/f...ooBAr[24;1H[K[24;70Hgg  /[24;70H[K[24;1H/Fo...obar[24;1H[K[24;70Hgg  /[24;70H[K[24;1H/FO...[24;4H[K[24;4H[24;1H[K[24;70Hgg  /[24;70H[K[24;1H/\cFo...obar[24;1H[K[24;70Hgg  /[24;70H[K[24;1H/f...oobar[24;1H[K[24;70Hgg  /[24;70H[K[24;1H/Fo...obar[24;1H[K[24;70Hgg  /[24;70H[K[24;1H/FO...obar[24;1H[K[24;70Hgg  /[24;70H[K[24;1H/\Cfo...oBAr[24;1H[K[24;70Hgg  /[24;70H[K[24;1H/f...oobar[24;1H[K[24;70Hgg  /[24;70H[K[24;1H/Fo...obar[24;1H[K[24;70Hgg  /[24;70H[K[24;1H/FO...[24;4H[K[24;4H[24;1H[K[24;70Hgg  /[24;70H[K[24;1H/foob...ar[24;8H[K[24;8H[24;1H[K[24;70Hgg  /[24;70H[K[24;1H/\Cfo...oBAr[24;1H[K[24;70Hgg  /[24;70H[K[24;1H/\cFo...obar[24;1H[K[24;70Hgg  /[24;70H[K[24;1H/F...oobar[24;1H[K[24;70Hgg  /[24;70H[K[24;1H/foob...ar[24;8H[K[24;8H[24;1H[K[24;70Hgg  /[24;70H[K[24;1H/r\n....Foobar[24;1H[K[24;70Hgg  /[24;70H[K[24;1H/F...oobar[24;1H[K[24;70Hgg  /[24;70H[K[24;1H/R\n..../r\nFoobar[24;1H[K[24;70Hgg  /[24;70H[K[24;1H/f.../Foobar[24;1H[K[24;70Hgg  /[24;70H[K[24;1H/foob.../Foobar[24;8H[K[24;8H[24;1H[K[24;70Hgg  /[24;70H[K[24;1H/R\n....[24;6H[K[24;6H[24;1H[K[24;70Hgg  /[24;70H[K[24;1H/r\n.*\n.../r\nFoobar\nfooBAr[24;1H[K[24;70HG /[24;70H[K[24;1H/th...=~/foo[24;1H[K22:41 Executing Test_search_wildmenu_iminsert()
+22:42 Executing Test_search_wildmenu_screendump()
+22:42 Executing Test_setcmdline()
+[24;1H:"[24;1H[K[24;1H=SetText('set rtp?', 2):[24;2H[K[24;2Hset rtp?
+[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_setcmdline[29]..SetText:[0m
+[33mline   21:[0m
+[1m[37m[41mE487: Argument must be positive[0m
+[33mline   22:[0m
+[1m[37m[41mE1174: String required for argument 1[0m
+[33mline   23:[0m
+[1m[37m[41mE1210: Number required for argument 2[0m
+:set rtp?:s[24;1H[K[24;1H  runtimepath=J:/vimfiles,J:/runtime,J:/vimfiles/after[24;3H[K[24;1H:let g:str = input('? ')[24;1H[K[24;1H? "[24;1H[K[24;1H=SetText('foo', 4)? [24;3H[K[24;3Hfoo
+[33mline   21:[0m
+[1m[37m[41mE487: Argument must be positive[0m
+[33mline   22:[0m
+[1m[37m[41mE1174: String required for argument 1[0m
+[33mline   23:[0m
+[1m[37m[41mE1210: Number required for argument 2[0m
+? foo
+:DoCmd ...[24;8H[K[24;8HJanuary February Mars:"DoCmd January February Mars:"[24;1H[K[24;1H:let foo=:[24;10H0
+:e Xsetcmdlinedir/...Xfile1
+[23;1H[1m[7mXfile1  Xfile2  [0m[30m[43mXfile1[0m[23;17H[1m[7m                                                                [0m[24;1H:e Xsetcmdlinedir/Xfile1[24;2H[K[24;25H[23;1H:[23;2H[K[24;1H[K[23;2H"22:42 Executing Test_setcmdpos()
+
+:"12"[24;1H[K[24;1H=InsertTextAtPos('a', 3):"12[24;5H[K[24;4Ha2b2[24;1H[K[24;1H:"12"[24;1H[K[24;1H=InsertTextAtPos('a', 3)=Insa:"12[24;6H[K[24;4Hb2a[24;1H[K[24;1H:"12:""12:[24;1H[K[24;1H=InsertTextAtPos('a', 10):"12[24;5H[K[24;5Hab22:42 Executing Test_shellcmd_completion()
+22:43 Executing Test_skip_wildtrigger_hist_navigation()
+[24;53H:[24;1H[K[24;1H:e
+[23;1H[1m[7mearlier  echo  echoconsole  echoerr  echohl  echomsg  echon  echowindow  edit  >[0m[24;1H:e[23;1H:e[23;3H[K[24;1H[K[23;3Hc[1m[7mecho  echoconsole  echoerr  echohl  echomsg  echon  echowindow                  [0m[24;1H:ec[23;1H:ec[23;4H[K[24;1H[K[23;4Hh[1m[7mecho  echoconsole  echoerr  echohl  echomsg  echon  echowindow                  [0m[24;1H:ech[23;1H:ech[23;5H[K[24;1H[K[23;5Ho[1m[7mecho  echoconsole  echoerr  echohl  echomsg  echon  echowindow                  [0m[24;1H:echo[23;1H:echo[23;6H[K[24;1H[K[23;6Hm[1m[7mechomsg                                                                         [0m[24;1H:echom[23;1H:echom[23;7H[K[24;1H[K[23;7H [1m[7mAfterTheTest(  AssertException(  Call_cmd_funcs()  CanRunVimInTerminal()  >     [0m[24;1H:echom [23;1H:echom [23;8H[K[24;1H[K[23;8H"foo"[23;1H[K[24;53H:[24;53H[K[24;1H:e
+[23;1H[1m[7mearlier  echo  echoconsole  echoerr  echohl  echomsg  echon  echowindow  edit  >[0m[24;1H:e[23;1H:e[23;3H[K[24;1H[K[23;3Hc[1m[7mecho  echoconsole  echoerr  echohl  echomsg  echon  echowindow                  [0m[24;1H:ec[23;1H:ec[23;4H[K[24;1H[K[23;4Hh[1m[7mecho  echoconsole  echoerr  echohl  echomsg  echon  echowindow                  [0m[24;1H:ech[23;1H:ech[23;5H[K[24;1H[K[23;5Ho[1m[7mecho  echoconsole  echoerr  echohl  echomsg  echon  echowindow                  [0m[24;1H:echo[23;1H:echo[23;6H[K[24;1H[K[23;6Hm[1m[7mechomsg                                                                         [0m[24;1H:echom[23;1H:echom[23;7H[K[24;1H[K[23;7H [1m[7mAfterTheTest(  AssertException(  Call_cmd_funcs()  CanRunVimInTerminal()  >     [0m[24;1H:echom [23;1H:echom [23;8H[K[24;1H[K[23;8H"foobar"[23;1H[K[24;53H:[24;53H[K[24;1H:e
+[23;1H[1m[7mearlier  echo  echoconsole  echoerr  echohl  echomsg  echon  echowindow  edit  >[0m[24;1H:e[23;1H:e[23;3H[K[24;1H[K[23;3Hc[1m[7mecho  echoconsole  echoerr  echohl  echomsg  echon  echowindow                  [0m[24;1H:ec[23;1H:ec[23;4H[K[24;1H[K[23;4Hh[1m[7mecho  echoconsole  echoerr  echohl  echomsg  echon  echowindow                  [0m[24;1H:ech...[24;5H[K[24;5H[23;1H:ech[23;5H[K[24;1H[K[23;5Hom "foobar":"echom "foobar":"[24;53H:[24;53H[K[24;1H:e
+[23;1H[1m[7mearlier  echo  echoconsole  echoerr  echohl  echomsg  echon  echowindow  edit  >[0m[24;1H:e[23;1H:e[23;3H[K[24;1H[K[23;3Hc[1m[7mecho  echoconsole  echoerr  echohl  echomsg  echon  echowindow                  [0m[24;1H:ec[23;1H:ec[23;4H[K[24;1H[K[23;4Hh[1m[7mecho  echoconsole  echoerr  echohl  echomsg  echon  echowindow                  [0m[24;1H:ech...[24;5H[K[24;5H[23;1H:ech[23;5H[K[24;1H[K[23;5Hom "foobar""[23;13H[K[23;13H:"echom "foo":"[24;53H:[24;53H[K[24;1H:e
+[23;1H[1m[7mearlier  echo  echoconsole  echoerr  echohl  echomsg  echon  echowindow  edit  >[0m[24;1H:e[23;1H:e[23;3H[K[24;1H[K[23;3Hc[1m[7mecho  echoconsole  echoerr  echohl  echomsg  echon  echowindow                  [0m[24;1H:ec[23;1H:ec[23;4H[K[24;1H[K[23;4Hh[1m[7mecho  echoconsole  echoerr  echohl  echomsg  echon  echowindow                  [0m[24;1H:ech...[24;5H[K[24;5H[23;1H:ech[23;5H[K[24;1H[K[23;5Hom "foobar""[23;13H[K[23;13Hbar":"echom "foobar":"[24;53H:[24;53H[K[24;1H:e
+[23;1H[1m[7mearlier  echo  echoconsole  echoerr  echohl  echomsg  echon  echowindow  edit  >[0m[24;1H:e[23;1H:e[23;3H[K[24;1H[K[23;3Hc[1m[7mecho  echoconsole  echoerr  echohl  echomsg  echon  echowindow                  [0m[24;1H:ec[23;1H:ec[23;4H[K[24;1H[K[23;4Hh[1m[7mecho  echoconsole  echoerr  echohl  echomsg  echon  echowindow                  [0m[24;1H:ech...[24;5H[K[24;5H[23;1H:ech[23;5H[K[24;1H[K[23;5Hom "foobar""[23;13H[K[23;13Hbar"[23;5H[K[23;5H:"ech22:44 Executing Test_suffixes_opt()
+
+:e Xsuffi*...le Xsuffile.c Xsuffile.o:"e Xsuffile Xsuffile.c Xsuffile.o:"[24;1H[K[24;1H:e Xsuffi*...le[24;12H[K[24;12H
+[23;1H[1m[7mXsuffile  Xsuffile.c  Xsuffile.o  [0m[30m[43mXsuffile[0m[23;35H[1m[7m                                              [0m[24;1H:e Xsuffile[23;1H[1m[7mXsuffile[0m[23;11H[30m[43mXsuffile.c[0m[24;12H.c[23;1H:e Xsuffile.c[23;14H[K[24;1H[K[23;2H"e Xsuffile.c:"
+:e Xsuffi*...le Xsuffile.o Xsuffile.c:"e Xsuffile Xsuffile.o Xsuffile.c:"[24;1H[K[24;1H:e Xsuffi*...le[24;12H[K[24;12H
+[23;1H[1m[7mXsuffile  Xsuffile.o  Xsuffile.c  [0m[30m[43mXsuffile[0m[23;35H[1m[7m                                              [0m[24;1H:e Xsuffile[23;1H[1m[7mXsuffile[0m[23;11H[30m[43mXsuffile.o[0m[24;12H.o[23;1H:e Xsuffile.o[23;14H[K[24;1H[K[23;2H"e Xsuffile.o:"
+:e Xsuffi*...le.c Xsuffile.o Xsuffile:"e Xsuffile.c Xsuffile.o Xsuffile:"[24;1H[K[24;1H:e Xsuffi*...le.c
+[23;1H[1m[7mXsuffile.c  Xsuffile.o  Xsuffile  [0m[30m[43mXsuffile.c[0m[23;35H[1m[7m                                              [0m[24;1H:e Xsuffile.c[23;1H[1m[7mXsuffile.c[0m[23;13H[30m[43mXsuffile.o[0m[24;13Ho[23;1H:e Xsuffile.o[23;14H[K[24;1H[K[23;2H"e Xsuffile.o:"22:44 Executing Test_term_option()
+
+:set t_...AB t_AF t_AU t_AL t_al t_bc t_BE t_BD t_cd t_ce t_Ce t_CF t_cl t_cm t_Co
+t_CS t_Cs t_cs t_CV t_da t_db t_DL t_dl t_ds t_Ds t_EC t_EI t_fs t_fd t_fe t_GP
+t_IE t_IS t_ke t_ks t_le t_mb t_md t_me t_mr t_ms t_nd t_op t_RF t_RB t_RC t_RI
+t_Ri t_RK t_RS t_RT t_RV t_Sb t_SC t_se t_Sf t_SH t_SI t_Si t_so t_SR t_sr t_ST
+t_Te t_te t_TE t_ti t_TI t_Ts t_ts t_u7 t_ue t_us t_Us t_ut t_vb t_ve t_vi t_VS
+t_vs t_WP t_WS t_XM t_xn t_xs t_ZH t_ZR t_8f t_8b t_8u t_xo t_BS t_ES t_k6 t_kB
+t_kD t_kb t_kd t_kl t_kr t_ku[18;2H"set t_AB t_AF t_AU t_AL t_al t_bc t_BE t_BD t_cd t_ce t_Ce t_CF t_cl t_cm t_Co[19;1H t_CS t_Cs t_cs t_CV t_da t_db t_DL t_dl t_ds t_Ds t_EC t_EI t_fs t_fd t_fe t_GP[20;1H t_IE t_IS t_ke t_ks t_le t_mb t_md t_me t_mr t_ms t_nd t_op t_RF t_RB t_RC t_RI[21;1H t_Ri t_RK t_RS t_RT t_RV t_Sb t_SC t_se t_Sf t_SH t_SI t_Si t_so t_SR t_sr t_ST[22;1H t_Te t_te t_TE t_ti t_TI t_Ts t_ts t_u7 t_ue t_us t_Us t_ut t_vb t_ve t_vi t_VS[23;1H t_vs t_WP t_WS t_XM t_xn t_xs t_ZH t_ZR t_8f t_8b t_8u t_xo t_BS t_ES t_k6 t_kB[24;1H t_kD t_kb t_kd t_kl t_kr t_ku[18;3H22:44 Executing Test_tick_mark_in_range()
+[24;2H[K[24;1H:'
+[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_tick_mark_in_range:[0m
+[33mline    5:[0m
+[1m[37m[41mE78: Unknown mark22:44 Executing Test_update_screen_after_wildtrigger()
+22:44 Executing Test_verbose_option()
+22:44 Executing Test_verbosefile()
+[0m
+foo
+bar
+[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_verbosefile:[0m
+[33mline   10:[0m
+[1m[37m[41mE484: Can't open file Xdir[0m
+[1m[37m[41mE474: Invalid argument: verbosefile=Xdir22:45 Executing Test_wildmenu_dirstack()
+22:45 Executing Test_wildmenu_pum()
+22:45 Executing Test_wildmenu_pum_disable_while_shown()
+[0m[24;1H[K[24;1H:sign ...define[18;6H[30m[47m define         [0m[19;6H[30m[45m jump           [20;6H list           [21;6H place          [22;6H undefine       [23;6H unplace        [24;13H[0m[24;1H[K22:45 Executing Test_wildmenu_pum_from_terminal()
+22:45 Executing Test_wildmenu_pum_hl_match()
+22:45 Executing Test_wildmenu_pum_hl_match_findfunc()
+22:45 Executing Test_wildmenu_pum_hl_match_list()
+22:45 Executing Test_wildmenu_pum_hl_nonfirst()
+22:45 Executing Test_wildmenu_pum_info_async_update()
+22:45 Executing Test_wildmenu_pum_info_mouse_scroll()
+22:45 Executing Test_wildmenu_pum_info_scroll_keys()
+22:45 Executing Test_wildmenu_pum_odd_wildchar()
+22:46 Executing Test_wildmenu_pum_rightleft()
+22:46 Executing Test_wildmenu_pum_shadow()
+22:46 Executing Test_wildmenu_pum_shadow_border()
+22:46 Executing Test_wildmenu_screendump()
+22:46 Executing Test_wildmenu_with_input_func()
+22:46 Executing Test_wildmenu_with_list_full()
+[24;1H:e Xwild...A[24;10H[K[24;10H
+XwildA  XwildB
+
+[23;1H[1m[7mXwildA  XwildB  [0m[30m[43mXwildA[0m[23;17H[1m[7m                                                                [0m[24;1H:e XwildA[23;1H:e XwildA[23;10H[K[24;1H[K[23;10H1:"e XwildA1:"
+:e Xwild...A[24;10H[K[24;10H
+XwildA  XwildB
+[22;3H[30m[47m XwildA         [0m
+Xw[30m[45m XwildB         [0m
+:e XwildA1:"e XwildA1:"[24;1H[K[24;1H:e Xwild...A[24;10H[K[24;10H
+XwildA  XwildB
+:e XwildA0:"e XwildA0:"22:46 Executing Test_wildmenu_with_pum_foldexpr()
+22:46 Executing Test_wildmenumode_with_pum()
+[24;1H[K[24;1H:sign ...define[18;6H[30m[47m define         [0m[19;6H[30m[45m jump           [20;6H list           [21;6H place[21;19H   [22;6H undefine       [23;6H unplace        [24;13H[0m10:"sign define10:"[24;1H[K[24;1H:sign ...define... jump list place undefine unplace0:"sign define jump list place undefine unplace0:"[24;1H[K[24;1H:sign ...define...[24;13H[K[24;7H[K[24;7H0:"sign 0:"[24;1H[K[24;1H:sign ...define...[24;13H[K[24;13H0:"sign define0:"22:47 Executing Test_wildmode()
+[24;1H[K[24;1H:MyCmd ...oneA
+oneA  oneB  oneC
+:MyCmd oneA:"MyCmd oneA:"[24;1H[K[24;1H:MyCmd o...ne[24;11H[K[24;11H:"MyCmd one:"[24;1H[K[24;1H:MyCmd o...ne[24;11H[K[24;11HABC:"MyCmd oneC:"[24;1H[K[24;1H:MyCmd one...[24;11H[K[24;11H...[24;11H[K[24;11H:"MyCmd one:"[24;1H[K[24;1H:MyCmd ...one
+oneA  oneB  oneC
+:MyCmd one:"MyCmd one:"[24;1H[K[24;1H:e Xwildmode...A[24;14H[K[24;14H
+XwildmodeA  XwildmodeB  XwildmodeC
+:e XwildmodeA:"e XwildmodeA:"[24;1H[K[24;1H:e Xwildmode...A[24;14H[K[24;14H
+XwildmodeA  XwildmodeB  XwildmodeC
+:e XwildmodeAB:"e XwildmodeB:"[24;1H[K[24;1H:MyCmd o...[24;9H[K[24;9H
+oneA  oneB  oneC
+:MyCmd o:"MyCmd o:"[24;1H[K[24;1H:MyCmd o...[24;9H[K[24;9H
+oneA  oneB  oneC
+:MyCmd oneA:"MyCmd oneA:"[24;1H[K[24;1H:MyCmd ...oneA:"MyCmd oneA:"[24;1H[K[24;1H:buffer a...AAA[24;12H[K[24;12H:"buffer AAA:"[24;1H[K[24;1H:b A...[24;5H[K[24;5H
+AAA    AAAA   AAAAA
+:b A:"b A[24;1H[K[24;1H:MyCmd o...neA:"MyCmd oneA:"[24;1H[K[24;1H:MyCmd o...[24;9H[K[24;9H
+[23;1H[1m[7moneA  oneB  oneC                                                                [0m[24;1H:MyCmd o[23;1H:MyCmd o[23;9H[K[24;1H[K[23;2H"MyCmd o:"
+:MyCmd o...[24;9H[K[24;9H
+[23;1H[1m[7moneA  oneB  oneC                                                                [0m[24;1H:MyCmd o[23;1H:MyCmd o[23;9H[K[24;1H[K[23;2H"MyCmd o:"
+:MyCmd o...[24;9H[K[24;9H
+[23;1H[1m[7moneA  oneB  oneC                                                                [0m[24;1H:MyCmd o...[24;9H[K[24;9H[23;1H:MyCmd o[23;9H[K[24;1H[K[23;9H:"MyCmd o:"
+:MyCmd o...[24;9H[K[24;9H
+[23;1H[1m[7moneA  oneB  oneC                                                                [0m[24;1H:MyCmd o[23;1H:MyCmd o[23;9H[K[24;1H[K[23;2H"MyCmd o:"
+:MyCmd o...[24;9H[K[24;9H
+[23;1H[1m[7moneA  oneB  oneC                                                                [0m[24;1H:MyCmd o[23;1H[30m[43moneA[0m[24;9HneA[23;1H:MyCmd oneA[23;12H[K[24;1H[K[23;2H"MyCmd oneA:"
+:MyCmd o...[24;9H[K[24;9H
+[23;1H[1m[7moneA  oneB  oneC                                                                [0m[24;1H:MyCmd o[23;1H:MyCmd o[23;9H[K[24;1H[K[23;2H"MyCmd o:"
+:MyCmd o...[24;9H[K[24;9H
+[23;1H[1m[7moneA  oneB  oneC                                                                [0m[24;1H:MyCmd o[23;1H[30m[43moneA[0m[24;9HneA[23;1H:MyCmd oneA[23;12H[K[24;1H[K[23;2H"MyCmd oneA:"
+:MyCmd o...[24;9H[K[24;9H
+[23;1H[1m[7moneA  oneB  oneC                                                                [0m[24;1H:MyCmd o[23;1H[30m[43moneA[0m[24;9HneA[23;1H[1m[7moneA[0m[23;7H[30m[43moneB[0m[24;11HB[23;1H:MyCmd oneB[23;12H[K[24;1H[K[23;2H"MyCmd oneB:"
+:MyCmd o...[24;9H[K[24;9H
+[23;1H[1m[7moneA  oneB  oneC                                                                [0m[24;1H:MyCmd o[23;1H[30m[43moneA[0m[24;9HneA[23;1H[1m[7moneA[0m[23;7H[30m[43moneB[0m[24;11HB...[24;12H[K[24;12H[23;1H:MyCmd oneB[23;12H[K[24;1H[K[23;12H:"MyCmd oneB:"
+:MyCmd o...ne[24;11H[K[24;11H
+[23;1H[1m[7moneA  oneB  oneC                                                                [0m[24;1H:MyCmd one[23;1H:MyCmd one[23;11H[K[24;1H[K[23;11H1:"MyCmd one1:"
+:MyCmd one...[24;11H[K[24;11H
+[23;1H[1m[7moneA  oneB  oneC                                                                [0m[24;1H:MyCmd one[23;1H:MyCmd one[23;11H[K[24;1H[K[23;11H1:"MyCmd one1:"
+:MyCmd o...ne[24;11H[K[24;11H
+[23;1H[1m[7moneA  oneB  oneC                                                                [0m[24;1H:MyCmd one[23;1H[30m[43moneA[0m[24;11HA[23;1H:MyCmd oneA[23;12H[K[24;1H[K[23;2H"MyCmd oneA:"
+:h 'wil...d[24;9H[K[24;9H
+[23;1H[1m[7m'wildchar'  'wildmenu'  'wildmode'  'wildcharm'  'wildignore'  'wildoptions'  > [0m[24;1H:h 'wild[23;1H:h 'wild[23;9H[K[24;1H[K[23;9H1:"h 'wild1:"
+:MyCmd o...ne[24;11H[K[24;11H
+[23;1H[1m[7moneA  oneB  oneC                                                                [0m[24;1H:MyCmd one[23;1H:MyCmd one[23;11H[K[24;1H[K[23;11H1:"MyCmd one1:"
+:MyCmd o...ne[24;11H[K[24;11H
+[23;1H[1m[7moneA  oneB  oneC                                                                [0m[24;1H:MyCmd one[23;1H[30m[43moneA[0m[24;11HA[23;1H:MyCmd oneA[23;12H[K[24;1H[K[23;2H"MyCmd oneA:"
+:set wildmode=n...oselect
+[23;1H[1m[7mnoselect  noinsert  [0m[30m[43mnoselect[0m[23;21H[1m[7m                                                            [0m[24;1H:set wildmode=noselect[23;1H:set wildmode=noselect[23;23H[K[24;1H[K[23;2H"set wildmode=noselect:"
+:set wildmode=...full
+[23;1H[1m[7mfull  longest  list  lastused  noselect  noinsert  [0m[30m[43mfull[0m[23;52H[1m[7m                             [0m[24;1H:set wildmode=full[23;1H[1m[7mfull[0m[23;7H[30m[43mlongest[0m[24;15Hlongest[23;7H[1m[7mlongest[0m[23;16H[30m[43mlist[0m[24;16Hist[24;19H[K[24;19H[23;16H[1m[7mlist[0m[23;22H[30m[43mlastused[0m[24;16Hastused[23;22H[1m[7mlastused[0m[23;32H[30m[43mnoselect[0m[24;15Hnoselect[23;1H:set wildmode=noselect[23;23H[K[24;1H[K[23;2H"set wildmode=noselect:"
+:e a1b2y3z4...[24;12H[K[24;12H:"e a1b2y3z4:"
+:MyCmd o...[24;9H[K[24;9H
+[23;1H[1m[7moneA                                                                            [0m[24;1H:MyCmd o[23;1H:MyCmd o[23;9H[K[24;1H[K[23;2H"MyCmd o:"
+:MyCmd o...[24;9H[K[24;9H
+[23;1H[1m[7moneA                                                                            [0m[24;1H:MyCmd o[23;1H[30m[43moneA[0m[24;9HneA[23;1H:MyCmd oneA[23;12H[K[24;1H[K[23;2H"MyCmd oneA:"
+:MyCmd o...neA:"MyCmd oneA:"
+4 buffers wiped out[24;1H[K[24;1H:MyCmd ...oneA
+oneA  oneB  oneC
+:MyCmd oneA:"MyCmd oneA:"[24;1H[K[24;1H:MyCmd o...ne[24;11H[K[24;11H:"MyCmd one:"[24;1H[K[24;1H:MyCmd o...ne[24;11H[K[24;11HABC:"MyCmd oneC:"[24;1H[K[24;1H:MyCmd one...[24;11H[K[24;11H...[24;11H[K[24;11H:"MyCmd one:"[24;1H[K[24;1H:MyCmd ...one
+oneA  oneB  oneC
+:MyCmd one:"MyCmd one:"[24;1H[K[24;1H:e Xwildmode...A[24;14H[K[24;14H
+XwildmodeA  XwildmodeB  XwildmodeC
+:e XwildmodeA:"e XwildmodeA:"[24;1H[K[24;1H:e Xwildmode...A[24;14H[K[24;14H
+XwildmodeA  XwildmodeB  XwildmodeC
+:e XwildmodeAB:"e XwildmodeB:"[24;1H[K[24;1H:MyCmd o...[24;9H[K[24;9H
+oneA  oneB  oneC
+:MyCmd o:"MyCmd o:"[24;1H[K[24;1H:MyCmd o...[24;9H[K[24;9H
+oneA  oneB  oneC
+:MyCmd oneA:"MyCmd oneA:"[24;1H[K[24;1H:MyCmd ...oneA:"MyCmd oneA:"[24;1H[K[24;1H:buffer a...AAA[24;12H[K[24;12H:"buffer AAA:"[24;1H[K[24;1H:b A...[24;5H[K[24;5H
+AAA    AAAA   AAAAA
+:b A:"b A[24;1H[K[24;1H:MyCmd o...neA:"MyCmd oneA:"[24;1H[K[24;1H:MyCmd o...[24;9H[K[24;9H
+[23;1H[1m[7moneA  oneB  oneC                                                                [0m[24;1H:MyCmd o[23;1H:MyCmd o[23;9H[K[24;1H[K[23;2H"MyCmd o:"
+:MyCmd o...[24;9H[K[24;9H
+[23;1H[1m[7moneA  oneB  oneC                                                                [0m[24;1H:MyCmd o[23;1H:MyCmd o[23;9H[K[24;1H[K[23;2H"MyCmd o:"
+:MyCmd o...[24;9H[K[24;9H
+[23;1H[1m[7moneA  oneB  oneC                                                                [0m[24;1H:MyCmd o...[24;9H[K[24;9H[23;1H:MyCmd o[23;9H[K[24;1H[K[23;9H:"MyCmd o:"
+:MyCmd o...[24;9H[K[24;9H
+[23;1H[1m[7moneA  oneB  oneC                                                                [0m[24;1H:MyCmd o[23;1H:MyCmd o[23;9H[K[24;1H[K[23;2H"MyCmd o:"
+:MyCmd o...[24;9H[K[24;9H
+[23;1H[1m[7moneA  oneB  oneC                                                                [0m[24;1H:MyCmd o[23;1H[30m[43moneA[0m[23;19H[1m[7m                                                              [0m[24;9HneA[23;1H:MyCmd oneA[23;12H[K[24;1H[K[23;2H"MyCmd oneA:"
+:MyCmd o...[24;9H[K[24;9H
+[23;1H[1m[7moneA  oneB  oneC                                                                [0m[24;1H:MyCmd o[23;1H:MyCmd o[23;9H[K[24;1H[K[23;2H"MyCmd o:"
+:MyCmd o...[24;9H[K[24;9H
+[23;1H[1m[7moneA  oneB  oneC                                                                [0m[24;1H:MyCmd o[23;1H[30m[43moneA[0m[23;19H[1m[7m                                                              [0m[24;9HneA[23;1H:MyCmd oneA[23;12H[K[24;1H[K[23;2H"MyCmd oneA:"
+:MyCmd o...[24;9H[K[24;9H
+[23;1H[1m[7moneA  oneB  oneC                                                                [0m[24;1H:MyCmd o[23;1H[30m[43moneA[0m[23;19H[1m[7m                                                              [0m[24;9HneA[23;1H[1m[7moneA[0m[23;7H[30m[43moneB[0m[23;19H[1m[7m                                                              [0m[24;11HB[23;1H:MyCmd oneB[23;12H[K[24;1H[K[23;2H"MyCmd oneB:"
+:MyCmd o...[24;9H[K[24;9H
+[23;1H[1m[7moneA  oneB  oneC                                                                [0m[24;1H:MyCmd o[23;1H[30m[43moneA[0m[23;19H[1m[7m                                                              [0m[24;9HneA[23;1H[1m[7moneA[0m[23;7H[30m[43moneB[0m[23;19H[1m[7m                                                              [0m[24;11HB...[24;12H[K[24;12H[23;1H:MyCmd oneB[23;12H[K[24;1H[K[23;12H:"MyCmd oneB:"
+:MyCmd o...ne[24;11H[K[24;11H
+[23;1H[1m[7moneA  oneB  oneC                                                                [0m[24;1H:MyCmd one[23;1H:MyCmd one[23;11H[K[24;1H[K[23;11H1:"MyCmd one1:"
+:MyCmd one...[24;11H[K[24;11H
+[23;1H[1m[7moneA  oneB  oneC                                                                [0m[24;1H:MyCmd one[23;1H:MyCmd one[23;11H[K[24;1H[K[23;11H1:"MyCmd one1:"
+:MyCmd o...ne[24;11H[K[24;11H
+[23;1H[1m[7moneA  oneB  oneC                                                                [0m[24;1H:MyCmd one[23;1H[30m[43moneA[0m[23;19H[1m[7m                                                              [0m[24;11HA[23;1H:MyCmd oneA[23;12H[K[24;1H[K[23;2H"MyCmd oneA:"
+:h 'wil...d[24;9H[K[24;9H
+[23;1H[1m[7m'wildchar'  'wildmenu'  'wildmode'  'wildcharm'  'wildignore'  'wildoptions'  > [0m[24;1H:h 'wild[23;1H:h 'wild[23;9H[K[24;1H[K[23;9H1:"h 'wild1:"
+:MyCmd o...ne[24;11H[K[24;11H
+[23;1H[1m[7moneA  oneB  oneC                                                                [0m[24;1H:MyCmd one[23;1H:MyCmd one[23;11H[K[24;1H[K[23;11H1:"MyCmd one1:"
+:MyCmd o...ne[24;11H[K[24;11H
+[23;1H[1m[7moneA  oneB  oneC                                                                [0m[24;1H:MyCmd one[23;1H[30m[43moneA[0m[23;19H[1m[7m                                                              [0m[24;11HA[23;1H:MyCmd oneA[23;12H[K[24;1H[K[23;2H"MyCmd oneA:"
+:set wildmode=n...oselect
+[23;1H[1m[7mnoselect  noinsert  [0m[30m[43mnoselect[0m[23;21H[1m[7m                                                            [0m[24;1H:set wildmode=noselect[23;1H:set wildmode=noselect[23;23H[K[24;1H[K[23;2H"set wildmode=noselect:"
+:set wildmode=...full
+[23;1H[1m[7mfull  longest  list  lastused  noselect  noinsert  [0m[30m[43mfull[0m[23;52H[1m[7m                             [0m[24;1H:set wildmode=full[23;1H[1m[7mfull[0m[23;7H[30m[43mlongest[0m[23;52H[1m[7m                             [0m[24;15Hlongest[23;7H[1m[7mlongest[0m[23;16H[30m[43mlist[0m[23;52H[1m[7m                             [0m[24;16Hist[24;19H[K[24;19H[23;16H[1m[7mlist[0m[23;22H[30m[43mlastused[0m[23;52H[1m[7m                             [0m[24;16Hastused[23;22H[1m[7mlastused[0m[23;32H[30m[43mnoselect[0m[23;52H[1m[7m                             [0m[24;15Hnoselect[23;1H:set wildmode=noselect[23;23H[K[24;1H[K[23;2H"set wildmode=noselect:"
+:e a1b2y3z4...[24;12H[K[24;12H:"e a1b2y3z4:"
+:MyCmd o...[24;9H[K[24;9H
+[23;1H[1m[7moneA                                                                            [0m[24;1H:MyCmd o[23;1H:MyCmd o[23;9H[K[24;1H[K[23;2H"MyCmd o:"
+:MyCmd o...[24;9H[K[24;9H
+[23;1H[1m[7moneA                                                                            [0m[24;1H:MyCmd o[23;1H[30m[43moneA[0m[23;7H[1m[7m                                                                          [0m[24;9HneA[23;1H:MyCmd oneA[23;12H[K[24;1H[K[23;2H"MyCmd oneA:"
+:MyCmd o...neA:"MyCmd oneA:"22:50 Executing Test_wildmode_noinsert()
+
+4 buffers wiped out:MyCmd o...[24;9H[K[24;9H[21;7H[30m[47m oneA           [0m[22;7H[30m[45m oneB           [23;7H oneC           [24;9H[0m:"MyCmd o:"[24;1H[K[24;1H:MyCmd o...[24;9H[K[24;9H[21;12H[30m[47m           [0m[22;12H[30m[45m           [23;12H           [24;9H[21;7H oneA           [0m[22;7H[30m[47m oneB           [0m[23;12H[30m[45m           [0m[24;9HneB:"MyCmd oneB:"[24;1H[K[24;1H:MyCmd o...[24;9H[K[24;9H[21;7H[30m[47m oneA           [0m[22;7H[30m[45m oneB           [23;12H           [24;9H[21;7H oneA           [0m[22;7H[30m[47m oneB           [0m[23;12H[30m[45m           [0m[24;9HneB[21;12H[30m[45m           [22;7H oneB           [0m[23;7H[30m[47m oneC           [0m[24;11HC:"MyCmd oneC:"[24;1H[K[24;1H:MyCmd o...[24;9H[K[24;9H[21;7H[30m[47m oneA           [0m[22;12H[30m[45m           [23;7H oneC           [24;9H[0m...[24;9H[K[24;9HneA:"MyCmd oneA:"[24;1H[K[24;1H:MyCmd o...[24;9H[K[24;9H[21;12H[30m[47m           [0m[22;12H[30m[45m           [23;12H           [24;9H[21;7H oneA           [22;12H           [23;12H           [24;9H[0m:"MyCmd o:"[24;1H[K[24;1H:MyCmd o...[24;9H[K[24;9H[21;7H[30m[47m oneA           [0m[22;12H[30m[45m           [23;12H           [24;9H[21;7H oneA           [22;12H           [23;12H           [24;9H[21;12H           [22;12H           [0m[23;7H[30m[47m oneC           [0m[24;9HneC:"MyCmd oneC:"[24;1H[K[24;1H:MyCmd o...[24;9H[K[24;9H
+[23;1H[1m[7moneA  oneB  oneC  [0m[30m[43moneA[0m[23;19H[1m[7m                                                              [0m[24;1H:MyCmd o[23;1H:MyCmd o[23;9H[K[24;1H[K[23;2H"MyCmd o:"
+:MyCmd o...[24;9H[K[24;9H
+[23;1H[1m[7moneA  oneB  oneC  [0m[30m[43moneA[0m[23;19H[1m[7m                                                              [0m[24;1H:MyCmd o[23;1H[1m[7moneA[0m[23;7H[30m[43moneB[0m[23;19H[1m[7m                                                              [0m[24;9HneB[23;1H:MyCmd oneB[23;12H[K[24;1H[K[23;2H"MyCmd oneB:"
+:MyCmd o...[24;9H[K[24;9H
+[23;1H[1m[7moneA  oneB  oneC  [0m[30m[43moneA[0m[23;19H[1m[7m                                                              [0m[24;1H:MyCmd o...neA[23;1H:MyCmd oneA[23;12H[K[24;1H[K[23;12H:"MyCmd oneA:"
+:MyCmd o...[24;9H[K[24;9H
+[23;1H[1m[7moneA  oneB  oneC  [0m[30m[43moneA[0m[23;19H[1m[7m                                                              [0m[24;1H:MyCmd o...[24;9H[K[24;9H[23;1H:MyCmd o[23;9H[K[24;1H[K[23;9H:"MyCmd o:"
+:MyCmd o...neA:"MyCmd oneA:"[24;1H[K[24;1H:MyCmd o...[24;9H[K[24;9H[21;7H[30m[45m oneA           [22;7H oneB           [23;7H oneC           [24;9H[0m:"MyCmd o:"[24;1H[K[24;1H:MyCmd o...[24;9H[K[24;9H[21;12H[30m[45m           [22;12H           [23;12H           [24;9H[0m[21;7H[30m[47m oneA           [0m[22;12H[30m[45m           [23;12H           [0m[24;9HneA:"MyCmd oneA:"[24;1H[K[24;1H:MyCmd o...[24;9H[K[24;9H[21;7H[30m[45m oneA           [22;12H           [23;12H           [24;9H[0m...[24;9H[K[24;9H:"MyCmd o:"[24;1H[K[24;1H:MyCmd o...[24;9H[K[24;9H[21;7H[30m[47m oneA           [0m[22;12H[30m[45m           [23;12H           [24;9H[0m:"MyCmd o:"[24;1H[K[24;1H:MyCmd o...[24;9H[K[24;9H[21;12H[30m[47m           [0m[22;12H[30m[45m           [23;12H           [24;9H[21;7H oneA           [0m[22;7H[30m[47m oneB           [0m[23;12H[30m[45m           [0m[24;9HneB:"MyCmd oneB:"[24;1H[K[24;1H:MyCmd o...[24;9H[K[24;9H[21;7H[30m[47m oneA           [0m[22;7H[30m[45m oneB           [23;12H           [24;9H[0m...[24;9H[K[24;9H:"MyCmd o:"[24;1H[K[24;1H:MyCmd o...ne[24;11H[K[24;11H[21;7H[30m[45m oneA           [22;12H           [23;12H           [24;11H[0m:"MyCmd one:"[24;1H[K[24;1H:set wildmode=noi...nsert:"set wildmode=noinsert:"
+[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_wildmode_noinsert:[0m
+[33mline   70:[0m
+[1m[37m[41mE474: Invalid argument: wildmode=noinser[0m
+:MyCmd1 o...[24;10H[K[24;10H[23;8H[30m[47m oneA           [24;10H[0m:"MyCmd1 o:"[24;1H[K[24;1H:MyCmd1 o...[24;10H[K[24;10H[23;13H[30m[47m           [24;10H[0m...[24;10H[K[24;10HneA:"MyCmd1 oneA:"22:51 Executing Test_wildtrigger_update_screen()
+22:51 Executing Test_wildtrigger_wrapped_cmdline()
+22:51 Executing Test_window_size_stays_same_after_changing_cmdheight()
+[24;1H[K[24;1H:xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+[23;80Hx[24;1Hx[23;1H[K[24;1H[K[0m[H[2J[2;1H[1m[34m~                                                                               [3;1H~                                                                               [4;1H~                                                                               [5;1H~                                                                               [6;1H~                                                                               [7;1H~                                                                               [8;1H~                                                                               [9;1H~                                                                               [10;1H~                                                                               [11;1H~                                                                               [12;1H~                                                                               [13;1H~                                                                               [14;1H~                                                                               [15;1H~                                                                               [16;1H~                                                                               [17;1H~                                                                               [18;1H~                                                                               [19;1H~                                                                               [20;1H~                                                                               [21;1H~                                                                               [22;1H~                                                                               [0m[23;1H[1m[7m[No Name]                                                     0,0-1          All[>5h[1;1H[0m22:51 Executing Test_zero_line_search()
+[>5l[24;1H"test_cmdline.res" [New][24;20H[K[24;20H[New] 0L, 0B written
+[34m^[[0m[1mExecuted 181 tests[24;47Hin  99.700000 seconds[34m^[[0m[0m"messages" [New][24;17H[K[24;12H[K[24;12H[New] 289L, 17575B written[>5h[0m

@@ -1,0 +1,38 @@
+
+
+From test_regexp_utf8.vim:
+Test_ascii_collection_unicode_casefold() matches $TEST_SKIP_PAT
+Test_classes_re1() matches $TEST_SKIP_PAT
+Test_classes_re2() matches $TEST_SKIP_PAT
+Test_combining_chars_in_collection() matches $TEST_SKIP_PAT
+Test_composing_after_literal_ignorecase() matches $TEST_SKIP_PAT
+Test_equivalence_re1() matches $TEST_SKIP_PAT
+Test_equivalence_re2() matches $TEST_SKIP_PAT
+Executed Test_large_class()
+Executed Test_lookbehind_submatch_on_second_line()
+Executed Test_match_char_class_upper()
+Executed Test_match_illegal_byte()
+Executed Test_match_invalid_byte()
+Executed Test_match_start_of_line_combining()
+Executed Test_match_too_complicated()
+Executed Test_matchstr_multibyte()
+Executed Test_multibyte_chars()
+Executed Test_optmatch_toolong()
+Executed Test_recognize_char_class_multibyte_old_engine()
+Executed Test_regex_collection_range_with_composing_crash()
+Executed Test_regexp_ambiwidth()
+Executed Test_regexp_casefold_match_length()
+Executed Test_regexp_ignore_case()
+Executed Test_regexp_literal_byte_search()
+Executed Test_regexp_multibyte_magic()
+Executed Test_replace_multibyte_match_in_multi_lines()
+Executed Test_reversed_range()
+Executed Test_search_literal_casefold_width()
+Executed Test_search_multibyte_match_ascii()
+Executed Test_search_with_end_offset()
+Executed Test_split_multibyte_to_bytes()
+Filtered 7 tests with $TEST_FILTER and $TEST_SKIP_PAT
+Executed 23 tests
+1 FAILED:
+Found errors in Test_match_illegal_byte():
+Caught exception in Test_match_illegal_byte(): Vim(call):E282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968712/0" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_match_illegal_byte, line 4

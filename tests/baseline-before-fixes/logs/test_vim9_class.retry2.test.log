@@ -1,0 +1,15 @@
+
+
+From test_vim9_class.vim:
+Found errors in Test_class_extends():
+Caught exception in Test_class_extends(): Vim(eval):E121: Undefined variable: o @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_class_extends[98]..<SNR>9_CheckSourceSuccess[1]..<SNR>9_CheckSourceScriptSuccess[6]..script :source buffer=101, line 17
+Found errors in Test_classmethod_timer_callback():
+Caught exception in Test_classmethod_timer_callback(): Vim(eval):E117: Unknown function: timer_start @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_classmethod_timer_callback[20]..<SNR>9_CheckSourceSuccess[1]..<SNR>9_CheckSourceScriptSuccess[6]..script :source buffer=220, line 10
+Found errors in Test_compile_many_def_functions_in_funcref_instr():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_compile_many_def_functions_in_funcref_instr line 164: Expected 0 but got -11
+Found errors in Test_dup_member_variable():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_dup_member_variable[112]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFailure line 6: ['vim9script', 'class A', '  var _val = 10', 'endclass', 'class B extends A', 'endclass', 'class C extends B', '  var _val = 20', 'endclass']: Expected 'E1369: Duplicate variable: _val' but got 'E1354: Cannot extend B': ['vim9script', 'class A', '  var _val = 10', 'endclass', 'class B extends A', 'endclass', 'class C extends B', '  var _val = 20', 'endclass']
+Found errors in Test_objmethod_timer_callback():
+Caught exception in Test_objmethod_timer_callback(): Vim(eval):E117: Unknown function: timer_start @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_objmethod_timer_callback[21]..<SNR>9_CheckSourceSuccess[1]..<SNR>9_CheckSourceScriptSuccess[6]..script :source buffer=543, line 11
+Found errors in Test_super_keyword():
+Caught exception in Test_super_keyword(): Vim(endclass):E476: Invalid command: endclass: endclass @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_super_keyword[104]..<SNR>9_CheckSourceSuccess[1]..<SNR>9_CheckSourceScriptSuccess[6]..script :source buffer=658, line 5

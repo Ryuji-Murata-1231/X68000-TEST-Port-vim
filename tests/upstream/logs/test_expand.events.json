@@ -1,0 +1,142 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_expandcmd()",
+      "Test_expand_env_pathsep()",
+      "Test_expandcmd_shell_nonomatch()",
+      "Test_with_directories()",
+      "Test_expand_script_source()",
+      "Test_source_sfile()",
+      "Test_expand_filename_multicmd()",
+      "Test_expand_tilde_filename()",
+      "Test_with_tilde()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_expand_env_pathsep()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_expand_env_pathsep()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_expand_filename_multicmd()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_expand_filename_multicmd()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_expand_script_source()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_expand_script_source()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_expand_tilde_filename()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_expand_tilde_filename()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_expandcmd()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_expandcmd()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_expandcmd line 41: command did not fail: let x = expandcmd(\"`=axbycz`\", #{errmsg: 1})"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_expandcmd_shell_nonomatch()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_expandcmd_shell_nonomatch()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_source_sfile()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_source_sfile()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_source_sfile(): Vim(call):E484: Can't open file Xresult @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_source_sfile, line 22"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_with_directories()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_with_directories()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_with_directories(): Vim(cd):E344: Can't find directory \"Xdir3\" in cdpath @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_with_directories, line 4"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_with_tilde()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_with_tilde()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_with_tilde(): Vim(cd):E344: Can't find directory \"Xdir ~ dir\" in cdpath @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_with_tilde, line 4"
+    ],
+    "event": "end"
+  },
+  {
+    "fail": 4,
+    "pending_errors": [],
+    "done": 9,
+    "skipped": [],
+    "errors": [
+      "Found errors in Test_expandcmd():",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_expandcmd line 41: command did not fail: let x = expandcmd(\"`=axbycz`\", #{errmsg: 1})",
+      "Found errors in Test_source_sfile():",
+      "Caught exception in Test_source_sfile(): Vim(call):E484: Can't open file Xresult @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_source_sfile, line 22",
+      "Found errors in Test_with_directories():",
+      "Caught exception in Test_with_directories(): Vim(cd):E344: Can't find directory \"Xdir3\" in cdpath @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_with_directories, line 4",
+      "Found errors in Test_with_tilde():",
+      "Caught exception in Test_with_tilde(): Vim(cd):E344: Can't find directory \"Xdir ~ dir\" in cdpath @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_with_tilde, line 4"
+    ],
+    "event": "finish"
+  }
+]

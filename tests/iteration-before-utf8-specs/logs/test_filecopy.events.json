@@ -1,0 +1,76 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_copy_fails()",
+      "Test_copy_file_to_file()",
+      "Test_copy_symbolic_link()",
+      "Test_copy_dir_to_dir()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_copy_dir_to_dir()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_copy_dir_to_dir()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_copy_fails()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_copy_fails(): only works on Unix",
+    "test": "Test_copy_fails()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_copy_file_to_file()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_copy_file_to_file()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_copy_symbolic_link()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_copy_symbolic_link(): only works on Unix",
+    "test": "Test_copy_symbolic_link()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 0,
+    "pending_errors": [],
+    "done": 4,
+    "skipped": [
+      "SKIPPED Test_copy_fails(): only works on Unix",
+      "SKIPPED Test_copy_symbolic_link(): only works on Unix"
+    ],
+    "errors": [],
+    "event": "finish"
+  }
+]

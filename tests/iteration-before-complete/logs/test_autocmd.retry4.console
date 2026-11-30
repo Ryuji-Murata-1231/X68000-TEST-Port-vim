@@ -1,0 +1,158 @@
+[0m[H[2J[>5l[31;1H"test_autocmd.vim" [unix] 6718L, 201815B43:01 Executing Test_bufwipeout_changes_window()
+43:01 Executing Test_change_mark_in_autocmds()
+
+2 buffers wiped out"Xtest" [New][31;14H[K[31;9H[K[31;9H[New] 4L, 12B written[31;9H[K[31;9H4L, 12B written[31;7H2" [31;10H[K[31;10H[New] 2L, 6B written[31;10H[K[31;10H4L, 12B appended[31;10H[K[31;10H2L, 6B appended[31;10H[K[31;10H8L, 24B
+8 fewer lines; before #2  0 seconds ago"Xtest2" [31;10H[K[31;10H8L, 24B
+8 fewer lines; before #3  0 seconds ago"Xtest2" [31;10H[K43:01 Executing Test_close_autocmd_tab()
+[31;10H8L, 24B
+8 fewer lines; before #4  0 seconds ago
+2 buffers wiped out"one.txt" [New][31;17H[K[31;2Htwo43:01 Executing Test_close_autocmd_window()
+
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src0/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_close_autocmd_tab[8]..BufEnter Autocommands for "*"[0m
+[30;96H[7m:[0m[31;1H
+[7mE813: Cannot close autocmd or popup window[0m
+2 buffers wiped out"one.txt" [New][31;17H[K[31;2Htwo43:01 Executing Test_closing_autocmd_window()
+
+[7mE813: Cannot close autocmd or popup window[0m
+2 buffers wiped out"Xa.txt" [New][31;15H[K[31;3Hb
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src0/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_closing_autocmd_window[7]..<SNR>10_CheckScriptFailu[0m
+[30;96H[7mr[31;1He[6]..script E:/X68_DEV/projects/vim/t/src0/testdir/XScriptFailure1[4]..BufEnter Autocommands f[0m
+[30;96H[7mo[31;1Hr "Xa.txt":[0m
+[7mE814: Cannot close window, only autocmd window would remain43:02 Executing Test_cursorhold_insert()
+[0m[31;69Ha [>5h[1;1H43:02 Executing Test_cursorhold_insert_ctrl_g_U()
+[>5l[31;86H^[[>5h[>5l  [>5h[>5l1 line less; before #1  1 second ago[31;37H[K43:03 Executing Test_cursorhold_insert_ctrl_x()
+[>5h43:04 Executing Test_cursorhold_insert_with_timer_interrupt()
+43:04 Executing Test_cursorhold_normal_ctrl_w()
+[>5l[31;86H^W[>5h[>5lw   [>5h[>5l^W3[>5h[>5lw    [>5h[>5l[31;1H[K[31;1H:"43:05 Executing Test_dirchanged_auto()
+"Xautofile" [New]43:05 Executing Test_dirchanged_global()
+43:05 Executing Test_dirchanged_local()
+43:05 Executing Test_early_bar()
+43:05 Executing Test_empty_doau()
+43:05 Executing Test_eventignore_changed_while_triggering()
+43:06 Executing Test_eventignore_cursormoved()
+43:06 Executing Test_eventignore_cursormoved_python()
+43:06 Executing Test_eventignore_deferred_events()
+43:06 Executing Test_eventignore_subtract()
+43:06 Executing Test_eventignorewin()
+
+hello
+No matching autocommands: |
+2 buffers wiped out
+2 buffers wiped out"foo" [New][31;12H[K[31;2Hbar43:06 Executing Test_eventignorewin_non_current()
+43:06 Executing Test_eventignorewin_window_not_closed_while_triggering()
+43:07 Executing Test_explicit_session_absolute_path()
+43:07 Executing Test_explicit_session_relative_path()
+43:07 Executing Test_get_Visual_selection_in_curbuf_autocmd()
+43:07 Executing Test_implicit_session()
+43:07 Executing Test_interrupt_after_WinNew()
+43:07 Executing Test_mode_changes()
+
+3 buffers wiped out
+3 buffers wiped out
+2 buffers wiped out[31;86H4 8 The only match[31;15H[K[2;2H[31;1H[K[31;1H:[0m[H[2J[2;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7m[No Name] [+]                                                                 0,0-1          All[0m[23;1H[1m:[0m"
+[1m:
+~
+~
+~
+~
+~[0m
+[1m[7m[Command Line]                                                                2,0-1          All[>5h[24;2H[>5l[0m[31;1H:[31;1H[K[31;1H:43:08 Executing Test_noname_autocmd()
+"foo" [New]43:08 Executing Test_recursive_ModeChanged()
+43:08 Executing Test_reuse_curbuf_leak()
+"bar"foo43:08 Executing Test_reuse_curbuf_switch()
+
+4 buffers wiped out"asdf" [New][31;13H[K43:08 Executing Test_setfname_wipe_in_autocmd()
+[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src0/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_reuse_curbuf_switch[15]..BufUnload Autocommands for[0m
+[30;96H[7m [31;1H"*":[0m
+[7mE1159: Cannot split a window when closing the buffer[0m
+2 buffers wiped out"Xsetfname_a" [New]43:09 Executing Test_switch_window_in_autocmd_window()
+
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src0/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_setfname_wipe_in_autocmd[8]..BufWipeout Autocommand[0m
+[30;96H[7ms[31;1H for "Xsetfname_b":[0m
+[7mE937: Attempt to delete a buffer that is in use: Xsetfname_a[0m
+"Xsetfname_b" [Not edited][New] --No lines in buffer--
+3 buffers wiped out"Xa.txt" [New][31;15H[K[31;3Hb43:09 Executing Test_three_windows()
+testje1" [New][31;12H[K[31;12H[New] 1L, 9B written[31;9H2[31;18H[K[31;12H[K[31;12H[New] 1L, 9B written[31;9H3[31;18H[K[31;12H[K[31;12H[New] 1L, 9B written[31;9H1[31;12H[K[31;12H1L, 9B
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src0/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_three_windows[30]..BufUnload Autocommands for "Xtes[0m
+[30;96H[7mt[31;1Hje1":[0m
+[7mE937: Attempt to delete a buffer that is in use: Xtestje1[0m"Xtestje3" [31;12H[K[31;12H1L, 9B[31;9H2[31;12H[K[31;12H1L, 9B[31;9H1[31;12H[K[31;12H1L, 9B
+[7mE937: Attempt to delete a buffer that is in use: Xtestje1[0m"Xtestje1" [31;12H[K[31;12H1L, 9B"Xanother" [New][31;17H[K[31;3Htestje1[31;12H[K[31;12H1L, 9B"Xanother" [New][31;17H[K[31;1H
+Already only one window"help.txt" [31;12H[K43:10 Executing Test_throw_in_BufWritePre()
+43:10 Executing Test_v_event_nested()
+43:10 Executing Test_v_event_nested_garbagecollect()
+43:10 Executing Test_v_event_readonly()
+[31;12H[readonly][unix] 259L, 9700B
+3 buffers wiped out[7mmatch 1 of 634[0m[31;15H[K[1;2H[0m[1;1H![1;2H[K[2;27H[1m                                                                      [3;27H                                                                      [4;27H                                                                      [5;27H                                                                      [6;27H                                                                      [7;27H                                                                      [8;27H                                                                      [9;27H                                                                      [10;27H                                                                      [11;27H                                                                      [12;27H                                                                      [13;27H                                                                      [14;27H                                                                      [15;27H                                                                      [16;27H                                                                      [17;27H                                                                      [18;27H                                                                      [19;27H                                                                      [20;27H                                                                      [21;27H                                                                      [22;27H                                                                      [23;27H                                                                      [24;27H                                                                      [25;27H                                                                      [26;27H                                                                      [27;27H                                                                      [28;27H                                                                      [29;27H                                                                      [30;27H                                                                      [0m[31;1H[K[>5h[2;1H!                        [7m 
+#                        [0m 
+[7m&                        [0m 
+[7m*                        [0m 
+[7m++                       [0m 
+[7m--                       [0m 
+[7m<                        [0m 
+[7m=                        [0m 
+[7m>                        [0m 
+[7m@                        [0m 
+[7mCheckAllOf               [0m 
+[7mCheckAnyOf               [0m 
+[7mCheckAsan                [0m 
+[7mCheckCanRunGui           [0m 
+[7mCheckClipboardInTerminal [0m 
+[7mCheckCommand             [0m 
+[7mCheckEnglish             [0m 
+[7mCheckEnv                 [0m 
+[7mCheckExecutable          [0m 
+[7mCheckFeature             [0m 
+[7mCheckFunction            [0m 
+[7mCheckGithubActions       [0m 
+[7mCheckGui                 [0m 
+[7mCheckIPv6                [0m 
+[7mCheckImageBackend        [0m 
+[7mCheckLinux               [0m 
+[7mCheckMSWindows           [0m 
+[7mCheckNotAsan             [0m 
+[7mCheckNotBSD              [0m [>5l
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src0/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_v_event_readonly[2]..CompleteChanged Autocommands f[0m
+[30;96H[7mo[31;1Hr "*":[0m
+[7mE46: Cannot change read-only variable "v:event.width = 0"[1;2H[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src0/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_v_event_readonly[6]..DirChangedPre Autocommands for[0m
+[30;96H[7m [31;1H"*":[0m
+[7mE46: Cannot change read-only variable "v:event.directory = ''"Error detected while processing command line..script E:/X68_DEV/projects/vim/t/src0/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_v_event_readonly[10]..ModeChanged Autocommands for [0m
+[30;96H[7m"[31;1H*":[0m
+[7mE46: Cannot change read-only variable "v:event.new_mode = ''"Error detected while processing command line..script E:/X68_DEV/projects/vim/t/src0/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_v_event_readonly[14]..TextYankPost Autocommands for[0m
+[30;96H[7m [31;1H"*":[0m
+[7mE46: Cannot change read-only variable "v:event.operator = ''"43:10 Executing Test_vim_did_enter()
+43:11 Executing Test_win_tab_autocmd()
+[0m"somefile" [New][31;17H[K[31;2Hhelp.txt[31;12H[K[31;12H[readonly][unix] 259L, 9700B43:12 Executing Test_win_tabclose_autocmd()
+
+2 buffers wiped out"test_autocmd.res" [New][31;20H[K[31;20H[New] 0L, 0B written
+^[[1mExecuted 43 tests[31;47Hin  13.200000 seconds^[[0m"messages" [New][31;18H[K[31;12H[K[31;12H[New] 193L, 10772B written[>5h[0m

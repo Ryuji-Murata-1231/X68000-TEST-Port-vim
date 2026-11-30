@@ -1,0 +1,129 @@
+
+
+From test_vim9_import.vim:
+Executed Test_autoload_export_variables()
+Executed Test_autoload_import_deleted()
+Executed Test_autoload_import_dict_func()
+Executed Test_autoload_import_relative()
+Executed Test_autoload_import_relative_autoload_dir()
+Executed Test_autoload_import_relative_compiled_buffer()
+Executed Test_autoload_import_relative_from_buffer_in_dir()
+Executed Test_autoload_import_using_const()
+Executed Test_autoload_import_var()
+Executed Test_autoload_mapping()
+Executed Test_autoload_missing_function_name()
+Executed Test_autoload_name_wrong()
+Executed Test_autoload_reload_export_class()
+Executed Test_autoload_reload_export_var()
+Executed Test_class_from_auloaded_script()
+Executed Test_cmdline_win()
+Executed Test_defer_imported_func()
+Executed Test_enum_from_auloaded_script()
+Executed Test_export_closure()
+Executed Test_export_fails()
+Executed Test_export_in_conditional_block()
+Executed Test_export_shadows_global_function()
+Executed Test_export_value_sources_autoload_script()
+Executed Test_func_overrules_import_fails()
+Executed Test_import_absolute()
+Executed Test_import_autloaded_script()
+Executed Test_import_autoload_fails()
+Executed Test_import_autoload_func_as_value()
+Executed Test_import_autoload_not_exported()
+Executed Test_import_autoload_override()
+Executed Test_import_autoload_postponed()
+Executed Test_import_compile_error()
+Executed Test_import_duplicate_function()
+Executed Test_import_export_expr_map()
+Executed Test_import_fails()
+    Skipped
+Executed Test_import_fails_without_script()
+Executed Test_import_from_vimrc()
+Executed Test_import_funcref()
+Executed Test_import_gone_when_sourced_twice()
+Executed Test_import_in_charconvert()
+    Skipped
+Executed Test_import_in_diffexpr()
+Executed Test_import_in_filetype()
+Executed Test_import_in_findfunc()
+Executed Test_import_in_formatexpr()
+Executed Test_import_in_includeexpr()
+Executed Test_import_in_indentexpr()
+Executed Test_import_in_lambda_method()
+Executed Test_import_in_patchexpr()
+    Skipped
+Executed Test_import_in_printexpr()
+Executed Test_import_in_spellsuggest_expr()
+Executed Test_import_locked_var()
+Executed Test_import_member_initializer()
+Executed Test_import_name_conflict_with_local_variable()
+Executed Test_import_rtp()
+Executed Test_import_very_long_name()
+Executed Test_import_vim9_from_legacy()
+Executed Test_imported_class_as_def_func_rettype()
+Executed Test_script_reload_change_type()
+Executed Test_script_reload_from_function()
+Executed Test_set_imported_class_member()
+Executed Test_set_imported_dict_item()
+Executed Test_set_opfunc_to_autoload_func_directly()
+Executed Test_source_vim9_from_legacy()
+Executed Test_use_autoload_import_in_fold_expression()
+Executed Test_use_autoload_import_in_insert_completion()
+Executed Test_use_autoload_import_in_mapping()
+Executed Test_use_autoload_import_partial_in_opfunc()
+Executed Test_use_import_in_command_completion()
+Executed Test_use_import_in_mapping()
+Executed Test_use_import_with_funcref_in_command_completion()
+Executed Test_use_imported_class_as_type()
+Executed Test_use_relative_autoload_import_in_mapping()
+Executed Test_vim9_aucmd_autoload()
+Executed Test_vim9_autoload_case_sensitive()
+Executed Test_vim9_autoload_disass()
+Executed Test_vim9_autoload_error()
+Executed Test_vim9_autoload_full_name()
+Executed Test_vim9_funcref()
+Executed Test_vim9_funcref_other_script()
+Executed Test_vim9_import_and_class_extends()
+Executed Test_vim9_import_and_class_extends_2()
+Executed Test_vim9_import_export()
+Executed Test_vim9_import_symlink()
+Executed Test_vim9_reload_import()
+Executed Test_vim9_reload_noclear()
+Executed Test_vim9_reload_noclear_error()
+Executed Test_vim9script_autoload()
+Executed Test_vim9script_autoload_call()
+Executed Test_vim9script_autoload_duplicate()
+Executed Test_vim9script_autoload_fails()
+Executed Test_vim9script_noclear_autoload()
+Executed Test_vim_reload_noclear_arg_count()
+Executed 92 tests
+13 FAILED:
+Found errors in Test_autoload_import_relative_compiled_buffer():
+Caught exception in Test_autoload_import_relative_compiled_buffer(): Vim(call):E482: Can't create file Ximportrelativebuffer.vim @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_autoload_import_relative_compiled_buffer, line 8
+Found errors in Test_autoload_reload_export_class():
+Caught exception in Test_autoload_reload_export_class(): Vim(enum):E1422: Enum value "Blue" not found in enum "Color" @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_autoload_reload_export_class[23]..script E:/X68_DEV/projects/vim/t/src/testdir2/Xreloadcldir/autoload/Xenum.vim, line 5
+Found errors in Test_class_from_auloaded_script():
+Caught exception in Test_class_from_auloaded_script(): Vim(call):E482: Can't create file Xdir/autoload/SomeClass/bar/baz.vim @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_class_from_auloaded_script, line 19
+Found errors in Test_cmdline_win():
+Caught exception in Test_cmdline_win(): Vim(doautoall):E216: No such group or event: filetypedetect BufRead @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_cmdline_win[17]..script E:/X68_DEV/projects/vim/t/runtime/syntax/syntax.vim, line 44
+Found errors in Test_export_value_sources_autoload_script():
+Caught exception in Test_export_value_sources_autoload_script(): Vim(call):E482: Can't create file Xexportvalue_const1.vim @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_export_value_sources_autoload_script, line 9
+Found errors in Test_import_from_vimrc():
+Caught exception in Test_import_from_vimrc(): Vim(call):E482: Can't create file Ximport/pack/foobar/start/foo/autoload/foo.vim @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_import_from_vimrc, line 8
+Found errors in Test_import_in_filetype():
+Caught exception in Test_import_in_filetype(): Vim(call):E121: Undefined variable: g:did_load_mytpe @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_import_in_filetype, line 23
+Found errors in Test_import_in_includeexpr():
+Caught exception in Test_import_in_includeexpr(): Vim(normal):E447: Can't find file "Xthisfile" in path @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_import_in_includeexpr, line 20
+Found errors in Test_import_in_spellsuggest_expr():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_import_in_spellsuggest_expr[2]..Run_Test_import_in_spellsuggest_expr line 17: Expected ['Fox', 'Fop'] but got ['Foxo', 'Fopo']
+Found errors in Test_imported_class_as_def_func_rettype():
+Caught exception in Test_imported_class_as_def_func_rettype(): Vim(call):E482: Can't create file Ximportclassrettype1.vim @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_imported_class_as_def_func_rettype, line 8
+Found errors in Test_vim9_autoload_error():
+Caught exception in Test_vim9_autoload_error(): Vim(call):E484: Can't open file Xdidit @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_vim9_autoload_error, line 31
+Found errors in Test_vim9_import_export():
+Caught exception in Test_vim9_import_export(): Vim(call):E482: Can't create file Ximport_lbr_before_dot.vim @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_vim9_import_export, line 118
+Found errors in Test_vim9_import_symlink():
+Caught exception in Test_vim9_import_symlink(): Vim(call):E282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir2/v971049/3" @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_vim9_import_symlink, line 28
+SKIPPED Test_import_fails_without_script(): cannot run Vim in a terminal window
+SKIPPED Test_import_in_diffexpr(): diff program not executable
+SKIPPED Test_import_in_printexpr(): postscript feature missing

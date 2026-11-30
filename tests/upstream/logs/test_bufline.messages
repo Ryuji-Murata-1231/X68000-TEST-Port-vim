@@ -1,0 +1,26 @@
+
+
+From test_bufline.vim:
+Executed Test_appendbufline()
+Executed Test_appendbufline_no_E315()
+    Skipped
+Executed Test_appendbufline_redraw()
+Executed Test_change_bufline_with_textlock()
+Executed Test_deletebufline()
+Executed Test_deletebufline_popup_window()
+Executed Test_deletebufline_select_mode()
+Executed Test_setbufline_getbufline()
+Executed Test_setbufline_getbufline_fold()
+Executed Test_setbufline_getbufline_fold_tab()
+Executed Test_setbufline_select_mode()
+Executed Test_setbufline_startup_nofile()
+Executed Test_setline_startup()
+Executed 13 tests
+3 FAILED:
+Found errors in Test_appendbufline_no_E315():
+Caught exception in Test_appendbufline_no_E315(): Vim(call):E484: Can't open file Xerror @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_appendbufline_no_E315, line 22
+Found errors in Test_setbufline_startup_nofile():
+Caught exception in Test_setbufline_startup_nofile(): Vim(call):E484: Can't open file Xresult @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_setbufline_startup_nofile, line 16
+Found errors in Test_setline_startup():
+Caught exception in Test_setline_startup(): Vim(call):E282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/v968203/0" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_setline_startup, line 6
+SKIPPED Test_appendbufline_redraw(): cannot make screendumps

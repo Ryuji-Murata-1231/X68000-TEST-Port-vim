@@ -1,0 +1,21 @@
+
+
+From test_rename.vim:
+Executed Test_rename_copy()
+Executed Test_rename_dir_to_dir()
+Executed Test_rename_fails()
+Executed Test_rename_file_ignore_case()
+Executed Test_rename_file_to_file()
+Executed Test_rename_same_dir()
+Executed Test_rename_same_file()
+Executed 7 tests
+4 FAILED:
+Found errors in Test_rename_copy():
+Caught exception in Test_rename_copy(): Vim(call):E482: Can't create file Xrenamedir/Xrenamefile @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_rename_copy, line 4
+Found errors in Test_rename_dir_to_dir():
+Caught exception in Test_rename_dir_to_dir(): Vim(call):E482: Can't create file Xrenamedir1/Xrenamefile @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_rename_dir_to_dir, line 2
+Found errors in Test_rename_same_dir():
+Caught exception in Test_rename_same_dir(): Vim(call):E482: Can't create file Xrenamedir/Xrenamefile @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_rename_same_dir, line 2
+Found errors in Test_rename_same_file():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_rename_same_file line 8: Expected 0 but got -1
+Caught exception in Test_rename_same_file(): Vim(call):E484: Can't open file Xrename @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_rename_same_file, line 9

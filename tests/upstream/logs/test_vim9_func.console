@@ -1,0 +1,1541 @@
+[0m[H[2J[>5l[31;1H[7mE303: Unable to open swap file for "test_vim9_func.vim", recovery impossible[0m"test_vim9_func.vim" [31;22H[KExecuting Test_E1056_1059()
+Executing Test_abort_even_with_silent()
+Executing Test_abort_with_silent_call()
+Executing Test_access_var_from_legacy_def()
+Executing Test_arg_type_wrong()
+[31;22H[unix] 5172L, 118161B
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_arg_type_wrong[1]..<SNR>9_CheckSc[0m
+[30;96H[7mr[31;1HiptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailure5:[0m
+line    1:
+[7mE1008: Missing <type> after list[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_arg_type_wrong[2]..<SNR>9_CheckSc[0m
+[30;96H[7mr[31;1HiptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailure6:[0m
+line    1:
+[7mE1055: Missing name after ...[0m
+a
+line    3:
+[7mE193: :enddef not inside a function[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_arg_type_wrong[3]..<SNR>9_CheckSc[0m
+[30;96H[7mr[31;1HiptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailure7:[0m
+line    1:
+[7mE1069: White space required after ':': :string)[0m
+a
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_arg_type_wrong[4]..<SNR>9_CheckSc[0m
+[30;96H[7mr[31;1HiptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailure8:[0m
+line    1:
+[7mE1077: Missing argument type for items[0m
+a
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_arg_type_wrong[5]..<SNR>9_CheckSc[0m
+[30;96H[7mr[31;1HiptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailure9:[0m
+line    1:
+[7mE1069: White space required after ':': :list<number>)[0m
+a
+line    3:
+[7mE193: :enddef not inside a function[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_arg_type_wrong[6]..<SNR>9_CheckSc[0m
+[30;96H[7mr[31;1HiptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailure10[0m
+[30;96H[7m:[0m[31;1H
+line    1:
+[7mE1010: Type not recognized: intExecuting Test_argument_names()
+Executing Test_argv_return_type()
+[0m"fileone" [New][31;16H[K[31;6HtwoExecuting Test_assign_mkdir_ret_value()
+Executing Test_assign_to_argument()
+
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_assign_to_argument[9]..<SNR>9_Chec[0m
+[30;96H[7mk[31;1HScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailur[0m
+[30;96H[7me[31;1H12[4]..function Func:[0m
+line    1:
+[7mE1090: Cannot assign to argument argExecuting Test_autoload_error_in_script()
+Executing Test_autoload_name_mismatch()
+Executing Test_autoload_names()
+Executing Test_block_scoped_var()
+Executing Test_break_in_skipped_block()
+[0m
+<SNR>24_FixStackFrame
+    for _ in [2]
+   0 STORE -1 in $0
+   1 PUSHNR 2
+   2 NEWLIST size 1
+   3 FOR $0 -> 13
+   4 DROP
+
+[31;9Hvar path = 'xxx'
+   5 PUSHS "xxx"
+   6 STORE $2
+
+[31;9Hif !!path
+   7 LOAD $2
+   8 2BOOL -1 (!!val)
+   9 JUMP_IF_FALSE -> 12
+
+[31;13Hif false
+[31;17Hbreak
+[31;13Helse
+[31;17Hreturn 'foo'
+  10 PUSHS "foo"
+  11 RETURN
+
+[31;13Hendif
+[31;9Hendif
+    endfor
+  12 JUMP -> 3
+  13 DROP
+
+    return 'xxx'
+  14 PUSHS "xxx"
+  15 RETURNExecuting Test_call_closure_not_compiled()
+Executing Test_call_def_comments()
+Executing Test_call_def_varargs()
+
+1
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_def_varargs:[0m
+line    1:
+[7mE119: Not enough arguments for function: g:MyDefVarargs[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_def_varargs[6]..<SNR>9_CheckD[0m
+[30;96H[7me[31;1HfFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XdefFailure15[6]..[0m
+[30;96H[7mf[31;1Hunction Func:[0m
+line    2:
+[7mE1013: Argument 2: type mismatch, expected string but got number[0m
+[7mE1013: Argument 3: type mismatch, expected string but got number[0m
+['a', 'b', 'c']
+[]
+[0]
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_def_varargs[44]..<SNR>9_Chec[0m
+[30;96H[7mk[31;1HScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailur[0m
+[30;96H[7me[31;1H20:[0m
+line    2:
+[7mE1180: Variable arguments type must be a list: any[0m
+['a', 'b', 'c']
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_def_varargs[62]..<SNR>9_Chec[0m
+[30;96H[7mk[31;1HScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailur[0m
+[30;96H[7me[31;1H22:[0m
+line    5:
+[7mE1013: Argument 1: type mismatch, expected string but got number[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_def_varargs[71]..<SNR>9_Chec[0m
+[30;96H[7mk[31;1HScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailur[0m
+[30;96H[7me[31;1H23:[0m
+line    5:
+[7mE1013: Argument 2: type mismatch, expected string but got number[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_def_varargs[80]..<SNR>9_Chec[0m
+[30;96H[7mk[31;1HScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailur[0m
+[30;96H[7me[31;1H24:[0m
+line    5:
+[7mE1013: Argument 1: type mismatch, expected string but got number[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_def_varargs[90]..<SNR>9_Chec[0m
+[30;96H[7mk[31;1HScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailur[0m
+[30;96H[7me[31;1H25:[0m
+line    3:
+[7mE1160: Cannot use a default for variable arguments[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_def_varargs[102]..<SNR>9_Che[0m
+[30;96H[7mc[31;1HkScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailu[0m
+[30;96H[7mr[31;1He26[8]..function <SNR>37_DoIt:[0m
+line    1:
+[7mE1013: Argument 1: type mismatch, expected number but got stringExecuting Test_call_default_args()
+Executing Test_call_default_args_from_func()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_default_args:[0m
+line    4:
+[7mE118: Too many arguments for function: g:MyDefaultArgs[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_default_args[31]..<SNR>9_Chec[0m
+[30;96H[7mk[31;1HScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailur[0m
+[30;96H[7me[31;1H29[3]..function Func:[0m
+[7mE1001: Variable not found: asdf[0m
+[7mE1013: Argument 1: type mismatch, expected number but got string[0m
+line    2:
+[7mE15: Invalid expression: ")"[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_default_args[43]..<SNR>9_Chec[0m
+[30;96H[7mk[31;1HScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailur[0m
+[30;96H[7me[31;1H32[4]..function <SNR>43_Func:[0m
+[7mE1001: Variable not found: b[0m
+text
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_default_args[55]..<SNR>9_Che[0m
+[30;96H[7mc[31;1HkScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailu[0m
+[30;96H[7mr[31;1He34[8]..function <SNR>45_Func:[0m
+[7mE1013: Argument 1: type mismatch, expected string but got number[0m
+works
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_default_args_from_func:[0m
+line    3:
+[7mE118: Too many arguments for function: MyDefaultArgsExecuting Test_call_func_defined_later()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_func_defined_later:[0m
+line    2:
+[7mE117: Unknown function: NotDefinedExecuting Test_call_func_with_null()
+Executing Test_call_funcref()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_funcref:[0m
+line    2:
+[7mE117: Unknown function: NotAFunc[0m
+line    3:
+[7mE1085: Not a callable type: g:NotAFunc[0m
+123
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_funcref[45]..<SNR>9_CheckScr[0m
+[30;96H[7mi[31;1HptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailure41:[0m
+line    5:
+[7mE1012: Type mismatch; expected func(string) but got func(number)Executing Test_call_funcref_wrong_args()
+[0m
+str1231
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_funcref_wrong_args[15]..<SNR[0m
+[30;96H[7m>[31;1H9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScrip[0m
+[30;96H[7mt[31;1HFailure49[9]..function <SNR>60_Testme:[0m
+line    2:
+[7mE119: Not enough arguments for function: <SNR>60_Func3[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_funcref_wrong_args[16]..<SNR[0m
+[30;96H[7m>[31;1H9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScrip[0m
+[30;96H[7mt[31;1HFailure50[9]..function <SNR>61_Testme:[0m
+line    2:
+[7mE118: Too many arguments for function: <SNR>61_Func3[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_funcref_wrong_args[24]..<SNR[0m
+[30;96H[7m>[31;1H9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScrip[0m
+[30;96H[7mt[31;1HFailure51:[0m
+line    4:
+[7mE1013: Argument 1: type mismatch, expected number but got bool[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_funcref_wrong_args[32]..<SNR[0m
+[30;96H[7m>[31;1H9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScrip[0m
+[30;96H[7mt[31;1HFailure52:[0m
+line    4:
+[7mE1013: Argument 1: type mismatch, expected number but got boolExecuting Test_call_lambda_args()
+[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_lambda_args[12]..<SNR>9_Check[0m
+[30;96H[7mD[31;1HefFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XdefFailure55[6].[0m
+[30;96H[7m.[31;1Hfunction Func:[0m
+line    2:
+[7mE119: Not enough arguments for function: ((i) => 0)()[0m
+line    3:
+[7mE1013: Argument 2: type mismatch, expected number but got string[0m
+[7mE1012: Type mismatch; expected func(job, string, number) but got func(any, any): number[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_lambda_args[24]..<SNR>9_Chec[0m
+[30;96H[7mk[31;1HDefAndScriptFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/ups[0m
+[30;96H[7mt[31;1Hream/work/src/testdir0/XScriptFailure58:[0m
+line    3:
+[7mE1012: Type mismatch; expected func(job, string, number) but got func(any, any): number[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_lambda_args[30]..<SNR>9_Check[0m
+[30;96H[7mD[31;1HefAndScriptFailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/tests/upstrea[0m
+[30;96H[7mm[31;1H/work/src/testdir0/XdefFailure59[7]..function Func:[0m
+line    3:
+[7mE1012: Type mismatch; expected func(job, string) but got func(any, any, any): number[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_lambda_args[30]..<SNR>9_Chec[0m
+[30;96H[7mk[31;1HDefAndScriptFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/ups[0m
+[30;96H[7mt[31;1Hream/work/src/testdir0/XScriptFailure60:[0m
+line    3:
+[7mE1012: Type mismatch; expected func(job, string) but got func(any, any, any): number[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_lambda_args[37]..<SNR>9_Check[0m
+[30;96H[7mD[31;1HefFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XdefFailure61[8].[0m
+[30;96H[7m.[31;1Hfunction Func:[0m
+line    4:
+[7mE1167: Argument name shadows existing variable: one[0m
+[7mE1001: Variable not found: ne[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_lambda_args[38]..<SNR>9_Chec[0m
+[30;96H[7mk[31;1HScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailur[0m
+[30;96H[7me[31;1H62:[0m
+line    4:
+[7mE1168: Argument already declared in the script: one) => one)[0m
+[7mE121: Undefined variable: ne[0m
+[7mE116: Invalid arguments for function map(l, (one) => one)[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_lambda_args[44]..<SNR>9_Check[0m
+[30;96H[7mD[31;1HefAndScriptFailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/tests/upstrea[0m
+[30;96H[7mm[31;1H/work/src/testdir0/XdefFailure63[7]..function Func:[0m
+line    3:
+[7mE1172: Cannot use default values in a lambda[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_lambda_args[44]..<SNR>9_Chec[0m
+[30;96H[7mk[31;1HDefAndScriptFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/ups[0m
+[30;96H[7mt[31;1Hream/work/src/testdir0/XScriptFailure64:[0m
+line    3:
+[7mE1172: Cannot use default values in a lambda[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_lambda_args[63]..<SNR>9_Check[0m
+[30;96H[7mD[31;1HefFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XdefFailure67[10][0m
+[30;96H[7m.[31;1H.function Func[2]..<lambda>26:[0m
+line    3:
+[7mE1167: Argument name shadows existing variable: one[0m
+[7mE1001: Variable not found: ne[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_lambda_args[71]..<SNR>9_Check[0m
+[30;96H[7mD[31;1HefFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XdefFailure68[9].[0m
+[30;96H[7m.[31;1Hfunction Func[2]..<lambda>27:[0m
+line    2:
+[7mE1167: Argument name shadows existing variable: one[0m
+[7mE1001: Variable not found: ne[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_lambda_args[76]..<SNR>9_Check[0m
+[30;96H[7mD[31;1HefAndScriptFailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/tests/upstrea[0m
+[30;96H[7mm[31;1H/work/src/testdir0/XdefFailure69[6]..function Func:[0m
+line    2:
+[7mE118: Too many arguments for function: ((a) => a)('aa', 'bb')[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_lambda_args[76]..<SNR>9_Chec[0m
+[30;96H[7mk[31;1HDefAndScriptFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/ups[0m
+[30;96H[7mt[31;1Hream/work/src/testdir0/XScriptFailure70:[0m
+line    2:
+[7mE118: Too many arguments for function: <lambda>29[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_lambda_args[81]..<SNR>9_Check[0m
+[30;96H[7mD[31;1HefFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XdefFailure71[6].[0m
+[30;96H[7m.[31;1Hfunction Func:[0m
+line    2:
+[7mE118: Too many arguments for function: ->((a) => a)('bb')[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_lambda_args[82]..<SNR>9_Chec[0m
+[30;96H[7mk[31;1HScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailur[0m
+[30;96H[7me[31;1H72:[0m
+line    2:
+[7mE118: Too many arguments for function: <lambda>31Executing Test_call_legacy_with_dict()
+Executing Test_call_modified_import_func()
+Executing Test_call_ufunc_count()
+Executing Test_call_ufunc_failure()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_ufunc_failure[18]..<SNR>9_Ch[0m
+[30;96H[7me[31;1HckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFail[0m
+[30;96H[7mu[31;1Hre74[15]..function <SNR>85_Tryit:[0m
+line    1:
+[7mE118: Too many arguments for function: Global[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_ufunc_failure[34]..<SNR>9_Ch[0m
+[30;96H[7me[31;1HckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFail[0m
+[30;96H[7mu[31;1Hre75[11]..function <SNR>86_Tryit:[0m
+line    1:
+[7mE119: Not enough arguments for function: addExecuting Test_call_varargs()
+Executing Test_call_varargs_only()
+[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_varargs_only[4]..<SNR>9_Check[0m
+[30;96H[7mD[31;1HefFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XdefFailure76[6].[0m
+[30;96H[7m.[31;1Hfunction Func:[0m
+line    2:
+[7mE1013: Argument 1: type mismatch, expected string but got number[0m
+[7mE1013: Argument 2: type mismatch, expected string but got numberExecuting Test_call_white_space()
+[0m
+[7mE476: Invalid command: Test ('text')[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_white_space[1]..<SNR>9_Check[0m
+[30;96H[7mD[31;1HefAndScriptFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upst[0m
+[30;96H[7mr[31;1Heam/work/src/testdir0/XScriptFailure79:[0m
+line    2:
+[7mE1068: No white space allowed before '(': Test ('text')Executing Test_call_wrong_args()
+[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_wrong_args[1]..<SNR>9_CheckDe[0m
+[30;96H[7mf[31;1HFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XdefFailure80[6]..f[0m
+[30;96H[7mu[31;1Hnction Func:[0m
+line    2:
+[7mE119: Not enough arguments for function: TakesOneArg[0m
+[7mE118: Too many arguments for function: TakesOneArg[0m
+[7mE1001: Variable not found: xxx[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_wrong_args[4]..<SNR>9_CheckS[0m
+[30;96H[7mc[31;1HriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailure8[0m
+[30;96H[7m3[31;1H:[0m
+line    1:
+[7mE475: Invalid argument: Ref: func(s: string))[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_wrong_args[13]..<SNR>9_Check[0m
+[30;96H[7mS[31;1HcriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailure[0m
+[30;96H[7m8[31;1H4:[0m
+line    5:
+[7mE1013: Argument 1: type mismatch, expected string but got list<any>[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_wrong_args[23]..<SNR>9_Check[0m
+[30;96H[7mS[31;1HcriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailure[0m
+[30;96H[7m8[31;1H5:[0m
+line    3:
+[7mE1168: Argument already declared in the script: name: string)[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_wrong_args[35]..<SNR>9_Check[0m
+[30;96H[7mS[31;1HcriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailure[0m
+[30;96H[7m8[31;1H6:[0m
+line    4:
+[7mE1168: Argument already declared in the script: name: string)[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_wrong_args[66]..<SNR>9_Check[0m
+[30;96H[7mS[31;1HcriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailure[0m
+[30;96H[7m8[31;1H8:[0m
+line   11:
+[7mE1168: Argument already declared in the script: name: string)[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_call_wrong_args[95]..<SNR>9_CheckS[0m
+[30;96H[7mc[31;1HriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailure9[0m
+[30;96H[7m1[31;1H[6]..function <SNR>102_FuncOne:[0m
+line    1:
+[7mE1168: Argument already declared in the script: nameExecuting Test_callstack_def()
+Executing Test_cexpr_errmsg_line_number()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_cexpr_errmsg_line_number[10]..<SN[0m
+[30;96H[7mR[31;1H>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScri[0m
+[30;96H[7mp[31;1HtFailure92[6]..function <SNR>104_Func:[0m
+line    2:
+[7mE777: String or List expectedExecuting Test_check_argument_type()
+[0m
+<SNR>105_Func
+  var x: any = true
+   0 PUSH true
+   1 STORE $0
+
+  Val(0, x)
+   2 PUSHNR 0
+   3 LOAD $0
+   4 CHECKTYPE number stack[-1] arg 2
+   5 DCALL <SNR>105_Val(argc 2)
+   6 DROP
+   7 RETURN void
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_check_argument_type[13]..<SNR>9_C[0m
+[30;96H[7mh[31;1HeckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFai[0m
+[30;96H[7ml[31;1Hure93[10]..function <SNR>105_Func:[0m
+line    2:
+[7mE1013: Argument 2: type mismatch, expected number but got boolExecuting Test_check_func_arg_types()
+[0m
+a
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_check_func_arg_types[21]..<SNR>9_[0m
+[30;96H[7mC[31;1HheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFa[0m
+[30;96H[7mi[31;1Hlure96[17]..function <SNR>108_H:[0m
+line    1:
+[7mE1013: Argument 1: type mismatch, expected number but got string[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_check_func_arg_types[23]..<SNR>9_[0m
+[30;96H[7mC[31;1HheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFa[0m
+[30;96H[7mi[31;1Hlure97:[0m
+line   17:
+[7mE704: Funcref variable name must start with a capital: ffExecuting Test_closing_brace_at_start_of_line()
+Executing Test_closure_append_get()
+Executing Test_closure_called_from_legacy()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_closure_called_from_legacy[12]..<[0m
+[30;96H[7mS[31;1HNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XSc[0m
+[30;96H[7mr[31;1HiptFailure100[9]..function <SNR>112_Func[5]..<lambda>36:[0m
+line    1:
+[7mE1248: Closure called from invalid contextExecuting Test_closure_in_for_loop_fails()
+Executing Test_closure_in_map()
+Executing Test_closure_ref_after_return()
+Executing Test_closure_simple()
+Executing Test_closure_two_indirect_refs()
+Executing Test_closure_two_refs()
+Executing Test_closure_using_argument()
+Executing Test_cmd_modifier()
+[0m
+0
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_cmd_modifier[2]..<SNR>9_CheckDefFa[0m
+[30;96H[7mi[31;1Hlure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XdefFailure103[6]..fun[0m
+[30;96H[7mc[31;1Htion Func:[0m
+line    2:
+[7mE16: Invalid rangeExecuting Test_cmdmod_silent_nested()
+Executing Test_cmdmod_silent_nested_load_error()
+Executing Test_cmdmod_silent_restored()
+Executing Test_comment_after_inner_block()
+Executing Test_comment_error()
+[0m
+[7mE1170: Cannot use #{ to start a commentExecuting Test_compile_error()
+[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_compile_error[8]..<SNR>9_CheckScri[0m
+[30;96H[7mp[31;1HtFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailure108[[0m
+[30;96H[7m4[31;1H]..function Broken:[0m
+line    1:
+[7mE1051: Wrong argument type for +[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_compile_error:[0m
+line   11:
+[7mE1091: Function is not compiled: Broken[0m
+line   24:
+[7mE1091: Function is not compiled: BrokenExecuting Test_compile_error_in_called_function()
+[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_compile_error_in_called_function[1[0m
+[30;96H[7m3[31;1H]..<SNR>9_CheckScriptFailureList[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/tes[0m
+[30;96H[7mt[31;1Hdir0/XScriptFailure110[10]..function <SNR>123_Bar:[0m
+line    1:
+[7mE1191: Call to function that failed to compile: <SNR>123_FooExecuting Test_compiling_error()
+Executing Test_compiling_referenced_func_no_shadow()
+Executing Test_continues_with_silent_error()
+Executing Test_convert_number_to_float()
+Executing Test_def_basic()
+Executing Test_defer()
+Executing Test_define_lambda_in_execute()
+Executing Test_deleted_function()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_deleted_function[4]..<SNR>9_Check[0m
+[30;96H[7mD[31;1HefExecFailure[7]..Func:[0m
+line    4:
+[7mE117: Unknown function: g:DelMeExecuting Test_delfunc()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_delfunc[16]..script E:/X68_DEV/pr[0m
+[30;96H[7mo[31;1Hjects/vim/tests/upstream/work/src/testdir0/XToDelFunc[12]..function <SNR>129_CallGoneSoon:[0m
+line    1:
+[7mE933: Function was deleted: GoneSoon[0m
+[7mE933: Function was deleted: GoneSoonExecuting Test_dict_member_with_silent()
+Executing Test_did_emsg_reset()
+Error detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_did_emsg_reset[14]..script E:/X68[0m
+[30;96H[7m_[31;1HDEV/projects/vim/tests/upstream/work/src/testdir0/XemsgReset[8]..function <SNR>131_Func:[0m
+line    2:
+[7mE684: List index out of range: 0Executing Test_double_closure_fails()
+Executing Test_double_nested_lambda()
+Executing Test_enddef_dict_key()
+Executing Test_endfunc_enddef()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_endfunc_enddef[7]..<SNR>9_CheckSc[0m
+[30;96H[7mr[31;1HiptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailure11[0m
+[30;96H[7m9[31;1H:[0m
+line    3:
+[7mE1151: Mismatched endfunction[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_endfunc_enddef[16]..<SNR>9_CheckS[0m
+[30;96H[7mc[31;1HriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailure1[0m
+[30;96H[7m2[31;1H0:[0m
+line    4:
+[7mE1152: Mismatched enddef[0m
+line    5:
+[7mE1152: Mismatched enddef[0m
+line    1:
+[7mE1057: Missing :enddef[0m
+there
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_endfunc_enddef[26]..<SNR>9_CheckS[0m
+[30;96H[7mc[31;1HriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailure1[0m
+[30;96H[7m2[31;1H1:[0m
+line    6:
+[7mE1173: Text found after enddef: there[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_endfunc_enddef[32]..<SNR>9_CheckS[0m
+[30;96H[7mc[31;1HriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailure1[0m
+[30;96H[7m2[31;1H2:[0m
+line    2:
+[7mE1065: Command cannot be shortened: enddExecuting Test_error_in_function_args()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_error_in_function_args[12]..<SNR>[0m
+[30;96H[7m9[31;1H_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScript[0m
+[30;96H[7mF[31;1Hailure123:[0m
+line    8:
+[7mE488: Trailing characters: Compile all functions: # Compile all functions[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_error_in_function_args[12]..<SNR>9[0m
+[30;96H[7m_[31;1HCheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptF[0m
+[30;96H[7ma[31;1Hilure123[9]..function FirstFunction:[0m
+line    1:
+[7mE475: Invalid argument: J  =Executing Test_error_in_nested_function()
+[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_error_in_nested_function[2]..FuncW[0m
+[30;96H[7mi[31;1HthForwardCall:[0m
+line    1:
+[7mE1096: Returning a value in a function without a return typeExecuting Test_error_reporting()
+Executing Test_failure_in_called_function()
+Executing Test_free_dict_while_in_funcstack()
+Executing Test_func_common_type()
+Executing Test_func_return_type()
+[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_func_return_type[12]..<SNR>9_Check[0m
+[30;96H[7mD[31;1HefFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XdefFailure126[7][0m
+[30;96H[7m.[31;1H.function Func:[0m
+line    3:
+[7mE1012: Type mismatch; expected string but got numberExecuting Test_func_type()
+Executing Test_func_type_fails()
+[0m
+line    2:
+[7mE704: Funcref variable name must start with a capital: ref1[0m
+line    3:
+[7mE1012: Type mismatch; expected func() but got func(): number[0m
+[7mE1012: Type mismatch; expected func() but got func(number)[0m
+[7mE1012: Type mismatch; expected func() but got func(number): number[0m
+[7mE1012: Type mismatch; expected func(bool) but got func(bool, number)[0m
+[7mE1012: Type mismatch; expected func(?bool) but got func(bool, number)[0m
+line    2:
+[7mE1180: Variable arguments type must be a list: bool[0m
+[7mE1068: No white space allowed before ',':  ,number)[0m
+[7mE1069: White space required after ',': ,number)[0m
+[7mE1005: Too many argument types[0m
+[7mE1069: White space required after ':': :stringExecuting Test_func_type_part()
+[0m
+line    3:
+[7mE1012: Type mismatch; expected func(...) but got func(): number[0m
+[7mE1012: Type mismatch; expected func(...) but got func(): string[0m
+[7mE1012: Type mismatch; expected func(): any but got func()[0m
+[7mE1012: Type mismatch; expected func(): any but got func(number)[0m
+[7mE1012: Type mismatch; expected func(...): number but got func()[0m
+[7mE1012: Type mismatch; expected func(...): number but got func(): string[0m
+[7mE1012: Type mismatch; expected func(...): string but got func()[0m
+[7mE1012: Type mismatch; expected func(...): string but got func(): numberExecuting Test_func_type_varargs()
+[0m
+line    2:
+[7mE1010: Type not recognized: [0m
+[7mE1007: Mandatory argument after optional argument[0m
+[7mE110: Missing ')'[0m
+[7mE110: Missing ')'Executing Test_func_with_comments()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_func_with_comments[8]..<SNR>9_Che[0m
+[30;96H[7mc[31;1HkScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailu[0m
+[30;96H[7mr[31;1He150:[0m
+line    1:
+[7mE125: Illegal argument: # comment[0m":" is a directory[31;19H[K[31;1H
+line    3:
+[7mE193: :enddef not inside a function[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_func_with_comments[15]..<SNR>9_Ch[0m
+[30;96H[7me[31;1HckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFail[0m
+[30;96H[7mu[31;1Hre151:[0m
+line    2:
+[7mE125: Illegal argument: )[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_func_with_comments[23]..<SNR>9_Ch[0m
+[30;96H[7me[31;1HckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFail[0m
+[30;96H[7mu[31;1Hre152:[0m
+line    2:
+[7mE475: Invalid argument: [0m
+line    3:
+[7mE492: Not an editor command:   )[0m
+line    4:
+[7mE193: :enddef not inside a function[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_func_with_comments[31]..<SNR>9_Ch[0m
+[30;96H[7me[31;1HckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFail[0m
+[30;96H[7mu[31;1Hre153:[0m
+line    3:
+[7mE488: Trailing characters: # comment[0m"string)" [New][31;16H[KExecuting Test_funcdepth_error()
+Executing Test_funcref_with_base()
+Executing Test_function_python()
+Executing Test_global_closure()
+Executing Test_global_closure_called_directly()
+Executing Test_global_function_not_found()
+[31;1H
+a 12
+b 34
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_funcref_with_base[20]..<SNR>9_Che[0m
+[30;96H[7mc[31;1HkScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailu[0m
+[30;96H[7mr[31;1He155:[0m
+line    6:
+[7mE1013: Argument 2: type mismatch, expected number but got string[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_funcref_with_base[30]..<SNR>9_Che[0m
+[30;96H[7mc[31;1HkScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailu[0m
+[30;96H[7mr[31;1He156:[0m
+line    6:
+[7mE1013: Argument 1: type mismatch, expected string but got number[0m
+b 123
+x 456
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_global_function_not_found[5]..<SN[0m
+[30;96H[7mR[31;1H>9_CheckDefExecAndScriptFailure[13]..<SNR>9_CheckDefExecFailure[7]..Func:[0m
+line    3:
+[7mE117: Unknown function: g:Ref[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_global_function_not_found[5]..<SN[0m
+[30;96H[7mR[31;1H>9_CheckDefExecAndScriptFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/v[0m
+[30;96H[7mi[31;1Hm/tests/upstream/work/src/testdir0/XScriptFailure161:[0m
+line    3:
+[7mE1085: Not a callable type: g:RefExecuting Test_global_local_function()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_global_local_function[22]..<SNR>9[0m
+[30;96H[7m_[31;1HCheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptF[0m
+[30;96H[7ma[31;1Hilure163:[0m
+line    5:
+[7mE117: Unknown function: FuncyExecuting Test_go_beyond_end_of_cmd()
+[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_go_beyond_end_of_cmd[8]..<SNR>9_Ch[0m
+[30;96H[7me[31;1HckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFail[0m
+[30;96H[7mu[31;1Hre164[4]..function F:[0m
+line    1:
+[7mE476: Invalid command: Executing Test_if_else_with_throw()
+Executing Test_ignore_silent_error()
+Executing Test_ignore_silent_error_in_filter()
+Executing Test_ignored_argument()
+[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_ignored_argument[29]..<SNR>9_Check[0m
+[30;96H[7mS[31;1HcriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailure[0m
+[30;96H[7m1[31;1H70[4]..function Ignore:[0m
+line    1:
+[7mE1181: Cannot use an underscore here[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_ignored_argument[34]..<SNR>9_Check[0m
+[30;96H[7mD[31;1HefAndScriptFailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/tests/upstrea[0m
+[30;96H[7mm[31;1H/work/src/testdir0/XdefFailure171[6]..function Func:[0m
+line    2:
+[7mE1181: Cannot use an underscore here[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_ignored_argument[34]..<SNR>9_Chec[0m
+[30;96H[7mk[31;1HDefAndScriptFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/ups[0m
+[30;96H[7mt[31;1Hream/work/src/testdir0/XScriptFailure172:[0m
+line    2:
+[7mE1181: Cannot use an underscore here[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_ignored_argument[39]..<SNR>9_Check[0m
+[30;96H[7mD[31;1HefAndScriptFailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/tests/upstrea[0m
+[30;96H[7mm[31;1H/work/src/testdir0/XdefFailure173[6]..function Func:[0m
+line    2:
+[7mE1181: Cannot use an underscore here[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_ignored_argument[39]..<SNR>9_Chec[0m
+[30;96H[7mk[31;1HDefAndScriptFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/ups[0m
+[30;96H[7mt[31;1Hream/work/src/testdir0/XScriptFailure174:[0m
+line    2:
+[7mE1181: Cannot use an underscore hereExecuting Test_invalid_function_name()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_invalid_function_name[5]..<SNR>9_[0m
+[30;96H[7mC[31;1HheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFa[0m
+[30;96H[7mi[31;1Hlure175:[0m
+line    2:
+[7mE1268: Cannot use s: in Vim9 script: s: list<string>[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_invalid_function_name[11]..<SNR>9[0m
+[30;96H[7m_[31;1HCheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptF[0m
+[30;96H[7ma[31;1Hilure176:[0m
+line    2:
+[7mE129: Function name required[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_invalid_function_name[17]..<SNR>9[0m
+[30;96H[7m_[31;1HCheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptF[0m
+[30;96H[7ma[31;1Hilure177:[0m
+line    2:
+[7mE884: Function name cannot contain a colon: : list<string>[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_invalid_function_name[23]..<SNR>9[0m
+[30;96H[7m_[31;1HCheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptF[0m
+[30;96H[7ma[31;1Hilure178:[0m
+line    2:
+[7mE488: Trailing characters:  list<string>Executing Test_invalid_redir()
+[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_invalid_redir[10]..<SNR>9_CheckScr[0m
+[30;96H[7mi[31;1HptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailure179[0m
+[30;96H[7m[[31;1H7]..function Tone:[0m
+line    2:
+[7mE354: Invalid register name: '^@'[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_invalid_redir[23]..<SNR>9_CheckScr[0m
+[30;96H[7mi[31;1HptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailure180[0m
+[30;96H[7m[[31;1H7]..function Ttwo:[0m
+line    2:
+[7mE354: Invalid register name: '^@'Executing Test_keytyped_in_nested_function()
+Executing Test_lambda_allocation_failure()
+[0m"E:/X68_DEV/projects/vim/tests/upstream/work/src/alloc.h" [unix] 52L, 1245B
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_lambda_allocation_failure[10]..sc[0m
+[30;96H[7mr[31;1Hipt :source buffer=11:[0m
+line    3:
+[7mE342: Out of memory!  (allocating 62 bytes)Executing Test_lambda_arg_shadows_func()
+Executing Test_lambda_argument_type_check()
+[0m
+2 buffers wiped out
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_lambda_argument_type_check[23]..<[0m
+[30;96H[7mS[31;1HNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XSc[0m
+[30;96H[7mr[31;1HiptFailure181[20]..function <SNR>198_Sum[4]..<lambda>69:[0m
+line    2:
+[7mE1013: Argument 1: type mismatch, expected float but got stringExecuting Test_lambda_block_variable()
+[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_lambda_block_variable[33]..<SNR>9_[0m
+[30;96H[7mC[31;1HheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFa[0m
+[30;96H[7mi[31;1Hlure184[7]..function <lambda>91:[0m
+line    1:
+[7mE1001: Variable not found: outloopExecuting Test_lambda_in_reduce_line_break()
+Executing Test_lambda_invalid_block()
+Executing Test_lambda_line_nr()
+Executing Test_lambda_return_type()
+[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_lambda_return_type[4]..<SNR>9_Chec[0m
+[30;96H[7mk[31;1HDefAndScriptFailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/tests/upstre[0m
+[30;96H[7ma[31;1Hm/work/src/testdir0/XdefFailure189[6]..function Func:[0m
+line    2:
+[7mE1157: Missing return type[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_lambda_return_type[4]..<SNR>9_Che[0m
+[30;96H[7mc[31;1HkDefAndScriptFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/up[0m
+[30;96H[7ms[31;1Htream/work/src/testdir0/XScriptFailure190:[0m
+line    2:
+[7mE1157: Missing return type[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_lambda_return_type[10]..<SNR>9_Che[0m
+[30;96H[7mc[31;1HkDefAndScriptFailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/tests/upstr[0m
+[30;96H[7me[31;1Ham/work/src/testdir0/XdefFailure191[6]..function Func:[0m
+line    2:
+[7mE1069: White space required after ':': :number => x + 1[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_lambda_return_type[10]..<SNR>9_Ch[0m
+[30;96H[7me[31;1HckDefAndScriptFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/u[0m
+[30;96H[7mp[31;1Hstream/work/src/testdir0/XScriptFailure192:[0m
+line    2:
+[7mE1069: White space required after ':': :number => x + 1[0m
+false
+true
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_lambda_return_type[21]..<SNR>9_Che[0m
+[30;96H[7mc[31;1HkDefAndScriptFailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/tests/upstr[0m
+[30;96H[7me[31;1Ham/work/src/testdir0/XdefFailure193[6]..function Func:[0m
+line    2:
+[7mE1013: Argument 2: type mismatch, expected func(string): bool but got func(any): string[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_lambda_return_type[21]..<SNR>9_Ch[0m
+[30;96H[7me[31;1HckDefAndScriptFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/u[0m
+[30;96H[7mp[31;1Hstream/work/src/testdir0/XScriptFailure194:[0m
+line    2:
+[7mE1013: Argument 2: type mismatch, expected func(string): bool but got func(any): string[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_lambda_return_type[41]..<SNR>9_Ch[0m
+[30;96H[7me[31;1HckDefExecAndScriptFailure[13]..<SNR>9_CheckDefExecFailure[7]..Func[5]..<lambda>113:[0m
+line    1:
+[7mE1012: Type mismatch; expected string but got list<string>[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_lambda_return_type[41]..<SNR>9_Ch[0m
+[30;96H[7me[31;1HckDefExecAndScriptFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tes[0m
+[30;96H[7mt[31;1Hs/upstream/work/src/testdir0/XScriptFailure198[5]..function <lambda>114:[0m
+line    1:
+[7mE1012: Type mismatch; expected string but got list<string>Executing Test_lambda_type_allocated()
+Executing Test_lambda_type_error()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_lambda_type_error[5]..<SNR>9_Chec[0m
+[30;96H[7mk[31;1HSourceFailure[1]..<SNR>9_CheckSourceScriptFailure[6]..script :source buffer=13:[0m
+line    2:
+[7mE1010: Type not recognized: nosuch[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_lambda_type_error[14]..<SNR>9_Chec[0m
+[30;96H[7mk[31;1HSourceFailure[1]..<SNR>9_CheckSourceScriptFailure[6]..script :source buffer=14[5]..function <SN[0m
+[30;96H[7mR[31;1H>218_Fn:[0m
+line    1:
+[7mE1010: Type not recognized: nosuch[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_lambda_type_error[21]..<SNR>9_Che[0m
+[30;96H[7mc[31;1HkSourceFailure[1]..<SNR>9_CheckSourceScriptFailure[6]..script :source buffer=15:[0m
+line    2:
+[7mE1010: Type not recognized: nosuch[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_lambda_type_error[27]..<SNR>9_Che[0m
+[30;96H[7mc[31;1HkSourceFailure[1]..<SNR>9_CheckSourceScriptFailure[6]..script :source buffer=16:[0m
+line    2:
+[7mE1180: Variable arguments type must be a list: numberExecuting Test_lambda_uses_assigned_var()
+Executing Test_lambda_with_following_cmd()
+Executing Test_legacy()
+Executing Test_legacy_errors()
+[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_legacy_errors[5]..<SNR>9_CheckDefF[0m
+[30;96H[7ma[31;1Hilure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XdefFailure204[6]..fu[0m
+[30;96H[7mn[31;1Hction Func:[0m
+line    2:
+[7mE1189: Cannot use :legacy with this command: if expr[0m
+[7mE1189: Cannot use :legacy with this command: elseif expr[0m
+[7mE1189: Cannot use :legacy with this command: else expr[0m
+[7mE1189: Cannot use :legacy with this command: endif expr[0m
+[7mE1189: Cannot use :legacy with this command: for expr[0m
+[7mE1189: Cannot use :legacy with this command: endfor expr[0m
+[7mE1189: Cannot use :legacy with this command: continue expr[0m
+[7mE1189: Cannot use :legacy with this command: break expr[0m
+[7mE1189: Cannot use :legacy with this command: while expr[0m
+[7mE1189: Cannot use :legacy with this command: endwhile expr[0m
+[7mE1189: Cannot use :legacy with this command: try expr[0m
+[7mE1189: Cannot use :legacy with this command: catch expr[0m
+[7mE1189: Cannot use :legacy with this command: finally expr[0m
+[7mE1189: Cannot use :legacy with this command: endtry exprExecuting Test_legacy_lambda()
+Executing Test_line_continuation_in_def()
+Executing Test_line_continuation_in_lambda()
+Executing Test_list_any_type_checked()
+[0m
+hello foo
+[7mE720: Missing colon in Dictionary:  -> 'hello ' .. x}('foo')[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_legacy_lambda[6]..<SNR>9_CheckDef[0m
+[30;96H[7mA[31;1HndScriptFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstrea[0m
+[30;96H[7mm[31;1H/work/src/testdir0/XScriptFailure219:[0m
+line    2:
+[7mE720: Missing colon in Dictionary:  -> 'hello ' .. x}('foo')[0m
+no error
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_list_any_type_checked[18]..<SNR>9[0m
+[30;96H[7m_[31;1HCheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptF[0m
+[30;96H[7ma[31;1Hilure224[8]..function <SNR>245_Foo:[0m
+line    2:
+[7mE1013: Argument 1: type mismatch, expected list<dict<any>> but got list<number>Executing Test_list_lambda()
+Executing Test_listing_function_error()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_listing_function_error[5]..<SNR>9[0m
+[30;96H[7m_[31;1HCheckDefExecFailure[7]..Func:[0m
+line    3:
+[7mE123: Undefined function: DoesNotExistExecuting Test_local_function_shadows_global()
+Executing Test_missing_endfunc_enddef()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_local_function_shadows_global[26][0m
+[30;96H[7m.[31;1H.<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/[0m
+[30;96H[7mX[31;1HScriptFailure227[8]..function <SNR>248_AnotherFunc:[0m
+line    1:
+[7mE705: Variable name conflicts with existing function: g:Func[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_local_function_shadows_global[40].[0m
+[30;96H[7m.[31;1H<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/X[0m
+[30;96H[7mS[31;1HcriptFailure228[8]..function <SNR>249_AnotherFunc:[0m
+line    1:
+[7mE117: Unknown function: Func[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_local_function_shadows_global[40][0m
+[30;96H[7m.[31;1H.<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/[0m
+[30;96H[7mX[31;1HScriptFailure228:[0m
+line    8:
+[7mE116: Invalid arguments for function assert_equal('global', AnotherFunc())[0m
+0
+1
+2
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_missing_endfunc_enddef[7]..<SNR>9[0m
+[30;96H[7m_[31;1HCheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptF[0m
+[30;96H[7ma[31;1Hilure231:[0m
+line    2:
+[7mE1057: Missing :enddef[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_missing_endfunc_enddef[15]..<SNR>[0m
+[30;96H[7m9[31;1H_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScript[0m
+[30;96H[7mF[31;1Hailure232:[0m
+line    2:
+[7mE126: Missing :endfunctionExecuting Test_missing_return()
+[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_missing_return[7]..<SNR>9_CheckDef[0m
+[30;96H[7mF[31;1Hailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XdefFailure233[12]..[0m
+[30;96H[7mf[31;1Hunction Func[2]..<lambda>130:[0m
+line    5:
+[7mE1027: Missing return statement[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_missing_return[14]..<SNR>9_CheckDe[0m
+[30;96H[7mf[31;1HFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XdefFailure234[12].[0m
+[30;96H[7m.[31;1Hfunction Func[2]..<lambda>131:[0m
+line    5:
+[7mE1027: Missing return statement[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_missing_return[22]..<SNR>9_CheckDe[0m
+[30;96H[7mf[31;1HFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XdefFailure235[13].[0m
+[30;96H[7m.[31;1Hfunction Func[2]..<lambda>132:[0m
+line    6:
+[7mE1095: Unreachable code after :returnExecuting Test_multiline()
+Executing Test_multiline_not_vim9()
+Executing Test_multiple_funcref()
+Executing Test_nested_closure()
+Executing Test_nested_closure_fails()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_nested_closure_fails[11]..<SNR>9_[0m
+[30;96H[7mC[31;1HheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFa[0m
+[30;96H[7mi[31;1Hlure238[8]..function <SNR>259_FuncA[1]..<SNR>259_FuncB:[0m
+line    1:
+[7mE1012: Type mismatch; expected list<string> but got list<number>Executing Test_nested_closure_funcref()
+Executing Test_nested_closure_in_dict()
+[0m
+<SNR>261_Func
+  var n: number
+  def Inc(): number
+    ++n
+    return n
+  enddef
+   0 FUNCREF <lambda>136
+   1 STORE $1
+
+  return {inc: function(Inc)}
+   2 PUSHS "inc"
+   3 LOAD $1
+   4 BCALL function(argc 1)
+   5 NEWDICT size 1
+   6 RETURNExecuting Test_nested_closure_used()
+Executing Test_nested_closure_using_argument()
+Executing Test_nested_def_list()
+
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_nested_def_list[21]..<SNR>9_CheckS[0m
+[30;96H[7mc[31;1HriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailure2[0m
+[30;96H[7m4[31;1H2[5]..function <SNR>263_Func:[0m
+line    1:
+[7mE476: Invalid command: def +Func+Executing Test_nested_function()
+[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_nested_function[11]..<SNR>9_CheckD[0m
+[30;96H[7me[31;1HfFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XdefFailure243[8].[0m
+[30;96H[7m.[31;1Hfunction Func:[0m
+line    4:
+[7mE118: Too many arguments for function: Nested[0m
+[7mE119: Not enough arguments for function: Nested[0m
+line    2:
+[7mE1075: Namespace not supported: s:Nested()[0m
+[7mE1075: Namespace not supported: b:Nested()[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_nested_function[26]..<SNR>9_CheckD[0m
+[30;96H[7me[31;1HfFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XdefFailure247[12][0m
+[30;96H[7m.[31;1H.function Func[2]..<lambda>145:[0m
+line    4:
+[7mE1073: Name already defined: Inner[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_nested_function[37]..<SNR>9_CheckD[0m
+[30;96H[7me[31;1HfFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XdefFailure248[12][0m
+[30;96H[7m.[31;1H.function Func[2]..<lambda>147:[0m
+line    4:
+[7mE1117: Cannot use ! with nested :def[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_nested_function[48]..<SNR>9_CheckD[0m
+[30;96H[7me[31;1HfFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XdefFailure249[12][0m
+[30;96H[7m.[31;1H.function Func[2]..<lambda>149:[0m
+line    4:
+[7mE1117: Cannot use ! with nested :function[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_nested_function[61]..<SNR>9_Check[0m
+[30;96H[7mS[31;1HcriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailure[0m
+[30;96H[7m2[31;1H50:[0m
+line    9:
+[7mE117: Unknown function: Inner[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_nested_function[75]..<SNR>9_CheckS[0m
+[30;96H[7mc[31;1HriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailure2[0m
+[30;96H[7m5[31;1H1[8]..function <SNR>272_Outer:[0m
+line    1:
+[7mE1267: Function name must start with a capital: _Inner()[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_nested_function[87]..<SNR>9_CheckS[0m
+[30;96H[7mc[31;1HriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailure2[0m
+[30;96H[7m5[31;1H2[8]..function <SNR>273_Outer:[0m
+line    1:
+[7mE1267: Function name must start with a capital: g:inner()[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_nested_function[95]..<SNR>9_Check[0m
+[30;96H[7mS[31;1HcriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailure[0m
+[30;96H[7m2[31;1H53:[0m
+line    2:
+[7mE1267: Function name must start with a capital: g:_Func()[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_nested_function[103]..<SNR>9_Chec[0m
+[30;96H[7mk[31;1HScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailur[0m
+[30;96H[7me[31;1H254:[0m
+line    2:
+[7mE1267: Function name must start with a capital: _Func()[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_nested_function[171]..<SNR>9_Check[0m
+[30;96H[7mS[31;1HcriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailure[0m
+[30;96H[7m2[31;1H58[7]..function <SNR>279_Outer:[0m
+line    3:
+[7mE1173: Text found after enddef: burpExecuting Test_nested_function_fails()
+Executing Test_nested_function_with_args_split()
+[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_nested_function_with_args_split[14[0m
+[30;96H[7m][31;1H..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0[0m
+[30;96H[7m/[31;1HXScriptFailure260[11]..function <SNR>281_FirstFunction:[0m
+line    1:
+[7mE1173: Text found after enddef: BBBB[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_nested_function_with_args_split[24[0m
+[30;96H[7m][31;1H..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0[0m
+[30;96H[7m/[31;1HXScriptFailure261[6]..function <SNR>282_FirstFunction:[0m
+line    1:
+[7mE1173: Text found after endfunction: BBBBExecuting Test_nested_function_with_nextcmd()
+[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_nested_function_with_nextcmd[17]..[0m
+[30;96H[7m<[31;1HSNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XS[0m
+[30;96H[7mc[31;1HriptFailure262[14]..function <SNR>283_FirstFunction:[0m
+line    2:
+[7mE1173: Text found after enddef: BBBBExecuting Test_nested_global_function()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_nested_global_function[52]..<SNR>[0m
+[30;96H[7m9[31;1H_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScript[0m
+[30;96H[7mF[31;1Hailure265[9]..function <SNR>286_Outer:[0m
+line    1:
+[7mE122: Function Inner already exists, add ! to replace it[0m
+[2, 3, 4]
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_nested_global_function[80]..<SNR>9[0m
+[30;96H[7m_[31;1HCheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptF[0m
+[30;96H[7ma[31;1Hilure267[10]..function <SNR>288_Outer:[0m
+line    1:
+[7mE1073: Name already defined: Func[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_nested_global_function[91]..<SNR>[0m
+[30;96H[7m9[31;1H_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScript[0m
+[30;96H[7mF[31;1Hailure268:[0m
+line    5:
+[7mE1073: Name already defined: <SNR>289_FuncExecuting Test_nested_inline_lambda()
+Executing Test_nested_lambda()
+Executing Test_nested_lambda_in_closure()
+[0m
+[[], ['0'], ['0', '1'], ['0', '1', '2']][>5h[31;41HExecuting Test_not_missing_return()
+Executing Test_not_nested_function()
+Executing Test_null_default_argument()
+Executing Test_null_return()
+Executing Test_numbered_function_call()
+Executing Test_numbered_function_reference()
+[31;1H
+[>5l3Executing Test_opfunc()
+Executing Test_opfunc_error()
+Executing Test_partial_call()
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_partial_call[35]..<SNR>9_CheckScr[0m
+[30;96H[7mi[31;1HptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailure281[0m
+[30;96H[7m:[0m[31;1H
+line    5:
+[7mE1031: Cannot use void valueExecuting Test_partial_double_nested()
+Executing Test_partial_null_function()
+Executing Test_pass_legacy_lambda_to_def_func()
+Executing Test_recursive_call()
+Executing Test_redef_failure()
+[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_redef_failure[6]..script E:/X68_DE[0m
+[30;96H[7mV[31;1H/projects/vim/tests/upstream/work/src/testdir0/Xdef[3]..function Func0:[0m
+line    1:
+[7mE1027: Missing return statement[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_redef_failure:[0m
+line   11:
+[7mE1091: Function is not compiled: Func0Executing Test_repeat_return_type()
+Executing Test_reset_did_emsg()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_reset_did_emsg[11]..<SNR>9_CheckS[0m
+[30;96H[7mc[31;1HriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailure2[0m
+[30;96H[7m8[31;1H8:[0m
+line    8:
+[7mE492: Not an editor command: Func()Executing Test_restore_modifiers()
+Executing Test_return_any_two_types()
+Executing Test_return_bool()
+Executing Test_return_invalid()
+[0m
+hello
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_return_invalid[8]..<SNR>9_CheckSc[0m
+[30;96H[7mr[31;1HiptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailure29[0m
+[30;96H[7m2[31;1H:[0m
+line    2:
+[7mE1010: Type not recognized: invalid[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_return_invalid[22]..<SNR>9_CheckS[0m
+[30;96H[7mc[31;1HriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailure2[0m
+[30;96H[7m9[31;1H3:[0m
+line    6:
+[7mE1010: Type not recognized: nr[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_return_invalid[23]..<SNR>9_CheckS[0m
+[30;96H[7mc[31;1HriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailure2[0m
+[30;96H[7m9[31;1H4:[0m
+line    6:
+[7mE1010: Type not recognized: nrExecuting Test_return_list_any()
+Executing Test_return_nothing()
+Executing Test_return_something()
+[0m
+['string']
+['string']
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_return_something[3]..ReturnGlobal[0m
+[30;96H[7m:[0m[31;1H
+line    1:
+[7mE1012: Type mismatch; expected number but got string[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_return_something[17]..<SNR>9_Check[0m
+[30;96H[7mS[31;1HcriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailure[0m
+[30;96H[7m2[31;1H97[10]..function <SNR>318_Func:[0m
+line    1:
+[7mE1096: Returning a value in a function without a return typeExecuting Test_return_type_wrong()
+[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_return_type_wrong[5]..<SNR>9_Check[0m
+[30;96H[7mS[31;1HcriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailure[0m
+[30;96H[7m2[31;1H98[4]..function Func:[0m
+line    1:
+[7mE1012: Type mismatch; expected number but got string[0m
+[7mE1012: Type mismatch; expected string but got number[0m
+[7mE1096: Returning a value in a function without a return type[0m
+[7mE1096: Returning a value in a function without a return type[0m
+[7mE1003: Missing return value[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_return_type_wrong[39]..<SNR>9_Che[0m
+[30;96H[7mc[31;1HkScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailu[0m
+[30;96H[7mr[31;1He303:[0m
+line    1:
+[7mE1069: White space required after ':': :number[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_return_type_wrong[46]..<SNR>9_Che[0m
+[30;96H[7mc[31;1HkScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailu[0m
+[30;96H[7mr[31;1He304:[0m
+line    1:
+[7mE1059: No white space allowed before colon:  :number[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_return_type_wrong[53]..<SNR>9_Che[0m
+[30;96H[7mc[31;1HkScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailu[0m
+[30;96H[7mr[31;1He305:[0m
+line    1:
+[7mE1059: No white space allowed before colon:  : number[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_return_type_wrong[56]..<SNR>9_Che[0m
+[30;96H[7mc[31;1HkScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailu[0m
+[30;96H[7mr[31;1He306:[0m
+line    1:
+[7mE1008: Missing <type> after list[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_return_type_wrong[58]..<SNR>9_Che[0m
+[30;96H[7mc[31;1HkScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailu[0m
+[30;96H[7mr[31;1He307:[0m
+line    1:
+[7mE1008: Missing <type> after dict[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_return_type_wrong[60]..<SNR>9_Che[0m
+[30;96H[7mc[31;1HkScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailu[0m
+[30;96H[7mr[31;1He308:[0m
+line    1:
+[7mE1057: Missing :enddef[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_return_type_wrong[71]..<SNR>9_Chec[0m
+[30;96H[7mk[31;1HScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailur[0m
+[30;96H[7me[31;1H309[8]..function <SNR>330_FuncA[1]..<SNR>330_FuncB:[0m
+line    1:
+[7mE1096: Returning a value in a function without a return typeExecuting Test_return_void_comment_follows()
+Executing Test_script_local_other_script()
+Executing Test_script_var_in_lambda()
+Executing Test_set_opfunc_to_global_function()
+Executing Test_set_opfunc_to_lambda()
+Executing Test_silent_echo()
+Executing Test_skip_cmds_with_silent()
+Executing Test_term_wait_in_job_exit_cb()
+Executing Test_test_override_defcompile()
+Error detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_test_override_defcompile[8]..<SNR>[0m
+[30;96H[7m9[31;1H_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScript[0m
+[30;96H[7mF[31;1Hailure315[4]..function <SNR>337_Foo:[0m
+line    1:
+[7mE476: Invalid command: xxxExecuting Test_too_many_arguments()
+[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_too_many_arguments[4]..<SNR>9_Chec[0m
+[30;96H[7mk[31;1HDefAndScriptFailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/tests/upstre[0m
+[30;96H[7ma[31;1Hm/work/src/testdir0/XdefFailure316[6]..function Func:[0m
+line    2:
+[7mE176: Invalid number of arguments[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_too_many_arguments[4]..<SNR>9_Che[0m
+[30;96H[7mc[31;1HkDefAndScriptFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/up[0m
+[30;96H[7ms[31;1Htream/work/src/testdir0/XScriptFailure317:[0m
+line    2:
+[7mE1106: 2 arguments too many[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_too_many_arguments[9]..<SNR>9_Chec[0m
+[30;96H[7mk[31;1HDefAndScriptFailure[13]..<SNR>9_CheckDefFailure[6]..script E:/X68_DEV/projects/vim/tests/upstre[0m
+[30;96H[7ma[31;1Hm/work/src/testdir0/XdefFailure318[6]..function Func:[0m
+line    2:
+[7mE176: Invalid number of arguments[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_too_many_arguments[9]..<SNR>9_Che[0m
+[30;96H[7mc[31;1HkDefAndScriptFailure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/up[0m
+[30;96H[7ms[31;1Htream/work/src/testdir0/XScriptFailure319:[0m
+line    2:
+[7mE1106: One argument too many[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_too_many_arguments[19]..<SNR>9_Ch[0m
+[30;96H[7me[31;1HckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFail[0m
+[30;96H[7mu[31;1Hre320:[0m
+line    6:
+[7mE118: Too many arguments for function: <SNR>342_OneArgumentExecuting Test_triple_nested_closure()
+Executing Test_unknown_function()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_unknown_function[3]..<SNR>9_Check[0m
+[30;96H[7mD[31;1HefExecFailure[7]..Func:[0m
+line    2:
+[7mE700: Unknown function: NotExistExecuting Test_use_script_func_name_with_prefix()
+Executing Test_using_var_as_arg()
+[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_using_var_as_arg[6]..<SNR>9_CheckD[0m
+[30;96H[7me[31;1HfFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XdefFailure323[8].[0m
+[30;96H[7m.[31;1Hfunction Func[2]..<lambda>204:[0m
+line    1:
+[7mE1006: x is used as an argument[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_using_var_as_arg[14]..<SNR>9_Check[0m
+[30;96H[7mD[31;1HefFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XdefFailure324[9][0m
+[30;96H[7m.[31;1H.function Func[2]..<lambda>205:[0m
+line    1:
+[7mE1073: Name already defined: RefExecuting Test_using_vnone_default()
+Executing Test_varargs_mismatch()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_varargs_mismatch[11]..<SNR>9_Chec[0m
+[30;96H[7mk[31;1HScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailur[0m
+[30;96H[7me[31;1H328:[0m
+line    3:
+[7mE1180: Variable arguments type must be a list: anyExecuting Test_vim9script_call()
+Executing Test_vim9script_call_fail_const()
+[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_vim9script_call_fail_const[10]..sc[0m
+[30;96H[7mr[31;1Hipt E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/Xcall_const.vim[6]..function <SNR>[0m
+[30;96H[7m3[31;1H53_MyFunc:[0m
+line    1:
+[7mE46: Cannot change read-only variable "var"[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_vim9script_call_fail_const[21]..<[0m
+[30;96H[7mS[31;1HNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XSc[0m
+[30;96H[7mr[31;1HiptFailure329[6]..function Change:[0m
+line    2:
+[7mE741: Value is locked: AconstExecuting Test_vim9script_call_fail_decl()
+[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_vim9script_call_fail_decl[9]..<SNR[0m
+[30;96H[7m>[31;1H9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScrip[0m
+[30;96H[7mt[31;1HFailure330[6]..function <SNR>355_MyFunc:[0m
+line    1:
+[7mE1054: Variable already declared in the script: nameExecuting Test_vim9script_call_fail_type()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_vim9script_call_fail_type[8]..<SN[0m
+[30;96H[7mR[31;1H>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScri[0m
+[30;96H[7mp[31;1HtFailure331:[0m
+line    5:
+[7mE1013: Argument 1: type mismatch, expected string but got numberExecuting Test_vim9script_func()
+Executing Test_void_method_chain()
+[0m
+text
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_void_method_chain[9]..<SNR>9_Chec[0m
+[30;96H[7mk[31;1HScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailur[0m
+[30;96H[7me[31;1H332:[0m
+line    4:
+[7mE1031: Cannot use void value[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_void_method_chain[21]..<SNR>9_Chec[0m
+[30;96H[7mk[31;1HScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailur[0m
+[30;96H[7me[31;1H333[7]..function <SNR>359_TestFunc:[0m
+line    1:
+[7mE1031: Cannot use void value[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_void_method_chain[33]..<SNR>9_Che[0m
+[30;96H[7mc[31;1HkScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailu[0m
+[30;96H[7mr[31;1He334[7]..function <SNR>360_TestFunc:[0m
+line    3:
+[7mE1031: Cannot use void value[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_void_method_chain[45]..<SNR>9_Chec[0m
+[30;96H[7mk[31;1HScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailur[0m
+[30;96H[7me[31;1H335[7]..function <SNR>361_TestFunc:[0m
+line    3:
+[7mE1031: Cannot use void value[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_void_method_chain[55]..<SNR>9_Che[0m
+[30;96H[7mc[31;1HkScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailu[0m
+[30;96H[7mr[31;1He336:[0m
+line    4:
+[7mE1186: Expression does not result in a value: "x"->Fn2a()[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_void_method_chain[67]..<SNR>9_Chec[0m
+[30;96H[7mk[31;1HScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailur[0m
+[30;96H[7me[31;1H337[7]..function <SNR>363_TestFunc:[0m
+line    1:
+[7mE1186: Expression does not result in a value: "x"->Fn2b()[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_void_method_chain[79]..<SNR>9_Che[0m
+[30;96H[7mc[31;1HkScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailu[0m
+[30;96H[7mr[31;1He338[7]..function <SNR>364_TestFunc:[0m
+line    3:
+[7mE1031: Cannot use void value[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_void_method_chain[91]..<SNR>9_Chec[0m
+[30;96H[7mk[31;1HScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailur[0m
+[30;96H[7me[31;1H339[7]..function <SNR>365_TestFunc:[0m
+line    3:
+[7mE1186: Expression does not result in a value: "x"->Fn2d()[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_void_method_chain[101]..<SNR>9_Ch[0m
+[30;96H[7me[31;1HckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFail[0m
+[30;96H[7mu[31;1Hre340:[0m
+line    4:
+[7mE1031: Cannot use void value[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_void_method_chain[113]..<SNR>9_Che[0m
+[30;96H[7mc[31;1HkScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailu[0m
+[30;96H[7mr[31;1He341[7]..function <SNR>367_TestFunc:[0m
+line    1:
+[7mE1031: Cannot use void value[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_void_method_chain[125]..<SNR>9_Ch[0m
+[30;96H[7me[31;1HckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFail[0m
+[30;96H[7mu[31;1Hre342[7]..function <SNR>368_TestFunc:[0m
+line    3:
+[7mE1031: Cannot use void value[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_void_method_chain[137]..<SNR>9_Che[0m
+[30;96H[7mc[31;1HkScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailu[0m
+[30;96H[7mr[31;1He343[7]..function <SNR>369_TestFunc:[0m
+line    3:
+[7mE1031: Cannot use void value[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_void_method_chain[145]..<SNR>9_Ch[0m
+[30;96H[7me[31;1HckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFail[0m
+[30;96H[7mu[31;1Hre344:[0m
+line    2:
+[7mE1031: Cannot use void value[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_void_method_chain[155]..<SNR>9_Che[0m
+[30;96H[7mc[31;1HkScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailu[0m
+[30;96H[7mr[31;1He345[5]..function <SNR>371_TestFunc:[0m
+line    1:
+[7mE1031: Cannot use void value[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_void_method_chain[162]..<SNR>9_Ch[0m
+[30;96H[7me[31;1HckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFail[0m
+[30;96H[7mu[31;1Hre346:[0m
+line    2:
+[7mE1186: Expression does not result in a value: bufload('')[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_void_method_chain[172]..<SNR>9_Che[0m
+[30;96H[7mc[31;1HkScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFailu[0m
+[30;96H[7mr[31;1He347[5]..function <SNR>373_TestFunc:[0m
+line    1:
+[7mE1186: Expression does not result in a value: bufload('')Executing Test_white_space_after_comma()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_white_space_after_comma[6]..<SNR>[0m
+[30;96H[7m9[31;1H_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScript[0m
+[30;96H[7mF[31;1Hailure348:[0m
+line    2:
+[7mE1069: White space required after ',': ,b: number)Executing Test_white_space_before_comma()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_white_space_before_comma[6]..<SNR[0m
+[30;96H[7m>[31;1H9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScrip[0m
+[30;96H[7mt[31;1HFailure350:[0m
+line    2:
+[7mE1068: No white space allowed before ',':  , b: number)[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_white_space_before_comma:[0m
+line    7:
+[7mE1068: No white space allowed before ',':  , "a")[0m
+[7mE116: Invalid arguments for function stridx("a" .. "b" , "a")Executing Test_white_space_before_paren()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_white_space_before_paren[7]..<SNR[0m
+[30;96H[7m>[31;1H9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScrip[0m
+[30;96H[7mt[31;1HFailure351:[0m
+line    2:
+[7mE1068: No white space allowed before '(':  ()[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_white_space_before_paren[15]..<SN[0m
+[30;96H[7mR[31;1H>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScri[0m
+[30;96H[7mp[31;1HtFailure352:[0m
+line    2:
+[7mE1068: No white space allowed before '(':  ()[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_white_space_before_paren[22]..<SN[0m
+[30;96H[7mR[31;1H>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScri[0m
+[30;96H[7mp[31;1HtFailure353:[0m
+line    1:
+[7mE1068: No white space allowed before '(':  ()[0m
+test
+line    3:
+[7mE193: :enddef not inside a functionExecuting Test_wrong_function_name()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_wrong_function_name[7]..<SNR>9_Ch[0m
+[30;96H[7me[31;1HckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFail[0m
+[30;96H[7mu[31;1Hre355:[0m
+line    2:
+[7mE1267: Function name must start with a capital: _Foo()[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_wrong_function_name[15]..<SNR>9_C[0m
+[30;96H[7mh[31;1HeckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFai[0m
+[30;96H[7ml[31;1Hure356:[0m
+line    2:
+[7mE1267: Function name must start with a capital: _Foo()[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_wrong_function_name[23]..<SNR>9_C[0m
+[30;96H[7mh[31;1HeckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFai[0m
+[30;96H[7ml[31;1Hure357:[0m
+line    3:
+[7mE1182: Cannot define a dict function in Vim9 script: Object.Method()[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_wrong_function_name[31]..<SNR>9_C[0m
+[30;96H[7mh[31;1HeckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFai[0m
+[30;96H[7ml[31;1Hure358:[0m
+line    3:
+[7mE1182: Cannot define a dict function in Vim9 script: Object.Method()[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_wrong_function_name[39]..<SNR>9_C[0m
+[30;96H[7mh[31;1HeckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFai[0m
+[30;96H[7ml[31;1Hure359:[0m
+line    3:
+[7mE1182: Cannot define a dict function in Vim9 script: g:Object.Method()[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_wrong_function_name[49]..<SNR>9_Ch[0m
+[30;96H[7me[31;1HckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFail[0m
+[30;96H[7mu[31;1Hre360[6]..function Define:[0m
+line    1:
+[7mE1182: Cannot define a dict function in Vim9 script: function s:Object.Method()[0m
+[7mE1182: Cannot define a dict function in Vim9 script: def Object.Method()[0m
+[7mE1182: Cannot define a dict function in Vim9 script: function g:Object.Method()[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_wrong_function_name[82]..<SNR>9_C[0m
+[30;96H[7mh[31;1HeckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/XScriptFai[0m
+[30;96H[7ml[31;1Hure363[6]..function <SNR>389_Start:[0m
+line    1:
+[7mE117: Unknown function: [unknown][0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[699]..function FinishTesting[3]..Delete_Xtest_Files:[0m
+line   12:
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v969096/0"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v969096/1"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v969096/2"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v969096/3"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v969096/4"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v969096/5"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v969096/6"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v969096/7"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v969096/8"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v969096/9"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v969096/10"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v969096/11"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v969096/12"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v969096/13"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v969096/14"[0m[31;69H[K[31;1H"test.log" [New][31;17H[K[31;12H[K[31;12H[New] 25L, 3974B written
+Executed 187 tests
+11 FAILED:"messages" [New][31;12H[K[31;12H[New] 228L, 11517B written[>5h[0m

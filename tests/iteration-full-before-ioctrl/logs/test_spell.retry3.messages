@@ -1,0 +1,60 @@
+
+
+From test_spell.vim:
+Test_compl_with_CTRL_X_CTRL_K_using_spell() matches $TEST_SKIP_PAT
+Test_compl_with_CTRL_X_s() matches $TEST_SKIP_PAT
+Test_curswant() matches $TEST_SKIP_PAT
+Test_region_error() matches $TEST_SKIP_PAT
+Test_spell_camelcase() matches $TEST_SKIP_PAT
+Test_spell_compatible() matches $TEST_SKIP_PAT
+Test_spell_dump_word_length() matches $TEST_SKIP_PAT
+Test_spell_file_missing() matches $TEST_SKIP_PAT
+Test_spell_file_missing_bwipe() matches $TEST_SKIP_PAT
+Test_spell_file_missing_z_equal() matches $TEST_SKIP_PAT
+Test_spell_good_word_invalid() matches $TEST_SKIP_PAT
+Test_spell_good_word_slash() matches $TEST_SKIP_PAT
+Test_spell_long_word() matches $TEST_SKIP_PAT
+Test_spell_screendump() matches $TEST_SKIP_PAT
+Test_spell_screendump_spellcap() matches $TEST_SKIP_PAT
+Test_spellbadword() matches $TEST_SKIP_PAT
+Test_spelldump() matches $TEST_SKIP_PAT
+Test_spelldump_bang() matches $TEST_SKIP_PAT
+    Skipped
+Executed Test_spelldump_prefixtree_overflow()      in   0.050000 seconds
+Executed Test_spellfile_value()                    in   0.040000 seconds
+Executed Test_spellinfo()                          in   3.450000 seconds
+Executed Test_spelllang_inv_region()               in   0.930000 seconds
+Executed Test_spellrepall()                        in   8.980000 seconds
+Executed Test_spellsuggest()                       in  45.150000 seconds
+Executed Test_spellsuggest_expr_errors()           in   0.980000 seconds
+Executed Test_spellsuggest_option_expr()           in  21.680000 seconds
+Executed Test_spellsuggest_option_file()           in  14.170000 seconds
+Executed Test_spellsuggest_option_methods()        in  34.670000 seconds
+Executed Test_spellsuggest_option_number()         in  39.080000 seconds
+Executed Test_spellsuggest_timeout()               in   0.080000 seconds
+Executed Test_spellsuggest_too_deep()              in   1.360000 seconds
+Executed Test_spellsuggest_visual_end_of_line()    in   1.000000 seconds
+Executed Test_suggest_spell_restore()              in   0.930000 seconds
+Executed Test_wrap_search()                        in   0.980000 seconds
+Executed Test_z_equal_on_invalid_utf8_word()       in   1.000000 seconds
+Executed Test_z_equal_on_single_character()        in   1.030000 seconds
+Executed Test_z_equal_with_large_count()           in   0.980000 seconds
+Executed Test_zeq_crash()                          in   1.030000 seconds
+Executed Test_zeq_no_spelllang()                   in   0.070000 seconds
+Executed Test_zeq_nospell()                        in   9.950000 seconds
+Executed Test_zz_NOSLITSUGS()                      in   0.140000 seconds
+Executed Test_zz_Numbers()                         in   0.130000 seconds
+Executed Test_zz_affix()                           in   1.020000 seconds
+Executed Test_zz_affix_flags()                     in   0.190000 seconds
+Executed Test_zz_basic()                           in   0.510000 seconds
+Executed Test_zz_compound()                        in   3.410000 seconds
+Executed Test_zz_prefixes()                        in   0.360000 seconds
+Executed Test_zz_sal_and_addition()                in   1.170000 seconds
+Filtered 18 tests with $TEST_FILTER and $TEST_SKIP_PAT
+Executed 30 tests                        in 198.110000 seconds
+2 FAILED:
+Found errors in Test_spellsuggest():
+Caught exception in Test_spellsuggest(): Vim:Interrupt @ command line..script W:/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_spellsuggest, line 26
+Found errors in Test_spellsuggest_option_file():
+Caught exception in Test_spellsuggest_option_file(): Vim:Interrupt @ command line..script W:/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_spellsuggest_option_file, line 19
+SKIPPED Test_spelldump_prefixtree_overflow(): only works on Unix

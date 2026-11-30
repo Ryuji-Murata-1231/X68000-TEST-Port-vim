@@ -1,0 +1,62 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_srand()",
+      "Test_issue_5587()",
+      "Test_Rand()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_Rand()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_Rand()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_Rand line 11: Expected not equal to [3119209148, 3994998555, 3060876543, 3159144773]"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_issue_5587()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_issue_5587()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_srand()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_srand()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_srand(): Vim(let):E282: Cannot read from \"E:/X68_DEV/projects/vim/t/src/testdir0/v969608/0\" @ command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_srand, line 7"
+    ],
+    "event": "end"
+  },
+  {
+    "fail": 2,
+    "pending_errors": [],
+    "done": 3,
+    "skipped": [],
+    "errors": [
+      "Found errors in Test_Rand():",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_Rand line 11: Expected not equal to [3119209148, 3994998555, 3060876543, 3159144773]",
+      "Found errors in Test_srand():",
+      "Caught exception in Test_srand(): Vim(let):E282: Cannot read from \"E:/X68_DEV/projects/vim/t/src/testdir0/v969608/0\" @ command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_srand, line 7"
+    ],
+    "event": "finish"
+  }
+]

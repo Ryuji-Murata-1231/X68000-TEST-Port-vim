@@ -1,0 +1,76 @@
+[0m[H[2J[>5l[24;1H"test_autocmd.vim" [unix] 6728L, 202176B10:00 Executing Test_autocmd_TabClosedPre()
+
+[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[681]..function RunTheTest[65]..Test_autocmd_TabClosedPre:[0m
+[33mline   83:[0m
+[1m[37m[41mE445: Other window contains changes[0m
+[33mline   90:[0m
+[1m[37m[41mE37: No write since last change (add ! to override)[0m
+[33mline   98:[0m
+[1m[37m[41mE37: No write since last change (add ! to override)[0m
+10 buffers wiped out"Xsomebuf" [New][24;18H[K[24;1H
+4 buffers wiped out"Z" [New][24;11H[K[24;1H
+Already only one tab page"A" [New][24;10H[K[24;2HBC
+[1m[37m[41mError detected while processing command line..script J:/src1/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[681]..function RunTheTest[65]..Test_autocmd_TabClosedPre[149]..TabClosedPre Au[0m
+[23;80H[1m[37m[41mt[24;1Hocommands for "*":[0m
+[1m[37m[41mE1312: Not allowed to change the window layout in this autocmd[0m"Z" [New] --No lines in buffer--[24;33H[K[24;2HA[24;11H[K[24;2HBC
+[1m[37m[41mE1312: Not allowed to change the window layout in this autocmd[0m"Z" [New] --No lines in buffer--[24;33H[K[24;2HA[24;11H[K[24;2HBC
+[1m[37m[41mE1312: Not allowed to change the window layout in this autocmd[0m"Z" [New] --No lines in buffer--[24;33H[K[24;2HA[24;11H[K[24;2HBC
+[1m[37m[41mE1312: Not allowed to change the window layout in this autocmd[0m"Z" [New] --No lines in buffer--[24;33H[K[24;2HA[24;11H[K[24;2HBC
+[1m[37m[41mE1312: Not allowed to change the window layout in this autocmd[0m"Z" [New] --No lines in buffer--[24;33H[K[24;2HA[24;11H[K[24;2HBC
+[1m[37m[41mE1312: Not allowed to change the window layout in this autocmd[0m"Z" [New] --No lines in buffer--[24;33H[K[24;2HA[24;11H[K[24;2HBC
+[1m[37m[41mE1312: Not allowed to change the window layout in this autocmd[0m"Z" [New] --No lines in buffer--[24;33H[K[24;2HA[24;11H[K[24;2HBC
+[1m[37m[41mE1312: Not allowed to change the window layout in this autocmd[0m"Z" [New][24;10H[K[24;2HABC
+
+[35mTab page 1[0m
+>   Z
+[35mTab page 2[0m
+    A
+[35mTab page 3[0m
+    B[18;1H"Z" [New][19;1H[K[20;1H[K[21;1H[K[22;5H[K[23;1H[K[24;5H[K[24;1H"A" [New]"BC
+
+[35mTab page 1[0m
+    A
+[35mTab page 2[0m
+    B
+[35mTab page 3[0m
+>   C
+
+[35mTab page 1[0m
+>   C[22;1H"B" [New][23;1H[K[24;1H[K[22;2HZ
+Already only one tab page"A" [New][23;10H[K[23;2HBC
+"Y" [New]
+
+[35mTab page 1[0m
+    Y
+[35mTab page 2[0m
+    A
+[35mTab page 3[0m
+>   B[18;1H"Z" [New][19;1H[K[20;5H[K[21;1H[K[22;5H[K[23;1H[K[24;1H[K[24;1H"A" [New]"BCY
+
+[35mTab page 1[0m
+    Y
+[35mTab page 2[0m
+    B
+[35mTab page 3[0m
+>   C[18;1H"Y" [New] --No lines in buffer--[19;1H[K[20;5H[K[21;1H[K[22;5H[K[23;1H[K[24;1H[K[24;1H
+
+[35mTab page 1[0m
+>   Y[22;1H"C" [New][23;1H[K[24;1H[K[22;2HZ
+Already only one tab page"A" [New][23;10H[K[23;2HBC
+[1m[37m[41mE242: Can't split a window while closing another[0m"Z" [New] --No lines in buffer--[24;33H[K[24;2HA[24;11H[K[24;2HBC
+[1m[37m[41mE242: Can't split a window while closing another[0m"B" [New][24;10H[K[24;2HZAZA
+
+[35mTab page 1[0m
+    Z
+[35mTab page 2[0m
+>   A
+    A"Z" [New]"ABAB
+
+[35mTab page 1[0m
+>   A
+[35mTab page 2[0m
+    B
+Already only one window"B" [New][24;10H[K[24;2HZtest_autocmd.vim" [unix] 6728L, 202176B[24;15Hres" [New][24;25H[K[24;20H[K[24;20H[New] 0L, 0B written
+[34m^[[0m[1mExecuted 1 test[24;47Hin  21.150000 seconds[34m^[[0m[0m"messages" [New][24;17H[K[24;12H[K[24;12H[New] 5L, 166B written[>5h[0m

@@ -1,0 +1,108 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_filter_cmd_with_filter()",
+      "Test_filter_display()",
+      "Test_filter_fails()",
+      "Test_filter()",
+      "Test_filter_commands()",
+      "Test_filter_scriptnames()",
+      "Test_filter_cmd_completion()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_filter()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_filter()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_filter_cmd_completion()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_filter_cmd_completion()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_filter_cmd_with_filter()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_filter_cmd_with_filter()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_filter_commands()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_filter_commands()",
+    "skipped": false,
+    "errors": [
+      "command line..script V:/src16/testdir/runtest.vim[664]..function RunTheTest[65]..Test_filter_commands line 25: Pattern '^\\\\s*helplang=\\\\w*$' does not match '  helplang=en   helpfile=V:/runtime/doc/help.txt'",
+      "command line..script V:/src16/testdir/runtest.vim[664]..function RunTheTest[65]..Test_filter_commands line 31: Expected [' 1 /path/vim.c:  '] but got [' 1 V:/path/vim.c:  ']"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_filter_display()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_filter_display()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_filter_fails()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_filter_fails()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_filter_scriptnames()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_filter_scriptnames()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 1,
+    "pending_errors": [],
+    "done": 7,
+    "skipped": [],
+    "errors": [
+      "Found errors in Test_filter_commands():",
+      "command line..script V:/src16/testdir/runtest.vim[664]..function RunTheTest[65]..Test_filter_commands line 25: Pattern '^\\\\s*helplang=\\\\w*$' does not match '  helplang=en   helpfile=V:/runtime/doc/help.txt'",
+      "command line..script V:/src16/testdir/runtest.vim[664]..function RunTheTest[65]..Test_filter_commands line 31: Expected [' 1 /path/vim.c:  '] but got [' 1 V:/path/vim.c:  ']"
+    ],
+    "event": "finish"
+  }
+]

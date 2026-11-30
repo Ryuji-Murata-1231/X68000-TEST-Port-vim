@@ -1,0 +1,2 @@
+from pathlib import Path
+p=Path.cwd()/'full_progress.py';s=p.read_text();anchor="paths=[o/'attempts.json']";pos=s.index(anchor);s=s[:pos]+"if not (o/'manifest.json').exists():\n print('Preparing full suite and generating option tests')\n raise SystemExit(0)\n"+s[pos:];s=s.replace("  events=[json.loads(x)","  if p.stat().st_mtime < (o/'manifest.json').stat().st_mtime: continue\n  events=[json.loads(x)");p.write_text(s)

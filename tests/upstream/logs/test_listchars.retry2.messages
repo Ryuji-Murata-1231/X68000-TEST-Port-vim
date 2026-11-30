@@ -1,0 +1,18 @@
+
+
+From test_listchars.vim:
+Test_listchars() matches $TEST_SKIP_PAT
+Executed Test_listchars_composing()
+    Skipped
+Executed Test_listchars_foldcolumn()
+Executed Test_listchars_invalid()
+Executed Test_listchars_precedes_with_tab()
+Executed Test_listchars_precedes_with_wide_char()
+Executed Test_listchars_unicode()
+Executed Test_listchars_window_local()
+Filtered 1 tests with $TEST_FILTER and $TEST_SKIP_PAT
+Executed 7 tests
+1 FAILED:
+Found errors in Test_listchars_precedes_with_tab():
+Caught exception in Test_listchars_precedes_with_tab(): Vim:E492: Not an editor command:     call assert_equal(expected_attrs, attrs) @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_listchars_precedes_with_tab, line 15
+SKIPPED Test_listchars_foldcolumn(): cannot make screendumps

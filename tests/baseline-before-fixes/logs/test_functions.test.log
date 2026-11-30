@@ -1,0 +1,67 @@
+
+
+From test_functions.vim:
+Found errors in Test_Executable():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_Executable line 36: Expected 1 but got 0
+Caught exception in Test_Executable(): Vim(lcd):E344: Can't find directory "/" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_Executable, line 43
+Found errors in Test_delete_rf():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_delete_rf line 17: Expected -1 but got 0
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_delete_rf line 18: Expected -1 but got 0
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_delete_rf line 20: Expected 0 but got -1
+Found errors in Test_executable_single_character_dir():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_executable_single_character_dir line 29: Expected True but got 0
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_executable_single_character_dir line 30: Expected True but got 0
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_executable_single_character_dir line 31: Expected True but got 0
+Found errors in Test_exepath():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_exepath line 13: Expected not equal to ''
+Found errors in Test_getpid():
+Caught exception in Test_getpid(): Vim(call):E282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir2/v969391/0" @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_getpid, line 4
+Found errors in Test_glob2():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_glob2 line 9: Expected ['[XglobDir]/Xglob'] but got []
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_glob2 line 10: Expected ['abc[glob]def/Xglob'] but got []
+Found errors in Test_glob_symlinks():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_glob_symlinks line 15: Expected ['Xglob1', 'XglobBad', 'XglobOk'] but got ['Xglob1']
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_glob_symlinks line 16: Expected ['Xglob1', 'XglobOk'] but got ['Xglob1']
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_glob_symlinks line 19: Expected ['XglobOk'] but got []
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_glob_symlinks line 21: Expected ['XglobBad'] but got []
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_glob_symlinks line 22: Expected 'rw-rw-rw-' but got ''
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_glob_symlinks line 23: Expected 0 but got -1
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_glob_symlinks line 27: Expected ['XglobOk'] but got []
+Found errors in Test_hostname():
+Caught exception in Test_hostname(): Vim(let):E282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir2/v969391/1" @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_hostname, line 3
+Found errors in Test_matchbufline():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_matchbufline[93]..<SNR>10_CheckLegacyAndVim9Success[1]..<SNR>10_CheckTransLegacySuccess[1]..<SNR>10_CheckLegacySuccess[7]..Func line 87: Expected 'E866: (NFA regexp) Misplaced @' but got 'E64: \\@ follows nothing': echo matchbufline(39, '\@=', 1, 1)
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_matchbufline[93]..<SNR>10_CheckLegacyAndVim9Success[2]..<SNR>10_CheckTransDefSuccess[1]..<SNR>10_CheckDefSuccess[7]..Func line 87: Expected 'E866: (NFA regexp) Misplaced @' but got 'E64: \\@ follows nothing': echo matchbufline(40, '\@=', 1, 1)
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_matchbufline[93]..<SNR>10_CheckLegacyAndVim9Success[3]..<SNR>10_CheckTransVim9Success[1]..<SNR>10_CheckScriptSuccess[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScriptSuccess38 line 88: Expected 'E866: (NFA regexp) Misplaced @' but got 'E64: \\@ follows nothing': echo matchbufline(41, '\@=', 1, 1)
+Found errors in Test_matchstrlist():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_matchstrlist[47]..<SNR>10_CheckLegacyAndVim9Success[1]..<SNR>10_CheckTransLegacySuccess[1]..<SNR>10_CheckLegacySuccess[7]..Func line 44: Expected 'E866: (NFA regexp) Misplaced @' but got 'E64: \\@ follows nothing': echo matchstrlist(['abc'], '\@=')
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_matchstrlist[47]..<SNR>10_CheckLegacyAndVim9Success[2]..<SNR>10_CheckTransDefSuccess[1]..<SNR>10_CheckDefSuccess[7]..Func line 44: Expected 'E866: (NFA regexp) Misplaced @' but got 'E64: \\@ follows nothing': echo matchstrlist(['abc'], '\@=')
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_matchstrlist[47]..<SNR>10_CheckLegacyAndVim9Success[3]..<SNR>10_CheckTransVim9Success[1]..<SNR>10_CheckScriptSuccess[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScriptSuccess41 line 45: Expected 'E866: (NFA regexp) Misplaced @' but got 'E64: \\@ follows nothing': echo matchstrlist(['abc'], '\@=')
+Found errors in Test_readdirex():
+Caught exception in Test_readdirex(): Vim(call):E282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir2/v969391/2" @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_readdirex, line 41
+Found errors in Test_readdirex_sort():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_readdirex_sort line 15: sort using default: Expected ['README.txt', 'Readme.txt', 'readme.txt'] but got ['README.txt']
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_readdirex_sort line 20: unsorted: Expected ['README.txt', 'Readme.txt', 'readme.txt'] but got ['README.txt']
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_readdirex_sort line 35: sort by C collation: Expected ['README.txt', 'Readme.txt', 'readme.txt'] but got ['README.txt']
+Found errors in Test_resolve_unix():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_resolve_unix line 7: Expected 'Xlink3' but got 'Xlink1'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_resolve_unix line 8: Expected './Xlink3' but got './Xlink1'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_resolve_unix line 9: Expected 'Xlink3/' but got 'Xlink2/'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_resolve_unix line 14: Expected 'E:/X68_DEV/projects/vim/t/src/testdir2/Xlink3' but got 'E:/X68_DEV/projects/vim/t/src/testdir2/Xlink1'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_resolve_unix line 21: command did not fail: call resolve("Xlink1")
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_resolve_unix line 22: command did not fail: call resolve("./Xlink1")
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_resolve_unix line 23: command did not fail: call resolve("Xlink2")
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_resolve_unix line 24: command did not fail: call resolve("Xlink3")
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_resolve_unix line 30: Expected 'Xresolvedir/Xfile' but got 'Xresolvelink'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_resolve_unix line 34: Expected 'Xlink2' but got 'Xlink1'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_resolve_unix line 35: Expected 'Xlink2/' but got 'Xlink1/'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_resolve_unix line 39: Expected 'Xlink2' but got 'Xlink1'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_resolve_unix line 40: Expected './Xlink2' but got './Xlink1'
+Found errors in Test_screen_functions():
+Caught exception in Test_screen_functions(): Vim(call):E484: Can't open file Xresult @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_screen_functions, line 25
+Found errors in Test_simplify():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_simplify line 8: Expected '/path' but got '///path'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_simplify line 9: Expected '/path' but got '////path'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_simplify line 21: Expected '.' but got 'Xsimpdir/..'
+Found errors in Test_strftime():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_strftime line 32: Expected not equal to '01'

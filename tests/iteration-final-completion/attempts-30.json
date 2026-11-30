@@ -1,0 +1,2935 @@
+[
+  {
+    "file": "test_ins_complete.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 107.923,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_omni_dash()",
+          "Test_complete_add_onechar()",
+          "Test_mapped_ctrl_n_during_complete_function()",
+          "Test_complete_from_unlistedbuf()",
+          "Test_scriptlocal_autoload_func()",
+          "Test_issue_7021()",
+          "Test_ins_complete_invalid_byte()",
+          "Test_cpt_func_callback()",
+          "Test_complete_multiline_marks()",
+          "Test_fuzzy_select_item_when_acl()",
+          "Test_pum_with_folds_two_tabs()",
+          "Test_completefunc_first_call_complete_add()",
+          "Test_complete_func_startcol_redo()",
+          "Test_ins_complete_dedup()",
+          "Test_ins_completeslash()",
+          "Test_pum_position_with_concealed_match()",
+          "Test_omnifunc_callback()",
+          "Test_complete_cpt_func_setglobal()",
+          "Test_CompleteDoneDictNoUserData()",
+          "Test_complete_unloaded_buf_refresh_always()",
+          "Test_complete_with_longest()",
+          "Test_complete_info_completed()",
+          "Test_complete_wholeline()",
+          "Test_compl_feedkeys()",
+          "Test_autocompletedelay()",
+          "Test_recursive_complete_func()",
+          "Test_CompleteDone_vevent_keys()",
+          "Test_autocomplete_longest()",
+          "Test_completeopt_buffer_local()",
+          "Test_longest_preinsert_accept()",
+          "Test_complete_overrun()",
+          "Test_omni_throw()",
+          "Test_complete_across_line()",
+          "Test_complete_fuzzy_match_tie()",
+          "Test_complete_item_refresh_always()",
+          "Test_complete_info_user_defined_fn()",
+          "Test_complete_info_auto()",
+          "Test_no_mapping_for_ctrl_x_key()",
+          "Test_nonkeyword_trigger()",
+          "Test_complete_cmdline()",
+          "Test_completefunc_callback()",
+          "Test_complete_included_file_name()",
+          "Test_complete_special_chars()",
+          "Test_complete_with_multiple_function_sources()",
+          "Test_complete_unreadable_thesaurus_file()",
+          "Test_complete_check_mapped_typed_key()",
+          "Test_call_complete_while_filtering()",
+          "Test_complete_fuzzy_resort()",
+          "Test_completeopt_preinsert()",
+          "Test_complete_fuzzy_collect()",
+          "Test_refresh_always_with_fuzzy()",
+          "Test_register_completion()",
+          "Test_complete_local_expansion()",
+          "Test_completefunc_invalid_data()",
+          "Test_complete_wholeline_unlistedbuf()",
+          "Test_complete_fuzzy_keep_order_as_leader_changes()",
+          "Test_completetimeout_autocompletetimeout()",
+          "Test_complete_undo()",
+          "Test_complete_fuzzy_wholeline_no_hang()",
+          "Test_autocompletedelay_longest_preinsert()",
+          "Test_thesaurusfunc_callback()",
+          "Test_ins_register_preinsert_autocomplete()",
+          "Test_complete_changed_complete_info()",
+          "Test_complete_with_cindent()",
+          "Test_complete_fuzzy_collect_multiwin()",
+          "Test_ins_complete_add()",
+          "Test_fuzzy_filenames_compl_autocompl()",
+          "Test_complete_asked_for_during_delay()",
+          "Test_cpt_func_refresh_always_fail()",
+          "Test_x68_completion_timeout_bounded()",
+          "Test_pum_stopped_by_timer()",
+          "Test_complete_opt_fuzzy()",
+          "Test_complete_joinspaces()",
+          "Test_CompleteDoneList()",
+          "Test_scroll_info_window()",
+          "Test_complete_cpt_func_changes_complete()",
+          "Test_complete_func_error()",
+          "Test_complete_mbyte_char_add()",
+          "Test_autocomplete_completeopt_preinsert()",
+          "Test_shortmess()",
+          "Test_ins_complete_files_in_path()",
+          "Test_autocompletedelay_ctrl_k()",
+          "Test_CompleteDoneNone()",
+          "Test_completefunc_args()",
+          "Test_complete_wholeline_unloadedbuf()",
+          "Test_completion_with_mapped_ctrl_r()",
+          "Test_pum_position_with_concealed_rl()",
+          "Test_omni_start_invalid_col()",
+          "Test_cpt_multi_func_refresh_always()",
+          "Test_completefunc_leader()",
+          "Test_smartcase_normal_mode()",
+          "Test_tagfunc_wipes_out_buffer()",
+          "Test_ins_complete()",
+          "Test_helptags_autocomplete_timeout()",
+          "Test_complete_info_hlgroup()",
+          "Test_ins_complete_end_of_line()",
+          "Test_pum_position_with_concealed_wrap()",
+          "Test_cfc_with_longest()",
+          "Test_complete_wrapscan()",
+          "Test_z1_complete_no_history()",
+          "Test_CompleteDone_modify()",
+          "Test_scrollbar_on_wide_char()",
+          "Test_CompleteDoneDict()",
+          "Test_autocompletedelay_ctrl_g_U()",
+          "Test_complete_info_index()",
+          "Test_complete_backwards_default()",
+          "Test_complete_append_selected_match_default()",
+          "Test_complete_info_matches()",
+          "Test_complete_items()",
+          "Test_smartcase_longest()",
+          "Test_complete_match_count()",
+          "Test_ins_compl_tag_sft()",
+          "Test_completion_restart()",
+          "Test_cpt_select_item_refresh_always()",
+          "Test_infercase_very_long_line()",
+          "Test_pum_statusline_ruler()",
+          "Test_complete_reginsert()",
+          "Test_completefunc_error()",
+          "Test_complete_smartindent()",
+          "Test_mouse_scroll_move_during_completion()",
+          "Test_autocompletedelay_no_record()",
+          "Test_complete_longest_match()",
+          "Test_CompleteDone_undo()",
+          "Test_autocomplete_with_auto_format()",
+          "Test_pum_with_preview_win()",
+          "Test_completefunc_info()",
+          "Test_complete_long_word()",
+          "Test_complete_spell()",
+          "Test_complete_fuzzy_omnifunc_backspace()",
+          "Test_complete_stop()",
+          "Test_tagfunc_calls_complete()",
+          "Test_autocomplete_preinsert_null_leader()",
+          "Test_complete_from_unloadedbuf()",
+          "Test_nearest_cpt_option()",
+          "Test_autocomplete_trigger()",
+          "Test_complete_info_selected()",
+          "Test_complete_stopinsert_startinsert()",
+          "Test_autocomplete_timer()",
+          "Test_ins_complete_popup_position()",
+          "Test_pum_position_with_concealed_text()",
+          "Test_completefuzzycollect_with_completeslash()",
+          "Test_complete_erase_firstmatch()",
+          "Test_omni_autoload()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "columns": 80,
+        "test": "Test_CompleteDoneDict()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_CompleteDoneDict()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_CompleteDoneDictNoUserData()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_CompleteDoneDictNoUserData()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_CompleteDoneList()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_CompleteDoneList()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_CompleteDoneNone()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_CompleteDoneNone()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_CompleteDone_modify()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_CompleteDone_modify()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_CompleteDone_undo()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_CompleteDone_undo()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_CompleteDone_vevent_keys()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_CompleteDone_vevent_keys()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_autocomplete_completeopt_preinsert()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocomplete_completeopt_preinsert()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_autocomplete_longest()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocomplete_longest()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_autocomplete_preinsert_null_leader()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocomplete_preinsert_null_leader()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_autocomplete_timer()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocomplete_timer()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_autocomplete_trigger()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocomplete_trigger()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_autocomplete_with_auto_format()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocomplete_with_auto_format()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_autocompletedelay()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_autocompletedelay(): cannot make screendumps",
+        "test": "Test_autocompletedelay()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_autocompletedelay_ctrl_g_U()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocompletedelay_ctrl_g_U()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_autocompletedelay_ctrl_k()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocompletedelay_ctrl_k()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_autocompletedelay_longest_preinsert()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_autocompletedelay_longest_preinsert(): cannot make screendumps",
+        "test": "Test_autocompletedelay_longest_preinsert()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_autocompletedelay_no_record()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_autocompletedelay_no_record()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_call_complete_while_filtering()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_call_complete_while_filtering()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_cfc_with_longest()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_cfc_with_longest()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_compl_feedkeys()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_compl_feedkeys()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_across_line()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_across_line()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_add_onechar()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_add_onechar()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_append_selected_match_default()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_append_selected_match_default()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_asked_for_during_delay()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_asked_for_during_delay()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_backwards_default()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_backwards_default()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_changed_complete_info()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_complete_changed_complete_info(): cannot run Vim in a terminal window",
+        "test": "Test_complete_changed_complete_info()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_check_mapped_typed_key()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_check_mapped_typed_key()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_cmdline()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_cmdline()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_cpt_func_changes_complete()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_cpt_func_changes_complete()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_cpt_func_setglobal()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_cpt_func_setglobal()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_erase_firstmatch()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_erase_firstmatch()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_from_unlistedbuf()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_from_unlistedbuf()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_from_unloadedbuf()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_from_unloadedbuf()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_func_error()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_func_error()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_func_startcol_redo()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_func_startcol_redo()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_fuzzy_collect()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_fuzzy_collect()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_fuzzy_collect_multiwin()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_fuzzy_collect_multiwin()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_fuzzy_keep_order_as_leader_changes()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_fuzzy_keep_order_as_leader_changes()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_fuzzy_match_tie()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_fuzzy_match_tie()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_fuzzy_omnifunc_backspace()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_fuzzy_omnifunc_backspace()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_fuzzy_resort()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_fuzzy_resort()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_fuzzy_wholeline_no_hang()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_fuzzy_wholeline_no_hang()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_included_file_name()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_complete_included_file_name(): cannot run Vim in a terminal window",
+        "test": "Test_complete_included_file_name()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_info_auto()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_info_auto()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_info_completed()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_info_completed()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_info_hlgroup()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_info_hlgroup()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_info_index()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_info_index()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_info_matches()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_info_matches()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_info_selected()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_info_selected()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_info_user_defined_fn()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_info_user_defined_fn()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_item_refresh_always()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_item_refresh_always()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_items()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_items()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_joinspaces()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_joinspaces()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_local_expansion()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_local_expansion()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_long_word()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_long_word()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_longest_match()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_longest_match()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_match_count()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_match_count()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_mbyte_char_add()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_mbyte_char_add()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_multiline_marks()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_multiline_marks()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_opt_fuzzy()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_opt_fuzzy()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_overrun()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_overrun()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_reginsert()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_reginsert()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_smartindent()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_smartindent()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_special_chars()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_special_chars()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_spell()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_spell()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_stop()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_stop()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_stopinsert_startinsert()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_stopinsert_startinsert()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_undo()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_undo()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_unloaded_buf_refresh_always()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_unloaded_buf_refresh_always()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_unreadable_thesaurus_file()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_complete_unreadable_thesaurus_file(): only works on Unix",
+        "test": "Test_complete_unreadable_thesaurus_file()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_wholeline()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_wholeline()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_wholeline_unlistedbuf()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_wholeline_unlistedbuf()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_wholeline_unloadedbuf()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_wholeline_unloadedbuf()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_with_cindent()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_with_cindent()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_with_longest()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_with_longest()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_with_multiple_function_sources()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_with_multiple_function_sources()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_complete_wrapscan()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_wrapscan()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_completefunc_args()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_completefunc_args()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_completefunc_callback()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_completefunc_callback()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_completefunc_error()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_completefunc_error()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_completefunc_first_call_complete_add()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_completefunc_first_call_complete_add()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_completefunc_info()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_completefunc_info()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_completefunc_invalid_data()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_completefunc_invalid_data()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_completefunc_leader()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_completefunc_leader()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_completefuzzycollect_with_completeslash()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_completefuzzycollect_with_completeslash(): only works on MS-Windows",
+        "test": "Test_completefuzzycollect_with_completeslash()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_completeopt_buffer_local()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_completeopt_buffer_local()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_completeopt_preinsert()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_completeopt_preinsert()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_completetimeout_autocompletetimeout()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_completetimeout_autocompletetimeout(): 200000 completion lines exceed the 12 MiB Human68k address space; bounded equivalent also runs",
+        "test": "Test_completetimeout_autocompletetimeout()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_completion_restart()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_completion_restart()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_completion_with_mapped_ctrl_r()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_completion_with_mapped_ctrl_r()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_cpt_func_callback()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_cpt_func_callback()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_cpt_func_refresh_always_fail()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_cpt_func_refresh_always_fail()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_cpt_multi_func_refresh_always()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_cpt_multi_func_refresh_always()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_cpt_select_item_refresh_always()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_cpt_select_item_refresh_always()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_fuzzy_filenames_compl_autocompl()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_fuzzy_filenames_compl_autocompl(): cannot make screendumps",
+        "test": "Test_fuzzy_filenames_compl_autocompl()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_fuzzy_select_item_when_acl()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_fuzzy_select_item_when_acl(): cannot make screendumps",
+        "test": "Test_fuzzy_select_item_when_acl()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_helptags_autocomplete_timeout()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_helptags_autocomplete_timeout()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_infercase_very_long_line()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_infercase_very_long_line()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_ins_compl_tag_sft()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_ins_compl_tag_sft()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_ins_complete()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_ins_complete()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_ins_complete_add()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_ins_complete_add()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_ins_complete_dedup()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_ins_complete_dedup()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_ins_complete_end_of_line()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_ins_complete_end_of_line()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_ins_complete_files_in_path()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_ins_complete_files_in_path()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_ins_complete_invalid_byte()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_ins_complete_invalid_byte()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_ins_complete_popup_position()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_ins_complete_popup_position(): cannot make screendumps",
+        "test": "Test_ins_complete_popup_position()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_ins_completeslash()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_ins_completeslash(): only works on MS-Windows",
+        "test": "Test_ins_completeslash()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_ins_register_preinsert_autocomplete()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_ins_register_preinsert_autocomplete()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_issue_7021()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_issue_7021(): only works on MS-Windows",
+        "test": "Test_issue_7021()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_longest_preinsert_accept()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_longest_preinsert_accept()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_mapped_ctrl_n_during_complete_function()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_mapped_ctrl_n_during_complete_function()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_mouse_scroll_move_during_completion()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_mouse_scroll_move_during_completion()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_nearest_cpt_option()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_nearest_cpt_option()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_no_mapping_for_ctrl_x_key()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_no_mapping_for_ctrl_x_key()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_nonkeyword_trigger()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_nonkeyword_trigger()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_omni_autoload()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_omni_autoload()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_omni_dash()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_omni_dash()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_omni_start_invalid_col()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_omni_start_invalid_col()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_omni_throw()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_omni_throw()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_omnifunc_callback()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_omnifunc_callback()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_pum_position_with_concealed_match()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_pum_position_with_concealed_match(): cannot make screendumps",
+        "test": "Test_pum_position_with_concealed_match()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_pum_position_with_concealed_rl()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_pum_position_with_concealed_rl(): cannot make screendumps",
+        "test": "Test_pum_position_with_concealed_rl()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_pum_position_with_concealed_text()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_pum_position_with_concealed_text(): cannot make screendumps",
+        "test": "Test_pum_position_with_concealed_text()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_pum_position_with_concealed_wrap()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_pum_position_with_concealed_wrap(): cannot make screendumps",
+        "test": "Test_pum_position_with_concealed_wrap()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_pum_statusline_ruler()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_pum_statusline_ruler(): cannot make screendumps",
+        "test": "Test_pum_statusline_ruler()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_pum_stopped_by_timer()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_pum_stopped_by_timer(): cannot make screendumps",
+        "test": "Test_pum_stopped_by_timer()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_pum_with_folds_two_tabs()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_pum_with_folds_two_tabs(): cannot make screendumps",
+        "test": "Test_pum_with_folds_two_tabs()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_pum_with_preview_win()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_pum_with_preview_win(): cannot make screendumps",
+        "test": "Test_pum_with_preview_win()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_recursive_complete_func()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_recursive_complete_func()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_refresh_always_with_fuzzy()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_refresh_always_with_fuzzy()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_register_completion()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_register_completion()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_scriptlocal_autoload_func()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_scriptlocal_autoload_func()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_scroll_info_window()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_scroll_info_window()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_scrollbar_on_wide_char()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_scrollbar_on_wide_char(): cannot make screendumps",
+        "test": "Test_scrollbar_on_wide_char()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_shortmess()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_shortmess(): cannot make screendumps",
+        "test": "Test_shortmess()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_smartcase_longest()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_smartcase_longest()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_smartcase_normal_mode()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_smartcase_normal_mode()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_tagfunc_calls_complete()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_tagfunc_calls_complete()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_tagfunc_wipes_out_buffer()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_tagfunc_wipes_out_buffer()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_thesaurusfunc_callback()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_thesaurusfunc_callback()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "columns": 80,
+        "test": "Test_z1_complete_no_history()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_z1_complete_no_history()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 142,
+        "skipped": [
+          "SKIPPED Test_autocompletedelay(): cannot make screendumps",
+          "SKIPPED Test_autocompletedelay_longest_preinsert(): cannot make screendumps",
+          "SKIPPED Test_complete_changed_complete_info(): cannot run Vim in a terminal window",
+          "SKIPPED Test_complete_included_file_name(): cannot run Vim in a terminal window",
+          "SKIPPED Test_complete_unreadable_thesaurus_file(): only works on Unix",
+          "SKIPPED Test_completefuzzycollect_with_completeslash(): only works on MS-Windows",
+          "SKIPPED Test_completetimeout_autocompletetimeout(): 200000 completion lines exceed the 12 MiB Human68k address space; bounded equivalent also runs",
+          "SKIPPED Test_fuzzy_filenames_compl_autocompl(): cannot make screendumps",
+          "SKIPPED Test_fuzzy_select_item_when_acl(): cannot make screendumps",
+          "SKIPPED Test_ins_complete_popup_position(): cannot make screendumps",
+          "SKIPPED Test_ins_completeslash(): only works on MS-Windows",
+          "SKIPPED Test_issue_7021(): only works on MS-Windows",
+          "SKIPPED Test_pum_position_with_concealed_match(): cannot make screendumps",
+          "SKIPPED Test_pum_position_with_concealed_rl(): cannot make screendumps",
+          "SKIPPED Test_pum_position_with_concealed_text(): cannot make screendumps",
+          "SKIPPED Test_pum_position_with_concealed_wrap(): cannot make screendumps",
+          "SKIPPED Test_pum_statusline_ruler(): cannot make screendumps",
+          "SKIPPED Test_pum_stopped_by_timer(): cannot make screendumps",
+          "SKIPPED Test_pum_with_folds_two_tabs(): cannot make screendumps",
+          "SKIPPED Test_pum_with_preview_win(): cannot make screendumps",
+          "SKIPPED Test_scrollbar_on_wide_char(): cannot make screendumps",
+          "SKIPPED Test_shortmess(): cannot make screendumps"
+        ],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": true,
+    "messages": "\r\n\r\nFrom test_ins_complete.vim:\r\nExecuted Test_CompleteDoneDict()                   in   0.080000 seconds\r\nExecuted Test_CompleteDoneDictNoUserData()         in   0.080000 seconds\r\nExecuted Test_CompleteDoneList()                   in   0.060000 seconds\r\nExecuted Test_CompleteDoneNone()                   in   0.220000 seconds\r\nExecuted Test_CompleteDone_modify()                in   0.030000 seconds\r\nExecuted Test_CompleteDone_undo()                  in   0.080000 seconds\r\nExecuted Test_CompleteDone_vevent_keys()           in  16.390000 seconds\r\nExecuted Test_autocomplete_completeopt_preinsert() in   0.920000 seconds\r\nExecuted Test_autocomplete_longest()               in   2.890000 seconds\r\nExecuted Test_autocomplete_preinsert_null_leader() in   0.070000 seconds\r\nExecuted Test_autocomplete_timer()                 in   2.970000 seconds\r\nExecuted Test_autocomplete_trigger()               in   4.740000 seconds\r\nExecuted Test_autocomplete_with_auto_format()      in   0.200000 seconds\r\n    Skipped\r\nExecuted Test_autocompletedelay()                  in   0.050000 seconds\r\nExecuted Test_autocompletedelay_ctrl_g_U()         in   3.130000 seconds\r\nExecuted Test_autocompletedelay_ctrl_k()           in   3.140000 seconds\r\n    Skipped\r\nExecuted Test_autocompletedelay_longest_preinsert() in   0.080000 seconds\r\nExecuted Test_autocompletedelay_no_record()        in   0.710000 seconds\r\nExecuted Test_call_complete_while_filtering()      in   0.090000 seconds\r\nExecuted Test_cfc_with_longest()                   in   1.030000 seconds\r\nExecuted Test_compl_feedkeys()                     in   0.060000 seconds\r\nExecuted Test_complete_across_line()               in   0.070000 seconds\r\nExecuted Test_complete_add_onechar()               in   0.190000 seconds\r\nExecuted Test_complete_append_selected_match_default() in   0.160000 seconds\r\nExecuted Test_complete_asked_for_during_delay()    in   0.080000 seconds\r\nExecuted Test_complete_backwards_default()         in   0.090000 seconds\r\n    Skipped\r\nExecuted Test_complete_changed_complete_info()     in   0.030000 seconds\r\nExecuted Test_complete_check_mapped_typed_key()    in   0.060000 seconds\r\nExecuted Test_complete_cmdline()                   in   0.220000 seconds\r\nExecuted Test_complete_cpt_func_changes_complete() in   0.070000 seconds\r\nExecuted Test_complete_cpt_func_setglobal()        in   0.140000 seconds\r\nExecuted Test_complete_erase_firstmatch()          in   0.090000 seconds\r\nExecuted Test_complete_from_unlistedbuf()          in   0.110000 seconds\r\nExecuted Test_complete_from_unloadedbuf()          in   0.090000 seconds\r\nExecuted Test_complete_func_error()                in   0.060000 seconds\r\nExecuted Test_complete_func_startcol_redo()        in   0.050000 seconds\r\nExecuted Test_complete_fuzzy_collect()             in   2.250000 seconds\r\nExecuted Test_complete_fuzzy_collect_multiwin()    in   0.070000 seconds\r\nExecuted Test_complete_fuzzy_keep_order_as_leader_changes() in   0.090000 seconds\r\nExecuted Test_complete_fuzzy_match_tie()           in   0.210000 seconds\r\nExecuted Test_complete_fuzzy_omnifunc_backspace()  in   0.080000 seconds\r\nExecuted Test_complete_fuzzy_resort()              in   0.140000 seconds\r\nExecuted Test_complete_fuzzy_wholeline_no_hang()   in   0.060000 seconds\r\n    Skipped\r\nExecuted Test_complete_included_file_name()        in   0.050000 seconds\r\nExecuted Test_complete_info_auto()                 in   0.090000 seconds\r\nExecuted Test_complete_info_completed()            in   0.120000 seconds\r\nExecuted Test_complete_info_hlgroup()              in   0.080000 seconds\r\nExecuted Test_complete_info_index()                in   0.830000 seconds\r\nExecuted Test_complete_info_matches()              in   0.110000 seconds\r\nExecuted Test_complete_info_selected()             in   0.180000 seconds\r\nExecuted Test_complete_info_user_defined_fn()      in   3.950000 seconds\r\nExecuted Test_complete_item_refresh_always()       in   0.400000 seconds\r\nExecuted Test_complete_items()                     in   0.170000 seconds\r\nExecuted Test_complete_joinspaces()                in   0.090000 seconds\r\nExecuted Test_complete_local_expansion()           in   1.220000 seconds\r\nExecuted Test_complete_long_word()                 in   1.840000 seconds\r\nExecuted Test_complete_longest_match()             in   0.140000 seconds\r\nExecuted Test_complete_match_count()               in   1.320000 seconds\r\nExecuted Test_complete_mbyte_char_add()            in   0.050000 seconds\r\nExecuted Test_complete_multiline_marks()           in   0.210000 seconds\r\nExecuted Test_complete_opt_fuzzy()                 in   1.460000 seconds\r\nExecuted Test_complete_overrun()                   in   0.060000 seconds\r\nExecuted Test_complete_reginsert()                 in   0.120000 seconds\r\nExecuted Test_complete_smartindent()               in   0.110000 seconds\r\nExecuted Test_complete_special_chars()             in   0.060000 seconds\r\nExecuted Test_complete_spell()                     in  14.580000 seconds\r\nExecuted Test_complete_stop()                      in   0.180000 seconds\r\nExecuted Test_complete_stopinsert_startinsert()    in   0.030000 seconds\r\nExecuted Test_complete_undo()                      in   0.100000 seconds\r\nExecuted Test_complete_unloaded_buf_refresh_always() in   0.190000 seconds\r\n    Skipped\r\nExecuted Test_complete_unreadable_thesaurus_file() in   0.040000 seconds\r\nExecuted Test_complete_wholeline()                 in   0.190000 seconds\r\nExecuted Test_complete_wholeline_unlistedbuf()     in   0.080000 seconds\r\nExecuted Test_complete_wholeline_unloadedbuf()     in   0.090000 seconds\r\nExecuted Test_complete_with_cindent()              in   0.090000 seconds\r\nExecuted Test_complete_with_longest()              in   0.070000 seconds\r\nExecuted Test_complete_with_multiple_function_sources() in   0.160000 seconds\r\nExecuted Test_complete_wrapscan()                  in   0.100000 seconds\r\nExecuted Test_completefunc_args()                  in   0.070000 seconds\r\nExecuted Test_completefunc_callback()              in   2.910000 seconds\r\nExecuted Test_completefunc_error()                 in   0.230000 seconds\r\nExecuted Test_completefunc_first_call_complete_add() in   0.040000 seconds\r\nExecuted Test_completefunc_info()                  in   0.140000 seconds\r\nExecuted Test_completefunc_invalid_data()          in   0.060000 seconds\r\nExecuted Test_completefunc_leader()                in   0.090000 seconds\r\n    Skipped\r\nExecuted Test_completefuzzycollect_with_completeslash() in   0.030000 seconds\r\nExecuted Test_completeopt_buffer_local()           in   0.310000 seconds\r\nExecuted Test_completeopt_preinsert()              in   0.870000 seconds\r\n    Skipped\r\nExecuted Test_completetimeout_autocompletetimeout() in   0.050000 seconds\r\nExecuted Test_completion_restart()                 in   0.080000 seconds\r\nExecuted Test_completion_with_mapped_ctrl_r()      in   0.070000 seconds\r\nExecuted Test_cpt_func_callback()                  in   0.600000 seconds\r\nExecuted Test_cpt_func_refresh_always_fail()       in   0.470000 seconds\r\nExecuted Test_cpt_multi_func_refresh_always()      in   0.480000 seconds\r\nExecuted Test_cpt_select_item_refresh_always()     in   0.470000 seconds\r\n    Skipped\r\nExecuted Test_fuzzy_filenames_compl_autocompl()    in   0.040000 seconds\r\n    Skipped\r\nExecuted Test_fuzzy_select_item_when_acl()         in   0.040000 seconds\r\nExecuted Test_helptags_autocomplete_timeout()      in   0.900000 seconds\r\nExecuted Test_infercase_very_long_line()           in   1.530000 seconds\r\nExecuted Test_ins_compl_tag_sft()                  in   0.100000 seconds\r\nExecuted Test_ins_complete()                       in   1.730000 seconds\r\nExecuted Test_ins_complete_add()                   in   0.080000 seconds\r\nExecuted Test_ins_complete_dedup()                 in   0.230000 seconds\r\nExecuted Test_ins_complete_end_of_line()           in   0.090000 seconds\r\nExecuted Test_ins_complete_files_in_path()         in   0.300000 seconds\r\nExecuted Test_ins_complete_invalid_byte()          in   0.030000 seconds\r\n    Skipped\r\nExecuted Test_ins_complete_popup_position()        in   0.050000 seconds\r\n    Skipped\r\nExecuted Test_ins_completeslash()                  in   0.050000 seconds\r\nExecuted Test_ins_register_preinsert_autocomplete() in   0.110000 seconds\r\n    Skipped\r\nExecuted Test_issue_7021()                         in   0.030000 seconds\r\nExecuted Test_longest_preinsert_accept()           in   0.090000 seconds\r\nExecuted Test_mapped_ctrl_n_during_complete_function() in   0.090000 seconds\r\nExecuted Test_mouse_scroll_move_during_completion() in   0.230000 seconds\r\nExecuted Test_nearest_cpt_option()                 in   0.610000 seconds\r\nExecuted Test_no_mapping_for_ctrl_x_key()          in   0.100000 seconds\r\nExecuted Test_nonkeyword_trigger()                 in   0.770000 seconds\r\nExecuted Test_omni_autoload()                      in   0.060000 seconds\r\nExecuted Test_omni_dash()                          in   0.080000 seconds\r\nExecuted Test_omni_start_invalid_col()             in   0.040000 seconds\r\nExecuted Test_omni_throw()                         in   0.040000 seconds\r\nExecuted Test_omnifunc_callback()                  in   2.690000 seconds\r\n    Skipped\r\nExecuted Test_pum_position_with_concealed_match()  in   0.030000 seconds\r\n    Skipped\r\nExecuted Test_pum_position_with_concealed_rl()     in   0.050000 seconds\r\n    Skipped\r\nExecuted Test_pum_position_with_concealed_text()   in   0.050000 seconds\r\n    Skipped\r\nExecuted Test_pum_position_with_concealed_wrap()   in   0.030000 seconds\r\n    Skipped\r\nExecuted Test_pum_statusline_ruler()               in   0.040000 seconds\r\n    Skipped\r\nExecuted Test_pum_stopped_by_timer()               in   0.070000 seconds\r\n    Skipped\r\nExecuted Test_pum_with_folds_two_tabs()            in   0.030000 seconds\r\n    Skipped\r\nExecuted Test_pum_with_preview_win()               in   0.050000 seconds\r\nExecuted Test_recursive_complete_func()            in   0.080000 seconds\r\nExecuted Test_refresh_always_with_fuzzy()          in   0.070000 seconds\r\nExecuted Test_register_completion()                in   0.380000 seconds\r\nExecuted Test_scriptlocal_autoload_func()          in   0.080000 seconds\r\nExecuted Test_scroll_info_window()                 in   0.670000 seconds\r\n    Skipped\r\nExecuted Test_scrollbar_on_wide_char()             in   0.050000 seconds\r\n    Skipped\r\nExecuted Test_shortmess()                          in   0.050000 seconds\r\nExecuted Test_smartcase_longest()                  in   0.290000 seconds\r\nExecuted Test_smartcase_normal_mode()              in   1.710000 seconds\r\nExecuted Test_tagfunc_calls_complete()             in   0.090000 seconds\r\nExecuted Test_tagfunc_wipes_out_buffer()           in   0.060000 seconds\r\nExecuted Test_thesaurusfunc_callback()             in   2.580000 seconds\r\nExecuted Test_z1_complete_no_history()             in   0.090000 seconds\r\nExecuted 142 tests                       in 107.050000 seconds\r\nSKIPPED Test_autocompletedelay(): cannot make screendumps\r\nSKIPPED Test_autocompletedelay_longest_preinsert(): cannot make screendumps\r\nSKIPPED Test_complete_changed_complete_info(): cannot run Vim in a terminal window\r\nSKIPPED Test_complete_included_file_name(): cannot run Vim in a terminal window\r\nSKIPPED Test_complete_unreadable_thesaurus_file(): only works on Unix\r\nSKIPPED Test_completefuzzycollect_with_completeslash(): only works on MS-Windows\r\nSKIPPED Test_completetimeout_autocompletetimeout(): 200000 completion lines exceed the 12 MiB Human68k address space; bounded equivalent also runs\r\nSKIPPED Test_fuzzy_filenames_compl_autocompl(): cannot make screendumps\r\nSKIPPED Test_fuzzy_select_item_when_acl(): cannot make screendumps\r\nSKIPPED Test_ins_complete_popup_position(): cannot make screendumps\r\nSKIPPED Test_ins_completeslash(): only works on MS-Windows\r\nSKIPPED Test_issue_7021(): only works on MS-Windows\r\nSKIPPED Test_pum_position_with_concealed_match(): cannot make screendumps\r\nSKIPPED Test_pum_position_with_concealed_rl(): cannot make screendumps\r\nSKIPPED Test_pum_position_with_concealed_text(): cannot make screendumps\r\nSKIPPED Test_pum_position_with_concealed_wrap(): cannot make screendumps\r\nSKIPPED Test_pum_statusline_ruler(): cannot make screendumps\r\nSKIPPED Test_pum_stopped_by_timer(): cannot make screendumps\r\nSKIPPED Test_pum_with_folds_two_tabs(): cannot make screendumps\r\nSKIPPED Test_pum_with_preview_win(): cannot make screendumps\r\nSKIPPED Test_scrollbar_on_wide_char(): cannot make screendumps\r\nSKIPPED Test_shortmess(): cannot make screendumps\r\n"
+  },
+  {
+    "file": "test_ins_complete.vim",
+    "attempt": 2,
+    "exit_code": 0,
+    "elapsed": 18.232,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_omni_dash()",
+          "Test_complete_add_onechar()",
+          "Test_mapped_ctrl_n_during_complete_function()",
+          "Test_complete_from_unlistedbuf()",
+          "Test_scriptlocal_autoload_func()",
+          "Test_issue_7021()",
+          "Test_ins_complete_invalid_byte()",
+          "Test_cpt_func_callback()",
+          "Test_complete_multiline_marks()",
+          "Test_fuzzy_select_item_when_acl()",
+          "Test_pum_with_folds_two_tabs()",
+          "Test_completefunc_first_call_complete_add()",
+          "Test_complete_func_startcol_redo()",
+          "Test_ins_complete_dedup()",
+          "Test_ins_completeslash()",
+          "Test_pum_position_with_concealed_match()",
+          "Test_omnifunc_callback()",
+          "Test_complete_cpt_func_setglobal()",
+          "Test_CompleteDoneDictNoUserData()",
+          "Test_complete_unloaded_buf_refresh_always()",
+          "Test_complete_with_longest()",
+          "Test_complete_info_completed()",
+          "Test_complete_wholeline()",
+          "Test_compl_feedkeys()",
+          "Test_autocompletedelay()",
+          "Test_recursive_complete_func()",
+          "Test_CompleteDone_vevent_keys()",
+          "Test_autocomplete_longest()",
+          "Test_completeopt_buffer_local()",
+          "Test_longest_preinsert_accept()",
+          "Test_complete_overrun()",
+          "Test_omni_throw()",
+          "Test_complete_across_line()",
+          "Test_complete_fuzzy_match_tie()",
+          "Test_complete_item_refresh_always()",
+          "Test_complete_info_user_defined_fn()",
+          "Test_complete_info_auto()",
+          "Test_no_mapping_for_ctrl_x_key()",
+          "Test_nonkeyword_trigger()",
+          "Test_complete_cmdline()",
+          "Test_completefunc_callback()",
+          "Test_complete_included_file_name()",
+          "Test_complete_special_chars()",
+          "Test_complete_with_multiple_function_sources()",
+          "Test_complete_unreadable_thesaurus_file()",
+          "Test_complete_check_mapped_typed_key()",
+          "Test_call_complete_while_filtering()",
+          "Test_complete_fuzzy_resort()",
+          "Test_completeopt_preinsert()",
+          "Test_complete_fuzzy_collect()",
+          "Test_refresh_always_with_fuzzy()",
+          "Test_register_completion()",
+          "Test_complete_local_expansion()",
+          "Test_completefunc_invalid_data()",
+          "Test_complete_wholeline_unlistedbuf()",
+          "Test_complete_fuzzy_keep_order_as_leader_changes()",
+          "Test_completetimeout_autocompletetimeout()",
+          "Test_complete_undo()",
+          "Test_complete_fuzzy_wholeline_no_hang()",
+          "Test_autocompletedelay_longest_preinsert()",
+          "Test_thesaurusfunc_callback()",
+          "Test_ins_register_preinsert_autocomplete()",
+          "Test_complete_changed_complete_info()",
+          "Test_complete_with_cindent()",
+          "Test_complete_fuzzy_collect_multiwin()",
+          "Test_ins_complete_add()",
+          "Test_fuzzy_filenames_compl_autocompl()",
+          "Test_complete_asked_for_during_delay()",
+          "Test_cpt_func_refresh_always_fail()",
+          "Test_x68_completion_timeout_bounded()",
+          "Test_pum_stopped_by_timer()",
+          "Test_complete_opt_fuzzy()",
+          "Test_complete_joinspaces()",
+          "Test_CompleteDoneList()",
+          "Test_scroll_info_window()",
+          "Test_complete_cpt_func_changes_complete()",
+          "Test_complete_func_error()",
+          "Test_complete_mbyte_char_add()",
+          "Test_autocomplete_completeopt_preinsert()",
+          "Test_shortmess()",
+          "Test_ins_complete_files_in_path()",
+          "Test_autocompletedelay_ctrl_k()",
+          "Test_CompleteDoneNone()",
+          "Test_completefunc_args()",
+          "Test_complete_wholeline_unloadedbuf()",
+          "Test_completion_with_mapped_ctrl_r()",
+          "Test_pum_position_with_concealed_rl()",
+          "Test_omni_start_invalid_col()",
+          "Test_cpt_multi_func_refresh_always()",
+          "Test_completefunc_leader()",
+          "Test_smartcase_normal_mode()",
+          "Test_tagfunc_wipes_out_buffer()",
+          "Test_ins_complete()",
+          "Test_helptags_autocomplete_timeout()",
+          "Test_complete_info_hlgroup()",
+          "Test_ins_complete_end_of_line()",
+          "Test_pum_position_with_concealed_wrap()",
+          "Test_cfc_with_longest()",
+          "Test_complete_wrapscan()",
+          "Test_z1_complete_no_history()",
+          "Test_CompleteDone_modify()",
+          "Test_scrollbar_on_wide_char()",
+          "Test_CompleteDoneDict()",
+          "Test_autocompletedelay_ctrl_g_U()",
+          "Test_complete_info_index()",
+          "Test_complete_backwards_default()",
+          "Test_complete_append_selected_match_default()",
+          "Test_complete_info_matches()",
+          "Test_complete_items()",
+          "Test_smartcase_longest()",
+          "Test_complete_match_count()",
+          "Test_ins_compl_tag_sft()",
+          "Test_completion_restart()",
+          "Test_cpt_select_item_refresh_always()",
+          "Test_infercase_very_long_line()",
+          "Test_pum_statusline_ruler()",
+          "Test_complete_reginsert()",
+          "Test_completefunc_error()",
+          "Test_complete_smartindent()",
+          "Test_mouse_scroll_move_during_completion()",
+          "Test_autocompletedelay_no_record()",
+          "Test_complete_longest_match()",
+          "Test_CompleteDone_undo()",
+          "Test_autocomplete_with_auto_format()",
+          "Test_pum_with_preview_win()",
+          "Test_completefunc_info()",
+          "Test_complete_long_word()",
+          "Test_complete_spell()",
+          "Test_complete_fuzzy_omnifunc_backspace()",
+          "Test_complete_stop()",
+          "Test_tagfunc_calls_complete()",
+          "Test_autocomplete_preinsert_null_leader()",
+          "Test_complete_from_unloadedbuf()",
+          "Test_nearest_cpt_option()",
+          "Test_autocomplete_trigger()",
+          "Test_complete_info_selected()",
+          "Test_complete_stopinsert_startinsert()",
+          "Test_autocomplete_timer()",
+          "Test_ins_complete_popup_position()",
+          "Test_pum_position_with_concealed_text()",
+          "Test_completefuzzycollect_with_completeslash()",
+          "Test_complete_erase_firstmatch()",
+          "Test_omni_autoload()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "columns": 80,
+        "test": "Test_x68_completion_timeout_bounded()",
+        "regexpengine": 0,
+        "winheight": 1,
+        "winminheight": 1,
+        "event": "begin",
+        "lines": 24,
+        "scrolloff": 0,
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_x68_completion_timeout_bounded()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 1,
+        "skipped": [],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": true,
+    "messages": "\r\n\r\nFrom test_ins_complete.vim:\r\nExecuted Test_x68_completion_timeout_bounded()     in  13.580000 seconds\r\nExecuted 1 test                          in  17.540000 seconds\r\n"
+  }
+]

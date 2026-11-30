@@ -1,0 +1,624 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_netrw_parse_regular_usernames()",
+      "Test_netrw_a_empty_buffer_fastpath_wipe()",
+      "Test_netrw_FileUrlEdit_pipe_injection()",
+      "Test_netrw_open_no_dir_arg()",
+      "Test_netrw_forward_slashes()",
+      "Test_netrw_mkdir_powershell()",
+      "Test_netrw_dircopy_rename_default()",
+      "Test_netrw_parse_ssh_config_entries()",
+      "Test_netrw_RFC2396()",
+      "Test_netrw_mkdir_default()",
+      "Test_netrw_unmark_all()",
+      "Test_netrw_dircopy_default()",
+      "Test_netrw_NetrwMaps_CR_dirname()",
+      "Test_netrw_dircopy_pwsh()",
+      "Test_netrw_bookmark_marked_file()",
+      "Test_netrw_tempfile_suffix_injection()",
+      "Test_netrw_injection()",
+      "Test_netrw_markings_match_pattern_rebuild()",
+      "Test_netrw_filecopy_pwsh()",
+      "Test_netrw_filemove_powershell()",
+      "Test_netrw_check_UNC_paths()",
+      "Test_netrw_Home_tilde()",
+      "Test_netrw_hostname()",
+      "Test_netrw_filecopy_powershell()",
+      "Test_netrw_obtain_local()",
+      "Test_netrw_dircopy_rename_powershell()",
+      "Test_netrw_filemove_pwsh()",
+      "Test_netrw_bookmark_goto_delete_prompt()",
+      "Test_netrw_dircopy_rename_pwsh()",
+      "Test_netrw_mf_command_injection()",
+      "Test_netrw_home_setting()",
+      "Test_netrw_local_rm_injection()",
+      "Test_netrw_dircopy_powershell()",
+      "Test_netrw_mkdir_pwsh()",
+      "Test_netrw_obtain_reject_evil_hostname()",
+      "Test_netrw_lcd_failure()",
+      "Test_netrw_filemove_default()",
+      "Test_netrw_reject_evil_hostname()",
+      "Test_netrw_filecopy_default()",
+      "Test_netrw_parse_special_char_user()",
+      "Test_netrw_parse_remote_simple()",
+      "Test_netrw_open_backslash_file()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_netrw_FileUrlEdit_pipe_injection()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_netrw_FileUrlEdit_pipe_injection(): only works on Unix",
+    "test": "Test_netrw_FileUrlEdit_pipe_injection()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_Home_tilde()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_netrw_Home_tilde()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_NetrwMaps_CR_dirname()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_netrw_NetrwMaps_CR_dirname(): Human68k forbids CR and colon inside a filename; the attack directory required by this test cannot be created",
+    "test": "Test_netrw_NetrwMaps_CR_dirname()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_RFC2396()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_netrw_RFC2396()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_a_empty_buffer_fastpath_wipe()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_netrw_a_empty_buffer_fastpath_wipe()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_bookmark_goto_delete_prompt()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_netrw_bookmark_goto_delete_prompt()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_bookmark_marked_file()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_netrw_bookmark_marked_file()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_check_UNC_paths()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_netrw_check_UNC_paths(): only works on MS-Windows",
+    "test": "Test_netrw_check_UNC_paths()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_dircopy_default()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_netrw_dircopy_default()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_dircopy_powershell()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_netrw_dircopy_powershell(): powershell desktop is missing",
+    "test": "Test_netrw_dircopy_powershell()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_dircopy_pwsh()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_netrw_dircopy_pwsh(): powershell core is missing",
+    "test": "Test_netrw_dircopy_pwsh()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_dircopy_rename_default()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_netrw_dircopy_rename_default()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_dircopy_rename_powershell()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_netrw_dircopy_rename_powershell(): powershell desktop is missing",
+    "test": "Test_netrw_dircopy_rename_powershell()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_dircopy_rename_pwsh()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_netrw_dircopy_rename_pwsh(): powershell core is missing",
+    "test": "Test_netrw_dircopy_rename_pwsh()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_filecopy_default()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_netrw_filecopy_default()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_filecopy_powershell()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_netrw_filecopy_powershell(): powershell desktop is missing",
+    "test": "Test_netrw_filecopy_powershell()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_filecopy_pwsh()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_netrw_filecopy_pwsh(): powershell core is missing",
+    "test": "Test_netrw_filecopy_pwsh()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_filemove_default()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_netrw_filemove_default()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_filemove_powershell()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_netrw_filemove_powershell(): powershell desktop is missing",
+    "test": "Test_netrw_filemove_powershell()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_filemove_pwsh()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_netrw_filemove_pwsh(): powershell core is missing",
+    "test": "Test_netrw_filemove_pwsh()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_forward_slashes()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_netrw_forward_slashes()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_home_setting()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_netrw_home_setting()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_hostname()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_netrw_hostname()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_injection()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_netrw_injection()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_lcd_failure()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_netrw_lcd_failure(): only works on Unix",
+    "test": "Test_netrw_lcd_failure()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_local_rm_injection()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_netrw_local_rm_injection(): only works on Unix",
+    "test": "Test_netrw_local_rm_injection()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_markings_match_pattern_rebuild()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_netrw_markings_match_pattern_rebuild()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_mf_command_injection()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_netrw_mf_command_injection(): only works on Unix",
+    "test": "Test_netrw_mf_command_injection()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_mkdir_default()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_netrw_mkdir_default()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_mkdir_powershell()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_netrw_mkdir_powershell(): powershell desktop is missing",
+    "test": "Test_netrw_mkdir_powershell()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_mkdir_pwsh()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_netrw_mkdir_pwsh(): powershell core is missing",
+    "test": "Test_netrw_mkdir_pwsh()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_obtain_local()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_netrw_obtain_local()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_obtain_reject_evil_hostname()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_netrw_obtain_reject_evil_hostname()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_open_backslash_file()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_netrw_open_backslash_file(): only works on Unix",
+    "test": "Test_netrw_open_backslash_file()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_open_no_dir_arg()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_netrw_open_no_dir_arg()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_parse_regular_usernames()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_netrw_parse_regular_usernames()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_parse_remote_simple()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_netrw_parse_remote_simple()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_parse_special_char_user()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_netrw_parse_special_char_user()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_parse_ssh_config_entries()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_netrw_parse_ssh_config_entries()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_reject_evil_hostname()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_netrw_reject_evil_hostname()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_tempfile_suffix_injection()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "SKIPPED Test_netrw_tempfile_suffix_injection(): only works on Unix",
+    "test": "Test_netrw_tempfile_suffix_injection()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_netrw_unmark_all()",
+    "regexpengine": 0,
+    "event": "begin",
+    "encoding": "utf-8"
+  },
+  {
+    "reason": "",
+    "test": "Test_netrw_unmark_all()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 0,
+    "pending_errors": [],
+    "done": 42,
+    "skipped": [
+      "SKIPPED Test_netrw_FileUrlEdit_pipe_injection(): only works on Unix",
+      "SKIPPED Test_netrw_NetrwMaps_CR_dirname(): Human68k forbids CR and colon inside a filename; the attack directory required by this test cannot be created",
+      "SKIPPED Test_netrw_check_UNC_paths(): only works on MS-Windows",
+      "SKIPPED Test_netrw_dircopy_powershell(): powershell desktop is missing",
+      "SKIPPED Test_netrw_dircopy_pwsh(): powershell core is missing",
+      "SKIPPED Test_netrw_dircopy_rename_powershell(): powershell desktop is missing",
+      "SKIPPED Test_netrw_dircopy_rename_pwsh(): powershell core is missing",
+      "SKIPPED Test_netrw_filecopy_powershell(): powershell desktop is missing",
+      "SKIPPED Test_netrw_filecopy_pwsh(): powershell core is missing",
+      "SKIPPED Test_netrw_filemove_powershell(): powershell desktop is missing",
+      "SKIPPED Test_netrw_filemove_pwsh(): powershell core is missing",
+      "SKIPPED Test_netrw_lcd_failure(): only works on Unix",
+      "SKIPPED Test_netrw_local_rm_injection(): only works on Unix",
+      "SKIPPED Test_netrw_mf_command_injection(): only works on Unix",
+      "SKIPPED Test_netrw_mkdir_powershell(): powershell desktop is missing",
+      "SKIPPED Test_netrw_mkdir_pwsh(): powershell core is missing",
+      "SKIPPED Test_netrw_open_backslash_file(): only works on Unix",
+      "SKIPPED Test_netrw_tempfile_suffix_injection(): only works on Unix"
+    ],
+    "errors": [],
+    "event": "finish"
+  }
+]

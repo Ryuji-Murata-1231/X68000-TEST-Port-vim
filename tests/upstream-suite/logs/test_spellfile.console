@@ -1,0 +1,355 @@
+[0m[H[2J[>5l[24;1H"test_spellfile.vim" [unix] 1429L, 49682B32:23 Executing Test_NOBREAK()
+
+Reading affix file XtestNOBREAK.aff...
+Reading dictionary file XtestNOBREAK.dic...
+line      2, word      0 - oneCompressing word tree...[24;26H[K[24;1H
+Compressed case-folded: 6 of 24 nodes; 18 (75%) remaining
+Writing spell file XtestNOBREAK-utf8.spl...
+Done!
+Estimated runtime memory use: 90 bytes32:24 Executing Test_aff_file_format_error()
+
+Reading affix file Xtest.aff...
+Reading dictionary file Xtest.dic...
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_aff_file_format_error:[0m
+[33mline    8:[0m
+[1m[37m[41mE760: No word count in Xtest.dic[0m
+Compressing word tree...
+Writing spell file Xtest.spl...
+Done!
+Estimated runtime memory use: 0 bytesReading affix file Xtest.aff...[24;33H[K[24;1H
+Reading dictionary file Xtest.dic...
+line      2, word      0 - workCompressing word tree...[24;26H[K[24;1H
+Compressed case-folded: 0 of 10 nodes; 10 (100%) remaining
+Writing spell file Xtest.spl...
+Done!
+Estimated runtime memory use: 50 bytes
+Reading back spell file...
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_aff_file_format_error[160]..Xtest.spl:[0m
+[1m[37m[41mE759: Format error in spell file[0mReading affix file Xtest.aff...[24;32H[K[24;1H
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_aff_file_format_error:[0m
+[33mline  187:[0m
+[1m[37m[41mE761: Format error in affix file FOL, LOW or UPP[0m
+Reading dictionary file Xtest.dic...
+line      2, word      0 - workCompressing word tree...[24;26H[K[24;1H
+Compressed case-folded: 0 of 10 nodes; 10 (100%) remaining
+Writing spell file Xtest.spl...
+Done!
+Estimated runtime memory use: 50 bytes
+Reading affix file Xtest.aff...
+[33mline  194:[0m
+[1m[37m[41mE762: Character in FOL, LOW or UPP is out of range[0m
+Reading dictionary file Xtest.dic...
+line      2, word      0 - workCompressing word tree...[24;26H[K[24;1H
+Compressed case-folded: 0 of 10 nodes; 10 (100%) remaining
+Writing spell file Xtest.spl...
+Done!
+Estimated runtime memory use: 50 bytes
+Reading affix file Xtest.aff...
+[33mline  201:[0m
+[1m[37m[41mE762: Character in FOL, LOW or UPP is out of range[0m
+Reading dictionary file Xtest.dic...
+line      2, word      0 - workCompressing word tree...[24;26H[K[24;1H
+Compressed case-folded: 0 of 10 nodes; 10 (100%) remaining
+Writing spell file Xtest.spl...
+Done!
+Estimated runtime memory use: 50 bytes
+Reading affix file Xtest.aff...
+[33mline  208:[0m
+[1m[37m[41mE761: Format error in affix file FOL, LOW or UPP[0m
+Reading dictionary file Xtest.dic...
+line      2, word      0 - workCompressing word tree...[24;26H[K[24;1H
+Compressed case-folded: 0 of 10 nodes; 10 (100%) remaining
+Writing spell file Xtest.spl...
+Done!
+Estimated runtime memory use: 50 bytes32:25 Executing Test_init_spellfile()
+32:25 Executing Test_mkspell()
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_mkspell:[0m
+[33mline    1:[0m
+[1m[37m[41mE751: Output file name must not have region name[0m
+[33mline    2:[0m
+[1m[37m[41mE484: Can't open file abc[0m
+[33mline    3:[0m
+[1m[37m[41mE754: Only up to 8 regions supported[0m
+Reading affix file Xtest.aff...
+[33mline    7:[0m
+[1m[37m[41mE484: Can't open file Xtest.dic[0m
+[33mline   12:[0m
+[1m[37m[41mE13: File exists (add ! to override)[0m
+[33mline   17:[0m
+[1m[37m[41mE17: "Xtest.spl" is a directory[0m
+Reading word file Xtest.dic...
+Compressing word tree...
+Writing spell file DOES_NOT_EXIT/Xtest.spl...
+[33mline   23:[0m
+[1m[37m[41mE484: Can't open file DOES_NOT_EXIT/Xtest.spl[0m
+Done!
+Estimated runtime memory use: 0 bytes
+[33mline   27:[0m
+[1m[37m[41mE755: Invalid region in abc_xyz32:25 Executing Test_mkspell_empty_dic()
+[0m
+Reading affix file XtestEmpty.aff...
+Both SAL and SOFO lines in XtestEmpty.aff
+Reading dictionary file XtestEmpty.dic...
+Compressing word tree...
+Writing spell file XtestEmpty.spl...
+Done!
+Estimated runtime memory use: 0 bytes
+Reading back spell file...
+Performing soundfolding...32:25 Executing Test_mkspell_no_affixlist_overflow()
+
+Reading affix file Xaffbof.aff...
+Reading dictionary file Xaffbof.dic...
+line      2, word      0 - word[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_mkspell_no_affixlist_overflow:[0m
+[33mline   10:[0m
+[1m[37m[41mE1578: Too many postponed prefixes and/or compound flags32:25 Executing Test_mkspell_no_buffer_overflow()
+[0m
+Reading affix file Xbof.aff...
+Reading dictionary file Xbof.dic...
+line      2, word      0 - wordCompressing word tree...[24;26H[K[24;1H
+Compressed case-folded: 0 of 10 nodes; 10 (100%) remaining
+Writing spell file Xbof.spl...
+Done!
+Estimated runtime memory use: 50 bytes
+Reading affix file Xbof2.aff...
+Reading dictionary file Xbof2.dic...
+line      2, word      0 - Ã¿[24;30HÃ¿[24;32HÃ[34m<c2>...[0mÃ¿[24;42HÃ¿[24;44HÃ¿[24;46HÃ¿[24;48HÃ¿[24;50HÃ¿[24;52HÃ¿[24;54HÃ¿[24;56HÃ¿[24;58HÃ32:26 Executing Test_mkspell_no_compflag_overflow()
+Reading affix file Xcompbof.aff...[24;35H[K[24;1H
+Reading dictionary file Xcompbof.dic...
+line      2, word      0 - word[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_mkspell_no_compflag_overflow:[0m
+[33mline   13:[0m
+[1m[37m[41mE1578: Too many postponed prefixes and/or compound flags32:26 Executing Test_mkspellmem_opt()
+[0m
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_mkspellmem_opt:[0m
+[33mline    1:[0m
+[1m[37m[41mE474: Invalid argument: mkspellmem=1000[0m
+[33mline    2:[0m
+[1m[37m[41mE474: Invalid argument: mkspellmem=1000,[0m
+[33mline    3:[0m
+[1m[37m[41mE474: Invalid argument: mkspellmem=1000,50[0m
+[33mline    4:[0m
+[1m[37m[41mE474: Invalid argument: mkspellmem=1000,50,[0m
+[33mline    5:[0m
+[1m[37m[41mE474: Invalid argument: mkspellmem=1000,50,10,[0m
+[33mline    6:[0m
+[1m[37m[41mE474: Invalid argument: mkspellmem=1000,50,032:26 Executing Test_soundfold_overflow()
+[0m
+Reading affix file Xtest.aff...
+Reading dictionary file Xtest.dic...
+line      2, word      0 - fooCompressing word tree...[24;26H[K[24;1H
+Compressed case-folded: 0 of 8 nodes; 8 (100%) remaining
+Writing spell file Xtest.latin1.spl...
+Done!
+Estimated runtime memory use: 40 bytes
+Reading back spell file...
+Performing soundfolding...
+Total number of words: 1
+Number of words after soundfolding: 1
+Compressing word tree...
+Writing suggestion file Xtest.latin1.sug...
+Estimated runtime memory use: 1 bytes32:26 Executing Test_spell_add_long_word()
+32:27 Executing Test_spell_add_word()
+
+Word 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+[23;80Ha[24;1Haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+[23;80Ha[24;1Haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+[23;80Ha[24;1Haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+[23;80Ha[24;1Haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+[23;80Ha[24;1Haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+[23;80Ha[24;1Haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+[23;80Ha[24;1Haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+[23;80Ha[24;1Haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+[23;80Ha[24;1Haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+[23;80Ha[24;1Haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+[23;80Ha[24;1Haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+[23;80Ha[24;1Haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_spell_add_word:[0m
+[33mline    2:[0m
+[1m[37m[41mE764: Option 'spellfile' is not set[0m
+[33mline    5:[0m
+[1m[37m[41mE765: 'spellfile' does not have 2 entries[0m"Xtest.utf-8.add" [New][24;24H[K[24;1H
+[33mline    9:[0m
+[1m[37m[41mE139: File is loaded in another buffer32:27 Executing Test_spell_normal()
+[0mWord 'goood' added to ./Xspellfile.add[31msearch hit BOTTOM, continuing at TOP[0m[24;37H[K[24;70H2 [1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_spell_normal:[0m
+[33mline   28:[0m
+[1m[37m[41mE349: No identifier under cursor[0mWord 'goood' added to ./Xspellfile.add32:28 Executing Test_spell_sal_sofo_truncated()
+32:29 Executing Test_spell_sug_tree_count_words_index_overflow()
+32:29 Executing Test_spell_sug_tree_count_words_overflow()
+32:29 Executing Test_spellfile_CHECKCOMPOUNDPATTERN()
+
+Word 'rare' added to ./Xspellfile.add
+Word 'rare' removed from ./Xspellfile.add[24;7H2 goood' added to ./Xspellfile.ad[24;41H[K[24;25HJ:/src0/testdir/v165730/2[24;16Hremoved from J:/src0/testdir/v165730/2[24;7Hgoood' added to J:/src0/testdir/v165730/2[24;48H[K[24;14Hremoved from J:/src0/testdir/v165730/2[24;14Hadded to ./Xspellfile.add[24;39H[K[24;14Hremoved from ./Xspellfile.add[24;7H2 goood' added to ./Xspellfile.add[24;41H[K[24;16Hremoved from ./Xspellfile.add[24;7Hgoood' added to ./Xspellfile2.add[24;40H[K[24;1H
+Word 'raare' added to J:/src0/testdir/v165730/2
+Invalid region nr in J:/src0/testdir/v165730/2 line 4: 0[24;53H[K[24;1H
+Reading affix file Xckcomp.aff...
+Reading dictionary file Xckcomp.dic...
+line      2, word      0 - oneCompressing word tree...[24;26H[K[24;1H
+Compressed case-folded: 8 of 36 nodes; 28 (77%) remaining
+Writing spell file Xckcomp-utf8.spl...
+Done!
+Estimated runtime memory use: 140 bytes32:29 Executing Test_spellfile_CIRCUMFIX()
+
+Reading affix file Xcirc.aff...
+Trailing text in Xcirc.aff line 13: is:COMPARATIVE
+Trailing text in Xcirc.aff line 14: is:SUPERLATIVE
+Trailing text in Xcirc.aff line 15: is:SUPERSUPERLATIVE
+Reading dictionary file Xcirc.dic...
+line      2, word      0 - nagyCompressing word tree...[24;26H[K[24;1H
+Compressed case-folded: 20 of 63 nodes; 43 (68%) remaining
+Writing spell file Xcirc-utf8.spl...
+Done!
+Estimated runtime memory use: 215 bytes32:29 Executing Test_spellfile_COMMON()
+
+Reading affix file XtestCOMMON.aff...
+Reading dictionary file XtestCOMMON.dic...
+line      2, word      0 - andCompressing word tree...[24;26H[K[24;1H
+Compressed case-folded: 12 of 36 nodes; 24 (66%) remaining
+Writing spell file XtestCOMMON-utf8.spl...
+Done!
+Estimated runtime memory use: 140 bytes32:30 Executing Test_spellfile_NOCOMPOUNDSUGS()
+
+Reading affix file Xnocmp.aff...
+Reading dictionary file Xnocmp.dic...
+line      2, word      0 - oneCompressing word tree...[24;26H[K[24;1H
+Compressed case-folded: 8 of 27 nodes; 19 (70%) remaining
+Writing spell file Xnocmp-utf8.spl...
+Done!
+Estimated runtime memory use: 95 bytes
+Reading affix file Xnocmp.aff...
+Reading dictionary file Xnocmp.dic...
+line      2, word      0 - oneCompressing word tree...[24;26H[K[24;1H
+Compressed case-folded: 8 of 27 nodes; 19 (70%) remaining
+Writing spell file Xnocmp-utf8.spl...
+Done!
+Estimated runtime memory use: 95 bytes32:30 Executing Test_spellfile_NOSUGGEST()
+
+Reading affix file Xnosug.aff...
+Reading dictionary file Xnosug.dic...
+line      2, word      0 - fooCompressing word tree...[24;26H[K[24;1H
+Compressed case-folded: 0 of 11 nodes; 11 (100%) remaining
+Writing spell file Xnosug-utf8.spl...
+Done!
+Estimated runtime memory use: 55 bytes32:30 Executing Test_spellfile_SFX_strip()
+
+Reading affix file XtestSFX.aff...
+Reading dictionary file XtestSFX.dic...
+line      2, word      0 - cantareCompressing word tree...[24;26H[K[24;1H
+Compressed case-folded: 49 of 94 nodes; 45 (47%) remaining
+Writing spell file XtestSFX-utf8.spl...
+Done!
+Estimated runtime memory use: 225 bytes32:30 Executing Test_spellfile_allow_at_character()
+32:30 Executing Test_spellfile_format_error()
+
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_spellfile_format_error[9].../Xtest/spell/X[0m
+[23;80H[1m[37m[41mt[24;1Hest.utf-8.spl:[0m
+[1m[37m[41mE757: This does not look like a spell file[0m
+[1m[37m[41mE757: This does not look like a spell file[0m
+[1m[37m[41mE771: Old spell file, needs to be updated[0m
+[1m[37m[41mE772: Spell file is for newer version of Vim[0m
+[1m[37m[41mE758: Truncated spell file[0m
+[1m[37m[41mE758: Truncated spell file[0m
+[1m[37m[41mE770: Unsupported section in spell file[0m
+[1m[37m[41mE758: Truncated spell file[0m
+[1m[37m[41mE759: Format error in spell file[0m
+[1m[37m[41mE758: Truncated spell file[0m
+[1m[37m[41mE759: Format error in spell file[0m
+[1m[37m[41mE758: Truncated spell file[0m
+[1m[37m[41mE759: Format error in spell file[0m
+[1m[37m[41mE759: Format error in spell file[0m
+[1m[37m[41mE758: Truncated spell file[0m
+[1m[37m[41mE758: Truncated spell file[0m
+[1m[37m[41mE759: Format error in spell file[0m
+[1m[37m[41mE759: Format error in spell file[0m
+[1m[37m[41mE758: Truncated spell file[0m
+[1m[37m[41mE758: Truncated spell file[0m
+[1m[37m[41mE758: Truncated spell file[0m
+[1m[37m[41mE758: Truncated spell file[0m
+[1m[37m[41mE759: Format error in spell file[0m
+[1m[37m[41mE758: Truncated spell file[0m
+[1m[37m[41mE758: Truncated spell file[0m
+[1m[37m[41mE759: Format error in spell file[0m
+[1m[37m[41mE759: Format error in spell file[0m
+[1m[37m[41mE759: Format error in spell file[0m
+[1m[37m[41mE759: Format error in spell file[0m
+[1m[37m[41mE759: Format error in spell file[0m
+[1m[37m[41mE759: Format error in spell file[0m
+[1m[37m[41mE759: Format error in spell file[0m
+[1m[37m[41mE758: Truncated spell file[0m
+[1m[37m[41mE758: Truncated spell file[0m
+[1m[37m[41mE758: Truncated spell file[0m
+[1m[37m[41mE759: Format error in spell file[0m
+[1m[37m[41mE783: Duplicate char in MAP entry[0m
+[1m[37m[41mE758: Truncated spell file[0m
+[1m[37m[41mE758: Truncated spell file[0m
+[1m[37m[41mE758: Truncated spell file[0m
+[1m[37m[41mE758: Truncated spell file[0m
+[1m[37m[41mE759: Format error in spell file[0m
+[1m[37m[41mE759: Format error in spell file[0m
+[1m[37m[41mE759: Format error in spell file[0m
+[1m[37m[41mE758: Truncated spell file[0m
+[1m[37m[41mE758: Truncated spell file[0m
+[1m[37m[41mE759: Format error in spell file[0m
+[1m[37m[41mE759: Format error in spell file32:31 Executing Test_spellfile_soundfold_sal_overflow()
+[0m
+Reading affix file Xsal.aff...
+Reading dictionary file Xsal.dic...
+line      2, word      0 - helloCompressing word tree...[24;26H[K[24;1H
+Compressed case-folded: 2 of 23 nodes; 21 (91%) remaining
+Writing spell file Xsal.latin1.spl...
+Done!
+Estimated runtime memory use: 105 bytes
+Reading back spell file...
+Performing soundfolding...
+Total number of words: 2
+Number of words after soundfolding: 2
+Compressing word tree...
+Compressed case-folded: 0 of 2 nodes; 2 (100%) remaining
+Writing suggestion file Xsal.latin1.sug...
+Estimated runtime memory use: 13 bytes32:31 Executing Test_spellfile_truncated_prefcondnr()
+
+Reading affix file Xpfx.aff...
+Reading dictionary file Xpfx.dic...
+line      2, word      0 - appleCompressing word tree...[24;26H[K[24;1H
+Compressed case-folded: 0 of 33 nodes; 33 (100%) remaining
+Compressed prefixes: 0 of 16 nodes; 16 (100%) remaining
+Writing spell file Xpfx.spl...
+Done!
+Estimated runtime memory use: 245 bytes32:32 Executing Test_spellfile_verbose()
+
+Reading affix file XtestVerbose.aff...
+Reading dictionary file XtestVerbose.dic...
+line      2, word      0 - oneCompressing word tree...[24;26H[K[24;1H
+Compressed case-folded: 0 of 8 nodes; 8 (100%) remaining
+Writing spell file XtestVerbose-utf8.spl...
+Done!
+Estimated runtime memory use: 40 bytes32:33 Executing Test_sugfile_format_error()
+
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_sugfile_format_error:[0m
+[33mline   18:[0m
+[1m[37m[41mE778: This does not look like a .sug file: ./Xtest/spell/Xtest.utf-8.sug[0m
+[33mline   27:[0m
+[1m[37m[41mE779: Old .sug file, needs to be updated: ./Xtest/spell/Xtest.utf-8.sug[0m
+[33mline   36:[0m
+[1m[37m[41mE780: .sug file is for newer version of Vim: ./Xtest/spell/Xtest.utf-8.sug[0m
+[33mline   45:[0m
+[1m[37m[41mE781: .sug file doesn't match .spl file: ./Xtest/spell/Xtest.utf-8.sug[0m
+[33mline   54:[0m
+[1m[37m[41mE781: .sug file doesn't match .spl file: ./Xtest/spell/Xtest.utf-8.sug[0m
+[33mline   63:[0m
+[1m[37m[41mE782: Error while reading .sug file: ./Xtest/spell/Xtest.utf-8.sug[0m
+[33mline   72:[0m
+[1m[37m[41mE782: Error while reading .sug file: ./Xtest/spell/Xtest.utf-8.sug[0m
+[33mline   81:[0m
+[1m[37m[41mE782: Error while reading .sug file: ./Xtest/spell/Xtest.utf-8.sug32:33 Executing Test_wordlist_dic()
+[0m[24;53H[K[24;1H"test_spellfile.res" [New][24;27H[K[24;22H[K[24;22H[New] 0L, 0B written
+[34m^[[0m[1mExecuted 29 tests[24;47Hin  11.230000 seconds[34m^[[0m[0m"messages" [New][24;18H[K[24;12H[K[24;12H[New] 33L, 2248B written[>5h[0m

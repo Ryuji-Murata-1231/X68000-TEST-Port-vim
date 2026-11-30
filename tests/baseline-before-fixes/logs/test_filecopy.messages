@@ -1,0 +1,13 @@
+
+
+From test_filecopy.vim:
+Executed Test_copy_dir_to_dir()
+Executed Test_copy_fails()
+Executed Test_copy_file_to_file()
+Executed Test_copy_symbolic_link()
+Executed 4 tests
+1 FAILED:
+Found errors in Test_copy_symbolic_link():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_copy_symbolic_link line 6: Expected True but got 0
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_copy_symbolic_link line 7: Expected 'link' but got ''
+Caught exception in Test_copy_symbolic_link(): Vim(call):E484: Can't open file Xtestlink2 @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_copy_symbolic_link, line 8

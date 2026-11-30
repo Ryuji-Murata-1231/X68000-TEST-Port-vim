@@ -1,0 +1,28 @@
+[0m[H[2J[>5l[31;1H"test_plugin_tohtml.vim" [unix] 70L, 1653B20:39 Executing Test_tohtml_basic()
+"Test_tohtml_basic.c" [unix] 23L, 302B[31;21H.html" [New][31;33H[K[0m[H[2J[2;1H[7mTest_tohtml_basic.c.html                                                                        [0m[3;1H#include <stdio.h>
+#include <stdlib.h>
+
+int isprime(int n)
+{
+  if (n <= 1)
+    return 0;
+
+  for (int i = 2; i <= n / 2; i++)
+    if (n % i == 0)[13;7Hreturn 0;
+
+  return 1;
+}
+
+int main(int argc, char *argv[])
+{
+  int n = 7;
+
+  printf("%d is %s prime\n", n, isprime(n) ? "a" : "not a");
+
+  return 0;
+}
+[1m[34m~                                                                                               [27;1H~                                                                                               [28;1H~                                                                                               [29;1H~                                                                                               [0m[30;1H[1m[7m Processing lines:  |[0m[46m   [0m[1m[7m                                                                |   4 % [>5h[>5l[0m[30;25H[46m   [0m[30;93H[1m[7m8[>5h[>5l[0m[30;28H[46m   [0m[30;92H[1m[7m13[>5h[>5l[0m[30;31H[46m   [0m[30;93H[1m[7m7[>5h[>5l[0m[30;34H[46m   [0m[30;92H[1m[7m21[>5h[>5l[0m[30;37H[46m   [0m[30;93H[1m[7m6[>5h[>5l[0m[30;40H[46m   [0m[30;92H[1m[7m30[>5h[>5l[0m[30;43H[46m   [0m[30;93H[1m[7m4[>5h[>5l[0m[30;46H[46m   [0m[30;93H[1m[7m9[>5h[>5l[0m[30;49H[46m   [0m[30;92H[1m[7m43[>5h[>5l[0m[30;52H[46m   [0m[30;93H[1m[7m7[>5h[>5l[0m[30;55H[46m  [0m[30;92H[1m[7m52[>5h[>5l[0m[30;57H[46m   [0m[30;93H[1m[7m6[>5h[>5l[0m[30;60H[46m   [0m[30;92H[1m[7m60[>5h[>5l[0m[30;63H[46m   [0m[30;93H[1m[7m5[>5h[>5l[0m[30;66H[46m   [0m[30;93H[1m[7m9[>5h[>5l[0m[30;69H[46m   [0m[30;92H[1m[7m73[>5h[>5l[0m[30;72H[46m   [0m[30;93H[1m[7m8[>5h[>5l[0m[30;75H[46m   [0m[30;92H[1m[7m82[>5h[>5l[0m[30;78H[46m   [0m[30;93H[1m[7m6[>5h[>5l[0m[30;81H[46m   [0m[30;92H[1m[7m91[>5h[>5l[0m[30;84H[46m   [0m[30;93H[1m[7m5[>5h[>5l[0m
+"Test_tohtml_basic.c.html"20:40 Executing Test_tohtml_basic_no_css()
+"test.log" [New][31;17H[K[31;12H[K[31;12H[New] 7L, 612B written
+[34m^[[0m[1mExecuted 2 tests[31;47Hin   1.890000 seconds[34m^[[0m[0m
+2 FAILED:"messages" [New][31;12H[K[31;12H[New] 11L, 835B written[>5h[0m

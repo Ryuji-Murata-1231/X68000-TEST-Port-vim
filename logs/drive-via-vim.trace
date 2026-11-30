@@ -1,0 +1,713 @@
+ファンクションコールトレースフラグ=ON
+$00028234 $ff4a: DOS _SETBLOCK memptr=$00028080, len=$004b2aac
+IOCS(82): PC=028248
+IOCS(7F): PC=2B2350
+$002b2610 $ff30: DOS _VERNUM 
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca55e, file=$004ca5b4("$HOME/_vimrc"), atr=$0037
+$002b1ad8 $ff3d: DOS _OPEN nameptr=$004d0d68("$HOME/_vimrc"), mode=$0000
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca57a, file=$004ca5d0("~/.vim/vimrc"), atr=$0037
+$002b1ad8 $ff3d: DOS _OPEN nameptr=$004d1170("~/.vim/vimrc"), mode=$0000
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca57a, file=$004ca5d0("~/.config\vim/vimrc"), atr=$0037
+$002b1ad8 $ff3d: DOS _OPEN nameptr=$004d0a38("~/.config\vim/vimrc"), mode=$0000
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b26c2 $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b26d4 $ff44: DOS _IOCTRL md=$0001(st), fileno=$0000(stdin), dt=$80e1
+$002b2664 $ff33: DOS _BREAKCK flg=$ffff
+$002b2664 $ff33: DOS _BREAKCK flg=$0000
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b202c $ff19: DOS _CURDRV 
+$002b2050 $ff47: DOS _CURDIR drive=$0000(curdrv:), buffer=$004c9c53
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca4fa, file=$004ca550("J:\src18\testdir\portinit.vim"), atr=$0037
+$002b1ad8 $ff3d: DOS _OPEN nameptr=$004d7f18("J:\src18\testdir\portinit.vim"), mode=$0000
+$002b1926 $ff87: DOS _FILEDATE fileno=$0005, datetime=$00000000
+$002b19d8 $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0001
+$002b19ea $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0002
+$002b19fa $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0000
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004d8110, len=$00000400
+$002b2710 $ff4a: DOS _SETBLOCK memptr=$00028080, len=$004b7f80
+$002b202c $ff19: DOS _CURDRV 
+$002b2050 $ff47: DOS _CURDIR drive=$0000(curdrv:), buffer=$004c9ffb
+$002b1f80 $ff0e: DOS _CHGDRV drive=$0009(J:)
+$002b1fa4 $ff3b: DOS _CHDIR nameptr=$004cc1b8("J:/src18/testdir")
+$002b1f80 $ff0e: DOS _CHGDRV drive=$0009(J:)
+$002b1fa4 $ff3b: DOS _CHDIR nameptr=$004d3f05("J:/src18/testdir/XfakeHOME")
+$002b1f80 $ff0e: DOS _CHGDRV drive=$0009(J:)
+$002b1fa4 $ff3b: DOS _CHDIR nameptr=$004cc1b8("J:/src18/testdir")
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004d8110, len=$00000400
+$002b18ae $ff3e: DOS _CLOSE fileno=$0005
+$002b213a $ff4e: DOS _FILES buffer=$003c9d28, file=$003c9bc0("J:/runtime/pack//*.*"), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b2644 $ff0b: DOS _KEYSNS 
+$002b213a $ff4e: DOS _FILES buffer=$003c9ece, file=$003c9d66("J:/runtime/pack/dist/start//*.*"), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b2644 $ff0b: DOS _KEYSNS 
+$002b213a $ff4e: DOS _FILES buffer=$003c9d28, file=$003c9bc0("J:/runtime/plugin//*.*"), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca26a, file=$004ca2c0("J:/runtime/plugin/getscriptPlugi..."), atr=$0037
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca1fa, file=$004ca250("J:/runtime/plugin/getscriptPlugi..."), atr=$0037
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca1fa, file=$004ca250("J:/runtime/plugin/getscriptPlugi..."), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca26a, file=$004ca2c0("J:/runtime/plugin/gzip.vim"), atr=$0037
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca1fa, file=$004ca250("J:/runtime/plugin/gzip.vim"), atr=$0037
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca1fa, file=$004ca250("J:/runtime/plugin/gzip.vim"), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca26a, file=$004ca2c0("J:/runtime/plugin/logiPat.vim"), atr=$0037
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca1fa, file=$004ca250("J:/runtime/plugin/logiPat.vim"), atr=$0037
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca1fa, file=$004ca250("J:/runtime/plugin/logiPat.vim"), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca26a, file=$004ca2c0("J:/runtime/plugin/manpager.vim"), atr=$0037
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca1fa, file=$004ca250("J:/runtime/plugin/manpager.vim"), atr=$0037
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca1fa, file=$004ca250("J:/runtime/plugin/manpager.vim"), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca26a, file=$004ca2c0("J:/runtime/plugin/matchparen.vim"), atr=$0037
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca1fa, file=$004ca250("J:/runtime/plugin/matchparen.vim"), atr=$0037
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca1fa, file=$004ca250("J:/runtime/plugin/matchparen.vim"), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca26a, file=$004ca2c0("J:/runtime/plugin/netrwPlugin.vi..."), atr=$0037
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca1fa, file=$004ca250("J:/runtime/plugin/netrwPlugin.vi..."), atr=$0037
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca1fa, file=$004ca250("J:/runtime/plugin/netrwPlugin.vi..."), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca26a, file=$004ca2c0("J:/runtime/plugin/openPlugin.vim"), atr=$0037
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca1fa, file=$004ca250("J:/runtime/plugin/openPlugin.vim"), atr=$0037
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca1fa, file=$004ca250("J:/runtime/plugin/openPlugin.vim"), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca26a, file=$004ca2c0("J:/runtime/plugin/rrhelper.vim"), atr=$0037
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca1fa, file=$004ca250("J:/runtime/plugin/rrhelper.vim"), atr=$0037
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca1fa, file=$004ca250("J:/runtime/plugin/rrhelper.vim"), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca26a, file=$004ca2c0("J:/runtime/plugin/spellfile.vim"), atr=$0037
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca1fa, file=$004ca250("J:/runtime/plugin/spellfile.vim"), atr=$0037
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca1fa, file=$004ca250("J:/runtime/plugin/spellfile.vim"), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca26a, file=$004ca2c0("J:/runtime/plugin/tarPlugin.vim"), atr=$0037
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca1fa, file=$004ca250("J:/runtime/plugin/tarPlugin.vim"), atr=$0037
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca1fa, file=$004ca250("J:/runtime/plugin/tarPlugin.vim"), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca26a, file=$004ca2c0("J:/runtime/plugin/tohtml.vim"), atr=$0037
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca1fa, file=$004ca250("J:/runtime/plugin/tohtml.vim"), atr=$0037
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca1fa, file=$004ca250("J:/runtime/plugin/tohtml.vim"), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca26a, file=$004ca2c0("J:/runtime/plugin/tutor.vim"), atr=$0037
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca1fa, file=$004ca250("J:/runtime/plugin/tutor.vim"), atr=$0037
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca1fa, file=$004ca250("J:/runtime/plugin/tutor.vim"), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca26a, file=$004ca2c0("J:/runtime/plugin/vimballPlugin...."), atr=$0037
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca1fa, file=$004ca250("J:/runtime/plugin/vimballPlugin...."), atr=$0037
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca1fa, file=$004ca250("J:/runtime/plugin/vimballPlugin...."), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca26a, file=$004ca2c0("J:/runtime/plugin/zipPlugin.vim"), atr=$0037
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca1fa, file=$004ca250("J:/runtime/plugin/zipPlugin.vim"), atr=$0037
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca1fa, file=$004ca250("J:/runtime/plugin/zipPlugin.vim"), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b213a $ff4e: DOS _FILES buffer=$003c9d28, file=$003c9bc0("J:/runtime/plugin//*.*"), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b2644 $ff0b: DOS _KEYSNS 
+$002b213a $ff4e: DOS _FILES buffer=$003c9ece, file=$003c9d66("J:/runtime/plugin/getscriptPlugi..."), atr=$0037
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b2644 $ff0b: DOS _KEYSNS 
+$002b213a $ff4e: DOS _FILES buffer=$003c9ece, file=$003c9d66("J:/runtime/plugin/getscriptPlugi..."), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b2644 $ff0b: DOS _KEYSNS 
+$002b213a $ff4e: DOS _FILES buffer=$003c9ece, file=$003c9d66("J:/runtime/plugin/gzip.vim//*.*"), atr=$0037
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b2644 $ff0b: DOS _KEYSNS 
+$002b213a $ff4e: DOS _FILES buffer=$003c9ece, file=$003c9d66("J:/runtime/plugin/gzip.vim//*.*"), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b2644 $ff0b: DOS _KEYSNS 
+$002b213a $ff4e: DOS _FILES buffer=$003c9ece, file=$003c9d66("J:/runtime/plugin/logiPat.vim//*..."), atr=$0037
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b2644 $ff0b: DOS _KEYSNS 
+$002b213a $ff4e: DOS _FILES buffer=$003c9ece, file=$003c9d66("J:/runtime/plugin/logiPat.vim//*..."), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b2644 $ff0b: DOS _KEYSNS 
+$002b213a $ff4e: DOS _FILES buffer=$003c9ece, file=$003c9d66("J:/runtime/plugin/manpager.vim//..."), atr=$0037
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b2644 $ff0b: DOS _KEYSNS 
+$002b213a $ff4e: DOS _FILES buffer=$003c9ece, file=$003c9d66("J:/runtime/plugin/manpager.vim//..."), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b2644 $ff0b: DOS _KEYSNS 
+$002b213a $ff4e: DOS _FILES buffer=$003c9ece, file=$003c9d66("J:/runtime/plugin/matchparen.vim..."), atr=$0037
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b2644 $ff0b: DOS _KEYSNS 
+$002b213a $ff4e: DOS _FILES buffer=$003c9ece, file=$003c9d66("J:/runtime/plugin/matchparen.vim..."), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b2644 $ff0b: DOS _KEYSNS 
+$002b213a $ff4e: DOS _FILES buffer=$003c9ece, file=$003c9d66("J:/runtime/plugin/netrwPlugin.vi..."), atr=$0037
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b2644 $ff0b: DOS _KEYSNS 
+$002b213a $ff4e: DOS _FILES buffer=$003c9ece, file=$003c9d66("J:/runtime/plugin/netrwPlugin.vi..."), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b2644 $ff0b: DOS _KEYSNS 
+$002b213a $ff4e: DOS _FILES buffer=$003c9ece, file=$003c9d66("J:/runtime/plugin/openPlugin.vim..."), atr=$0037
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b2644 $ff0b: DOS _KEYSNS 
+$002b213a $ff4e: DOS _FILES buffer=$003c9ece, file=$003c9d66("J:/runtime/plugin/openPlugin.vim..."), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b2644 $ff0b: DOS _KEYSNS 
+$002b213a $ff4e: DOS _FILES buffer=$003c9ece, file=$003c9d66("J:/runtime/plugin/README.txt//*...."), atr=$0037
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b2644 $ff0b: DOS _KEYSNS 
+$002b213a $ff4e: DOS _FILES buffer=$003c9ece, file=$003c9d66("J:/runtime/plugin/README.txt//*...."), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b2644 $ff0b: DOS _KEYSNS 
+$002b213a $ff4e: DOS _FILES buffer=$003c9ece, file=$003c9d66("J:/runtime/plugin/rrhelper.vim//..."), atr=$0037
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b2644 $ff0b: DOS _KEYSNS 
+$002b213a $ff4e: DOS _FILES buffer=$003c9ece, file=$003c9d66("J:/runtime/plugin/rrhelper.vim//..."), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b2644 $ff0b: DOS _KEYSNS 
+$002b213a $ff4e: DOS _FILES buffer=$003c9ece, file=$003c9d66("J:/runtime/plugin/spellfile.vim/..."), atr=$0037
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b2644 $ff0b: DOS _KEYSNS 
+$002b213a $ff4e: DOS _FILES buffer=$003c9ece, file=$003c9d66("J:/runtime/plugin/spellfile.vim/..."), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b2644 $ff0b: DOS _KEYSNS 
+$002b213a $ff4e: DOS _FILES buffer=$003c9ece, file=$003c9d66("J:/runtime/plugin/tarPlugin.vim/..."), atr=$0037
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b2644 $ff0b: DOS _KEYSNS 
+$002b213a $ff4e: DOS _FILES buffer=$003c9ece, file=$003c9d66("J:/runtime/plugin/tarPlugin.vim/..."), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b2644 $ff0b: DOS _KEYSNS 
+$002b213a $ff4e: DOS _FILES buffer=$003c9ece, file=$003c9d66("J:/runtime/plugin/tohtml.vim//*...."), atr=$0037
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b2644 $ff0b: DOS _KEYSNS 
+$002b213a $ff4e: DOS _FILES buffer=$003c9ece, file=$003c9d66("J:/runtime/plugin/tohtml.vim//*...."), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b2644 $ff0b: DOS _KEYSNS 
+$002b213a $ff4e: DOS _FILES buffer=$003c9ece, file=$003c9d66("J:/runtime/plugin/tutor.vim//*.*"), atr=$0037
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b2644 $ff0b: DOS _KEYSNS 
+$002b213a $ff4e: DOS _FILES buffer=$003c9ece, file=$003c9d66("J:/runtime/plugin/tutor.vim//*.*"), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b2644 $ff0b: DOS _KEYSNS 
+$002b213a $ff4e: DOS _FILES buffer=$003c9ece, file=$003c9d66("J:/runtime/plugin/vimballPlugin...."), atr=$0037
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b2644 $ff0b: DOS _KEYSNS 
+$002b213a $ff4e: DOS _FILES buffer=$003c9ece, file=$003c9d66("J:/runtime/plugin/vimballPlugin...."), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b2644 $ff0b: DOS _KEYSNS 
+$002b213a $ff4e: DOS _FILES buffer=$003c9ece, file=$003c9d66("J:/runtime/plugin/zipPlugin.vim/..."), atr=$0037
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b2644 $ff0b: DOS _KEYSNS 
+$002b213a $ff4e: DOS _FILES buffer=$003c9ece, file=$003c9d66("J:/runtime/plugin/zipPlugin.vim/..."), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca41a, file=$004ca470("J:\runtime\plugin\getscriptPlugi..."), atr=$0037
+$002b1ad8 $ff3d: DOS _OPEN nameptr=$004d6590("J:\runtime\plugin\getscriptPlugi..."), mode=$0000
+$002b1926 $ff87: DOS _FILEDATE fileno=$0005, datetime=$00000000
+$002b19d8 $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0001
+$002b19ea $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0002
+$002b19fa $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0000
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004d6188, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004d6188, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004d6188, len=$00000400
+$002b18ae $ff3e: DOS _CLOSE fileno=$0005
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca41a, file=$004ca470("J:\runtime\plugin\gzip.vim"), atr=$0037
+$002b1ad8 $ff3d: DOS _OPEN nameptr=$004d4830("J:\runtime\plugin\gzip.vim"), mode=$0000
+$002b1926 $ff87: DOS _FILEDATE fileno=$0005, datetime=$00000000
+$002b19d8 $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0001
+$002b19ea $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0002
+$002b19fa $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0000
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004d5ec8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004d5ec8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004d5ec8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004d5ec8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004d5ec8, len=$00000400
+$002b18ae $ff3e: DOS _CLOSE fileno=$0005
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca41a, file=$004ca470("J:\runtime\plugin\logiPat.vim"), atr=$0037
+$002b1ad8 $ff3d: DOS _OPEN nameptr=$004d5970("J:\runtime\plugin\logiPat.vim"), mode=$0000
+$002b1926 $ff87: DOS _FILEDATE fileno=$0005, datetime=$00000000
+$002b19d8 $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0001
+$002b19ea $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0002
+$002b19fa $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0000
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004d60c8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004d60c8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004d60c8, len=$00000400
+$002b2710 $ff4a: DOS _SETBLOCK memptr=$00028080, len=$004bbf80
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004d60c8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004d60c8, len=$00000400
+$002b2710 $ff4a: DOS _SETBLOCK memptr=$00028080, len=$004bff80
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004d60c8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004d60c8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004d60c8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004d60c8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004d60c8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004d60c8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004d60c8, len=$00000400
+$002b18ae $ff3e: DOS _CLOSE fileno=$0005
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca41a, file=$004ca470("J:\runtime\plugin\manpager.vim"), atr=$0037
+$002b1ad8 $ff3d: DOS _OPEN nameptr=$004d7cc0("J:\runtime\plugin\manpager.vim"), mode=$0000
+$002b1926 $ff87: DOS _FILEDATE fileno=$0005, datetime=$00000000
+$002b19d8 $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0001
+$002b19ea $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0002
+$002b19fa $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0000
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004e54b8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004e54b8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004e54b8, len=$00000400
+$002b18ae $ff3e: DOS _CLOSE fileno=$0005
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca41a, file=$004ca470("J:\runtime\plugin\matchparen.vim"), atr=$0037
+$002b1ad8 $ff3d: DOS _OPEN nameptr=$004d60a0("J:\runtime\plugin\matchparen.vim"), mode=$0000
+$002b1926 $ff87: DOS _FILEDATE fileno=$0005, datetime=$00000000
+$002b19d8 $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0001
+$002b19ea $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0002
+$002b19fa $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0000
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004d8010, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004d8010, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004d8010, len=$00000400
+$002b2710 $ff4a: DOS _SETBLOCK memptr=$00028080, len=$004c3f80
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004d8010, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004d8010, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004d8010, len=$00000400
+$002b2710 $ff4a: DOS _SETBLOCK memptr=$00028080, len=$004c7f80
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004d8010, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004d8010, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004d8010, len=$00000400
+$002b18ae $ff3e: DOS _CLOSE fileno=$0005
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca41a, file=$004ca470("J:\runtime\plugin\netrwPlugin.vi..."), atr=$0037
+$002b1ad8 $ff3d: DOS _OPEN nameptr=$004e0920("J:\runtime\plugin\netrwPlugin.vi..."), mode=$0000
+$002b1926 $ff87: DOS _FILEDATE fileno=$0005, datetime=$00000000
+$002b19d8 $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0001
+$002b19ea $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0002
+$002b19fa $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0000
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004e54b8, len=$00000400
+$002b213a $ff4e: DOS _FILES buffer=$003c9d28, file=$003c9bc0("J:/runtime/pack//*.*"), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b1cb4 $ff4e: DOS _FILES buffer=$004c9b5a, file=$004c9bb0("J:/runtime/pack/dist/start/netrw"), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b213a $ff4e: DOS _FILES buffer=$003c9d28, file=$003c9bc0("J:/runtime/pack//*.*"), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b1cb4 $ff4e: DOS _FILES buffer=$004c9b5a, file=$004c9bb0("J:/runtime/pack/dist/opt/netrw"), atr=$0037
+$002b1cb4 $ff4e: DOS _FILES buffer=$004c9aea, file=$004c9b40("J:/runtime/pack/dist/opt/netrw"), atr=$0037
+$002b1cb4 $ff4e: DOS _FILES buffer=$004c9aea, file=$004c9b40("J:/runtime/pack/dist/opt/netrw"), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b1cb4 $ff4e: DOS _FILES buffer=$004c9ca2, file=$004c9cf8("J:\runtime\pack\dist\opt\netrw\a..."), atr=$0037
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b2644 $ff0b: DOS _KEYSNS 
+$002b213a $ff4e: DOS _FILES buffer=$003c9d28, file=$003c9bc0("J:/runtime/pack/dist/opt/netrw/p..."), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b1cb4 $ff4e: DOS _FILES buffer=$004c99c6, file=$004c9a1c("J:/runtime/pack/dist/opt/netrw/p..."), atr=$0037
+$002b1cb4 $ff4e: DOS _FILES buffer=$004c9956, file=$004c99ac("J:/runtime/pack/dist/opt/netrw/p..."), atr=$0037
+$002b1cb4 $ff4e: DOS _FILES buffer=$004c9956, file=$004c99ac("J:/runtime/pack/dist/opt/netrw/p..."), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b213a $ff4e: DOS _FILES buffer=$003c9d28, file=$003c9bc0("J:/runtime/pack/dist/opt/netrw/p..."), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b2644 $ff0b: DOS _KEYSNS 
+$002b213a $ff4e: DOS _FILES buffer=$003c9ece, file=$003c9d66("J:/runtime/pack/dist/opt/netrw/p..."), atr=$0037
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b2644 $ff0b: DOS _KEYSNS 
+$002b213a $ff4e: DOS _FILES buffer=$003c9ece, file=$003c9d66("J:/runtime/pack/dist/opt/netrw/p..."), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b1cb4 $ff4e: DOS _FILES buffer=$004c9b82, file=$004c9bd8("J:\runtime\pack\dist\opt\netrw\p..."), atr=$0037
+$002b1ad8 $ff3d: DOS _OPEN nameptr=$004eb7f0("J:\runtime\pack\dist\opt\netrw\p..."), mode=$0000
+$002b1926 $ff87: DOS _FILEDATE fileno=$0006, datetime=$00000000
+$002b19d8 $ff42: DOS _SEEK fileno=$0006, offset=$00000000, mode=$0001
+$002b19ea $ff42: DOS _SEEK fileno=$0006, offset=$00000000, mode=$0002
+$002b19fa $ff42: DOS _SEEK fileno=$0006, offset=$00000000, mode=$0000
+$002b1be2 $ff3f: DOS _READ fileno=$0006, buffer=$004eb3e8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0006, buffer=$004eb3e8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0006, buffer=$004eb3e8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0006, buffer=$004eb3e8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0006, buffer=$004eb3e8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0006, buffer=$004eb3e8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0006, buffer=$004eb3e8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0006, buffer=$004eb3e8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0006, buffer=$004eb3e8, len=$00000400
+$002b18ae $ff3e: DOS _CLOSE fileno=$0006
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004e54b8, len=$00000400
+$002b18ae $ff3e: DOS _CLOSE fileno=$0005
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca41a, file=$004ca470("J:\runtime\plugin\openPlugin.vim"), atr=$0037
+$002b1ad8 $ff3d: DOS _OPEN nameptr=$004e9a80("J:\runtime\plugin\openPlugin.vim"), mode=$0000
+$002b1926 $ff87: DOS _FILEDATE fileno=$0005, datetime=$00000000
+$002b19d8 $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0001
+$002b19ea $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0002
+$002b19fa $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0000
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004e54b8, len=$00000400
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b2644 $ff0b: DOS _KEYSNS 
+$002b1cb4 $ff4e: DOS _FILES buffer=$004c9b4e, file=$004c9ba4("J:/runtime\autoload/dist/vim9.vi..."), atr=$0037
+$002b1cb4 $ff4e: DOS _FILES buffer=$004c9b4e, file=$004c9ba4("J:/runtime\autoload/dist/vim9.vi..."), atr=$0037
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004e54b8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004e54b8, len=$00000400
+$002b18ae $ff3e: DOS _CLOSE fileno=$0005
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca41a, file=$004ca470("J:\runtime\plugin\rrhelper.vim"), atr=$0037
+$002b1ad8 $ff3d: DOS _OPEN nameptr=$004ece00("J:\runtime\plugin\rrhelper.vim"), mode=$0000
+$002b1926 $ff87: DOS _FILEDATE fileno=$0005, datetime=$00000000
+$002b19d8 $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0001
+$002b19ea $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0002
+$002b19fa $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0000
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004e54b8, len=$00000400
+$002b1a9a $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0001
+$002b1a9a $ff42: DOS _SEEK fileno=$0005, offset=$000000e2, mode=$0000
+$002b18ae $ff3e: DOS _CLOSE fileno=$0005
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca41a, file=$004ca470("J:\runtime\plugin\spellfile.vim"), atr=$0037
+$002b1ad8 $ff3d: DOS _OPEN nameptr=$004ed320("J:\runtime\plugin\spellfile.vim"), mode=$0000
+$002b1926 $ff87: DOS _FILEDATE fileno=$0005, datetime=$00000000
+$002b19d8 $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0001
+$002b19ea $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0002
+$002b19fa $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0000
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004e54b8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004e54b8, len=$00000400
+$002b18ae $ff3e: DOS _CLOSE fileno=$0005
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca41a, file=$004ca470("J:\runtime\plugin\tarPlugin.vim"), atr=$0037
+$002b1ad8 $ff3d: DOS _OPEN nameptr=$004eba98("J:\runtime\plugin\tarPlugin.vim"), mode=$0000
+$002b1926 $ff87: DOS _FILEDATE fileno=$0005, datetime=$00000000
+$002b19d8 $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0001
+$002b19ea $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0002
+$002b19fa $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0000
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004eb3e8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004eb3e8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004eb3e8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004eb3e8, len=$00000400
+$002b18ae $ff3e: DOS _CLOSE fileno=$0005
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca41a, file=$004ca470("J:\runtime\plugin\tohtml.vim"), atr=$0037
+$002b1ad8 $ff3d: DOS _OPEN nameptr=$004e7a28("J:\runtime\plugin\tohtml.vim"), mode=$0000
+$002b1926 $ff87: DOS _FILEDATE fileno=$0005, datetime=$00000000
+$002b19d8 $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0001
+$002b19ea $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0002
+$002b19fa $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0000
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004eb3e8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004eb3e8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004eb3e8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004eb3e8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004eb3e8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004eb3e8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004eb3e8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004eb3e8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004eb3e8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004eb3e8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004eb3e8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004eb3e8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004eb3e8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004eb3e8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004eb3e8, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004eb3e8, len=$00000400
+$002b18ae $ff3e: DOS _CLOSE fileno=$0005
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca41a, file=$004ca470("J:\runtime\plugin\tutor.vim"), atr=$0037
+$002b1ad8 $ff3d: DOS _OPEN nameptr=$004ec1e8("J:\runtime\plugin\tutor.vim"), mode=$0000
+$002b1926 $ff87: DOS _FILEDATE fileno=$0005, datetime=$00000000
+$002b19d8 $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0001
+$002b19ea $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0002
+$002b19fa $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0000
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004d8010, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004d8010, len=$00000400
+$002b18ae $ff3e: DOS _CLOSE fileno=$0005
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca41a, file=$004ca470("J:\runtime\plugin\vimballPlugin...."), atr=$0037
+$002b1ad8 $ff3d: DOS _OPEN nameptr=$004eae00("J:\runtime\plugin\vimballPlugin...."), mode=$0000
+$002b1926 $ff87: DOS _FILEDATE fileno=$0005, datetime=$00000000
+$002b19d8 $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0001
+$002b19ea $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0002
+$002b19fa $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0000
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004efb58, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004efb58, len=$00000400
+$002b2710 $ff4a: DOS _SETBLOCK memptr=$00028080, len=$004cbf80
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004efb58, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004efb58, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004efb58, len=$00000400
+$002b18ae $ff3e: DOS _CLOSE fileno=$0005
+$002b1cb4 $ff4e: DOS _FILES buffer=$004ca41a, file=$004ca470("J:\runtime\plugin\zipPlugin.vim"), atr=$0037
+$002b1ad8 $ff3d: DOS _OPEN nameptr=$004e7578("J:\runtime\plugin\zipPlugin.vim"), mode=$0000
+$002b1926 $ff87: DOS _FILEDATE fileno=$0005, datetime=$00000000
+$002b19d8 $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0001
+$002b19ea $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0002
+$002b19fa $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0000
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004f1610, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004f1610, len=$00000400
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004f1610, len=$00000400
+$002b2710 $ff4a: DOS _SETBLOCK memptr=$00028080, len=$004cff80
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004f1610, len=$00000400
+$002b18ae $ff3e: DOS _CLOSE fileno=$0005
+$002b213a $ff4e: DOS _FILES buffer=$003c9d28, file=$003c9bc0("J:/runtime/pack//*.*"), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b2644 $ff0b: DOS _KEYSNS 
+$002b213a $ff4e: DOS _FILES buffer=$003c9ece, file=$003c9d66("J:/runtime/pack/dist/start//*.*"), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b2734 $ff81: DOS _GETPDB 
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b2644 $ff0b: DOS _KEYSNS 
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b2644 $ff0b: DOS _KEYSNS 
+$002b2710 $ff4a: DOS _SETBLOCK memptr=$00028080, len=$004d3f80
+$002b265c $ff2a: DOS _GETDATE 
+$002b2658 $ff27: DOS _GETTIM2 
+IOCS(7F): PC=2B273C
+IOCS(7F): PC=2B273C
+$002b202c $ff19: DOS _CURDRV 
+$002b2050 $ff47: DOS _CURDIR drive=$0000(curdrv:), buffer=$004ca513
+$002b202c $ff19: DOS _CURDRV 
+$002b2050 $ff47: DOS _CURDIR drive=$0000(curdrv:), buffer=$004c9557
+$002b1cb4 $ff4e: DOS _FILES buffer=$004c9dfe, file=$004c9e54("J:\src18\testdir\DRIVE.EX"), atr=$0037
+$002b1ad8 $ff3d: DOS _OPEN nameptr=$004eaaa8("J:\src18\testdir\DRIVE.EX"), mode=$0000
+$002b1926 $ff87: DOS _FILEDATE fileno=$0005, datetime=$00000000
+$002b19d8 $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0001
+$002b19ea $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0002
+$002b19fa $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0000
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004efb58, len=$00000400
+$002b1cb4 $ff4e: DOS _FILES buffer=$004c8c26, file=$004c8c7c("/tmp"), atr=$0037
+$002b1cb4 $ff4e: DOS _FILES buffer=$004c8c26, file=$004c8c7c("."), atr=$0037
+$002b2734 $ff81: DOS _GETPDB 
+IOCS(7F): PC=2B273C
+$002b1fbe $ff39: DOS _MKDIR nameptr=$004c910c(".\v151711")
+$002b202c $ff19: DOS _CURDRV 
+$002b2050 $ff47: DOS _CURDIR drive=$0000(curdrv:), buffer=$004c837b
+$002b2728 $ff4b: DOS _EXEC module=$00, mode=$02(pathchk), file=$004c8cc0("J:/src/command.x /c J:\src\xxd.x..."), cmdline=$004c8bc0(""), envptr=$004f7b50
+$002b2664 $ff33: DOS _BREAKCK flg=$0001
+$002b26d4 $ff44: DOS _IOCTRL md=$0001(st), fileno=$0000(stdin), dt=$80c1
+$002b1a9a $ff42: DOS _SEEK fileno=$0005, offset=$00000000, mode=$0001
+$002b1a9a $ff42: DOS _SEEK fileno=$0005, offset=$000000b3, mode=$0000
+$002b26e0 $ff45: DOS _DUP fileno=$0001(stdout)
+$002b26e0 $ff45: DOS _DUP fileno=$0002(stderr)
+$002b2674 $ff3c: DOS _CREATE nameptr=$004eaa48("J:\src18\testdir\v151711\0"), atr=$0000
+$002b26f0 $ff46: DOS _DUP2 fileno=$0008, newno=$0001(stdout)
+$002b26f0 $ff46: DOS _DUP2 fileno=$0008, newno=$0002(stderr)
+$002b2728 $ff4b: DOS _EXEC module=$00, mode=$00(loadexec), file=$004c8cc0("J:/src/command.x"), cmdline=$004c8bc0("\x12/c J:\src\xxd.x -v"), envptr=$004f7b50
+$004fc120 $ff30: DOS _VERNUM 
+$004fc138 $ff51: DOS _V2_GETPDB 
+$004fee7a $ff51: DOS _V2_GETPDB 
+$004fc66c $ff4a: DOS _SETBLOCK memptr=$004fc010, len=$00008572
+$004fc6dc $ff51: DOS _V2_GETPDB 
+$004fc3d4 $ff30: DOS _VERNUM 
+$004fc3ee $ff51: DOS _V2_GETPDB 
+$004fef2c $ff48: DOS _MALLOC len=$000004c7
+$004fc45e $ff51: DOS _V2_GETPDB 
+$004fc474 $ff51: DOS _V2_GETPDB 
+$004fef2c $ff48: DOS _MALLOC len=$00000200
+$004fee7a $ff51: DOS _V2_GETPDB 
+$004fee7a $ff51: DOS _V2_GETPDB 
+$004fef2c $ff48: DOS _MALLOC len=$0000af20
+$004fef2c $ff48: DOS _MALLOC len=$000015e4
+$004fef2c $ff48: DOS _MALLOC len=$00000400
+$004fc4d6 $ff25: DOS _INTVCS intno=$fff1, jobadr=$004fc264
+$004fc4e4 $ff25: DOS _INTVCS intno=$fff2, jobadr=$004fc1f0
+$004fee7a $ff51: DOS _V2_GETPDB 
+$004fe85a $ff19: DOS _CURDRV 
+$004fe860 $ff0e: DOS _CHGDRV drive=$0009(J:)
+$004fe154 $ff40: DOS _WRITE fileno=$0002(stderr), buffer=$00501e9d, len=$00000016
+$004fe9b6 $ff1f: DOS _ALLCLOSE 
+$004fe9b6 $ff1f: DOS _ALLCLOSE 
+$004fee7a $ff51: DOS _V2_GETPDB 
+$004fee7a $ff51: DOS _V2_GETPDB 
+$004fee7a $ff51: DOS _V2_GETPDB 
+$00500988 $ff4c: DOS _EXIT2 code=$0600
+$002b26f0 $ff46: DOS _DUP2 fileno=$0006, newno=$0001(stdout)
+$002b2690 $ff3e: DOS _CLOSE fileno=$0006
+$002b26f0 $ff46: DOS _DUP2 fileno=$0007, newno=$0002(stderr)
+$002b2690 $ff3e: DOS _CLOSE fileno=$0007
+$002b2690 $ff3e: DOS _CLOSE fileno=$0008
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b26c2 $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b26d4 $ff44: DOS _IOCTRL md=$0001(st), fileno=$0000(stdin), dt=$80e1
+$002b2664 $ff33: DOS _BREAKCK flg=$ffff
+$002b2664 $ff33: DOS _BREAKCK flg=$0000
+$002b1ad8 $ff3d: DOS _OPEN nameptr=$004eaa48("J:\src18\testdir\v151711\0"), mode=$0000
+$002b1926 $ff87: DOS _FILEDATE fileno=$0006, datetime=$00000000
+$002b19d8 $ff42: DOS _SEEK fileno=$0006, offset=$00000000, mode=$0001
+$002b19ea $ff42: DOS _SEEK fileno=$0006, offset=$00000000, mode=$0002
+$002b19fa $ff42: DOS _SEEK fileno=$0006, offset=$00000000, mode=$0000
+$002b1a9a $ff42: DOS _SEEK fileno=$0006, offset=$00000000, mode=$0002
+$002b1926 $ff87: DOS _FILEDATE fileno=$0006, datetime=$00000000
+$002b19d8 $ff42: DOS _SEEK fileno=$0006, offset=$00000000, mode=$0001
+$002b19ea $ff42: DOS _SEEK fileno=$0006, offset=$00000000, mode=$0002
+$002b19fa $ff42: DOS _SEEK fileno=$0006, offset=$00000016, mode=$0000
+$002b1a9a $ff42: DOS _SEEK fileno=$0006, offset=$00000000, mode=$0000
+$002b1be2 $ff3f: DOS _READ fileno=$0006, buffer=$004f7b50, len=$00000400
+$002b18ae $ff3e: DOS _CLOSE fileno=$0006
+$002b26b4 $ff43: DOS _CHMOD nameptr=$004eaa48("J:\src18\testdir\v151711\0"), atr=$ffff
+$002b1e1e $ff41: DOS _DELETE nameptr=$004eaa48("J:\src18\testdir\v151711\0")
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004efb58, len=$00000400
+$002b2728 $ff4b: DOS _EXEC module=$00, mode=$02(pathchk), file=$004c8cc0("J:/src/command.x /c ..\xxd.x -v"), cmdline=$004c8bc0(""), envptr=$004f7ba8
+$002b2664 $ff33: DOS _BREAKCK flg=$0001
+$002b26d4 $ff44: DOS _IOCTRL md=$0001(st), fileno=$0000(stdin), dt=$80c1
+$002b1a9a $ff42: DOS _SEEK fileno=$0005, offset=$00000112, mode=$0000
+$002b26e0 $ff45: DOS _DUP fileno=$0001(stdout)
+$002b26e0 $ff45: DOS _DUP fileno=$0002(stderr)
+$002b2674 $ff3c: DOS _CREATE nameptr=$004f20e0("J:\src18\testdir\v151711\1"), atr=$0000
+$002b26f0 $ff46: DOS _DUP2 fileno=$0008, newno=$0001(stdout)
+$002b26f0 $ff46: DOS _DUP2 fileno=$0008, newno=$0002(stderr)
+$002b2728 $ff4b: DOS _EXEC module=$00, mode=$00(loadexec), file=$004c8cc0("J:/src/command.x"), cmdline=$004c8bc0("\x0e/c ..\xxd.x -v"), envptr=$004f7ba8
+$004fc120 $ff30: DOS _VERNUM 
+$004fc138 $ff51: DOS _V2_GETPDB 
+$004fee7a $ff51: DOS _V2_GETPDB 
+$004fc66c $ff4a: DOS _SETBLOCK memptr=$004fc010, len=$00008572
+$004fc6dc $ff51: DOS _V2_GETPDB 
+$004fc3d4 $ff30: DOS _VERNUM 
+$004fc3ee $ff51: DOS _V2_GETPDB 
+$004fef2c $ff48: DOS _MALLOC len=$000004c7
+$004fc45e $ff51: DOS _V2_GETPDB 
+$004fc474 $ff51: DOS _V2_GETPDB 
+$004fef2c $ff48: DOS _MALLOC len=$00000200
+$004fee7a $ff51: DOS _V2_GETPDB 
+$004fee7a $ff51: DOS _V2_GETPDB 
+$004fef2c $ff48: DOS _MALLOC len=$0000af20
+$004fef2c $ff48: DOS _MALLOC len=$000015e4
+$004fef2c $ff48: DOS _MALLOC len=$00000400
+$004fc4d6 $ff25: DOS _INTVCS intno=$fff1, jobadr=$004fc264
+$004fc4e4 $ff25: DOS _INTVCS intno=$fff2, jobadr=$004fc1f0
+$004fee7a $ff51: DOS _V2_GETPDB 
+$004fdee0 $ff4e: DOS _FILES buffer=$00503512, file=$005033fa("..\xxd.x"), atr=$0020
+$004fe154 $ff40: DOS _WRITE fileno=$0002(stderr), buffer=$00501d83, len=$00000024
+$004fe9b6 $ff1f: DOS _ALLCLOSE 
+$004fe9b6 $ff1f: DOS _ALLCLOSE 
+$004fee7a $ff51: DOS _V2_GETPDB 
+$004fee7a $ff51: DOS _V2_GETPDB 
+$004fee7a $ff51: DOS _V2_GETPDB 
+$00500988 $ff4c: DOS _EXIT2 code=$0600
+$002b26f0 $ff46: DOS _DUP2 fileno=$0006, newno=$0001(stdout)
+$002b2690 $ff3e: DOS _CLOSE fileno=$0006
+$002b26f0 $ff46: DOS _DUP2 fileno=$0007, newno=$0002(stderr)
+$002b2690 $ff3e: DOS _CLOSE fileno=$0007
+$002b2690 $ff3e: DOS _CLOSE fileno=$0008
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b26c2 $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b26d4 $ff44: DOS _IOCTRL md=$0001(st), fileno=$0000(stdin), dt=$80e1
+$002b2664 $ff33: DOS _BREAKCK flg=$ffff
+$002b2664 $ff33: DOS _BREAKCK flg=$0000
+$002b1ad8 $ff3d: DOS _OPEN nameptr=$004f20e0("J:\src18\testdir\v151711\1"), mode=$0000
+$002b1926 $ff87: DOS _FILEDATE fileno=$0006, datetime=$00000000
+$002b19d8 $ff42: DOS _SEEK fileno=$0006, offset=$00000000, mode=$0001
+$002b19ea $ff42: DOS _SEEK fileno=$0006, offset=$00000000, mode=$0002
+$002b19fa $ff42: DOS _SEEK fileno=$0006, offset=$00000000, mode=$0000
+$002b1a9a $ff42: DOS _SEEK fileno=$0006, offset=$00000000, mode=$0002
+$002b1926 $ff87: DOS _FILEDATE fileno=$0006, datetime=$00000000
+$002b19d8 $ff42: DOS _SEEK fileno=$0006, offset=$00000000, mode=$0001
+$002b19ea $ff42: DOS _SEEK fileno=$0006, offset=$00000000, mode=$0002
+$002b19fa $ff42: DOS _SEEK fileno=$0006, offset=$00000024, mode=$0000
+$002b1a9a $ff42: DOS _SEEK fileno=$0006, offset=$00000000, mode=$0000
+$002b1be2 $ff3f: DOS _READ fileno=$0006, buffer=$004f7ba8, len=$00000400
+$002b18ae $ff3e: DOS _CLOSE fileno=$0006
+$002b26b4 $ff43: DOS _CHMOD nameptr=$004f20e0("J:\src18\testdir\v151711\1"), atr=$ffff
+$002b1e1e $ff41: DOS _DELETE nameptr=$004f20e0("J:\src18\testdir\v151711\1")
+$002b2728 $ff4b: DOS _EXEC module=$00, mode=$02(pathchk), file=$004c8cc0("J:/src/command.x /c xxd.x -v"), cmdline=$004c8bc0(""), envptr=$004f7ba8
+$002b2664 $ff33: DOS _BREAKCK flg=$0001
+$002b26d4 $ff44: DOS _IOCTRL md=$0001(st), fileno=$0000(stdin), dt=$80c1
+$002b26e0 $ff45: DOS _DUP fileno=$0001(stdout)
+$002b26e0 $ff45: DOS _DUP fileno=$0002(stderr)
+$002b2674 $ff3c: DOS _CREATE nameptr=$004f2110("J:\src18\testdir\v151711\2"), atr=$0000
+$002b26f0 $ff46: DOS _DUP2 fileno=$0008, newno=$0001(stdout)
+$002b26f0 $ff46: DOS _DUP2 fileno=$0008, newno=$0002(stderr)
+$002b2728 $ff4b: DOS _EXEC module=$00, mode=$00(loadexec), file=$004c8cc0("J:/src/command.x"), cmdline=$004c8bc0("\x0b/c xxd.x -v"), envptr=$004f7ba8
+$004fc120 $ff30: DOS _VERNUM 
+$004fc138 $ff51: DOS _V2_GETPDB 
+$004fee7a $ff51: DOS _V2_GETPDB 
+$004fc66c $ff4a: DOS _SETBLOCK memptr=$004fc010, len=$00008572
+$004fc6dc $ff51: DOS _V2_GETPDB 
+$004fc3d4 $ff30: DOS _VERNUM 
+$004fc3ee $ff51: DOS _V2_GETPDB 
+$004fef2c $ff48: DOS _MALLOC len=$000004c7
+$004fc45e $ff51: DOS _V2_GETPDB 
+$004fc474 $ff51: DOS _V2_GETPDB 
+$004fef2c $ff48: DOS _MALLOC len=$00000200
+$004fee7a $ff51: DOS _V2_GETPDB 
+$004fee7a $ff51: DOS _V2_GETPDB 
+$004fef2c $ff48: DOS _MALLOC len=$0000af20
+$004fef2c $ff48: DOS _MALLOC len=$000015e4
+$004fef2c $ff48: DOS _MALLOC len=$00000400
+$004fc4d6 $ff25: DOS _INTVCS intno=$fff1, jobadr=$004fc264
+$004fc4e4 $ff25: DOS _INTVCS intno=$fff2, jobadr=$004fc1f0
+$004fee7a $ff51: DOS _V2_GETPDB 
+$004fd9c0 $ff51: DOS _V2_GETPDB 
+$004fdee0 $ff4e: DOS _FILES buffer=$00503512, file=$005033fa("xxd.x"), atr=$0020
+$004fdee0 $ff4e: DOS _FILES buffer=$00503512, file=$005033fa("J:\src\xxd.x"), atr=$0020
+$004fc5ac $ff49: DOS _MFREE memptr=$00504c90
+$004fc5c4 $ff49: DOS _MFREE memptr=$0050fbc0
+$004fc5dc $ff49: DOS _MFREE memptr=$005111c0
+$004feeee $ff51: DOS _V2_GETPDB 
+$004fef00 $ff4b: DOS _EXEC module=$00, mode=$00(loadexec), file=$005033fa("J:\src\xxd.x"), cmdline=$005030c8("\x02-v"), envptr=$005045a0
+$00504e44 $ff4a: DOS _SETBLOCK memptr=$00504c90, len=$000307ec
+IOCS(82): PC=504E58
+IOCS(7F): PC=511B48
+$00511e08 $ff30: DOS _VERNUM 
+$00511a7a $ff40: DOS _WRITE fileno=$0002(stderr), buffer=$005250cb, len=$00000028
+$00511a7a $ff40: DOS _WRITE fileno=$0002(stderr), buffer=$005250cb, len=$00000002
+$00511556 $ff3e: DOS _CLOSE fileno=$0000
+$00511556 $ff3e: DOS _CLOSE fileno=$0001
+$00511556 $ff3e: DOS _CLOSE fileno=$0002
+$00511dd0 $ff1f: DOS _ALLCLOSE 
+$00511aac $ff4c: DOS _EXIT2 code=$0000
+$004fef2c $ff48: DOS _MALLOC len=$0000af20
+$004fef2c $ff48: DOS _MALLOC len=$000015e4
+$004fef2c $ff48: DOS _MALLOC len=$00000400
+$004fe9b6 $ff1f: DOS _ALLCLOSE 
+$004fe9b6 $ff1f: DOS _ALLCLOSE 
+$004fee7a $ff51: DOS _V2_GETPDB 
+$004fee7a $ff51: DOS _V2_GETPDB 
+$004fee7a $ff51: DOS _V2_GETPDB 
+$00500988 $ff4c: DOS _EXIT2 code=$0000
+$002b26f0 $ff46: DOS _DUP2 fileno=$0006, newno=$0001(stdout)
+$002b2690 $ff3e: DOS _CLOSE fileno=$0006
+$002b26f0 $ff46: DOS _DUP2 fileno=$0007, newno=$0002(stderr)
+$002b2690 $ff3e: DOS _CLOSE fileno=$0007
+$002b2690 $ff3e: DOS _CLOSE fileno=$0008
+$002b1a3e $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b26c2 $ff44: DOS _IOCTRL md=$0000(gt), fileno=$0000(stdin)
+$002b26d4 $ff44: DOS _IOCTRL md=$0001(st), fileno=$0000(stdin), dt=$80e1
+$002b2664 $ff33: DOS _BREAKCK flg=$ffff
+$002b2664 $ff33: DOS _BREAKCK flg=$0000
+$002b1ad8 $ff3d: DOS _OPEN nameptr=$004f2110("J:\src18\testdir\v151711\2"), mode=$0000
+$002b1926 $ff87: DOS _FILEDATE fileno=$0006, datetime=$00000000
+$002b19d8 $ff42: DOS _SEEK fileno=$0006, offset=$00000000, mode=$0001
+$002b19ea $ff42: DOS _SEEK fileno=$0006, offset=$00000000, mode=$0002
+$002b19fa $ff42: DOS _SEEK fileno=$0006, offset=$00000000, mode=$0000
+$002b1a9a $ff42: DOS _SEEK fileno=$0006, offset=$00000000, mode=$0002
+$002b1926 $ff87: DOS _FILEDATE fileno=$0006, datetime=$00000000
+$002b19d8 $ff42: DOS _SEEK fileno=$0006, offset=$00000000, mode=$0001
+$002b19ea $ff42: DOS _SEEK fileno=$0006, offset=$00000000, mode=$0002
+$002b19fa $ff42: DOS _SEEK fileno=$0006, offset=$0000002a, mode=$0000
+$002b1a9a $ff42: DOS _SEEK fileno=$0006, offset=$00000000, mode=$0000
+$002b1be2 $ff3f: DOS _READ fileno=$0006, buffer=$004f7ba8, len=$00000400
+$002b18ae $ff3e: DOS _CLOSE fileno=$0006
+$002b26b4 $ff43: DOS _CHMOD nameptr=$004f2110("J:\src18\testdir\v151711\2"), atr=$ffff
+$002b1e1e $ff41: DOS _DELETE nameptr=$004f2110("J:\src18\testdir\v151711\2")
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004efb58, len=$00000400
+$002b1ad8 $ff3d: DOS _OPEN nameptr=$004f07f8("DRIVE.TXT"), mode=$0001
+$002b1aec $ff3c: DOS _CREATE nameptr=$004f07f8("DRIVE.TXT"), atr=$0020
+$002b1b42 $ff40: DOS _WRITE fileno=$0006, buffer=$00000000, len=$00000000
+$002b1926 $ff87: DOS _FILEDATE fileno=$0006, datetime=$00000000
+$002b19d8 $ff42: DOS _SEEK fileno=$0006, offset=$00000000, mode=$0001
+$002b19ea $ff42: DOS _SEEK fileno=$0006, offset=$00000000, mode=$0002
+$002b19fa $ff42: DOS _SEEK fileno=$0006, offset=$00000000, mode=$0000
+$002b1eb6 $ff40: DOS _WRITE fileno=$0006, buffer=$004f7c00, len=$00000101
+$002b18ae $ff3e: DOS _CLOSE fileno=$0006
+$002b1be2 $ff3f: DOS _READ fileno=$0005, buffer=$004efb58, len=$00000400
+$002b1cb4 $ff4e: DOS _FILES buffer=$004c96fa, file=$004c9750("J:\src18\testdir\v151711"), atr=$0037
+$002b213a $ff4e: DOS _FILES buffer=$003c9d28, file=$003c9bc0("J:\src18\testdir\v151711/*.*"), atr=$0037
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b221e $ff4f: DOS _NFILES buffer=$003c9d28
+$002b1ff2 $ff3a: DOS _RMDIR nameptr=$004f1988("J:\src18\testdir\v151711")
+$002b2664 $ff33: DOS _BREAKCK flg=$0001
+$002b26d4 $ff44: DOS _IOCTRL md=$0001(st), fileno=$0000(stdin), dt=$80c1
+$002b18ae $ff3e: DOS _CLOSE fileno=$0000
+$002b18ae $ff3e: DOS _CLOSE fileno=$0001
+$002b18ae $ff3e: DOS _CLOSE fileno=$0002
+$002b18ae $ff3e: DOS _CLOSE fileno=$0005
+$002b25d8 $ff1f: DOS _ALLCLOSE 
+$002b1f3c $ff4c: DOS _EXIT2 code=$0000
+d0-7=00000000,00000000,00000009,00000000,004c9d0c,00000022,00000000,004ca334
+a0-7=00000048,003bf9d8,004efb50,004c9d0c,0002882c,004ca334,004ca2a0,004c9be6
+  pc=002b1f3e    sr=0004

@@ -1,0 +1,1 @@
+call writefile([json_encode({'error':v:errmsg,'warning':v:warningmsg,'messages':execute('messages'),'syntax':&syntax,'current':get(b:,'current_syntax',''),'redrawtime':&redrawtime,'encoding':&encoding,'compatible':&compatible,'scripts':execute('scriptnames')})], 'HSTATE.TXT')

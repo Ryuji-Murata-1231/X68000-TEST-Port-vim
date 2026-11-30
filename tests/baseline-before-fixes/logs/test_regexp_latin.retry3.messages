@@ -1,0 +1,50 @@
+
+
+From test_regexp_latin.vim:
+Test_backref() matches $TEST_SKIP_PAT
+Test_column_success_failure() matches $TEST_SKIP_PAT
+Test_compare_column_matchstr() matches $TEST_SKIP_PAT
+Test_compare_columns() matches $TEST_SKIP_PAT
+Test_eow_with_optional() matches $TEST_SKIP_PAT
+Test_equivalence_re1() matches $TEST_SKIP_PAT
+Test_equivalence_re2() matches $TEST_SKIP_PAT
+Test_get_equi_class() matches $TEST_SKIP_PAT
+Test_lookbehind_across_line() matches $TEST_SKIP_PAT
+Test_lookbehind_large_limit() matches $TEST_SKIP_PAT
+Test_matching_curpos() matches $TEST_SKIP_PAT
+Test_matching_marks() matches $TEST_SKIP_PAT
+Test_matching_pos() matches $TEST_SKIP_PAT
+Test_matching_visual_area() matches $TEST_SKIP_PAT
+Test_matchstr_with_ze() matches $TEST_SKIP_PAT
+Test_multi_failure() matches $TEST_SKIP_PAT
+Test_nested_backrefs() matches $TEST_SKIP_PAT
+Test_out_of_memory() matches $TEST_SKIP_PAT
+Executed Test_pattern_compile_speed()
+Executed Test_range_with_newline()
+Executed Test_recognize_char_class_old_engine()
+Executed Test_recursive_addstate()
+Executed Test_recursive_substitute()
+Executed Test_recursive_substitute_expr()
+Executed Test_regexp_error()
+Executed Test_regexp_last_subst_string()
+Executed Test_regexp_multiline_pat()
+Executed Test_regexp_recursion_limit()
+Executed Test_regexp_single_line_pat()
+Executed Test_rex_init()
+Executed Test_start_end_of_buffer_match()
+Executed Test_using_invalid_visual_position()
+Executed Test_using_mark_position()
+Executed Test_using_two_engines_pattern()
+Executed Test_using_visual_position()
+Executed Test_ze_before_zs()
+Filtered 18 tests with $TEST_FILTER and $TEST_SKIP_PAT
+Executed 18 tests
+3 FAILED:
+Found errors in Test_pattern_compile_speed():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_pattern_compile_speed line 7: Expected range 0.01 - 10.0, but got 0.0
+Found errors in Test_range_with_newline():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_range_with_newline line 3: Expected 0 but got 1
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_range_with_newline line 4: Expected 0 but got 1
+Found errors in Test_regexp_recursion_limit():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_regexp_recursion_limit line 2: Expected 'E74:' but got 'E342: Out of memory!  (allocating 10004600 bytes)': call matchstr('x', '%#=2' .. nested)
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_regexp_recursion_limit line 3: command did not fail: call matchstr('x', '%#=1' .. nested)

@@ -1,0 +1,56 @@
+
+
+From test_expr.vim:
+Test_bitwise_shift() matches $TEST_SKIP_PAT
+Test_broken_number() matches $TEST_SKIP_PAT
+Test_compare_chained() matches $TEST_SKIP_PAT
+Test_compare_chained_pi_spigot() matches $TEST_SKIP_PAT
+Executed Test_compare_with_null()
+Executed Test_dict()
+Executed Test_divide_by_zero()
+Executed Test_empty_concatenate()
+Executed Test_equal()
+Executed Test_eval_after_if()
+Executed Test_expr_completion()
+Executed Test_expr_eval_error()
+Executed Test_float_compare()
+Executed Test_funcref()
+Executed Test_function_outside_script()
+Executed Test_function_with_funcref()
+Executed Test_getreg_empty_list()
+Executed Test_loop_over_null_list()
+Executed Test_max_min_errors()
+Executed Test_method_with_prefix()
+Executed Test_missing_closing_paren()
+Executed Test_op_falsy()
+Executed Test_op_ternary()
+Executed Test_option_value()
+Executed Test_printf_64bit()
+Executed Test_printf_errors()
+Executed Test_printf_float()
+Executed Test_printf_misc()
+Executed Test_printf_spec_b()
+Executed Test_printf_spec_s()
+Executed Test_setmatches()
+Executed Test_setreg_null_list()
+Executed Test_special_char()
+Executed Test_strcharpart()
+Executed Test_strgetchar()
+Executed Test_string_interp()
+Executed Test_version()
+Executed Test_white_in_function_call()
+Filtered 4 tests with $TEST_FILTER and $TEST_SKIP_PAT
+Executed 34 tests
+2 FAILED:
+Found errors in Test_function_outside_script():
+Caught exception in Test_function_outside_script(): Vim(call):E484: Can't open file Xtest.out @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_function_outside_script, line 7
+Found errors in Test_printf_float():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_printf_float[106]..<SNR>9_CheckLegacyAndVim9Success[1]..<SNR>9_CheckTransLegacySuccess[1]..<SNR>9_CheckLegacySuccess[7]..Func line 36: Expected '-0.000000' but got '0.000000'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_printf_float[106]..<SNR>9_CheckLegacyAndVim9Success[1]..<SNR>9_CheckTransLegacySuccess[1]..<SNR>9_CheckLegacySuccess[7]..Func line 38: Expected '-0.0' but got '0.0'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_printf_float[106]..<SNR>9_CheckLegacyAndVim9Success[1]..<SNR>9_CheckTransLegacySuccess[1]..<SNR>9_CheckLegacySuccess[7]..Func line 40: Expected '-0.0' but got '0.0'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_printf_float[106]..<SNR>9_CheckLegacyAndVim9Success[2]..<SNR>9_CheckTransDefSuccess[1]..<SNR>9_CheckDefSuccess[7]..Func line 36: Expected '-0.000000' but got '0.000000'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_printf_float[106]..<SNR>9_CheckLegacyAndVim9Success[2]..<SNR>9_CheckTransDefSuccess[1]..<SNR>9_CheckDefSuccess[7]..Func line 38: Expected '-0.0' but got '0.0'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_printf_float[106]..<SNR>9_CheckLegacyAndVim9Success[2]..<SNR>9_CheckTransDefSuccess[1]..<SNR>9_CheckDefSuccess[7]..Func line 40: Expected '-0.0' but got '0.0'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_printf_float[106]..<SNR>9_CheckLegacyAndVim9Success[3]..<SNR>9_CheckTransVim9Success[1]..<SNR>9_CheckScriptSuccess[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScriptSuccess115 line 37: Expected '-0.000000' but got '0.000000'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_printf_float[106]..<SNR>9_CheckLegacyAndVim9Success[3]..<SNR>9_CheckTransVim9Success[1]..<SNR>9_CheckScriptSuccess[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScriptSuccess115 line 39: Expected '-0.0' but got '0.0'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_printf_float[106]..<SNR>9_CheckLegacyAndVim9Success[3]..<SNR>9_CheckTransVim9Success[1]..<SNR>9_CheckScriptSuccess[6]..script E:/X68_DEV/projects/vim/t/src/testdir2/XScriptSuccess115 line 41: Expected '-0.0' but got '0.0'

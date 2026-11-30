@@ -1,0 +1,28 @@
+
+
+From test_cd.vim:
+Found errors in Test_cd_from_non_existing_dir():
+Caught exception in Test_cd_from_non_existing_dir(): Vim(cd):E344: Can't find directory "Xdeleted_dir" in cdpath @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_cd_from_non_existing_dir, line 8
+Found errors in Test_cd_minus():
+Caught exception in Test_cd_minus(): Vim(call):E484: Can't open file Xresult @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_cd_minus, line 29
+Found errors in Test_cd_preserve_symlinks_other_dir():
+Caught exception in Test_cd_preserve_symlinks_other_dir(): Vim(call):E482: Can't create file Xcdsym/Xsource/foo.txt @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_cd_preserve_symlinks_other_dir, line 5
+Found errors in Test_cd_preserve_symlinks_relative_bufname():
+Caught exception in Test_cd_preserve_symlinks_relative_bufname(): Vim(cd):E344: Can't find directory "Xcdrel/b" in cdpath @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_cd_preserve_symlinks_relative_bufname, line 8
+Found errors in Test_cd_shorten_bufname_with_duplicate_slashes():
+Caught exception in Test_cd_shorten_bufname_with_duplicate_slashes(): Vim(new):E303: Unable to open swap file for "Xexistingdir//foo/bar", recovery impossible @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_cd_shorten_bufname_with_duplicate_slashes, line 3
+Found errors in Test_cd_unknown_dir():
+Caught exception in Test_cd_unknown_dir(): Vim(cd):E344: Can't find directory "Xa" in cdpath @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_cd_unknown_dir, line 2
+Found errors in Test_chdir_func():
+Caught exception in Test_chdir_func(): Vim(cd):E344: Can't find directory "Xchdir" in cdpath @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_chdir_func, line 6
+Found errors in Test_getcwd_actual_dir():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_getcwd_actual_dir line 8: Pattern 'testdir.Xactual$' does not match 'E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/Xactual'
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_getcwd_actual_dir line 10: Pattern 'testdir$' does not match 'E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0'
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_getcwd_actual_dir line 12: Pattern 'testdir.Xactual$' does not match 'E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/Xactual'
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_getcwd_actual_dir line 13: Pattern 'testdir$' does not match 'E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0'
+Found errors in Test_lcd_win_execute():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_lcd_win_execute line 8: Pattern 'testdir.Xsubdir.file$' does not match 'E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/Xsubdir/file'
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_lcd_win_execute line 11: Pattern 'testdir.Xsubdir.file$' does not match 'E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/Xsubdir/file'
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_lcd_win_execute line 13: Pattern 'testdir.Xsubdir.file$' does not match 'E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/Xsubdir/file'
+Found errors in Test_prev_dir():
+Caught exception in Test_prev_dir(): Vim(cd):E344: Can't find directory "Xprevdir" in cdpath @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_prev_dir, line 9

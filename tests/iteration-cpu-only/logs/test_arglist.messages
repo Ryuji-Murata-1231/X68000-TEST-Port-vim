@@ -1,0 +1,38 @@
+
+
+From test_arglist.vim:
+Executed Test_all_command()
+Executed Test_all_not_allowed_from_cmdwin()
+Executed Test_arg_all_expand()
+Executed Test_argadd()
+Executed Test_argadd_empty_curbuf()
+Executed Test_argc()
+Executed Test_argdedupe()
+Executed Test_argdelete()
+Executed Test_argdelete_completion()
+Executed Test_argdo()
+Executed Test_argedit()
+Executed Test_argidx()
+Executed Test_arglist_autocmd()
+Executed Test_arglist_w_locked_unlock()
+Executed Test_arglistid()
+Executed Test_argpos()
+    Skipped
+Executed Test_args_with_quote()
+Executed Test_argument()
+Executed Test_argv()
+Executed Test_clear_arglist_in_all()
+Executed Test_crash_arglist_uaf()
+Executed Test_crash_arglist_uaf2()
+Executed Test_large_arg()
+Executed Test_list_arguments()
+    Skipped
+Executed Test_quit_with_arglist()
+Executed Test_zero_argadd()
+Executed 26 tests
+1 FAILED:
+Found errors in Test_argument():
+command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_argument[69]..SwapExists Autocommands for "*"..function HandleSwapExists line 13: Unexpected swap file: .XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX.swp
+Caught exception in Test_argument(): Vim(args):E303: Unable to open swap file for "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_argument, line 69
+SKIPPED Test_args_with_quote(): only works on Unix
+SKIPPED Test_quit_with_arglist(): cannot run Vim in a terminal window

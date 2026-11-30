@@ -1,0 +1,5 @@
+
+
+From test_vim9_enum.vim:
+Found errors in Test_enum_member_lookup_errors():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_enum_member_lookup_errors[24]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFailure line 6: ['vim9script', 'enum Color', '  Red, Green', '  def Describe(): string', '    return this.name', '  enddef', '  static def Count(): number', '    return len(Color.values)', '  enddef', 'endenum', 'var x = Color.Describe()']: Expected 'E1386: Object method "Describe" accessible only using class "Color" object' but got 'E1325: Method "new" not found in class "Color"': ['vim9script', 'enum Color', '  Red, Green', '  def Describe(): string', '    return this.name', '  enddef', '  static def Count(): number', '    return len(Color.values)', '  enddef', 'endenum', 'var x = Color.Describe()']

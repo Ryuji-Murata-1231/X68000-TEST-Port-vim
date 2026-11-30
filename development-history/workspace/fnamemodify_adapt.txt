@@ -1,0 +1,25 @@
+        elif filename=='test_fnamemodify.vim':
+            # Native DOS shell quoting is also used for option names sh/tcsh.
+            a=text.index("  call assert_equal('''abc def'''");b=text.index('  sp test_alot.vim',a)
+            dos='''  if has('human68k')
+    call assert_equal('"abc def"', fnamemodify('abc def', ':S'))
+    call assert_equal('"abc"" ""def"', fnamemodify('abc" "def', ':S'))
+    call assert_equal('"abc""%""def"', fnamemodify('abc"%"def', ':S'))
+    call assert_equal('"abc'' ''def"', fnamemodify('abc'' ''def', ':S'))
+    call assert_equal('"abc''%''def"', fnamemodify('abc''%''def', ':S'))
+  else
+'''
+            text=text[:a]+dos+text[a:b]+'  endif\n'+text[b:]
+            key="'test_alot,''test_alot'',test_alot.vim'"
+            value="""(has('human68k') ? 'test_alot,"test_alot",test_alot.vim' : 'test_alot,''test_alot'',test_alot.vim')"""
+            text=text.replace(key,value)
+            a=text.index('  call assert_equal('+chr(34)+chr(39)+'abc',a)
+            b=text.index('  let $HOME = save_home',a)
+            original=text[a:b]
+            text=text[:a]+r'''  if has('human68k')
+    call assert_equal('"abc' .. "\n" .. 'def"', fnamemodify("abc\ndef", ':S'))
+    set shell=tcsh
+    call assert_equal('"abc' .. "\n" .. 'def"', fnamemodify("abc\ndef", ':S'))
+  else
+'''+original+'  endif\n\n'+text[b:]
+            text=text.replace("fnamemodify('.', ':p:h:h:h') .. '/'", "substitute(fnamemodify('.', ':p:h:h:h'), '/$', '', '') .. '/'")

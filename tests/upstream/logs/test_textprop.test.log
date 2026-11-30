@@ -1,0 +1,14 @@
+
+
+From test_textprop.vim:
+Found errors in Test_prop_add_over_uint16_max():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_prop_add_over_uint16_max line 9: Expected 65535 but got 757
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_prop_add_over_uint16_max line 10: command did not fail: call prop_add(1, 1, {'type': 'overflow', 'length': 0})
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_prop_add_over_uint16_max line 11: Expected 65535 but got 758
+Found errors in Test_prop_spell():
+Caught exception in Test_prop_spell(): Vim(set):E759: Format error in spell file @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_prop_spell[2]..E:/X68_DEV/projects/vim/tests/upstream/work/runtime/spell/en.utf-8.spl
+Found errors in Test_textprop_below_truncated_with_ellipsis():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_textprop_below_truncated_with_ellipsis line 25: Expected ['foo                 ', 'some long virtual t‚Ä¶', '~                   '] but got ['foo                 ', 'some long virtuaÅc ', '~                   ']
+Found errors in Test_textprop_notype_join():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_textprop_notype_join[1]..SwapExists Autocommands for "*"..function HandleSwapExists line 13: Unexpected swap file: .Xtextprop_no_type_join.swp
+Caught exception in Test_textprop_notype_join(): Vim(new):E303: Unable to open swap file for "Xtextprop_no_type_join", recovery impossible @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_textprop_notype_join, line 1

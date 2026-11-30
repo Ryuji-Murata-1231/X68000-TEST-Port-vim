@@ -1,0 +1,269 @@
+
+
+From test_functions.vim:
+Executed Test_00_bufexists()
+Executed Test_Executable()
+Executed Test_append()
+    Skipped
+Executed Test_balloon_show()
+Executed Test_base64_encoding()
+Executed Test_blob2str()
+    Skipped
+Executed Test_browse()
+    Skipped
+Executed Test_browsedir()
+Executed Test_bufadd_bufload()
+Executed Test_builtin_check()
+Executed Test_byte2line_line2byte()
+Executed Test_byteidx()
+Executed Test_byteidx_from_utf16_index()
+Executed Test_byteidxcomp()
+Executed Test_byteidxcomp_from_utf16_index()
+Executed Test_call()
+Executed Test_changenr()
+Executed Test_char2nr()
+Executed Test_charclass()
+Executed Test_charidx()
+Executed Test_charidx_from_utf16_index()
+Executed Test_col()
+Executed Test_confirm()
+Executed Test_container_replaced_while_stringified()
+Executed Test_count()
+Executed Test_default_arg_value()
+Executed Test_delete_rf()
+    Skipped
+Executed Test_delfunc_while_listing()
+Executed Test_dict_changed_while_stringified()
+Executed Test_dict_unlocked_while_stringified()
+Executed Test_echohl()
+    Skipped
+Executed Test_echoraw()
+Executed Test_empty()
+Executed Test_err_teapot()
+Executed Test_eval()
+Executed Test_eventhandler()
+    Skipped
+Executed Test_executable_longname()
+    Skipped
+Executed Test_executable_pathext_changes()
+    Skipped
+Executed Test_executable_pathext_names()
+    Skipped
+Executed Test_executable_pathext_search()
+Executed Test_executable_single_character_dir()
+    Skipped
+Executed Test_executable_windows_store_apps()
+Executed Test_exepath()
+Executed Test_filewritable()
+Executed Test_fullcommand()
+Executed Test_func_exists_on_reload()
+Executed Test_func_range_with_edit()
+Executed Test_func_sandbox()
+Executed Test_funcref_to_string()
+Executed Test_funcref_with_underscore()
+Executed Test_garbagecollect_now_fails()
+Executed Test_getbgcolor()
+Executed Test_getbufvar()
+    Skipped
+Executed Test_getcellpixels_for_unix()
+    Skipped
+Executed Test_getcellpixels_for_windows()
+Executed Test_getcellpixels_gui()
+Executed Test_getchar()
+    Skipped
+Executed Test_getchar_cursor_position()
+Executed Test_getcurpos_setpos()
+Found swap files: ['./.swp']
+Executed Test_getinfo()
+Executed Test_getmousepos()
+    Skipped
+Executed Test_getmouseshape()
+Executed Test_getpid()
+Executed Test_glob()
+Executed Test_glob2()
+Executed Test_glob3()
+    Skipped
+Executed Test_glob_directory_win32()
+    Skipped
+Executed Test_glob_extended_bash()
+    Skipped
+Executed Test_glob_extended_mswin()
+    Skipped
+Executed Test_glob_junction_win32()
+    Skipped
+Executed Test_glob_literal_suffix_win32()
+    Skipped
+Executed Test_glob_shell_expansion_minus()
+Executed Test_glob_symlinks()
+Executed Test_has()
+Executed Test_hlexists()
+Executed Test_hostname()
+Executed Test_input_func()
+Executed Test_inputdialog()
+Executed Test_inputlist()
+Executed Test_inputsecret()
+Executed Test_isabsolutepath()
+Executed Test_islocked()
+Executed Test_join_list_changed_while_stringified()
+Executed Test_join_list_unlocked_while_stringified()
+Executed Test_keytrans()
+Executed Test_last_buffer_nr()
+Executed Test_len()
+    Skipped
+Executed Test_libcall_libcallnr()
+Executed Test_match_func()
+Executed Test_match_list_changed_while_matching()
+Executed Test_match_list_unlocked_while_matching()
+Executed Test_matchbufline()
+Executed Test_matchend()
+Executed Test_matchlist()
+Executed Test_matchstr()
+Executed Test_matchstrlist()
+Executed Test_matchstrpos()
+Executed Test_max()
+Executed Test_min()
+Executed Test_mode()
+    Skipped
+Executed Test_mode_screendump()
+Executed Test_nextnonblank_prevnonblank()
+Executed Test_nr2char()
+Executed Test_pathshorten()
+Executed Test_platform_name()
+Executed Test_range()
+Executed Test_range_inputlist()
+Executed Test_readdir()
+Executed Test_readdir_sort()
+Executed Test_readdirex()
+    Skipped
+Executed Test_readdirex_owner()
+Executed Test_readdirex_sort()
+Executed Test_redo_in_nested_functions()
+Executed Test_reg_executing_and_recording()
+Executed Test_repeat_overflow()
+Executed Test_resolve_unix()
+    Skipped
+Executed Test_resolve_win32()
+Executed Test_screen_functions()
+    Skipped
+Executed Test_setbufvar_keep_window_title()
+Executed Test_setbufvar_options()
+Executed Test_setline()
+Executed Test_simplify()
+Executed Test_slice()
+    Skipped
+Executed Test_state()
+Executed Test_str2blob()
+Executed Test_str2nr()
+Executed Test_strftime()
+Executed Test_stridx()
+Executed Test_string_reverse()
+Executed Test_strpart()
+    Skipped
+Executed Test_strptime()
+Executed Test_strridx()
+Executed Test_strtrans()
+Executed Test_strutf16len()
+Executed Test_strwidth()
+Executed Test_test_void()
+Executed Test_tolower()
+Executed Test_toupper()
+Executed Test_tr()
+Executed Test_trim()
+Executed Test_uriencoding()
+Executed Test_utf16idx_from_byteidx()
+Executed Test_utf16idx_from_charidx()
+Executed Test_vim9_def_call_dfunc_fc_sandbox()
+Executed Test_vim9_def_defer_fc_sandbox()
+Executed Test_vim9_def_fc_sandbox()
+Executed Test_virtcol()
+Executed Test_wincol()
+Executed 148 tests
+17 FAILED:
+Found errors in Test_Executable():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_Executable line 36: Expected 1 but got 0
+Caught exception in Test_Executable(): Vim(lcd):E344: Can't find directory "/" in cdpath @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_Executable, line 43
+Found errors in Test_delete_rf():
+Caught exception in Test_delete_rf(): Vim(call):E482: Can't create file Xrfdir/[a-1]/foo.txt @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_delete_rf, line 5
+Found errors in Test_executable_single_character_dir():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_executable_single_character_dir line 29: Expected True but got 0
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_executable_single_character_dir line 30: Expected True but got 0
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_executable_single_character_dir line 31: Expected True but got 0
+Found errors in Test_exepath():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_exepath line 13: Expected not equal to ''
+Found errors in Test_getpid():
+Caught exception in Test_getpid(): Vim(call):E282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/v968455/0" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_getpid, line 4
+Found errors in Test_glob2():
+Caught exception in Test_glob2(): Vim(call):E482: Can't create file [XglobDir]/Xglob @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_glob2, line 4
+Found errors in Test_glob_symlinks():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_glob_symlinks line 15: Expected ['Xglob1', 'XglobBad', 'XglobOk'] but got ['Xglob1']
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_glob_symlinks line 16: Expected ['Xglob1', 'XglobOk'] but got ['Xglob1']
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_glob_symlinks line 19: Expected ['XglobOk'] but got []
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_glob_symlinks line 21: Expected ['XglobBad'] but got []
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_glob_symlinks line 22: Expected 'rw-rw-rw-' but got ''
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_glob_symlinks line 23: Expected 0 but got -1
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_glob_symlinks line 27: Expected ['XglobOk'] but got []
+Found errors in Test_hostname():
+Caught exception in Test_hostname(): Vim(let):E282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/v968455/1" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_hostname, line 3
+Found errors in Test_matchbufline():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_matchbufline[93]..<SNR>10_CheckLegacyAndVim9Success[1]..<SNR>10_CheckTransLegacySuccess[1]..<SNR>10_CheckLegacySuccess[7]..Func line 87: Expected 'E866: (NFA regexp) Misplaced @' but got 'E64: \\@ follows nothing': echo matchbufline(39, '\@=', 1, 1)
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_matchbufline[93]..<SNR>10_CheckLegacyAndVim9Success[2]..<SNR>10_CheckTransDefSuccess[1]..<SNR>10_CheckDefSuccess[7]..Func line 87: Expected 'E866: (NFA regexp) Misplaced @' but got 'E64: \\@ follows nothing': echo matchbufline(40, '\@=', 1, 1)
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_matchbufline[93]..<SNR>10_CheckLegacyAndVim9Success[3]..<SNR>10_CheckTransVim9Success[1]..<SNR>10_CheckScriptSuccess[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/XScriptSuccess38 line 88: Expected 'E866: (NFA regexp) Misplaced @' but got 'E64: \\@ follows nothing': echo matchbufline(41, '\@=', 1, 1)
+Found errors in Test_matchstrlist():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_matchstrlist[47]..<SNR>10_CheckLegacyAndVim9Success[1]..<SNR>10_CheckTransLegacySuccess[1]..<SNR>10_CheckLegacySuccess[7]..Func line 44: Expected 'E866: (NFA regexp) Misplaced @' but got 'E64: \\@ follows nothing': echo matchstrlist(['abc'], '\@=')
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_matchstrlist[47]..<SNR>10_CheckLegacyAndVim9Success[2]..<SNR>10_CheckTransDefSuccess[1]..<SNR>10_CheckDefSuccess[7]..Func line 44: Expected 'E866: (NFA regexp) Misplaced @' but got 'E64: \\@ follows nothing': echo matchstrlist(['abc'], '\@=')
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_matchstrlist[47]..<SNR>10_CheckLegacyAndVim9Success[3]..<SNR>10_CheckTransVim9Success[1]..<SNR>10_CheckScriptSuccess[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/XScriptSuccess41 line 45: Expected 'E866: (NFA regexp) Misplaced @' but got 'E64: \\@ follows nothing': echo matchstrlist(['abc'], '\@=')
+Found errors in Test_readdir_sort():
+Caught exception in Test_readdir_sort(): Vim(call):E482: Can't create file Xsortdir3/README.txt @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_readdir_sort, line 4
+Found errors in Test_readdirex():
+Caught exception in Test_readdirex(): Vim(call):E282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/v968455/2" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_readdirex, line 41
+Found errors in Test_readdirex_sort():
+Caught exception in Test_readdirex_sort(): Vim(call):E482: Can't create file Xsortdir2/README.txt @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_readdirex_sort, line 8
+Found errors in Test_resolve_unix():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_resolve_unix line 7: Expected 'Xlink3' but got 'Xlink1'
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_resolve_unix line 8: Expected './Xlink3' but got './Xlink1'
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_resolve_unix line 9: Expected 'Xlink3/' but got 'Xlink2/'
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_resolve_unix line 14: Expected 'E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/Xlink3' but got 'E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/Xlink1'
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_resolve_unix line 21: command did not fail: call resolve("Xlink1")
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_resolve_unix line 22: command did not fail: call resolve("./Xlink1")
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_resolve_unix line 23: command did not fail: call resolve("Xlink2")
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_resolve_unix line 24: command did not fail: call resolve("Xlink3")
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_resolve_unix line 30: Expected 'Xresolvedir/Xfile' but got 'Xresolvelink'
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_resolve_unix line 34: Expected 'Xlink2' but got 'Xlink1'
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_resolve_unix line 35: Expected 'Xlink2/' but got 'Xlink1/'
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_resolve_unix line 39: Expected 'Xlink2' but got 'Xlink1'
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_resolve_unix line 40: Expected './Xlink2' but got './Xlink1'
+Found errors in Test_screen_functions():
+Caught exception in Test_screen_functions(): Vim(call):E484: Can't open file Xresult @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_screen_functions, line 25
+Found errors in Test_simplify():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_simplify line 8: Expected '/path' but got '///path'
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_simplify line 9: Expected '/path' but got '////path'
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_simplify line 21: Expected '.' but got 'Xsimpdir/..'
+Found errors in Test_strftime():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_strftime line 32: Expected not equal to '01'
+SKIPPED Test_balloon_show(): balloon_eval feature missing
+SKIPPED Test_browse(): browse feature missing
+SKIPPED Test_browsedir(): browse feature missing
+SKIPPED Test_delfunc_while_listing(): cannot run Vim in a terminal window
+SKIPPED Test_echoraw(): cannot make screendumps
+SKIPPED Test_executable_longname(): only works on MS-Windows
+SKIPPED Test_executable_pathext_changes(): only works on MS-Windows
+SKIPPED Test_executable_pathext_names(): only works on MS-Windows
+SKIPPED Test_executable_pathext_search(): only works on MS-Windows
+SKIPPED Test_executable_windows_store_apps(): only works on MS-Windows
+SKIPPED Test_getcellpixels_for_unix(): cannot run Vim in a terminal window
+SKIPPED Test_getcellpixels_for_windows(): only works on MS-Windows
+SKIPPED Test_getchar_cursor_position(): cannot run Vim in a terminal window
+SKIPPED Test_getmouseshape(): mouseshape feature missing
+SKIPPED Test_glob_directory_win32(): only works on MS-Windows
+SKIPPED Test_glob_extended_bash(): bash program not executable
+SKIPPED Test_glob_extended_mswin(): only works on MS-Windows
+SKIPPED Test_glob_junction_win32(): only works on MS-Windows
+SKIPPED Test_glob_literal_suffix_win32(): only works on MS-Windows
+SKIPPED Test_glob_shell_expansion_minus(): bash program not executable
+SKIPPED Test_libcall_libcallnr(): libcall feature missing
+SKIPPED Test_mode_screendump(): cannot make screendumps
+SKIPPED Test_readdirex_owner(): id program not executable
+SKIPPED Test_resolve_win32(): only works on MS-Windows
+SKIPPED Test_setbufvar_keep_window_title(): cannot run Vim in a terminal window
+SKIPPED Test_state(): cannot run Vim in a terminal window
+SKIPPED Test_strptime(): strptime function missing

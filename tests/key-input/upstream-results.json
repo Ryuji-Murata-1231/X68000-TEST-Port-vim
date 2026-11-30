@@ -1,0 +1,98 @@
+[
+  {
+    "file": "test_termcodes.vim",
+    "passed": 0,
+    "test_skipped": 0,
+    "source_skipped": [
+      "SKIPPED test_termcodes.vim: only works on Unix"
+    ],
+    "reasons": []
+  },
+  {
+    "file": "test_backspace_opt.vim",
+    "passed": 3,
+    "test_skipped": 0,
+    "source_skipped": [],
+    "reasons": []
+  },
+  {
+    "file": "test_edit.vim",
+    "passed": 72,
+    "test_skipped": 18,
+    "source_skipped": [],
+    "reasons": [
+      {
+        "test": "Test_autoindent_remove_indent()",
+        "reason": "SKIPPED Test_autoindent_remove_indent(): cannot run Vim in a terminal window"
+      },
+      {
+        "test": "Test_autoindent_remove_indent_with_autocomplete()",
+        "reason": "SKIPPED Test_autoindent_remove_indent_with_autocomplete(): cannot run Vim in a terminal window"
+      },
+      {
+        "test": "Test_edit_CTRL_()",
+        "reason": "SKIPPED Test_edit_CTRL_(): rightleft feature missing"
+      },
+      {
+        "test": "Test_edit_CTRL_hat()",
+        "reason": "SKIPPED Test_edit_CTRL_hat(): xim feature missing"
+      },
+      {
+        "test": "Test_edit_DROP()",
+        "reason": "SKIPPED Test_edit_DROP(): dnd feature missing"
+      },
+      {
+        "test": "Test_edit_F21()",
+        "reason": "SKIPPED Test_edit_F21(): netbeans_intg feature missing"
+      },
+      {
+        "test": "Test_edit_allowrevins()",
+        "reason": "SKIPPED Test_edit_allowrevins(): rightleft feature missing"
+      },
+      {
+        "test": "Test_edit_backspace_smarttab_varsofttabstop()",
+        "reason": "SKIPPED Test_edit_backspace_smarttab_varsofttabstop(): vartabs feature missing"
+      },
+      {
+        "test": "Test_edit_complete_very_long_name()",
+        "reason": "SKIPPED Test_edit_complete_very_long_name(): only works on Unix"
+      },
+      {
+        "test": "Test_edit_ctrl_r_failed()",
+        "reason": "SKIPPED Test_edit_ctrl_r_failed(): cannot make screendumps"
+      },
+      {
+        "test": "Test_edit_file_no_read_perm()",
+        "reason": "SKIPPED Test_edit_file_no_read_perm(): only works on Unix"
+      },
+      {
+        "test": "Test_edit_hkmap()",
+        "reason": "SKIPPED Test_edit_hkmap(): rightleft feature missing"
+      },
+      {
+        "test": "Test_edit_insertmode_ex_edit()",
+        "reason": "SKIPPED Test_edit_insertmode_ex_edit(): cannot run Vim in a terminal window"
+      },
+      {
+        "test": "Test_edit_overlong_file_name()",
+        "reason": "SKIPPED Test_edit_overlong_file_name(): only works on Unix"
+      },
+      {
+        "test": "Test_edit_revins()",
+        "reason": "SKIPPED Test_edit_revins(): rightleft feature missing"
+      },
+      {
+        "test": "Test_edit_rightleft()",
+        "reason": "SKIPPED Test_edit_rightleft(): rightleft feature missing"
+      },
+      {
+        "test": "Test_edit_shift_bs()",
+        "reason": "SKIPPED Test_edit_shift_bs(): only works on MS-Windows"
+      },
+      {
+        "test": "Test_edit_startinsert_in_terminal()",
+        "reason": "SKIPPED Test_edit_startinsert_in_terminal(): terminal feature missing"
+      }
+    ]
+  }
+]

@@ -1,0 +1,67 @@
+--- generated/opt_test.vim
++++ human68k/opt_test.vim
+@@ -2376,6 +2376,7 @@
+ endif
+ endfunc
+ func Test_opt_set_columns()
++  throw "Skipped: UTF-8 10000-column screen and six composing planes alone exceed 12 MiB; supported numeric cases are exercised in Test_x68_columns_within_ram"
+ if exists('+columns') && execute('set!') =~# '\n..columns\([=\n]\|$\)'
+ let l:saved = [&g:columns, &l:columns]
+ endif
+@@ -19202,3 +19203,56 @@
+ endif
+ endif
+ endfunc
++
++func Test_x68_columns_within_ram()
++if exists('+columns') && execute('set!') =~# '\n..columns\([=\n]\|$\)'
++let l:saved = [&g:columns, &l:columns]
++endif
++set t_WS=
++let save_columns = &columns
++if exists('+columns')
++set columns=12
++set columns=80
++set columns=512
++setlocal columns=12
++setlocal columns=80
++setlocal columns=512
++setglobal columns=12
++setglobal columns=80
++setglobal columns=512
++set co=12
++set co=80
++set co=512
++setlocal co=12
++setlocal co=80
++setlocal co=512
++setglobal co=12
++setglobal co=80
++setglobal co=512
++silent! call assert_fails('set columns=-1')
++silent! call assert_fails('set columns=0')
++silent! call assert_fails('set columns=10')
++silent! call assert_fails('setlocal columns=-1')
++silent! call assert_fails('setlocal columns=0')
++silent! call assert_fails('setlocal columns=10')
++silent! call assert_fails('setglobal columns=-1')
++silent! call assert_fails('setglobal columns=0')
++silent! call assert_fails('setglobal columns=10')
++silent! call assert_fails('set co=-1')
++silent! call assert_fails('set co=0')
++silent! call assert_fails('set co=10')
++silent! call assert_fails('setlocal co=-1')
++silent! call assert_fails('setlocal co=0')
++silent! call assert_fails('setlocal co=10')
++silent! call assert_fails('setglobal co=-1')
++silent! call assert_fails('setglobal co=0')
++silent! call assert_fails('setglobal co=10')
++set columns&
++set co&
++if exists('l:saved')
++let [&g:columns, &l:columns] = l:saved
++endif
++endif
++let &columns = save_columns
++set t_WS&
++endfunc

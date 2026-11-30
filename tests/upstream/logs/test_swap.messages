@@ -1,0 +1,42 @@
+
+
+From test_swap.vim:
+Executed Test_missing_dir()
+Executed Test_missing_swap_file()
+Executed Test_no_swap_file()
+Executed Test_preserve()
+Executed Test_swap_auto_delete()
+Executed Test_swap_directory()
+Executed Test_swap_group()
+    Skipped
+Executed Test_swap_prompt_splitwin()
+Executed Test_swap_recover()
+Executed Test_swap_recover_ext()
+Executed Test_swap_split_win()
+Executed Test_swap_symlink()
+Executed Test_swapchoice()
+Executed Test_swapfile_delete()
+Executed Test_swapinfo()
+Executed Test_swapname()
+Executed 16 tests
+9 FAILED:
+Found errors in Test_missing_swap_file():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_missing_swap_file line 4: command did not fail: file Xfile3
+Found errors in Test_swap_group():
+Caught exception in Test_swap_group(): Vim(let):E282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968839/0" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_swap_group, line 3
+Found errors in Test_swap_recover():
+Caught exception in Test_swap_recover(): Vim(split):E303: Unable to open swap file for "Xswap/text", recovery impossible @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_swap_recover, line 11
+Found errors in Test_swap_recover_ext():
+Caught exception in Test_swap_recover_ext(): Vim(split):E303: Unable to open swap file for "Xtest.scr", recovery impossible @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_swap_recover_ext, line 8
+Found errors in Test_swap_symlink():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_swap_symlink line 11: Pattern 'Xtestfile\\.swp$' does not match '.Xtestlink.swp'
+Caught exception in Test_swap_symlink(): Vim(edit):E303: Unable to open swap file for "Xtestlink", recovery impossible @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_swap_symlink, line 18
+Found errors in Test_swapchoice():
+Caught exception in Test_swapchoice(): Vim(edit):E303: Unable to open swap file for "Xfile5", recovery impossible @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_swapchoice, line 2
+Found errors in Test_swapfile_delete():
+Caught exception in Test_swapfile_delete(): Vim(split):E303: Unable to open swap file for "XswapfileText", recovery impossible @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_swapfile_delete, line 14
+Found errors in Test_swapinfo():
+Caught exception in Test_swapinfo(): Vim(new):E303: Unable to open swap file for "Xswapinfo", recovery impossible @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_swapinfo, line 1
+Found errors in Test_swapname():
+Caught exception in Test_swapname(): Vim(edit):E303: Unable to open swap file for "Xtest1", recovery impossible @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_swapname, line 1
+SKIPPED Test_swap_prompt_splitwin(): cannot run Vim in a terminal window

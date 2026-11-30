@@ -1,0 +1,138 @@
+
+
+From test_tagjump.vim:
+Executed Test_cancel_ptjump()
+Executed Test_comment_search()
+Executed Test_define_search()
+Executed Test_duplicate_tagjump()
+Executed Test_getsettagstack()
+Executed Test_inc_search()
+Executed Test_isearch_copy_line()
+Executed Test_keyword_jump()
+Executed Test_ltag()
+Executed Test_macro_search()
+Executed Test_multimatch_non_existing_files()
+Executed Test_preview_tag_multimatch()
+Executed Test_ptag_with_notagstack()
+Executed Test_ptjump()
+Executed Test_stag_close_window_on_error()
+Executed Test_static_tagjump()
+Executed Test_tag_backtick_filename_not_expanded()
+Executed Test_tag_envvar()
+Executed Test_tag_excmd_with_nostartofline()
+Executed Test_tag_excmd_with_number_vim9script()
+    Skipped
+Executed Test_tag_file_encoding()
+Executed Test_tag_fold()
+Executed Test_tag_guess()
+Executed Test_tag_guess_short()
+Executed Test_tag_last_search_pat()
+Executed Test_tag_length()
+Executed Test_tag_line_toolong()
+Executed Test_tag_multimatch()
+Found swap files: 0
+Executed Test_tag_preview()
+Executed Test_tag_sort()
+Executed Test_tag_stack()
+Executed Test_tag_symbolic()
+Executed Test_tag_with_count()
+Executed Test_tagbsearch()
+Executed Test_tagfile_errors()
+    Skipped
+Executed Test_tagjump_etags()
+Executed Test_tagjump_refuse_url()
+Executed Test_tagjump_switchbuf()
+Executed Test_tagline()
+Executed Test_tagnr_recall()
+Executed Test_tnext_multimatch()
+    Skipped
+Executed Test_tselect()
+Executed Test_tselect_listing()
+Executed 43 tests
+34 FAILED:
+Found errors in Test_cancel_ptjump():
+Caught exception in Test_cancel_ptjump(): Vim(ptjump):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_cancel_ptjump, line 10
+Found errors in Test_duplicate_tagjump():
+Caught exception in Test_duplicate_tagjump(): Vim(tag):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_duplicate_tagjump, line 11
+Found errors in Test_getsettagstack():
+Caught exception in Test_getsettagstack(): Vim(tag):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_getsettagstack, line 28
+Found errors in Test_keyword_jump():
+Caught exception in Test_keyword_jump(): Vim(normal):E389: Couldn't find pattern @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_keyword_jump, line 18
+Found errors in Test_ltag():
+Caught exception in Test_ltag(): Vim(ltag):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_ltag, line 17
+Found errors in Test_multimatch_non_existing_files():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_multimatch_non_existing_files line 10: Expected 'E429:' but got 'E433: No tags file': tag first
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_multimatch_non_existing_files line 11: Expected 3 but got 1
+Found errors in Test_preview_tag_multimatch():
+Caught exception in Test_preview_tag_multimatch(): Vim(ptag):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_preview_tag_multimatch, line 16
+Found errors in Test_ptjump():
+Caught exception in Test_ptjump(): Vim(ptjump):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_ptjump, line 12
+Found errors in Test_stag_close_window_on_error():
+Caught exception in Test_stag_close_window_on_error(): Vim(stag):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_stag_close_window_on_error, line 14
+Found errors in Test_static_tagjump():
+Caught exception in Test_static_tagjump(): Vim(tag):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_static_tagjump, line 9
+Found errors in Test_tag_backtick_filename_not_expanded():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_tag_backtick_filename_not_expanded line 13: Expected 'E429:' but got 'E433: No tags file': tag main
+Found errors in Test_tag_envvar():
+Caught exception in Test_tag_envvar(): Vim(tag):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_tag_envvar, line 8
+Found errors in Test_tag_excmd_with_nostartofline():
+Caught exception in Test_tag_excmd_with_nostartofline(): Vim(tag):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_tag_excmd_with_nostartofline, line 11
+Found errors in Test_tag_excmd_with_number_vim9script():
+Caught exception in Test_tag_excmd_with_number_vim9script(): Vim(tag):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_tag_excmd_with_number_vim9script[14]..<SNR>10_Tag, line 1
+Found errors in Test_tag_fold():
+Caught exception in Test_tag_fold(): Vim(tag):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_tag_fold, line 17
+Found errors in Test_tag_guess():
+Caught exception in Test_tag_guess(): Vim(tag):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_tag_guess, line 19
+Found errors in Test_tag_guess_short():
+Caught exception in Test_tag_guess_short(): Vim(tag):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_tag_guess_short, line 9
+Found errors in Test_tag_last_search_pat():
+Caught exception in Test_tag_last_search_pat(): Vim(tag):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_tag_last_search_pat, line 19
+Found errors in Test_tag_length():
+Caught exception in Test_tag_length(): Vim(tag):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_tag_length, line 11
+Found errors in Test_tag_line_toolong():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_tag_line_toolong line 8: Expected 'E426:' but got 'E433: No tags file': tj /foo
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_tag_line_toolong line 15: Expected 'Searching tags file Xtags' but got 'E426: Tag not found: foo'
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_tag_line_toolong line 20: Expected 'E426:' but got 'E433: No tags file': tj /foo
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_tag_line_toolong line 27: Expected 'Searching tags file Xtags' but got 'E426: Tag not found: foo'
+Caught exception in Test_tag_line_toolong(): Vim(tag):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_tag_line_toolong, line 41
+Found errors in Test_tag_multimatch():
+Caught exception in Test_tag_multimatch(): Vim(tag):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_tag_multimatch, line 16
+Found errors in Test_tag_preview():
+Caught exception in Test_tag_preview(): Vim(ptag):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_tag_preview, line 9
+Found errors in Test_tag_sort():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_tag_sort line 14: Expected 'E432:' but got 'E433: No tags file': tag first
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_tag_sort line 20: Expected 'E432:' but got 'E433: No tags file': tag first
+Found errors in Test_tag_stack():
+Caught exception in Test_tag_stack(): Vim(tag):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_tag_stack, line 17
+Found errors in Test_tag_symbolic():
+Caught exception in Test_tag_symbolic(): Vim(call):E282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/v969155/0" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_tag_symbolic, line 5
+Found errors in Test_tag_with_count():
+Caught exception in Test_tag_with_count(): Vim(call):E684: List index out of range: 0 @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_tag_with_count, line 19
+Found errors in Test_tagbsearch():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_tagbsearch line 20: Expected 'E426:' but got 'E433: No tags file': tag first
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_tagbsearch line 22: Expected 'E426:' but got 'E433: No tags file': tag second
+Caught exception in Test_tagbsearch(): Vim(tag):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_tagbsearch, line 24
+Found errors in Test_tagfile_errors():
+Caught exception in Test_tagfile_errors(): Vim(tag):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_tagfile_errors, line 9
+Found errors in Test_tagjump_refuse_url():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_tagjump_refuse_url line 13: Expected 'E1576:' but got 'E433: No tags file': tag XTagURL
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_tagjump_refuse_url line 15: Expected 'E1576:' but got 'E433: No tags file': tag XTagURL
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_tagjump_refuse_url line 19: Expected 'E429:' but got 'E433: No tags file': tag XTagURL
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_tagjump_refuse_url line 21: Expected 'E429:' but got 'E433: No tags file': tag XTagURL
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_tagjump_refuse_url line 13: Expected 'E1576:' but got 'E433: No tags file': tag XTagURL
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_tagjump_refuse_url line 15: Expected 'E1576:' but got 'E433: No tags file': tag XTagURL
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_tagjump_refuse_url line 19: Expected 'E429:' but got 'E433: No tags file': tag XTagURL
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_tagjump_refuse_url line 21: Expected 'E429:' but got 'E433: No tags file': tag XTagURL
+Found errors in Test_tagjump_switchbuf():
+Caught exception in Test_tagjump_switchbuf(): Vim(stag):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_tagjump_switchbuf, line 12
+Found errors in Test_tagline():
+Caught exception in Test_tagline(): Vim(tag):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_tagline, line 14
+Found errors in Test_tagnr_recall():
+Caught exception in Test_tagnr_recall(): Vim(call):E684: List index out of range: 0 @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_tagnr_recall, line 17
+Found errors in Test_tnext_multimatch():
+Caught exception in Test_tnext_multimatch(): Vim(tag):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_tnext_multimatch, line 15
+Found errors in Test_tselect_listing():
+Caught exception in Test_tselect_listing(): Vim(tselect):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_tselect_listing, line 15
+SKIPPED Test_tag_file_encoding(): iconv does not work
+SKIPPED Test_tagjump_etags(): emacs_tags feature missing
+SKIPPED Test_tselect(): cannot make screendumps

@@ -1,0 +1,182 @@
+
+
+From test_diffmode.vim:
+    Skipped
+Executed Test_diff_add_prop_in_autocmd()
+Executed Test_diff_and_scroll()
+    Skipped
+Executed Test_diff_binary()
+    Skipped
+Executed Test_diff_breakindent_after_filler()
+Executed Test_diff_closeoff()
+Executed Test_diff_cursorbind_after_undo()
+Executed Test_diff_eob_halfpage()
+Executed Test_diff_filler()
+    Skipped
+Executed Test_diff_filler_cursorcolumn()
+Executed Test_diff_fold_in_other_tabpage()
+Executed Test_diff_fold_redraw()
+Executed Test_diff_fold_scan_finger()
+Executed Test_diff_fold_sync()
+Executed Test_diff_foldinvert()
+Executed Test_diff_followwrap()
+Executed Test_diff_func()
+Executed Test_diff_hlID()
+    Skipped
+Executed Test_diff_inline()
+    Skipped
+Executed Test_diff_inline_multibuffer()
+    Skipped
+Executed Test_diff_inline_multibuffer_empty_block()
+Executed Test_diff_inline_word_empty_block()
+Executed Test_diff_lastline()
+Executed Test_diff_maintains_change_mark()
+Executed Test_diff_manipulations()
+Executed Test_diff_modify_chunks()
+Executed Test_diff_move_to()
+Executed Test_diff_multilineconceal()
+Executed Test_diff_nomodifiable()
+    Skipped
+Executed Test_diff_of_diff()
+Executed Test_diff_only()
+    Skipped
+Executed Test_diff_overlapped_diff_blocks_will_be_merged()
+Executed Test_diff_put_and_undo()
+    Skipped
+Executed Test_diff_rnu()
+    Skipped
+Executed Test_diff_screen()
+    Skipped
+Executed Test_diff_scroll()
+Executed Test_diff_scroll_many_filler()
+Executed Test_diff_scroll_wrap_on()
+Executed Test_diff_toggle_wrap_skipcol_leftcol()
+Executed Test_diff_too_many_buffers()
+    Skipped
+Executed Test_diff_topline_noscroll()
+    Skipped
+Executed Test_diff_with_cursorline()
+    Skipped
+Executed Test_diff_with_cursorline_breakindent()
+    Skipped
+Executed Test_diff_with_cursorline_number()
+    Skipped
+Executed Test_diff_with_scroll_and_change()
+    Skipped
+Executed Test_diff_with_syntax()
+    Skipped
+Executed Test_diffanchors()
+Executed Test_diffanchors_buf_win_local_addresses()
+Executed Test_diffanchors_invalid()
+Executed Test_diffanchors_option_set_update()
+    Skipped
+Executed Test_diffanchors_scrollbind_topline()
+    Skipped
+Executed Test_diffanchors_scrollbind_topline2()
+    Skipped
+Executed Test_diffexpr()
+    Skipped
+Executed Test_diffexpr_wipe_buffers()
+    Skipped
+Executed Test_diffexpr_with_diff_func()
+Executed Test_diffget_diffput()
+Executed Test_diffget_diffput_completion()
+Executed Test_diffget_diffput_deleted_lines()
+Executed Test_diffget_diffput_diffanchors()
+Executed Test_diffget_diffput_empty_buffer()
+    Skipped
+Executed Test_diffget_diffput_linematch()
+Executed Test_diffget_diffput_range()
+Executed Test_diffget_undo_empty_buffer()
+Executed Test_diffoff()
+Executed Test_diffoff_hidden()
+Executed Test_diffopt_context()
+Executed Test_diffopt_hiddenoff()
+Executed Test_diffopt_horizontal()
+Executed Test_diffopt_icase()
+Executed Test_diffopt_icase_internal()
+Executed Test_diffopt_iwhite()
+Executed Test_diffopt_iwhite_internal()
+Executed Test_diffopt_vertical()
+    Skipped
+Executed Test_diffpatch()
+    Skipped
+Executed Test_diffput_to_empty_buf()
+Executed Test_diffput_two()
+Executed Test_diffupdated_close_window_fails()
+Executed Test_do_lastline()
+Executed Test_dp_do_buffer()
+Executed Test_filler_lines()
+    Skipped
+Executed Test_linematch_3diffs()
+    Skipped
+Executed Test_linematch_3diffs_sanity_check()
+    Skipped
+Executed Test_linematch_diff()
+    Skipped
+Executed Test_linematch_diff_grouping()
+    Skipped
+Executed Test_linematch_diff_iwhite()
+    Skipped
+Executed Test_linematch_diff_scroll()
+    Skipped
+Executed Test_linematch_line_limit_exceeded()
+Executed Test_patchexpr()
+Executed Test_setting_cursor()
+Executed Test_vert_split()
+Executed Test_vert_split_internal()
+Executed 90 tests
+7 FAILED:
+Found errors in Test_diff_maintains_change_mark():
+Caught exception in Test_diff_maintains_change_mark(): Vim(diffthis):E810: Cannot read or write temp files @ command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_diff_maintains_change_mark[21]..DiffMaintainsChangeMark, line 10
+Found errors in Test_diff_manipulations():
+Caught exception in Test_diff_manipulations(): Vim(split):E810: Cannot read or write temp files @ command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_diff_manipulations, line 2
+Found errors in Test_diff_move_to():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_diff_move_to line 8: Expected 2 but got 1
+command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_diff_move_to line 10: Expected 9 but got 1
+command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_diff_move_to line 12: Expected 11 but got 1
+command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_diff_move_to line 14: Expected 9 but got 1
+command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_diff_move_to line 16: Expected 5 but got 1
+command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_diff_move_to line 18: Expected 2 but got 1
+Found errors in Test_diffopt_context():
+Caught exception in Test_diffopt_context(): Vim(set):E810: Cannot read or write temp files @ command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_diffopt_context, line 8
+Found errors in Test_diffopt_icase():
+Caught exception in Test_diffopt_icase(): Vim(redraw):E810: Cannot read or write temp files @ command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_diffopt_icase[2]..Common_icase_test, line 11
+Found errors in Test_diffopt_iwhite():
+Caught exception in Test_diffopt_iwhite(): Vim(redraw):E810: Cannot read or write temp files @ command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_diffopt_iwhite[2]..Common_iwhite_test, line 13
+Found errors in Test_vert_split():
+Caught exception in Test_vert_split(): Vim(split):E810: Cannot read or write temp files @ command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_vert_split[2]..Common_vert_split, line 22
+SKIPPED Test_diff_add_prop_in_autocmd(): cannot make screendumps
+SKIPPED Test_diff_binary(): cannot make screendumps
+SKIPPED Test_diff_breakindent_after_filler(): cannot make screendumps
+SKIPPED Test_diff_filler_cursorcolumn(): cannot make screendumps
+SKIPPED Test_diff_inline(): cannot make screendumps
+SKIPPED Test_diff_inline_multibuffer(): cannot make screendumps
+SKIPPED Test_diff_inline_multibuffer_empty_block(): cannot make screendumps
+SKIPPED Test_diff_of_diff(): cannot make screendumps
+SKIPPED Test_diff_overlapped_diff_blocks_will_be_merged(): cannot make screendumps
+SKIPPED Test_diff_rnu(): cannot make screendumps
+SKIPPED Test_diff_screen(): cannot make screendumps
+SKIPPED Test_diff_scroll(): cannot make screendumps
+SKIPPED Test_diff_topline_noscroll(): cannot make screendumps
+SKIPPED Test_diff_with_cursorline(): cannot make screendumps
+SKIPPED Test_diff_with_cursorline_breakindent(): cannot make screendumps
+SKIPPED Test_diff_with_cursorline_number(): cannot make screendumps
+SKIPPED Test_diff_with_scroll_and_change(): cannot make screendumps
+SKIPPED Test_diff_with_syntax(): cannot make screendumps
+SKIPPED Test_diffanchors(): cannot make screendumps
+SKIPPED Test_diffanchors_scrollbind_topline(): cannot make screendumps
+SKIPPED Test_diffanchors_scrollbind_topline2(): cannot make screendumps
+SKIPPED Test_diffexpr(): diff program not executable
+SKIPPED Test_diffexpr_wipe_buffers(): cannot run Vim in a terminal window
+SKIPPED Test_diffexpr_with_diff_func(): cannot make screendumps
+SKIPPED Test_diffget_diffput_linematch(): cannot make screendumps
+SKIPPED Test_diffpatch(): patch program not executable
+SKIPPED Test_diffput_to_empty_buf(): cannot make screendumps
+SKIPPED Test_linematch_3diffs(): cannot make screendumps
+SKIPPED Test_linematch_3diffs_sanity_check(): cannot make screendumps
+SKIPPED Test_linematch_diff(): cannot make screendumps
+SKIPPED Test_linematch_diff_grouping(): cannot make screendumps
+SKIPPED Test_linematch_diff_iwhite(): cannot make screendumps
+SKIPPED Test_linematch_diff_scroll(): cannot make screendumps
+SKIPPED Test_linematch_line_limit_exceeded(): cannot make screendumps

@@ -1,0 +1,41 @@
+
+
+From test_blob.vim:
+Executed Test_blob2list()                          in   0.260000 seconds
+Executed Test_blob2list_edit_result()              in   0.060000 seconds
+Executed Test_blob2str_empty_line()                in   0.040000 seconds
+Executed Test_blob2str_multi_byte_encodings()      in   0.080000 seconds
+Executed Test_blob2string()                        in   0.080000 seconds
+Executed Test_blob_add()                           in   0.360000 seconds
+Executed Test_blob_alloc_failure()                 in   0.080000 seconds
+Executed Test_blob_assign()                        in   1.090000 seconds
+Executed Test_blob_byte_set_invalid_value()        in   0.130000 seconds
+Executed Test_blob_compare()                       in   0.890000 seconds
+Executed Test_blob_concatenate()                   in   0.410000 seconds
+Executed Test_blob_create()                        in   0.500000 seconds
+Executed Test_blob_empty()                         in   0.030000 seconds
+Executed Test_blob_filter()                        in   0.220000 seconds
+Executed Test_blob_for_loop()                      in   0.460000 seconds
+Executed Test_blob_func_remove()                   in   0.980000 seconds
+Executed Test_blob_get()                           in   0.510000 seconds
+Executed Test_blob_get_range()                     in   0.220000 seconds
+Executed Test_blob_index()                         in   0.220000 seconds
+Executed Test_blob_index_assign()                  in   0.700000 seconds
+Executed Test_blob_insert()                        in   1.390000 seconds
+Executed Test_blob_items()                         in   0.160000 seconds
+Executed Test_blob_json_encode()                   in   0.230000 seconds
+Executed Test_blob_lock()                          in   0.190000 seconds
+Executed Test_blob_map()                           in   0.360000 seconds
+Executed Test_blob_read_write()                    in   0.450000 seconds
+Executed Test_blob_repeat()                        in   0.060000 seconds
+Executed Test_blob_reverse()                       in   0.220000 seconds
+Executed Test_blob_sort()                          in   0.520000 seconds
+Executed Test_blob_to_string()                     in   0.250000 seconds
+Executed Test_blob_utf16be_encoding()              in   0.090000 seconds
+Executed Test_indexof()                            in   0.090000 seconds
+Executed Test_list2blob()                          in   0.080000 seconds
+Executed Test_list2blob_large()                    in   0.270000 seconds
+Executed 34 tests                        in  15.600000 seconds
+1 FAILED:
+Found errors in Test_blob_alloc_failure():
+Caught exception in Test_blob_alloc_failure(): Vim(split):E303: Unable to open swap file for "E:/X68_DEV/projects/vim/t/src2/alloc.h", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_blob_alloc_failure[2]..GetAllocId, line 1

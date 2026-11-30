@@ -1,0 +1,809 @@
+[0m[H[2J[>5l[31;1H"test_autocmd.vim" [unix] 6718L, 201815BExecuting Test_Acmd_BufAll()
+"Xxx1" [unix] 1L, 15B"Xxx2[31;8H[K[31;8H[unix] 1L, 15B"Xxx3[31;8H[K[31;8H[unix] 1L, 15B"Xxx1[31;8H[K[31;8H[unix] 1L, 15B"Xxx2[31;8H[K[31;8H[unix] 1L, 15BExecuting Test_Acmd_BufEnter()
+
+3 buffers wiped out
+Already only one window"Xxx1" [31;9H[K[31;8H[unix] 3L, 62B"Xxx2[31;8H[K[31;8H[unix] 4L, 78B"Xxx1[31;8H[K[31;8H[unix] 3L, 62B[31;1H[K[31;1H?this is a"Xxx2" [31;8H[K[31;8H[unix] 4L, 78B[31;1H[K[31;1H?this is aExecuting Test_BufDelete_changebuf()
+
+2 buffers wiped out"somefile" [New][31;17H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_BufDelete_changebuf:[0m
+line    8:
+[7mE812: Autocommands changed buffer or buffer name[0m
+[7mE484: Can't open file XchangebufExecuting Test_BufEnter()
+[0m
+4 buffers wiped out"NewFile" [New][31;17H[K[31;2HXbufenterdir" is a directory"somefile" [New][31;17H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_BufEnter[42]..BufEnter Autocommands for "*":[0m
+[7mE1312: Not allowed to change the window layout in this autocmdExecuting Test_BufEnter_botline()
+[0m
+3 buffers wiped out"Xxx1" [31;8H[K[31;8H[unix] 10L, 20B"Xxx2[31;8H[KExecuting Test_BufLeave_Wipe()
+[31;8H[unix] 20L, 50B"Xxx1" 10 lines --10%--[31;8H[K[31;8H[unix] 3L, 59B"Xxx2[31;8H[K[31;8H[unix] 3L, 59B"test.out" [31;12H[KExecuting Test_BufNew_arglocal()
+[31;12H[unix] 3L, 59B written
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_BufNew_arglocal[3]..BufNew Autocommands for "*":[0m
+[7mE1156: Cannot change the argument list recursively[0m"xx" [New][31;11H[KExecuting Test_BufReadCmd()
+[31;2HE:/X68_DEV/projects/vim/t/src3/testdir/Xcmd.test" [unix] 3L, 14B
+<m/t/src3/testdir/Xcmd.test" [Modified][Not edited] 3 lines --33%--"E:/X68_DEV/projects/vim/t/src3/testdir/Xcmd.test" [31;53H[KExecuting Test_BufReadCmdHelp()
+Executing Test_BufReadCmdHelpJump()
+[31;52H4L, 23B written
+Sorry, help file "$VIMRUNTIME/doc/help.txt" not found
+Sorry, help file "$VIMRUNTIME/doc/help.txt" not foundExecuting Test_BufReadCmdNofile()
+"somefile" [New][31;18H[KExecuting Test_BufReadPre_changebuf()
+[31;2HXsomeotherfile" [New]
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_BufReadPre_changebuf:[0m
+line    6:
+[7mE201: *ReadPre autocommands must not change current bufferExecuting Test_BufReadPre_delfile()
+[0m
+3 buffers wiped out
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_BufReadPre_delfile:[0m
+line    6:
+[7mE200: *ReadPre autocommands made the file unreadableExecuting Test_BufUnload_close_other()
+[0m
+2 buffers wiped out"Xb1" [New][31;12H[K[31;4H2
+2 buffers wiped out"Xb1" [New][31;12H[K[31;4H2Executing Test_BufUnload_tabonly()
+a" [New][31;11H[KExecuting Test_BufUnload_tabonly_nested()
+[31;1H
+"Xa" [Not edited] --No lines in buffer--"Xb" [New][31;11H[K[31;3Hc
+"Xa" [Not edited] --No lines in buffer--"Xb" [New][31;11H[K[31;3HcExecuting Test_BufWriteCmd()
+Executing Test_BufWritePre()
+
+2 buffers wiped out
+"Xbufwritecmd" [Not edited] --No lines in buffer--"Xtest" [New][31;14H[K[31;3Hxx2" [31;9H[K[31;8H[unix] 3L, 31B"Xxx1[31;8H[K[31;8H[unix] 3L, 31B"Xxx2[31;8H[K[31;8H[unix] 3L, 31B
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_BufWritePre:[0m
+line   13:
+[7mE203: Autocommands deleted or unloaded buffer to be written[0m"Xtest" [New][31;14H[K[31;3Hxx2" [31;9H[K[31;8H[unix] 3L, 31B"Xxx1[31;8H[K[31;8H[unix] 3L, 31B
+line   19:
+[7mE203: Autocommands deleted or unloaded buffer to be writtenExecuting Test_BufWrite_lockmarks()
+[0m"Xtest" [New][31;14H[K[31;9H[K[31;9H[New] 4L, 12B written[31;9H[K[31;9H4L, 12B written[31;7H2" [31;10H[K[31;10H[New] 2L, 6B writtenExecuting Test_BufleaveWithDelete()
+
+2 buffers wiped out"XbufLeave1" [New][31;19H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_BufleaveWithDelete:[0m
+line    8:
+[7mE143: Autocommands unexpectedly deleted new buffer XbufLeave2Executing Test_ChangedP()
+[0m[31;86Ho S cc  S cc  [7mmatch 1 of 2[0m[31;13H[K[4;4H[0m[H[2J[1;1Hfoo
+bar
+foobar
+foo[5;16H[1m                                                                                 [6;16H                                                                                 [7;1H~
+~
+~
+~
+~
+~
+~
+~[0m
+[1m[7m[No Name] [+]                                                                 4,4            All[0m[17;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7m[No Name]                                                                     0,1            All[>5h[0m[5;1Hfoo            
+[7mfoobar         [4;4H[>5l[0m[31;86HS cc  [7mmatch 1 of 2[4;4H[>5h[>5l[31;7H2[4;7H[0mbar[15;81H[1m[7m7[>5h[0m[5;1H[7mfoo            [0m
+foobar         [4;7H[31;1H[K[>5l[31;86HS cc  [7mmatch 1 of 2[4;4H[0m[4;4H[K[15;81H[1m[7m4[>5h[0m[5;1Hfoo            
+[7mfoobar         [4;4H[>5l[0m[31;7H[7m2[4;7H[0mbar[15;81H[1m[7m7[>5h[0m[5;1H[7mfoo            [0m
+foobar         [4;7H[>5l[31;1H[7mBack at original[4;2H[0m[4;2H[K[15;81H[1m[7m2[>5h[0m[6;1H[7mfoobar         [4;2H[0m[31;1H[K[>5l[31;86HS cc  [7mmatch 1 of 2[4;4H[0moo[15;81H[1m[7m4[>5h[0m[5;1Hfoo            [4;4H[>5l[31;7H[7m2[4;7H[0mbar[15;81H[1m[7m7[>5h[0m[5;1H[7mfoo            [0m
+foobar         [4;7H[>5l[31;1H[7mBack at original[4;2H[0m[4;2H[K[15;81H[1m[7m2[>5h[0m[6;1H[7mfoobar         [4;2H[>5l[0m[31;1H[7mmatch 1 of 2[0m[31;13H[K[4;4Hoo[15;81H[1m[7m4[>5h[0m[5;1Hfoo            [4;4H[31;1H[KExecuting Test_Changed_ChangedI()
+Executing Test_Changed_FirstTime()
+Executing Test_Cmd_Autocmds()
+[>5l[31;1H"Xxx" [unix] 3L, 30B
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_Cmd_Autocmds:[0m
+line   11:
+[7mE484: Can't open file XtestA[0m"Xxx" [31;7H[K[31;7H[unix] 3L, 30B
+line   37:
+[7mE484: Can't open file XtestC[0m
+line   55:
+[7mE484: Can't open file XtestD[0m"Xxx" [31;7H[K[31;7H[unix] 3L, 30BExecuting Test_Cmdline()
+
+6 buffers wiped out[31;1H[K[31;1H:echom 'hello'hell[31;6H[K[31;1H[K[31;1H:echom 'hello'hell[31;6H[K[31;1H[K[31;1H:ls[31;1H[K[31;1H:sign ...define
+[30;1H[1m[7mdefine  jump  list  place  undefine  unplace  [0mdefine[30;47H[1m[7m                                                  [0m[31;1H:sign define[30;1H[1m[7mdefine[0m[30;9Hjump[31;7Hjump[31;11H[K[31;11H[30;9H[1m[7mjump[0m[30;15Hlist[31;7Hlist[30;15H[1m[7mlist[0m[30;9Hjump[31;7Hjump[30;9H[1m[7mjump[0mdefine[31;7Hdefine[30;1H[1m[7mdefine[0m[31;7H[K[31;7H[30;1H:sign [30;7H[K[31;1H[K[30;1H[K[31;1H:sign ...define[25;6H define         [26;6H[7m jump           [27;6H list           [28;6H place          [29;6H undefine       [30;6H unplace        [25;6H define         [0m[31;7H[K[31;7H[30;6H unplace        [31;7Hunplace[26;6H jump           [30;6H[7m unplace        [0m[31;7Hjump[31;11H[K[31;11H[25;6H define         [26;6H[7m jump           [0m[31;7Hdefine[25;6H[7m define         [0m[29;6H undefine       [31;7Hundefine[29;6H[7m undefine       [0m[30;6H unplace        [31;9Hplace[31;14H[K[31;14H[31;1H[K[31;1H:0"[31;3H[K[31;3Habc1"abc2"abc3[31;1H[K[31;1H:foo[31;4H[K[31;3H[31;3H[K[31;3H[31;1H[K[31;1H:echo 'hello'hell[31;7H[K[31;1H[K[31;1H/hello[7msearch hit BOTTOM, continuing at TOP[0m[31;1H[K[31;1H:echo 'hello'[31;1H[K[31;1H:echo 'hello'[31;1H[K[31;1H:foo bar baz[31;10H[K[31;10H[31;6H[K[31;6H[31;2H[K[31;2H[31;1H[K[31;1H:hello:[31;1H[K[31;1H:hello[31;2H[K[31;2H[31;1H[K[31;1H:hello"o[31;1H[K[31;1H='':hellol[31;1H[K[31;1H:12345678"[31;1H[K[31;1H=setcmdpos(3)??'':12345678[31;10H[K[31;4H[31;1H[K[31;1H:12345678"[31;1H[K[31;1H=setcmdpos(3)??'':12345678[31;10H[K[31;4H[31;1H[K[31;1H:hello[31;1H[KExecuting Test_CmdlineLeavePre_cabbr()
+Executing Test_Cmdline_Trigger()
+[31;1Hhello[31;1H[K[31;1H:echo "hello"hell[31;7H[K[31;1H[K[31;1H: :echo hello[31;1H[K[31;1H:echo hello[31;1H[K[31;1H:echo hello[31;1H[K[31;1H:echo hello[31;1H[K[31;1H:echo hello[31;1H[K[31;1H:echo "hello"hell[31;7H[K[31;1H[K[31;1H:echo "hello"hell[31;7H[K[31;1H[K[31;1H:echo "hello"hell[31;7H[K[31;1H[K[31;1H:echo "hello"[31;1H[K[31;1H:echo "hello"[31;1H[K[31;1H:echo "hello"[31;1H[K[31;1H:echo "hello"[31;1H[K[31;1H:let c = input('? ')[31;1H[K[31;1H? ABCDEExecuting Test_CursorHold_autocmd()
+Executing Test_FileChangedRO_winclose()
+[31;8H2 buffers wiped out[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_FileChangedRO_winclose[9]..FileChangedRO Autocomman[0m
+[30;96H[7md[31;1Hs for "*":[0m
+[7mE788: Not allowed to edit another buffer now[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_FileChangedRO_winclose:[0m
+line    9:[7mW10: Warning: Changing a readonly file[0m
+[7mW19: Deleting augroup that is still in useError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_FileChangedRO_winclose[19]..FileChangedRO Autocomma[0m
+[30;96H[7mn[31;1Hds for "*":[0m
+[7mE788: Not allowed to edit another buffer now[0m
+[7mE788: Not allowed to edit another buffer now[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_FileChangedRO_winclose:[0m
+line   19:[7mW10: Warning: Changing a readonly fileExecuting Test_FileType_spell()
+Executing Test_Filter_noshelltemp()
+Executing Test_GuiEnter_Turkish_locale()
+Executing Test_KeyInputPre()
+[0m
+[7mW19: Deleting augroup that is still in use[0m3 buffers wiped out[31;20H[K[31;1H"Xxx1" [New][31;13H[KExecuting Test_ModeChanged_starts_visual()
+Executing Test_OptionSet()
+[31;1H[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_OptionSet:[0m
+line  107:
+[7mE355: Unknown option: l:bk[0m[24;1H[K[25;1H[K[26;1H[K[27;1H[K[28;1H[K[29;1H[K[30;1H[K[31;1H[KExecuting Test_OptionSet_cmdheight()
+Executing Test_OptionSet_diffmode()
+Executing Test_OptionSet_diffmode_close()
+[31;1H
+2 buffers wiped out
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_OptionSet_diffmode_close[8]..OptionSet Autocommands[0m
+[30;96H[7m [31;1Hfor "diff":[0m
+[7mE788: Not allowed to edit another buffer now[0m
+[7mE788: Not allowed to edit another buffer now[0m
+[7mE788: Not allowed to edit another buffer nowExecuting Test_QuitPre()
+[0m"Xfoo" [New][31;13H[K[31;3HbarExecuting Test_ReadWrite_Autocmds()
+Executing Test_SpellFileMissing_bwipe()
+"0" [New][31;10H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_SpellFileMissing_bwipe[3]..E:/X68_DEV/projects/vim/[0m
+[30;96H[7mt[31;1H/runtime/spell/en.utf-8.spl:[0m
+[7mE759: Format error in spell file[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_SpellFileMissing_bwipe[3]..SpellFileMissing Autocom[0m
+[30;96H[7mm[31;1Hands for "0":[0m
+[7mE937: Attempt to delete a buffer that is in use: 0[0m
+Warning: Cannot find word list "0.utf-8.spl" or "0.ascii.spl"Executing Test_SwapExists_b_nwindows()
+Executing Test_SwapExists_set_other_buf_filetype()
+"XftSwapExists.vim" [31;22H[K[31;21H[unix] 21L, 384B[>5h[31;37HExecuting Test_SwapExists_set_other_buf_modified()
+Executing Test_TabClosedPre_mouse()
+[>5l[31;1H2 buffers wiped out[31;21H[K[31;1H"Xa" [Not edited] --No lines in buffer--"Xb" [New][31;11H[K[0m[H[2J[1;1H[7m|Close1||Close2|                                                                                [0m[3;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[1m[7mXb                                                                            0,0-1          All[0m[18;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7mXb                                                                            0,0-1          All[>5h[2;1H[0m[>5l[31;1H2 buffers wiped out"Xa" [Not edited] --No lines in buffer--"Xb" [New][31;11H[K[0m[H[2J[1;1H[7m|Close1||Close2|                                                                                [0m[3;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[1m[7mXb                                                                            0,0-1          All[0m[18;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7mXb                                                                            0,0-1          All[>5h[2;1H[0m[>5l[31;1H[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_TabClosedPre_mouse[38]..TabClosedPre Autocommands f[0m
+[30;96H[7mo[31;1Hr "*":[0m
+[7mE1312: Not allowed to change the window layout in this autocmd[0m2 buffers wiped out[31;20H[K[31;1H
+"Xa" [Not edited] --No lines in buffer--"Xb" [New][31;11H[K[0m[H[2J[1;1H[7m|Close1||Close2|                                                                                [0m[3;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[1m[7mXb                                                                            0,0-1          All[0m[18;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7mXb                                                                            0,0-1          All[>5h[2;1H[0m[>5l[31;1H2 buffers wiped out
+"Xa" [Not edited] --No lines in buffer--"Xb" [New][31;11H[K[0m[H[2J[1;1H[7m|Close1||Close2|                                                                                [0m[3;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[1m[7mXb                                                                            0,0-1          All[0m[18;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7mXb                                                                            0,0-1          All[>5h[2;1H[0m[>5l[31;1H[7mE1312: Not allowed to change the window layout in this autocmd[0m2 buffers wiped out[31;20H[KExecuting Test_TabClosedPre_wipe_buffer()
+[31;1H
+"Xa" [Not edited] --No lines in buffer--"Xb" [New][31;11H[K[31;1H
+[7mE1312: Not allowed to change the window layout in this autocmd[0m
+[7mE1312: Not allowed to change the window layout in this autocmd[0m
+2 buffers wiped out
+"Xa" [Not edited] --No lines in buffer--"Xb" [New][31;11H[KExecuting Test_TermChanged()
+[31;1H
+[7mE1312: Not allowed to change the window layout in this autocmd[0m
+2 buffers wiped out[>5h[>4;2m[?1h=[?2004h[?1004h[1;31r[29m[m[H[2J[1;31r[29m[m[?1004l[?2004l[?1l>[>4;m[0m[H[2JExecuting Test_TextChangedI_with_setline()
+[>5l[0m[31;86HiExecuting Test_TextChanged_with_norm()
+Executing Test_TextPutPost_term_norm()
+Executing Test_TextPutX()
+ 2 fewer lines; before #1  0 seconds ago[31;1H[K[31;1H=201"some.txt" [New][31;1H[K[31;1H="original"Executing Test_TextYankPost()
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_TextYankPost:[0m
+line    8:
+[7mE46: Cannot change read-only variable "v:event"[0m
+line    9:
+[7mE742: Cannot change value of v:event.mykey = 0Executing Test_VimResized_and_window_width_not_equalized()
+Executing Test_Visual_doautoall_redraw()
+[0m[31;86H1x1[0m[H[2J[2;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[1m[7m[No Name]                                                                     0,0-1          All[0m[16;1Ha
+b
+[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7m[No Name] [+]                                                                 2,1            All[>5h[1;1H[0m[>5l[31;1H2 buffers wiped outExecuting Test_WinClosed()
+Executing Test_WinClosed_switch_tab()
+
+4 buffers wiped out"Xa" [New][31;11H[K[31;3HbcExecuting Test_WinClosed_throws()
+Executing Test_WinClosed_throws_with_tabs()
+Executing Test_WinNewPre()
+Executing Test_WinNewPre_crash()
+Executing Test_WinResized()
+Executing Test_WinResized_on_shell_resize()
+Executing Test_WinScrolled()
+Executing Test_WinScrolled_Resized_eiw()
+Executing Test_WinScrolled_close_curwin()
+Executing Test_WinScrolled_diff()
+Executing Test_WinScrolled_long_wrapped()
+Executing Test_WinScrolled_mouse()
+Executing Test_WinScrolled_not_when_defined()
+Executing Test_WinScrolled_once_only()
+Executing Test_ai_CTRL_O()
+Executing Test_argdelete_in_next()
+
+3 buffers wiped out
+2 buffers wiped out
+2 buffers wiped out
+5 buffers wiped out
+5 buffers wiped out
+2 buffers wiped out
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_argdelete_in_next[2]..BufNew Autocommands for "*":[0m
+[7mE1156: Cannot change the argument list recursively[0m
+[7mE1156: Cannot change the argument list recursively[0m"a" [New][31;10H[K[31;2HbExecuting Test_augroup_deleted()
+Executing Test_augroup_warning()
+
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_augroup_deleted:[0m
+line    3:
+[7mE936: Cannot delete the current group[0m
+[7mW19: Deleting augroup that is still in use[0m[31;1H[K[31;1Hentering
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_augroup_warning:[0m
+line   28:
+[7mE471: Argument requiredExecuting Test_autocmd_BufWinLeave_with_vsp()
+Executing Test_autocmd_BufWinLeave_with_vsp2()
+[0m2 buffers wiped out[31;20H[K[31;1H"Xfoo" [New][31;13H[K[31;3Hbar
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_autocmd_BufWinLeave_with_vsp2[13]..BufWinLeave Auto[0m
+[30;96H[7mc[31;1Hommands for "Xfoo":[0m
+[7mE1546: Cannot switch to a closing bufferExecuting Test_autocmd_CmdWinEnter()
+Executing Test_autocmd_CmdlineLeave_unlet()
+Executing Test_autocmd_FileReadCmd()
+Executing Test_autocmd_SafeState()
+Executing Test_autocmd_SessLoadPre()
+[0m
+2 buffers wiped outExecuting Test_autocmd_TabClosedPre()
+
+2 buffers wiped out
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_autocmd_TabClosedPre:[0m
+line   83:
+[7mE445: Other window contains changes[0m
+line   90:
+[7mE37: No write since last change (add ! to override)[0m
+line   98:
+[7mE37: No write since last change (add ! to override)[0m
+10 buffers wiped out"Xsomebuf" [New][31;18H[K[31;1H
+4 buffers wiped out"Z" [New][31;11H[K[31;1H
+Already only one tab page"A" [New][31;10H[K[31;2HBC
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_autocmd_TabClosedPre[149]..TabClosedPre Autocommand[0m
+[30;96H[7ms[31;1H for "*":[0m
+[7mE1312: Not allowed to change the window layout in this autocmd[0m"Z" [New] --No lines in buffer--[31;33H[K[31;2HA[31;11H[K[31;2HBC
+[7mE1312: Not allowed to change the window layout in this autocmd[0m"Z" [New] --No lines in buffer--[31;33H[K[31;2HA[31;11H[K[31;2HBC
+[7mE1312: Not allowed to change the window layout in this autocmd[0m"Z" [New] --No lines in buffer--[31;33H[K[31;2HA[31;11H[K[31;2HBC
+[7mE1312: Not allowed to change the window layout in this autocmd[0m"Z" [New] --No lines in buffer--[31;33H[K[31;2HA[31;11H[K[31;2HBC
+[7mE1312: Not allowed to change the window layout in this autocmd[0m"Z" [New] --No lines in buffer--[31;33H[K[31;2HA[31;11H[K[31;2HBC
+[7mE1312: Not allowed to change the window layout in this autocmd[0m"Z" [New] --No lines in buffer--[31;33H[K[31;2HA[31;11H[K[31;2HBC
+[7mE1312: Not allowed to change the window layout in this autocmd[0m"Z" [New] --No lines in buffer--[31;33H[K[31;2HA[31;11H[K[31;2HBC
+[7mE1312: Not allowed to change the window layout in this autocmd[0m"Z" [New][31;10H[K[31;2HABC
+
+[1mTab page 1[0m
+>   Z
+[1mTab page 2[0m
+    A
+[1mTab page 3[0m
+    B[25;1H"Z" [New][26;1H[K[27;1H[K[28;1H[K[29;5H[K[30;1H[K[31;5H[K[31;1H"A" [New]"BC
+
+[1mTab page 1[0m
+    A
+[1mTab page 2[0m
+    B
+[1mTab page 3[0m
+>   C
+
+[1mTab page 1[0m
+>   C[29;1H"B" [New][30;1H[K[31;1H[K[29;2HZ
+Already only one tab page"A" [New][30;10H[K[30;2HBC
+"Y" [New]
+
+[1mTab page 1[0m
+    Y
+[1mTab page 2[0m
+    A
+[1mTab page 3[0m
+>   B[25;1H"Z" [New][26;1H[K[27;5H[K[28;1H[K[29;5H[K[30;1H[K[31;1H[K[31;1H"A" [New]"BCY
+
+[1mTab page 1[0m
+    Y
+[1mTab page 2[0m
+    B
+[1mTab page 3[0m
+>   C[25;1H"Y" [New] --No lines in buffer--[26;1H[K[27;5H[K[28;1H[K[29;5H[K[30;1H[K[31;1H[K[31;1H
+
+[1mTab page 1[0m
+>   Y[29;1H"C" [New][30;1H[K[31;1H[K[29;2HZ
+Already only one tab page"A" [New][30;10H[K[30;2HBC
+[7mE242: Can't split a window while closing another[0m"Z" [New] --No lines in buffer--[31;33H[K[31;2HA[31;11H[K[31;2HBC
+[7mE242: Can't split a window while closing another[0m"B" [New][31;10H[K[31;2HZAZA
+
+[1mTab page 1[0m
+    Z
+[1mTab page 2[0m
+>   A
+    A"Z" [New]"ABAB
+
+[1mTab page 1[0m
+>   A
+[1mTab page 2[0m
+    B
+Already only one window"B" [New][31;10H[K[31;2HZtest_autocmd.vim"Executing Test_autocmd_add()
+ [unix] 6718L, 201815B
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_autocmd_add:[0m
+line   37:
+[7mE680: <buffer=9999>: invalid buffer number[0m
+v:false[31;1H[K[31;1H
+line   40:
+[7mE680: <buffer=9999>: invalid buffer number[0m
+v:false[31;1H[K[31;1H
+line   43:
+[7mE680: <buffer=9999>: invalid buffer number[0m
+v:false[31;1H[K[31;1H
+line   46:
+[7mE745: Using a List as a Number[0m
+[7mE680: <buffer=0>: invalid buffer number[0m
+v:false
+line   87:
+[7mE216: No such event: abc[0m
+line  109:
+[7mE928: String required[0m
+line  112:
+[7mE714: List required[0m
+line  115:
+[7mE777: String or List expected[0m
+line  118:
+[7mE928: String required[0m
+line  121:
+[7mE928: String required[0m
+line  124:
+[7mE216: No such event: BufEnter,BufLeave[0m
+line  130:
+[7mE216: No such event: [0m
+line  139:
+[7mE928: String required[0m
+line  142:
+[7mE714: List required[0m
+line  145:
+[7mE777: String or List expected[0m
+line  148:
+[7mE928: String required[0m
+line  151:
+[7mE928: String required[0m
+line  165:
+[7mE216: No such event: BufEnter,abc,BufLeave[0m
+line  167:
+[7mE1211: List required for argument 1Executing Test_autocmd_add_secure()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_autocmd_add_secure:[0m
+line    1:
+[7mE48: Not allowed in sandbox[0m
+line    2:
+[7mE48: Not allowed in sandboxExecuting Test_autocmd_blast_badd()
+Executing Test_autocmd_block_bar_after_autocmd()
+[0m"Xbar" [New][31;13H[K[31;3Hfoo[31;13H[>5h[31;13H[31;1H[31;1HExecuting Test_autocmd_block_multiline_lambda()
+Executing Test_autocmd_bufreadpre()
+[>5l[31;3HAutocmdBufReadPre.txt" [New] 1001L, 4892B written[31;26H[K[31;26H1001L, 4892B[31;26H[K[31;26H1001L, 4892BExecuting Test_autocmd_bufunload_avoiding_SEGV_01()
+
+2 buffers wiped out"aa.txt" [New][31;15H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_autocmd_bufunload_avoiding_SEGV_01[9]..BufUnload Au[0m
+[30;96H[7mt[31;1Hocommands for "<buffer=180>":[0m
+[7mE937: Attempt to delete a buffer that is in use: bb.txt[0m"bb.txt" [New][31;15H[KExecuting Test_autocmd_bufunload_avoiding_SEGV_02()
+[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_autocmd_bufunload_avoiding_SEGV_02[10]..BufUnload A[0m
+[30;96H[7mu[31;1Htocommands for "<buffer=179>":[0m
+[7mE517: No buffers were wiped out: 180bwipeout![0m"a.txt" [New][31;14H[KExecuting Test_autocmd_bufunload_with_tabnext()
+Executing Test_autocmd_bufwinleave_with_tabfirst()
+[31;1H
+2 buffers wiped out
+2 buffers wiped out"a.txt" [New][31;14H[KExecuting Test_autocmd_bufwipe_in_SessLoadPost()
+[31;1H
+3 buffers wiped out"Xtest" [New][31;14H[K[31;1H
+"Xsomething" [Not edited] --No lines in buffer--[31;16Hew][31;19H[KExecuting Test_autocmd_bufwipe_in_SessLoadPost2()
+Executing Test_autocmd_closes_window()
+[31;1H
+2 buffers wiped out
+"yyy" [Not edited] --No lines in buffer--"yyye" [New][31;13H[K[31;5H" [New][31;12H[K[31;2Hxxx"yyye" [New] --No lines in buffer--"yyy" [New][31;12H[K[31;2Hxxx[31;13H--No lines in buffer--"xxxe" [New][31;13H[K[31;14H--No lines in buffer--"xxx" [New][31;12H[K[31;5He" [New] --No lines in buffer--"xxx" [New][31;12H[K[31;5He" [New] --No lines in buffer--"xxx" [New][31;12H[KExecuting Test_autocmd_closing_cmdwin()
+[31;1H
+3 buffers wiped out[31;1H[K[31;1H?[0m[H[2J[2;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7m[No Name]                                                                     0,0-1          All[0m[23;1H[1m?[0mthis is a
+[1m?[0mhello
+[1m?
+~
+~
+~
+~[0m
+[1m[7m[Command Line]                                                                3,0-1          All[>5h[25;2H[>5l[0m[31;1H[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_autocmd_closing_cmdwin:[0m
+line    5:
+[7mE855: Autocommands caused command to abort[0m
+?[31;1H[KExecuting Test_autocmd_creates_new_window_on_bufleave()
+[31;1H
+3 buffers wiped out"a.txt" [New][31;14H[K[31;2HbcaExecuting Test_autocmd_deep_nesting()
+
+3 buffers wiped out
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_autocmd_deep_nesting[2]..BufEnter Autocommands for [0m
+[30;96H[7m"[31;1HXdeepfile"..BufEnter Autocommands for "Xdeepfile"..BufEnter Autocommands for "Xdeepfile"..BufEn[0m
+[30;96H[7mt[31;1Her Autocommands for "Xdeepfile"..BufEnter Autocommands for "Xdeepfile"..BufEnter Autocommands f[0m
+[30;96H[7mo[31;1Hr "Xdeepfile"..BufEnter Autocommands for "Xdeepfile"..BufEnter Autocommands for "Xdeepfile"..Bu[0m
+[30;96H[7mf[31;1HEnter Autocommands for "Xdeepfile"..BufEnter Autocommands for "Xdeepfile":[0m
+[7mE218: Autocommand nesting too deep[0m
+No matching autocommands: BufEnter XdeepfileExecuting Test_autocmd_delete()
+
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_autocmd_delete:[0m
+line   20:
+[7mE367: No such group: "abc"[0m
+line   23:
+[7mE216: No such event: abc[0m
+line   29:
+[7mE680: <buffer=9999>: invalid buffer number[0m
+line   38:
+[7mE367: No such group: "TestAcSet"Executing Test_autocmd_dummy_wipeout()
+[0m"Xdummywipetest1.txt" [31;23H[K[31;23H[unix] 1L, 1BExecuting Test_autocmd_dup_arg()
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_autocmd_dup_arg:[0m
+line   11:
+[7mE983: Duplicate argument: ++once[0m
+line   14:
+[7mE983: Duplicate argument: ++nested[0m
+line   17:
+[7mE983: Duplicate argument: nested[0m
+line   21:
+[7mE1078: Invalid command "nested", did you mean "++nested"?Executing Test_autocmd_get()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_autocmd_get:[0m
+line  108:
+[7mE367: No such group: "abc"[0m[31;1H[K[31;1H
+line  111:
+[7mE216: No such event: abc[0m
+[]
+line  112:
+[7mE367: No such group: "abc"[0m[31;1H[K[31;1H
+line  113:
+[7mE216: No such event: abc[0m
+[][31;1H[K[31;1H
+line  155:
+[7mE730: Using a List as a String[0m
+[{'cmd': 'call HandleSwapExists()', 'group': '', 'pattern': '*', 'nested': v:false, 'once': v:f
+[30;96Ha[31;1Hlse, 'event': 'SwapExists'}, {'cmd': 'call EarlyExit(g:testfunc)', 'group': '', 'pattern': '*',
+'nested': v:false, 'once': v:false, 'event': 'VimLeavePre'}][31;1H[K[31;1H
+line  156:
+[7mE731: Using a Dictionary as a String[0m
+[7mE216: No such event: [0m
+[][31;1H[K[31;1H
+line  157:
+[7mE1206: Dictionary required for argument 1[0m
+[]Executing Test_autocmd_in_try_block()
+"Xintrydir/" is a directoryExecuting Test_autocmd_invalid_args()
+
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_autocmd_invalid_args:[0m
+line    2:
+[7mE215: Illegal character after *: *a Xinvfile set ff=unix[0m
+line    6:
+[7mE216: No such group or event: Bufabc Xinvfile set ft=vim[0m
+line    8:
+[7mE216: No such event: Bufabc Xinvfile set ft=vim[0m
+line   11:
+[7mE217: Can't execute autocommands for ALL events[0m
+line   12:
+[7mE367: No such group: "x1a2b3"[0m
+line   13:
+[7mE680: <buffer=999>: invalid buffer number[0m
+line   14:
+[7mE55: Unmatched \)Executing Test_autocmd_invalidates_undo_on_textchanged()
+Executing Test_autocmd_line_continuation()
+Executing Test_autocmd_nested()
+[0m"somefile" [New][31;17H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_autocmd_nested:[0m
+line   35:
+[7mE1078: Invalid command "nested", did you mean "++nested"?[0m
+line   41:
+[7mE983: Duplicate argument: ++nested[0m
+line   42:
+[7mE983: Duplicate argument: nestedExecuting Test_autocmd_nested_block()
+Executing Test_autocmd_nested_block_legacy_script()
+Executing Test_autocmd_nested_block_twice()
+Executing Test_autocmd_nested_cursor_invalid()
+[0m"[Quickfix List]" --No lines in buffer--Executing Test_autocmd_nested_keeps_cursor_pos()
+Executing Test_autocmd_nested_setbufvar()
+Executing Test_autocmd_nested_switch_window()
+Executing Test_autocmd_normal_mess()
+
+2 buffers wiped out[31;1H[K[31;1H/
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_autocmd_normal_mess[7]..BufUnload Autocommands for [0m
+[30;96H[7m"[31;1H*":[0m
+[7mE1159: Cannot split a window when closing the bufferE[0m
+/
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_autocmd_normal_mess[7]..BufDelete Autocommands for [0m
+[30;96H[7m"[31;1H*":[0m
+[7mE1159: Cannot split a window when closing the bufferE[0m
+/
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_autocmd_normal_mess[7]..BufWipeout Autocommands for[0m
+[30;96H[7m [31;1H"*":[0m
+[7mE1159: Cannot split a window when closing the bufferE[0m
+"4" [New][31;1H[K[31;1H/[1;1H[K[2;2H[K[2;1H[1m~[0m[3;2H[K[3;1H[1m~[0m[4;2H[K[4;1H[1m~[0m[5;2H[K[5;1H[1m~[0m[6;2H[K[6;1H[1m~[0m[7;2H[K[7;1H[1m~[0m[8;2H[K[8;1H[1m~[0m[9;2H[K[9;1H[1m~[0m[10;2H[K[10;1H[1m~[0m[11;2H[K[11;1H[1m~[0m[12;2H[K[12;1H[1m~[0m[13;2H[K[13;1H[1m~[0m[14;2H[K[14;1H[1m~[0m[15;2H[K[15;1H[1m~
+~[0m[17;2H[K[17;1H[1m~[0m[18;2H[K[18;1H[1m~[0m[19;2H[K[19;1H[1m~[0m[20;2H[K[20;1H[1m~
+~[0m
+[7m4                                                                             0,0-1          All[0m[23;1H[1m/[0mthis is a[23;11H[K[24;1H[1m/[0mhello
+[1m/[0m[25;2H[K[26;1H[1m~[0m[27;2H[K[27;1H[1m~[0m[28;2H[K[28;1H[1m~[0m[29;2H[K[29;1H[1m~[0m
+[1m[7m[Command Line]                                                                3,0-1          All[>5h[25;2H[>5l[0m[31;1H[1mrecording @c[25;2H[>5h[>5l[0m[31;1H/[31;2H[K[31;2H[31;1H[K[31;1H/qc[31;1H[K[31;1H/
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_autocmd_normal_mess[9]..BufUnload Autocommands for [0m
+[30;96H[7m"[31;1H*":[0m
+[7mE1159: Cannot split a window when closing the bufferE[0m
+"xx" [New]"4" [New][31;10H[KExecuting Test_autocmd_once()
+[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_autocmd_once:[0m
+line   26:
+[7mE983: Duplicate argument: ++onceExecuting Test_autocmd_prevent_buf_wipe()
+[0m
+"Xa" [Not edited] --No lines in buffer--"Xb" [New][31;11H[K[31;3HcExecuting Test_autocmd_quit_psearch()
+
+2 buffers wiped out"aa" [New][31;11H[KExecuting Test_autocmd_shortmess()
+[31;1H
+3 buffers wiped out
+"XVimTestSHM/1" [unix format] 1 line, 5 bytes
+(1 of 3): test
+"XVimTestSHM/2" [unix format] 1 line, 5 bytes
+(2 of 3): test
+"XVimTestSHM/3"Executing Test_autocmd_sigusr1()
+Executing Test_autocmd_split_dummy()
+ [unix format] 1 line, 5 bytes
+(3 of 3): test
+5 buffers wiped out"Xerr" [31;8H[K[31;8H[unix] 1L, 15B"Xtestfile2" [New][31;19H[KExecuting Test_autocmd_trailing_curly_no_block()
+Executing Test_autocmd_user()
+Executing Test_autocmd_user_clear_group()
+Executing Test_autocmd_vimgrep()
+[31;1H
+(1 of 1): 4
+foo[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_autocmd_vimgrep:[0m
+line    5:
+[7mE926: Current location list was changedExecuting Test_autocmd_was_using_freed_memory()
+[0m"xx" [New][31;11H[K[31;3H" [New][31;10H[KExecuting Test_autocmd_window()
+[31;2Hone.txt" [New]"twohree.txt" [New]"four.txt" [New][31;17H[KExecuting Test_autocmd_window_cwd()
+[31;1H
+4 buffers wiped out"Xa.txt" [New][31;15H[K[31;3HbExecuting Test_autocmd_with_block()
+Executing Test_autocommand_all_events()
+
+3 buffers wiped out
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_autocommand_all_events:[0m
+line    1:
+[7mE1155: Cannot define autocommands for ALL events[0m
+line    2:
+[7mE1155: Cannot define autocommands for ALL events[0m
+line    3:
+[7mE1155: Cannot define autocommands for ALL eventsExecuting Test_buffer_b_nwindows()
+[0m"Xfoo1" [New][31;14H[K[31;3Hbar
+3 buffers wiped out"Xbar2" [New][31;14H[K[31;1H
+3 buffers wiped out"Xbar3" [New][31;14H[K[31;1H
+3 buffers wiped out"Xbar4" [New][31;14H[K[31;3HfooExecuting Test_buflocal_autocmd()
+bar[31;15H--No lines in buffer--
+2 buffers wiped out"xx" [New][31;11H[K[31;2Hsomefile" [New]"xx" [New][31;12H[K[31;2Hsomefile" [New]Executing Test_bufunload()
+Executing Test_bufunload_all()
+
+3 buffers wiped out
+3 buffers wiped outExecuting Test_bufwipeout_changes_window()
+Executing Test_change_mark_in_autocmds()
+
+2 buffers wiped out"Xtest" [New][31;14H[K[31;9H[K[31;9H[New] 4L, 12B written[31;9H[K[31;9H4L, 12B written[31;7H2" [31;10H[K[31;10H[New] 2L, 6B written[31;10H[K[31;10H4L, 12B appended[31;10H[K[31;10H2L, 6B appended[31;10H[K[31;10H8L, 24B
+8 fewer lines; before #2  0 seconds ago"Xtest2" [31;10H[K[31;10H8L, 24B
+8 fewer lines; before #3  0 seconds ago"Xtest2" [31;10H[KExecuting Test_close_autocmd_tab()
+[31;10H8L, 24B
+8 fewer lines; before #4  0 seconds ago
+2 buffers wiped out"one.txt" [New][31;17H[K[31;2HtwoExecuting Test_close_autocmd_window()
+
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_close_autocmd_tab[8]..BufEnter Autocommands for "*"[0m
+[30;96H[7m:[0m[31;1H
+[7mE813: Cannot close autocmd or popup window[0m
+2 buffers wiped out"one.txt" [New][31;17H[K[31;2HtwoExecuting Test_closing_autocmd_window()
+
+[7mE813: Cannot close autocmd or popup window[0m
+2 buffers wiped out"Xa.txt" [New][31;15H[K[31;3Hb
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_closing_autocmd_window[7]..<SNR>10_CheckScriptFailu[0m
+[30;96H[7mr[31;1He[6]..script E:/X68_DEV/projects/vim/t/src3/testdir/XScriptFailure3[4]..BufEnter Autocommands f[0m
+[30;96H[7mo[31;1Hr "Xa.txt":[0m
+[7mE814: Cannot close window, only autocmd window would remainExecuting Test_dirchanged_auto()
+[0m"Xautofile" [New][31;18H[KExecuting Test_dirchanged_global()
+Executing Test_dirchanged_local()
+Executing Test_early_bar()
+Executing Test_empty_doau()
+Executing Test_eventignore_changed_while_triggering()
+Executing Test_eventignore_cursormoved()
+Executing Test_eventignore_cursormoved_python()
+Executing Test_eventignore_deferred_events()
+Executing Test_eventignore_subtract()
+Executing Test_eventignorewin()
+[31;1H
+hello
+No matching autocommands: |
+2 buffers wiped out
+2 buffers wiped out"foo" [New][31;12H[K[31;2HbarExecuting Test_eventignorewin_non_current()
+Executing Test_eventignorewin_window_not_closed_while_triggering()
+Executing Test_explicit_session_absolute_path()
+Executing Test_explicit_session_relative_path()
+Executing Test_get_Visual_selection_in_curbuf_autocmd()
+Executing Test_implicit_session()
+Executing Test_interrupt_after_WinNew()
+Executing Test_mode_changes()
+
+3 buffers wiped out
+3 buffers wiped out
+2 buffers wiped out[31;86H4 8 The only match[31;15H[K[2;2H[31;1H[K[31;1H:[0m[1;1H[K[2;2H[K[2;1H[1m~[0m[3;2H[K[3;1H[1m~[0m[4;2H[K[4;1H[1m~[0m[5;2H[K[5;1H[1m~[0m[6;2H[K[6;1H[1m~[0m[7;2H[K[7;1H[1m~[0m[8;2H[K[8;1H[1m~[0m[9;2H[K[9;1H[1m~[0m[10;2H[K[10;1H[1m~[0m[11;2H[K[11;1H[1m~[0m[12;2H[K[12;1H[1m~[0m[13;2H[K[13;1H[1m~[0m[14;2H[K[14;1H[1m~[0m[15;2H[K[15;1H[1m~[0m[16;2H[K[16;1H[1m~[0m[17;2H[K[17;1H[1m~[0m[18;2H[K[18;1H[1m~[0m[19;2H[K[19;1H[1m~[0m[20;2H[K[20;1H[1m~[0m[21;2H[K[21;1H[1m~[0m
+[7m[No Name] [+]                                                                 0,0-1          All[0m[23;1H[1m:[0mecho 'hello'[23;14H[K[24;1H[1m:[0m12345678[24;10H[K[25;1H[1m:[0mhello[25;7H[K[26;1H[1m:[0mecho hello[26;12H[K[27;1H[1m:[0mecho "hello"[27;14H[K[28;1H[1m:[0mlet c = input('? ')[28;21H[K[29;1H[1m:[0m[29;2H[K[30;1H[1m[7m[Command Line]                                                                12,0-1         Bot[0m[31;1H[K[>5h[29;2H[>5l
+
+:[31;1H[K[31;1H:Executing Test_noname_autocmd()
+"foo" [New]Executing Test_recursive_ModeChanged()
+Executing Test_reuse_curbuf_leak()
+"bar"fooExecuting Test_reuse_curbuf_switch()
+
+4 buffers wiped out"asdf" [New][31;13H[KExecuting Test_setfname_wipe_in_autocmd()
+[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_reuse_curbuf_switch[15]..BufUnload Autocommands for[0m
+[30;96H[7m [31;1H"*":[0m
+[7mE1159: Cannot split a window when closing the buffer[0m
+2 buffers wiped out"Xsetfname_a" [New]Executing Test_switch_window_in_autocmd_window()
+
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_setfname_wipe_in_autocmd[8]..BufWipeout Autocommand[0m
+[30;96H[7ms[31;1H for "Xsetfname_b":[0m
+[7mE937: Attempt to delete a buffer that is in use: Xsetfname_a[0m
+"Xsetfname_b" [Not edited][New] --No lines in buffer--
+3 buffers wiped out"Xa.txt" [New][31;15H[K[31;3HbExecuting Test_three_windows()
+testje1" [New][31;12H[K[31;12H[New] 1L, 9B written[31;9H2[31;18H[K[31;12H[K[31;12H[New] 1L, 9B written[31;9H3[31;18H[K[31;12H[K[31;12H[New] 1L, 9B written[31;9H1[31;12H[K[31;12H1L, 9B
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src3/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_three_windows[30]..BufUnload Autocommands for "Xtes[0m
+[30;96H[7mt[31;1Hje1":[0m
+[7mE937: Attempt to delete a buffer that is in use: Xtestje1[0m"Xtestje3" [31;12H[K[31;12H1L, 9B[31;9H2[31;12H[K[31;12H1L, 9B[31;9H1[31;12H[K[31;12H1L, 9B
+[7mE937: Attempt to delete a buffer that is in use: Xtestje1[0m"Xtestje1" [31;12H[K[31;12H1L, 9B"Xanother" [New][31;17H[K[31;3Htestje1[31;12H[K[31;12H1L, 9B"Xanother" [New][31;17H[K[31;1H
+Already only one window
+Sorry, help file "$VIMRUNTIME/doc/help.txt" not found[>5h[0m

@@ -1,0 +1,32 @@
+Temporary Human68k test drive: J: -> E:/X68_DEV/projects/vim/t
+test_syntax: exit=0 completed=33 31.289s
+test_help: exit=0 completed=16 30.57s
+test_filetype: exit=0 completed=81 322.578s
+Traceback (most recent call last):
+  File "/e/X68_DEV/projects/vim/tests/help-performance/run_upstream.py", line 7, in <module>
+    exec(compile(script,str(source),'exec'),dict(__name__='__main__',__file__=str(source)))
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/e/X68_DEV/projects/vim/tests/upstream_tests.py", line 455, in <module>
+    records.extend(future.result())
+                   ~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 447, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 396, in __get_result
+    raise self._exception
+  File "/usr/lib/python3.14/concurrent/futures/thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "/usr/lib/python3.14/concurrent/futures/thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "/e/X68_DEV/projects/vim/tests/upstream_tests.py", line 392, in worker
+    rec = invoke(name, timeout, attempt, skip, td)
+  File "/e/X68_DEV/projects/vim/tests/upstream_tests.py", line 265, in invoke
+    shutil.copy2(td/(name+'.vim'),OUT/'logs'/(stem+'.fixture.vim'))
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/shutil.py", line 529, in copy2
+    copyfile(src, dst, follow_symlinks=follow_symlinks)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/shutil.py", line 313, in copyfile
+    with open(src, 'rb') as fsrc:
+         ~~~~^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/j/src0/testdir/test_regexp.vim'

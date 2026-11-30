@@ -1,0 +1,114 @@
+[0m[H[2J[>5l[31;1H"test_buffer.vim" [unix] 961L, 25461B00:09 Executing Test_badd_options()
+"SomeNewBuffer" [New] --No lines in buffer--"XbaddFile" [31;13H[K[31;13H[unix] 6L, 12B00:09 Executing Test_balt()
+
+3 buffers wiped out"SomeNewBuffer" [New]"OtherBuffer" [New][31;20H[K00:09 Executing Test_bdel_with_confirm()
+00:09 Executing Test_bdelete_cmd()
+[31;1H
+2 buffers wiped out
+[1m[37m[41mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[1m[37m[41mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_bdelete_cmd:[0m
+[33mline    2:[0m
+[1m[37m[41mE516: No buffers were deleted: bdelete 5[0m
+[33mline    3:[0m
+[1m[37m[41mE488: Trailing characters: 2: 1,1bdelete 1 2[0m
+[33mline    4:[0m
+[1m[37m[41mE55: Unmatched \)[0m"Xbdelfile1" [New]
+[33mline   11:[0m
+[1m[37m[41mE516: No buffers were deleted: bdelete 6[0m"Xbuf1" [New][31;14H[K[31;6H2
+2 buffers deleted"Xbuf1" [New][31;14H[K[31;6H200:10 Executing Test_bdelete_skip_closing_bufs()
+
+[33mline   25:[0m
+[1m[37m[41mE94: No matching buffer for xxx 10[0m
+4 buffers wiped out"foo" [New][31;12H[K[31;2Hbar
+3 buffers wiped out"baz" [New][31;12H[K[31;4Hr"fleb" [New]"foo" [New][31;12H[K[31;1H
+3 buffers wiped out"baz" [New][31;12H[K[31;4Hr"fleb" [New]"foo" [New][31;12H[K[31;2Hbar" --No lines in buffer--
+3 buffers wiped out"foo" [New][31;12H[K[31;3Hloob" [New]"baz" [New][31;12H[K[31;4Hr
+4 buffers wiped out"foo" [New][31;12H[K[31;2Hbazr"floob" [New]"bazinga" [New]
+4 buffers wiped out"foo" [New][31;12H[K[31;2Hbaz"floob" [New]"bazinga" [New]"bar" [New][31;12H[K00:10 Executing Test_bnext_bprev_help()
+[31;1H
+5 buffers wiped out"XHelp1" [New][31;15H[K[31;3Hbuf1" [New][31;14H[K[31;3HHelp1" [New]"Xbuf1" [New][31;14H[K[31;3HHelp2" [New]"Xbuf2" [New][31;14H[K[31;3HHelp1" [New][31;7H2121"Xbuf1" [New][31;14H[K[31;6H21212"XHelp1" [New]"Xbuf2" [New][31;14H[K[31;3HHelp1" [New][31;7H21212100:11 Executing Test_buf_pattern_invalid()
+
+4 buffers wiped out"0000000" [New][31;17H[K[31;9H0000000000000000000" [New]"0" [New][31;10H[K[31;2Hÿ00:11 Executing Test_bufadd_autocmd_bwipe()
+00:11 Executing Test_buffer_edit_altfile()
+
+2 buffers wiped out"Xaltfile1" [31;13H[K[31;13H[unix] 50L, 400B[31;10H2[31;13H[K[31;13H[unix] 50L, 450B[31;10H1[31;13H[K[31;13H[unix] 50L, 400B[31;10H2[31;13H[K[31;13H[unix] 50L, 450B[31;10H1[31;13H[K[31;13H[unix] 50L, 400B[31;10H2[31;13H[K[31;13H[unix] 50L, 450B[31;10H1" [New][31;18H[K00:11 Executing Test_buffer_error()
+[31;2Hfoo1" [New][31;13H[K[31;5H200:12 Executing Test_buffer_maxmem()
+
+[1m[37m[41mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[1m[37m[41mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_buffer_error:[0m
+[33mline    4:[0m
+[1m[37m[41mE93: More than one match for foo[0m
+[33mline    5:[0m
+[1m[37m[41mE94: No matching buffer for bar[0m
+[33mline    6:[0m
+[1m[37m[41mE939: Positive count required: buffer 0[0m
+3 buffers wiped out"test_arglist.vim" [unix] 846L, 20720B[31;7Heval_stuff.vim" [31;23H[K[31;23H[unix] 1449L, 45027B[31;7Harglist.vim" [31;20H[K[31;20H[unix] 846L, 20720B[31;7Heval_stuff.vim" [31;23H[K00:12 Executing Test_buffer_sbuf_cleanup()
+[31;23H[unix] 1449L, 45027B
+3 buffers wiped out"XsplitCleanup"[31;17H[K00:12 Executing Test_buffer_scheme()
+00:12 Executing Test_buffer_statusmsg()
+[31;17H0L, 0B2 buffers wiped out[31;21H[K[31;1H"Xbuf1" [New][31;14H[K[31;6H200:12 Executing Test_buffer_switch_to_name_with_percent()
+00:13 Executing Test_buffer_switchbuf()
+buf 56: "E:/X68_DEV/projects/vim/t/src1/testdir/Xbuf2" [New] --No lines in buffer--2 buffers unloaded[31;19H[K[31;11Hdeleted[31;18H[K[31;11Hwiped out"Xswitchbuf" [New][31;19H[K00:13 Executing Test_buflist_alloc_failure()
+[31;1H3 buffers wiped out"XallocFail1" [New]"E:/X68_DEV/projects/vim/t/src1/alloc.h"00:13 Executing Test_buflist_browse()
+ [unix] 52L, 1245B
+[1m[37m[41mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[1m[37m[41mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_buflist_browse:[0m
+[33mline    2:[0m
+[1m[37m[41mE86: Buffer 1000 does not exist[0m"Xbrowse1" [31;12H[K[31;12H[unix] 4L, 20B[31;9H2[31;12H[K[31;12H[unix] 4L, 20B[31;9H3[31;12H[K[31;12H[unix] 4L, 20B
+[33mline   14:[0m
+[1m[37m[41mE488: Trailing characters: abc: buffer 61 abc[0m"Xbrowse2" [31;12H[K[31;12H[unix] 4L, 20B
+[31msearch hit BOTTOM, continuing at TOP[0m"Xbrowse1" [31;12H[K[31;12H[unix] 4L, 20B[31;9H3[31;12H[K[31;12H[unix] 4L, 20B
+[31msearch hit BOTTOM, continuing at TOP[0m"Xbrowse2" [31;12H[K[31;12H[unix] 4L, 20B[31;9H3[31;12H[K[31;12H[unix] 4L, 20B
+[33mline   40:[0m
+[1m[37m[41mE84: No modified buffer found[0m"Xbrowse2" [31;12H[K[31;12H[unix] 4L, 20B
+[31msearch hit BOTTOM, continuing at TOP[0m3 buffers wiped out[31;20H[K[31;1H
+[33mline   49:[0m
+[1m[37m[41mE85: There is no listed buffer[0m
+[33mline   50:[0m
+[1m[37m[41mE85: There is no listed buffer[0m
+[33mline   53:[0m
+[1m[37m[41mE48: Not allowed in sandbox: sandbox bnext00:13 Executing Test_bunload_with_offset()
+[0m"Xb1" [31;7H[K[31;7H[unix] 1L, 3B"Xb2[31;7H[K[31;7H[unix] 1L, 3B"Xb3[31;7H[K[31;7H[unix] 1L, 3B"Xb4[31;7H[K[31;7H[unix] 1L, 3B"Xb2[31;7H[K[31;7H[unix] 1L, 3B"Xb3[31;7H[K[31;7H[unix] 1L, 3B"Xb4[31;7H[K[31;7H[unix] 1L, 3B"Xb2[31;7H[K[31;7H[unix] 1L, 3B"Xb3[31;7H[K[31;7H[unix] 1L, 3B"Xb4[31;7H[K[31;7H[unix] 1L, 3B"Xb1[31;7H[K[31;7H[unix] 1L, 3B"Xb2[31;7H[K[31;7H[unix] 1L, 3B"Xb3[31;7H[K[31;7H[unix] 1L, 3B
+4 buffers wiped out
+[1m[37m[41mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[1m[37m[41mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_bunload_with_offset:[0m
+[33mline   57:[0m
+[1m[37m[41mE16: Invalid range: 1,4bunload[0m
+[33mline   58:[0m
+[1m[37m[41mE16: Invalid range: ,100bunload[0m
+[33mline   60:[0m
+[1m[37m[41mE90: Cannot unload last buffer00:14 Executing Test_bwipe_during_save()
+[0m"boom" [31;8H[K[31;1H
+[1m[37m[41mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[1m[37m[41mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_bwipe_during_save:[0m
+[33mline    2:[0m
+[1m[37m[41mE937: Attempt to delete a buffer that is in use: boom[0m
+"boom" [converted][New] 0L, 0B written00:14 Executing Test_closed_buffer_still_in_window()
+
+[1m[37m[41mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[1m[37m[41mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_closed_buffer_still_in_window[13]..BufUnload Autoco[0m
+[30;96H[1m[37m[41mm[31;1Hmands for "*":[0m
+[1m[37m[41mE1546: Cannot switch to a closing buffer[0m"flobby" [New][31;15H[K[31;5Hob" [New][31;14H[K[31;1H
+[1m[37m[41mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[1m[37m[41mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_closed_buffer_still_in_window[52]..BufWipeout Autoc[0m
+[30;96H[1m[37m[41mo[31;1Hmmands for "*":[0m
+[1m[37m[41mE1546: Cannot switch to a closing buffer[0m"flarb" [New][31;14H[K[31;1H
+[1m[37m[41mE1159: Cannot split a window when closing the buffer[0m"flarb" [New][31;14H[K[31;1H
+[1m[37m[41mE1546: Cannot switch to a closing buffer00:14 Executing Test_dialog_changed_keep_modified_on_write_fail()
+00:14 Executing Test_goto_buf_with_confirm()
+00:14 Executing Test_load_buf_with_text_locked()
+[0m"Xlockfile1" [New][31;19H[K[31;11H2[31;1H[K[31;1H:[31;1H[K[31;1H=execute("normal [34m^O[0m")[1m[37m[41mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[1m[37m[41mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_load_buf_with_text_locked:[0m
+[33mline    4:[0m
+[1m[37m[41mE565: Not allowed to change text or change window[0m:[34m^@[0mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/
+[30;96Hr[31;1Huntest.vim[646]..function RunTheTest[64]..Test_load_buf_with_text_locked:[34m^@[0mline    4:[34m^@[0mE565: No
+[30;96Ht[31;2Hallowed to change text or change window[29;1H[K[30;1H[K[31;2H[K[29;1H3 buffers wiped out00:14 Executing Test_sball_with_count()
+"Xcountfile1" [New][29;12H234
+4 buffers wiped out00:15 Executing Test_split_window_in_BufLeave_from_switching_buffer()
+"Xa" [New][30;11H[K[30;3Hb00:15 Executing Test_split_window_in_BufLeave_from_tab_sbuffer()
+
+"Xa" [New]"Xb00:15 Executing Test_switch_to_previously_viewed_buffer()
+viewbuf" [New]"Xotherbuf" [New]10 fewer lines[31;15H[K[31;1H"Xotherbuf" [New]10 more lines[31;14H[K[31;1H"Xotherbuf" [New]10 fewer lines[31;15H[K[31;4Hmore lines; before #4  0 seconds ago"Xotherbuf" [New][31;18H[K00:15 Executing Test_wipe_other_buffers_in_WinLeave_from_bwipe()
+[31;2Htest.log" [New][31;17H[K[31;12H[K[31;12H[New] 5L, 388B written
+[34m^[[0m[1mExecuted 29 tests[31;47Hin   6.960000 seconds[34m^[[0m[0m
+1 FAILED:"messages" [New][31;12H[K[31;12H[New] 46L, 3032B written[>5h[0m

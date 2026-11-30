@@ -1,0 +1,34 @@
+
+
+From test_hardcopy.vim:
+Executed Test_dark_background()
+    Skipped
+Executed Test_empty_buffer()
+    Skipped
+Executed Test_errors()
+    Skipped
+Executed Test_fname_with_spaces()
+    Skipped
+Executed Test_illegal_byte()
+    Skipped
+Executed Test_printexpr()
+Executed Test_printheader_parsing()
+    Skipped
+Executed Test_printmbcharset()
+Executed Test_printmbfont()
+Executed Test_printoptions()
+    Skipped
+Executed Test_printoptions_portrait()
+Executed 11 tests
+1 FAILED:
+Found errors in Test_printoptions():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_printoptions line 38: command did not fail: set printoptions=paper
+command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_printoptions line 39: command did not fail: set printoptions=shredder:on
+command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_printoptions line 40: command did not fail: set printoptions=left:no
+SKIPPED Test_empty_buffer(): hardcopy backend does not use postscript
+SKIPPED Test_errors(): hardcopy backend does not use postscript
+SKIPPED Test_fname_with_spaces(): hardcopy backend does not use postscript
+SKIPPED Test_illegal_byte(): postscript feature missing
+SKIPPED Test_printexpr(): hardcopy backend does not use postscript
+SKIPPED Test_printmbcharset(): postscript feature missing
+SKIPPED Test_printoptions_portrait(): hardcopy backend does not use postscript

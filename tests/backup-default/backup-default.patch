@@ -1,0 +1,11 @@
+--- before/src/fileio.c
++++ after/src/fileio.c
+@@ -3888,7 +3888,7 @@
+ 	 * If the extension doesn't start with '.', and there already is an
+ 	 * extension, it may need to be truncated
+ 	 */
+-	else if ((int)(ptrlen - (e - retval)) + extlen > 4)
++	else if ((int)(ptrlen - (e - ptr)) + extlen > 4)
+ 	    s = e + 4 - extlen;
+     }
+ #ifdef MSWIN

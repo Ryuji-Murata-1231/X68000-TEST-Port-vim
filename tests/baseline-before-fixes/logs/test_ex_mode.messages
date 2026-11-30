@@ -1,0 +1,36 @@
+
+
+From test_ex_mode.vim:
+Executed Test_Ex_append()
+    Skipped
+Executed Test_Ex_append_in_loop()
+Executed Test_Ex_emptybuf()
+Executed Test_Ex_escape_enter()
+Executed Test_Ex_global()
+Executed Test_Ex_shell()
+    Skipped
+Executed Test_Ex_substitute()
+Executed Test_backslash_multiline()
+Executed Test_backslash_multiline2()
+Executed Test_empty_command_visual_mode()
+Executed Test_ex_empty_command_newline()
+Executed Test_ex_mode()
+Executed Test_ex_mode_count_overflow()
+Executed Test_ex_mode_errors()
+Executed Test_ex_mode_large_indent()
+    Skipped
+Executed Test_ex_mode_with_global()
+Executed Test_global_insert_newline()
+Executed Test_implicit_print()
+Executed Test_insert_after_trailing_bar()
+Executed Test_open_command()
+Executed Test_open_command_flush_line()
+Executed 21 tests
+2 FAILED:
+Found errors in Test_Ex_shell():
+Caught exception in Test_Ex_shell(): Vim(read):E485: Can't read file E:/X68_DEV/projects/vim/t/src/testdir2/v969251/0 @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_Ex_shell, line 4
+Found errors in Test_ex_mode_count_overflow():
+Caught exception in Test_ex_mode_count_overflow(): Vim(call):E484: Can't open file Xdidexmode @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_ex_mode_count_overflow, line 13
+SKIPPED Test_Ex_append_in_loop(): cannot run Vim in a terminal window
+SKIPPED Test_Ex_substitute(): cannot run Vim in a terminal window
+SKIPPED Test_ex_mode_with_global(): timers feature missing

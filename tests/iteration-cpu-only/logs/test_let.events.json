@@ -1,0 +1,178 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_let_heredoc()",
+      "Test_let_errors()",
+      "Test_let_termcap()",
+      "Test_let_option_error()",
+      "Test_let_arg_fail()",
+      "Test_let_utf8_environment()",
+      "Test_let_heredoc_trim_no_indent_marker()",
+      "Test_let_interpolated()",
+      "Test_let()",
+      "Test_let_no_type_checking()",
+      "Test_let_heredoc_fails()",
+      "Test_let_heredoc_eval()",
+      "Test_let_varg_fail()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_let()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_let()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_let_arg_fail()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_let_arg_fail()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_let_errors()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_let_errors()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_let_heredoc()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_let_heredoc()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_let_heredoc_eval()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_let_heredoc_eval()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_let_heredoc_fails()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_let_heredoc_fails()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_let_heredoc_fails(): Vim(call):E482: Can't create file XheredocMissingMarker @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_let_heredoc_fails, line 131"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_let_heredoc_trim_no_indent_marker()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_let_heredoc_trim_no_indent_marker()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_let_interpolated()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_let_interpolated()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_let_no_type_checking()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_let_no_type_checking()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_let_option_error()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_let_option_error()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_let_termcap()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_let_termcap()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_let_utf8_environment()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_let_utf8_environment()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_let_varg_fail()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_let_varg_fail()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 1,
+    "pending_errors": [],
+    "done": 13,
+    "skipped": [],
+    "errors": [
+      "Found errors in Test_let_heredoc_fails():",
+      "Caught exception in Test_let_heredoc_fails(): Vim(call):E482: Can't create file XheredocMissingMarker @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_let_heredoc_fails, line 131"
+    ],
+    "event": "finish"
+  }
+]

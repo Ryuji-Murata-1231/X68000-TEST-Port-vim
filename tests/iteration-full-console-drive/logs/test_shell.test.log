@@ -1,0 +1,30 @@
+
+
+From test_shell.vim:
+Found errors in Test_shellescape():
+command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 3: Expected '''text''' but got '"text"'
+command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 4: Expected '''te"xt''' but got '"te""xt"'
+command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 5: Expected '''te''\\''''xt''' but got '"te''xt"'
+command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 7: Expected '''te%xt''' but got '"te%xt"'
+command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 8: Expected '''te\\%xt''' but got '"te\\%xt"'
+command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 9: Expected '''te#xt''' but got '"te#xt"'
+command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 10: Expected '''te\\#xt''' but got '"te\\#xt"'
+command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 11: Expected '''te!xt''' but got '"te!xt"'
+command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 12: Expected '''te\\!xt''' but got '"te\\!xt"'
+command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 13: Expected '''te<cword>xt''' but got '"te<cword>xt"'
+command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 14: Expected '''te\\<cword>xt''' but got '"te\\<cword>xt"'
+command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 15: Expected '''te<cword>%xt''' but got '"te<cword>%xt"'
+command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 16: Expected '''te\\<cword>\\%xt''' but got '"te\\<cword>\\%xt"'
+command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 18: Expected '''te\nxt''' but got '"te\nxt"'
+command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 19: Expected '''te\\\nxt''' but got '"te\\\nxt"'
+command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 21: Expected '''te\\!xt''' but got '"te\\!xt"'
+command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 22: Expected '''te\\\\!xt''' but got '"te\\\\!xt"'
+command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 23: Expected '''te\\\nxt''' but got '"te\\\nxt"'
+command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 24: Expected '''te\\\\\nxt''' but got '"te\\\\\nxt"'
+Found errors in Test_shellslash():
+command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellslash line 18: cmd /c ssl: Pattern '^.\\+/[^/]\\+$' does not match 'L:\\src1\\testdir\\v152697\\1'
+command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellslash line 18: powershell -Command ssl: Pattern '^.\\+/[^/]\\+$' does not match 'L:\\src1\\testdir\\v152697\\3'
+command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellslash line 18: pwsh -Command ssl: Pattern '^.\\+/[^/]\\+$' does not match 'L:\\src1\\testdir\\v152697\\5'
+command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellslash line 18: pwsh -c ssl: Pattern '^.\\+/[^/]\\+$' does not match 'L:\\src1\\testdir\\v152697\\7'
+command line..script L:\src1\testdir\runtest.vim[666]..function RunTheTest[65]..Test_shellslash line 15: sh -c nossl: Pattern '^.\\+/[^/]\\+$' does not match 'L:\\src1\\testdir\\v152697\\8'
+command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellslash line 18: sh -c ssl: Pattern '^.\\+/[^/]\\+$' does not match 'L:\\src1\\testdir\\v152697\\9'

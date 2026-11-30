@@ -1,0 +1,9 @@
+
+
+From test_autocmd.vim:
+Executed Test_autocmd_bufunload_avoiding_SEGV_02() in   0.100000 seconds
+Filtered 177 tests with $TEST_FILTER and $TEST_SKIP_PAT
+Executed 1 test                          in   2.330000 seconds
+1 FAILED:
+Found errors in Test_autocmd_bufunload_avoiding_SEGV_02():
+command line..script L:/src28/testdir/runtest.vim[666]..function RunTheTest[65]..Test_autocmd_bufunload_avoiding_SEGV_02 line 10: Expected 'E517:' but got 'E937: Attempt to delete a buffer that is in use: a.txt': edit a.txt

@@ -1,0 +1,19 @@
+
+
+From test_rename.vim:
+Executed Test_rename_copy()
+Executed Test_rename_dir_to_dir()
+Executed Test_rename_fails()
+Executed Test_rename_file_ignore_case()
+Executed Test_rename_file_to_file()
+Executed Test_rename_same_dir()
+Executed Test_rename_same_file()
+Executed 7 tests
+3 FAILED:
+Found errors in Test_rename_copy():
+Caught exception in Test_rename_copy(): Vim(elseif):E282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir0/v969734/0" @ command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_rename_copy[9]..IsRoot, line 3
+Found errors in Test_rename_same_dir():
+Caught exception in Test_rename_same_dir(): Vim(call):E739: Cannot create directory: Xrenamedir @ command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_rename_same_dir, line 1
+Found errors in Test_rename_same_file():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_rename_same_file line 8: Expected 0 but got -1
+Caught exception in Test_rename_same_file(): Vim(call):E484: Can't open file Xrename @ command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_rename_same_file, line 9

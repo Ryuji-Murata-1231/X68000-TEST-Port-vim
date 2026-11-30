@@ -1,0 +1,58 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_cmdmods_array()",
+      "Test_cmdmod_completion()",
+      "Test_keep_cmdmods_names()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_cmdmod_completion()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_cmdmod_completion()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_cmdmods_array()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_cmdmods_array()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_cmdmods_array line 28: Expected {'vertical': 1, 'unsilent': 1, 'sandbox': 1, 'keeppatterns': 1, 'horizontal': 1, 'keepmarks': 1, 'browse': 1, 'belowright': 1, 'keepalt': 1, 'leftabove': 1, 'confirm': 1, 'aboveleft': 1, 'hide': 1, 'silent': 1, 'vim9cmd': 1, 'botright': 1, 'noautocmd': 1, 'rightbelow': 1, 'filter': 1, 'legacy': 1, 'noswapfile': 1, 'verbose': 1, 'lockmarks': 1, 'tab': 1, 'keepjumps': 1, 'topleft': 1} but got {} - 6 equal items omitted"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_keep_cmdmods_names()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_keep_cmdmods_names()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 1,
+    "pending_errors": [],
+    "done": 3,
+    "skipped": [],
+    "errors": [
+      "Found errors in Test_cmdmods_array():",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_cmdmods_array line 28: Expected {'vertical': 1, 'unsilent': 1, 'sandbox': 1, 'keeppatterns': 1, 'horizontal': 1, 'keepmarks': 1, 'browse': 1, 'belowright': 1, 'keepalt': 1, 'leftabove': 1, 'confirm': 1, 'aboveleft': 1, 'hide': 1, 'silent': 1, 'vim9cmd': 1, 'botright': 1, 'noautocmd': 1, 'rightbelow': 1, 'filter': 1, 'legacy': 1, 'noswapfile': 1, 'verbose': 1, 'lockmarks': 1, 'tab': 1, 'keepjumps': 1, 'topleft': 1} but got {} - 6 equal items omitted"
+    ],
+    "event": "finish"
+  }
+]

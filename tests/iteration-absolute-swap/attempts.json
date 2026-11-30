@@ -1,0 +1,466 @@
+[
+  {
+    "file": "test_autochdir.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 2.044,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_acd_win_execute()",
+          "Test_verbose_pwd()",
+          "Test_set_filename_other_window()",
+          "Test_set_filename()",
+          "Test_multibyte()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_acd_win_execute()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_acd_win_execute()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_multibyte()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_multibyte()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_set_filename()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_set_filename()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_set_filename_other_window()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_set_filename_other_window()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_verbose_pwd()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_verbose_pwd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 5,
+        "skipped": [],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": true,
+    "messages": "\r\n\r\nFrom test_autochdir.vim:\r\nExecuted Test_acd_win_execute()                    in   0.120000 seconds\r\nExecuted Test_multibyte()                          in   0.110000 seconds\r\nExecuted Test_set_filename()                       in   0.080000 seconds\r\nExecuted Test_set_filename_other_window()          in   0.120000 seconds\r\nExecuted Test_verbose_pwd()                        in   0.250000 seconds\r\nExecuted 5 tests                         in   1.750000 seconds\r\n"
+  },
+  {
+    "file": "test_buffer.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 8.576,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_split_window_in_BufLeave_from_tab_sbuffer()",
+          "Test_buffer_statusmsg()",
+          "Test_buflist_browse()",
+          "Test_sball_with_count()",
+          "Test_bdel_with_confirm()",
+          "Test_buf_pattern_invalid()",
+          "Test_badd_options()",
+          "Test_split_window_in_BufLeave_from_switching_buffer()",
+          "Test_buffer_switch_to_name_with_percent()",
+          "Test_switch_to_previously_viewed_buffer()",
+          "Test_goto_buf_with_confirm()",
+          "Test_bwipe_during_save()",
+          "Test_bdelete_cmd()",
+          "Test_buffer_scheme()",
+          "Test_buffer_switchbuf()",
+          "Test_buffer_edit_altfile()",
+          "Test_buffer_maxmem()",
+          "Test_bnext_bprev_help()",
+          "Test_buffer_sbuf_cleanup()",
+          "Test_bdelete_skip_closing_bufs()",
+          "Test_balt()",
+          "Test_bunload_with_offset()",
+          "Test_load_buf_with_text_locked()",
+          "Test_dialog_changed_keep_modified_on_write_fail()",
+          "Test_bufadd_autocmd_bwipe()",
+          "Test_wipe_other_buffers_in_WinLeave_from_bwipe()",
+          "Test_buflist_alloc_failure()",
+          "Test_buffer_error()",
+          "Test_closed_buffer_still_in_window()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_badd_options()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_badd_options()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_balt()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_balt()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_bdel_with_confirm()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_bdel_with_confirm(): only works on Unix",
+        "test": "Test_bdel_with_confirm()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_bdelete_cmd()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_bdelete_cmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_bdelete_skip_closing_bufs()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_bdelete_skip_closing_bufs()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_bnext_bprev_help()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_bnext_bprev_help()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_buf_pattern_invalid()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_buf_pattern_invalid()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_bufadd_autocmd_bwipe()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_bufadd_autocmd_bwipe()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_buffer_edit_altfile()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_buffer_edit_altfile()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_buffer_error()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_buffer_error()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_buffer_maxmem()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_buffer_maxmem()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_buffer_sbuf_cleanup()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_buffer_sbuf_cleanup()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_buffer_scheme()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_buffer_scheme(): only works on MS-Windows",
+        "test": "Test_buffer_scheme()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_buffer_statusmsg()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_buffer_statusmsg()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_buffer_switch_to_name_with_percent()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_buffer_switch_to_name_with_percent(): only works on MS-Windows",
+        "test": "Test_buffer_switch_to_name_with_percent()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_buffer_switchbuf()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_buffer_switchbuf()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_buflist_alloc_failure()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_buflist_alloc_failure()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_buflist_browse()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_buflist_browse()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_bunload_with_offset()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_bunload_with_offset()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_bwipe_during_save()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_bwipe_during_save()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_closed_buffer_still_in_window()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_closed_buffer_still_in_window()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_dialog_changed_keep_modified_on_write_fail()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_dialog_changed_keep_modified_on_write_fail(): only works on Unix",
+        "test": "Test_dialog_changed_keep_modified_on_write_fail()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_goto_buf_with_confirm()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_goto_buf_with_confirm(): only works on Unix",
+        "test": "Test_goto_buf_with_confirm()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_load_buf_with_text_locked()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_load_buf_with_text_locked()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_sball_with_count()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_sball_with_count()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_split_window_in_BufLeave_from_switching_buffer()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_split_window_in_BufLeave_from_switching_buffer()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_split_window_in_BufLeave_from_tab_sbuffer()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_split_window_in_BufLeave_from_tab_sbuffer()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_switch_to_previously_viewed_buffer()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_switch_to_previously_viewed_buffer()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_wipe_other_buffers_in_WinLeave_from_bwipe()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_wipe_other_buffers_in_WinLeave_from_bwipe()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 29,
+        "skipped": [
+          "SKIPPED Test_bdel_with_confirm(): only works on Unix",
+          "SKIPPED Test_buffer_scheme(): only works on MS-Windows",
+          "SKIPPED Test_buffer_switch_to_name_with_percent(): only works on MS-Windows",
+          "SKIPPED Test_dialog_changed_keep_modified_on_write_fail(): only works on Unix",
+          "SKIPPED Test_goto_buf_with_confirm(): only works on Unix"
+        ],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": true,
+    "messages": "\r\n\r\nFrom test_buffer.vim:\r\nExecuted Test_badd_options()                       in   0.140000 seconds\r\nExecuted Test_balt()                               in   0.070000 seconds\r\n    Skipped\r\nExecuted Test_bdel_with_confirm()                  in   0.060000 seconds\r\nExecuted Test_bdelete_cmd()                        in   0.170000 seconds\r\nExecuted Test_bdelete_skip_closing_bufs()          in   0.830000 seconds\r\nExecuted Test_bnext_bprev_help()                   in   0.250000 seconds\r\nExecuted Test_buf_pattern_invalid()                in   0.420000 seconds\r\nExecuted Test_bufadd_autocmd_bwipe()               in   0.080000 seconds\r\nExecuted Test_buffer_edit_altfile()                in   0.140000 seconds\r\nExecuted Test_buffer_error()                       in   0.100000 seconds\r\nExecuted Test_buffer_maxmem()                      in   0.270000 seconds\r\nExecuted Test_buffer_sbuf_cleanup()                in   0.110000 seconds\r\n    Skipped\r\nExecuted Test_buffer_scheme()                      in   0.060000 seconds\r\nExecuted Test_buffer_statusmsg()                   in   0.100000 seconds\r\n    Skipped\r\nExecuted Test_buffer_switch_to_name_with_percent() in   0.050000 seconds\r\nExecuted Test_buffer_switchbuf()                   in   0.080000 seconds\r\nExecuted Test_buflist_alloc_failure()              in   0.450000 seconds\r\nExecuted Test_buflist_browse()                     in   0.300000 seconds\r\nExecuted Test_bunload_with_offset()                in   0.280000 seconds\r\nExecuted Test_bwipe_during_save()                  in   0.060000 seconds\r\nExecuted Test_closed_buffer_still_in_window()      in   0.240000 seconds\r\n    Skipped\r\nExecuted Test_dialog_changed_keep_modified_on_write_fail() in   0.060000 seconds\r\n    Skipped\r\nExecuted Test_goto_buf_with_confirm()              in   0.030000 seconds\r\nExecuted Test_load_buf_with_text_locked()          in   0.100000 seconds\r\nExecuted Test_sball_with_count()                   in   0.140000 seconds\r\nExecuted Test_split_window_in_BufLeave_from_switching_buffer() in   0.070000 seconds\r\nExecuted Test_split_window_in_BufLeave_from_tab_sbuffer() in   0.090000 seconds\r\nExecuted Test_switch_to_previously_viewed_buffer() in   0.200000 seconds\r\nExecuted Test_wipe_other_buffers_in_WinLeave_from_bwipe() in   0.060000 seconds\r\nExecuted 29 tests                        in   8.280000 seconds\r\nSKIPPED Test_bdel_with_confirm(): only works on Unix\r\nSKIPPED Test_buffer_scheme(): only works on MS-Windows\r\nSKIPPED Test_buffer_switch_to_name_with_percent(): only works on MS-Windows\r\nSKIPPED Test_dialog_changed_keep_modified_on_write_fail(): only works on Unix\r\nSKIPPED Test_goto_buf_with_confirm(): only works on Unix\r\n"
+  }
+]

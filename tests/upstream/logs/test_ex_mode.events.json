@@ -1,0 +1,282 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_ex_mode_count_overflow()",
+      "Test_ex_mode_large_indent()",
+      "Test_empty_command_visual_mode()",
+      "Test_ex_mode()",
+      "Test_Ex_escape_enter()",
+      "Test_open_command_flush_line()",
+      "Test_Ex_shell()",
+      "Test_backslash_multiline2()",
+      "Test_Ex_global()",
+      "Test_implicit_print()",
+      "Test_Ex_append()",
+      "Test_ex_mode_with_global()",
+      "Test_global_insert_newline()",
+      "Test_backslash_multiline()",
+      "Test_insert_after_trailing_bar()",
+      "Test_Ex_substitute()",
+      "Test_Ex_emptybuf()",
+      "Test_Ex_append_in_loop()",
+      "Test_ex_mode_errors()",
+      "Test_ex_empty_command_newline()",
+      "Test_open_command()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_Ex_append()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_Ex_append()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_Ex_append_in_loop()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_Ex_append_in_loop(): cannot run Vim in a terminal window",
+    "test": "Test_Ex_append_in_loop()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_Ex_emptybuf()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_Ex_emptybuf()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_Ex_escape_enter()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_Ex_escape_enter()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_Ex_global()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_Ex_global()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_Ex_shell()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_Ex_shell()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_Ex_shell(): Vim(read):E485: Can't read file E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/v968342/0 @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_Ex_shell, line 4"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_Ex_substitute()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_Ex_substitute(): cannot run Vim in a terminal window",
+    "test": "Test_Ex_substitute()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_backslash_multiline()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_backslash_multiline()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_backslash_multiline2()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_backslash_multiline2()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_empty_command_visual_mode()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_empty_command_visual_mode()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_ex_empty_command_newline()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_ex_empty_command_newline()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_ex_mode()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_ex_mode()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_ex_mode_count_overflow()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_ex_mode_count_overflow()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_ex_mode_count_overflow(): Vim(call):E484: Can't open file Xdidexmode @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_ex_mode_count_overflow, line 13"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_ex_mode_errors()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_ex_mode_errors()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_ex_mode_large_indent()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_ex_mode_large_indent()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_ex_mode_with_global()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_ex_mode_with_global(): timers feature missing",
+    "test": "Test_ex_mode_with_global()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_global_insert_newline()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_global_insert_newline()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_implicit_print()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_implicit_print()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_insert_after_trailing_bar()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_insert_after_trailing_bar()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_open_command()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_open_command()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_open_command_flush_line()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_open_command_flush_line()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 2,
+    "pending_errors": [],
+    "done": 21,
+    "skipped": [
+      "SKIPPED Test_Ex_append_in_loop(): cannot run Vim in a terminal window",
+      "SKIPPED Test_Ex_substitute(): cannot run Vim in a terminal window",
+      "SKIPPED Test_ex_mode_with_global(): timers feature missing"
+    ],
+    "errors": [
+      "Found errors in Test_Ex_shell():",
+      "Caught exception in Test_Ex_shell(): Vim(read):E485: Can't read file E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/v968342/0 @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_Ex_shell, line 4",
+      "Found errors in Test_ex_mode_count_overflow():",
+      "Caught exception in Test_ex_mode_count_overflow(): Vim(call):E484: Can't open file Xdidexmode @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_ex_mode_count_overflow, line 13"
+    ],
+    "event": "finish"
+  }
+]

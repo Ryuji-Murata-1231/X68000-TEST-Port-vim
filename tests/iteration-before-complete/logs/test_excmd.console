@@ -1,0 +1,265 @@
+[0m[H[2J[>5l[31;1H"test_excmd.vim" [unix] 807L, 26002B24:05 Executing Test_address_line_overflow()
+24:05 Executing Test_append_cmd()
+:append
+  L2
+  L3
+.[31;1H[K[31;1H:2append
+  L4
+  L5
+.[31;1H[K[31;1H:append!
+  L2
+  L3
+.[31;1H[K[31;1H:append!
+  L2
+  L3
+.24:05 Executing Test_append_cmd_empty_buf()
+24:05 Executing Test_append_cmd_skipped()
+24:05 Executing Test_buffers_lastused()
+"bufa" [New]"bufbc24:06 Executing Test_change_cmd()
+[31;1H[K[31;1H:change
+  L4
+  L5
+.[31;1H[K[31;1H:2change
+  L4
+  L5
+.[31;1H[K[31;1H:change!
+  L4
+  L5
+.[31;1H[K[31;1H:change!
+  L4
+  L5
+.24:06 Executing Test_command_not_implemented_E319()
+
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_command_not_implemented_E319:[0m
+line    2:
+[7mE319: Sorry, the command is not available in this version: mzscheme24:06 Executing Test_confirm_cmd()
+24:06 Executing Test_confirm_cmd_cancel()
+24:06 Executing Test_confirm_q_wq()
+24:06 Executing Test_confirm_write_partial_file()
+24:06 Executing Test_confirm_write_ro()
+24:06 Executing Test_copy()
+[0m
+3 more lines[31;1H[K[31;1H:.,.+3yank4 lines yanked
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_copy:[0m
+line   12:
+[7mE488: Trailing characters: trailing[0m
+line   13:
+[7mE488: Trailing characters: trailing[0m
+line   14:
+[7mE488: Trailing characters: trailing[0m
+line   15:
+[7mE488: Trailing characters: trailing24:06 Executing Test_drop_cmd()
+[0m
+Already only one window"Xdropfile" [31;14H[K[31;13H[unix] 2L, 6B[31;13H[K24:07 Executing Test_drop_modified_file()
+24:07 Executing Test_ex_address_range_overflow()
+[31;13H[unix] 2L, 6B[31;13H2 lines --50%--
+Already only one window
+4 buffers wiped out
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_ex_address_range_overflow:[0m
+line    1:
+[7mE492: Not an editor command: :--+foobar24:07 Executing Test_file_cmd()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_file_cmd:[0m
+line    1:
+[7mE474: Invalid argument[0m
+line    2:
+[7mE474: Invalid argument[0m
+line    3:
+[7mE474: Invalid argument[0m"Xfile1" [New][31;15H[K24:07 Executing Test_filetype_cmd()
+[31;1H
+"Xfile1" [Not edited][New] --No lines in buffer--
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_filetype_cmd:[0m
+line    1:
+[7mE475: Invalid argument: abc24:07 Executing Test_insert_cmd()
+[0m[31;1H[K[31;1H:insert
+  L2
+  L3
+.[31;1H[K[31;1H:2insert
+  L4
+  L5
+.[31;1H[K[31;1H:insert!
+  L2
+  L3
+.[31;1H[K[31;1H:insert!
+  L2
+  L3
+.24:07 Executing Test_insert_cmd_empty_buf()
+24:08 Executing Test_language_cmd()
+
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_language_cmd:[0m
+line   10:
+[7mE197: Cannot set language to "non_existing_lang.bad"[0m
+line   11:
+[7mE197: Cannot set language to "non_existing_lang.bad"24:08 Executing Test_mode_cmd()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_mode_cmd:[0m
+line    1:
+[7mE359: Screen mode setting not supported24:08 Executing Test_not_break_expression_register()
+24:08 Executing Test_print_cmd()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_print_cmd:[0m
+line    1:
+[7mE749: Empty buffer24:08 Executing Test_range_error()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_range_error:[0m
+line    1:
+[7mE481: No range allowed[0m
+line    2:
+[7mE481: No range allowed[0m
+line    3:
+[7mE481: No range allowed: :1,2echo 1[0m
+line    4:
+[7mE481: No range allowed: :+1echo 1[0m
+line    5:
+[7mE481: No range allowed[0m
+line    6:
+[7mE481: No range allowed[0m
+line    8:
+[7mE481: No range allowed[0m
+line    9:
+[7mE10: \ should be followed by /, ? or &24:08 Executing Test_read_cmd()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_read_cmd:[0m
+line    3:
+[7mE32: No file name[0m"Xcmdfile" [31;12H[K[31;12H[unix] 1L, 4B[31;12H[K[31;12H[unix] 1L, 4B[31;12H[K[31;12H[unix] 1L, 4BEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:r Xcmdfile
+[>5l"Xcmdfile" "Xcmdfile" [unix] 1L, 4B[>5h
+:visual
+24:08 Executing Test_redir_cmd()
+[>5l2 buffers wiped out
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_redir_cmd:[0m
+line    1:
+[7mE475: Invalid argument: @@[0m
+line    2:
+[7mE475: Invalid argument: abc[0m
+line    3:
+[7mE474: Invalid argument[0m
+line    4:
+[7mE488: Trailing characters:  b[0m
+line    5:
+[7mE121: Undefined variable: abc[0m
+[7mE475: Invalid argument: abc[1][0m
+line    7:
+[7mE734: Wrong variable type for .=[0mclean [31;7H[K[31;7Hwaterblue sky24:08 Executing Test_redir_cmd_readonly()
+
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_redir_cmd_readonly:[0m
+line    6:
+[7mE190: Cannot open "Xredirfile" for writing24:09 Executing Test_run_excmd_with_text_locked()
+[0m[31;1H[K[31;1H:[31;1H[K[31;1H=execute('quit')
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_run_excmd_with_text_locked:[0m
+line    3:
+[7mE565: Not allowed to change text or change window[0m
+:^@Error detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/
+[30;96Hr[31;1Huntest.vim[646]..function RunTheTest[64]..Test_run_excmd_with_text_locked:^@line    3:^@E565: N
+[30;96Ho[31;1Ht allowed to change text or change window[29;1H[K[30;1H[K[31;1H[K[31;1H:[31;1H[K[31;1H=execute('qall')
+line    7:
+[7mE565: Not allowed to change text or change window[0m
+:^@line    7:^@E565: Not allowed to change text or change window[31;1H[K[31;1H:[31;1H[K[31;1H=execute('exit')
+line   11:
+[7mE565: Not allowed to change text or change window[0m
+:^@line   11:^@E565: Not allowed to change text or change window[31;1H[K[31;1H:"[31;1H[K[31;1H=execute('bnext')
+line   19:
+[7mE565: Not allowed to change text or change window: bnext[0m
+:^^@line   19:^^@E565: Not allowed to change text or change window: bnext[31;1H[K[31;1H:"[31;1H[K[31;1H=execute('tabfirst')
+line   23:
+[7mE565: Not allowed to change text or change window: tabfirst[0m
+:^^@line   23:^^@E565: Not allowed to change text or change window: tabfirst[31;1H[K24:09 Executing Test_sandbox()
+[31;1H3 buffers wiped out
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_sandbox[1]..Sandbox_tests:[0m
+line    1:
+[7mE48: Not allowed in sandbox[0m
+line    2:
+[7mE48: Not allowed in sandbox[0m
+line    3:
+[7mE48: Not allowed in sandbox[0m
+line    4:
+[7mE48: Not allowed in sandbox[0m
+line    5:
+[7mE48: Not allowed in sandbox[0m
+line    6:
+[7mE48: Not allowed in sandbox[0m
+line    7:
+[7mE48: Not allowed in sandbox[0m
+line    8:
+[7mE48: Not allowed in sandbox[0m
+line   14:
+[7mE48: Not allowed in sandbox[0m
+line   15:
+[7mE48: Not allowed in sandbox[0m
+line   16:
+[7mE48: Not allowed in sandbox[0m
+line   17:
+[7mE48: Not allowed in sandbox[0m
+line   18:
+[7mE48: Not allowed in sandbox[0m
+line   19:
+[7mE48: Not allowed in sandbox: !ls[0m
+line   20:
+[7mE48: Not allowed in sandbox: shell[0m
+line   21:
+[7mE48: Not allowed in sandbox: stop[0mline   22:[31;11H[K[31;1H
+[7mE48: Not allowed in sandbox: stop[0m
+line   24:
+[7mE48: Not allowed in sandbox[0m
+line   26:
+[7mE48: Not allowed in sandbox: suspend[0m
+line   27:
+[7mE48: Not allowed in sandbox[0m
+line   28:
+[7mE48: Not allowed in sandbox[0m
+line   58:
+[7mE48: Not allowed in sandbox[0m
+line   59:
+[7mE48: Not allowed in sandbox: echoconsole 'test'[0m
+line   60:
+[7mE48: Not allowed in sandbox[0m
+line   61:
+[7mE48: Not allowed in sandbox[0m
+line   62:
+[7mE48: Not allowed in sandbox[0m
+line   63:
+[7mE48: Not allowed in sandbox[0m
+line   64:
+[7mE48: Not allowed in sandbox[0m
+line   66:
+[7mE48: Not allowed in sandbox: exrc[0m
+line   67:
+[7mE48: Not allowed in sandbox: cdpath24:09 Executing Test_sleep_cmd()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_sleep_cmd:[0m
+line    1:
+[7mE475: Invalid argument: x24:09 Executing Test_using_zero_in_range()
+24:09 Executing Test_verbose_cmd()
+24:09 Executing Test_winsize_cmd()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_winsize_cmd:[0m
+line    1:
+[7mE465: :winsize requires two number arguments[0m
+line    2:
+[7mE465: :winsize requires two number arguments[0m
+line    3:
+[7mE475: Invalid argument: _getid(1)24:09 Executing Test_write_after_rename()
+[0m
+"Xafterfile" [Not edited] --No lines in buffer--
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_write_after_rename:[0m
+line    5:
+[7mE13: File exists (add ! to override)[0m"Xafterfile" [31;14H[K[31;14H[unix] 1L, 5B[31;14H[K[31;14H[unix] 1L, 5B written"test.log" [New][31;17H[K[31;12H[K[31;12H[New] 5L, 311B written
+^[[1mExecuted 35 tests[31;47Hin   5.140000 seconds^[[0m
+1 FAILED:"messages" [New][31;12H[K[31;12H[New] 60L, 3726B written[>5h[0m

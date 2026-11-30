@@ -1,0 +1,60 @@
+
+
+From test_spellfile.vim:
+Executed Test_NOBREAK()
+Executed Test_aff_file_format_error()
+Executed Test_init_spellfile()
+Executed Test_mkspell()
+Executed Test_mkspell_empty_dic()
+Executed Test_mkspell_no_affixlist_overflow()
+Executed Test_mkspell_no_buffer_overflow()
+Executed Test_mkspell_no_compflag_overflow()
+Executed Test_mkspellmem_opt()
+Executed Test_soundfold_overflow()
+Executed Test_spell_add_long_word()
+Executed Test_spell_add_word()
+Executed Test_spell_normal()
+Executed Test_spell_sal_sofo_truncated()
+Executed Test_spell_sug_tree_count_words_index_overflow()
+Executed Test_spell_sug_tree_count_words_overflow()
+Executed Test_spellfile_CHECKCOMPOUNDPATTERN()
+Executed Test_spellfile_CIRCUMFIX()
+Executed Test_spellfile_COMMON()
+Executed Test_spellfile_NOCOMPOUNDSUGS()
+Executed Test_spellfile_NOSUGGEST()
+Executed Test_spellfile_SFX_strip()
+Executed Test_spellfile_allow_at_character()
+Executed Test_spellfile_format_error()
+Executed Test_spellfile_soundfold_sal_overflow()
+Executed Test_spellfile_truncated_prefcondnr()
+Executed Test_spellfile_verbose()
+Executed Test_sugfile_format_error()
+Executed Test_wordlist_dic()
+Executed 29 tests
+13 FAILED:
+Found errors in Test_NOBREAK():
+Caught exception in Test_NOBREAK(): Vim(set):E759: Format error in spell file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_NOBREAK[5]..E:/X68_DEV/projects/vim/t/runtime/spell/en.utf-8.spl
+Found errors in Test_aff_file_format_error():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_aff_file_format_error line 160: command did not fail: mkspell! Xtest.spl Xtest
+Found errors in Test_spell_add_long_word():
+Caught exception in Test_spell_add_long_word(): Vim(set):E759: Format error in spell file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_spell_add_long_word[1]..E:/X68_DEV/projects/vim/t/runtime/spell/en.utf-8.spl
+Found errors in Test_spell_add_word():
+Caught exception in Test_spell_add_word(): Vim(set):E759: Format error in spell file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_spell_add_word[1]..E:/X68_DEV/projects/vim/t/runtime/spell/en.utf-8.spl
+Found errors in Test_spell_normal():
+Caught exception in Test_spell_normal(): Vim(new):E759: Format error in spell file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_spell_normal[1]..E:/X68_DEV/projects/vim/t/runtime/spell/en.utf-8.spl
+Found errors in Test_spellfile_CHECKCOMPOUNDPATTERN():
+Caught exception in Test_spellfile_CHECKCOMPOUNDPATTERN(): Vim(call):E482: Can't create file XtestCHECKCOMPOUNDPATTERN.dic @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_spellfile_CHECKCOMPOUNDPATTERN, line 1
+Found errors in Test_spellfile_CIRCUMFIX():
+Caught exception in Test_spellfile_CIRCUMFIX(): Vim(mkspell):E484: Can't open file XtestCIRCUMFIX-utf8.spl @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_spellfile_CIRCUMFIX, line 20
+Found errors in Test_spellfile_COMMON():
+Caught exception in Test_spellfile_COMMON(): Vim(set):E759: Format error in spell file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_spellfile_COMMON[12]..E:/X68_DEV/projects/vim/t/runtime/spell/en.utf-8.spl
+Found errors in Test_spellfile_NOCOMPOUNDSUGS():
+Caught exception in Test_spellfile_NOCOMPOUNDSUGS(): Vim(call):E482: Can't create file XtestNOCOMPOUNDSUGS.dic @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_spellfile_NOCOMPOUNDSUGS, line 1
+Found errors in Test_spellfile_NOSUGGEST():
+Caught exception in Test_spellfile_NOSUGGEST(): Vim(mkspell):E484: Can't open file XtestNOSUGGEST-utf8.spl @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_spellfile_NOSUGGEST, line 4
+Found errors in Test_spellfile_SFX_strip():
+Caught exception in Test_spellfile_SFX_strip(): Vim(set):E759: Format error in spell file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_spellfile_SFX_strip[15]..XtestCOMMON-utf8.spl
+Found errors in Test_spellfile_allow_at_character():
+Caught exception in Test_spellfile_allow_at_character(): Vim:E759: Format error in spell file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_spellfile_allow_at_character[2]..XtestSFX-utf8.spl
+Found errors in Test_spellfile_format_error():
+Caught exception in Test_spellfile_format_error(): Vim(set):E757: This does not look like a spell file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_spellfile_format_error[8].../Xtest/spell/Xtest.utf-8.spl

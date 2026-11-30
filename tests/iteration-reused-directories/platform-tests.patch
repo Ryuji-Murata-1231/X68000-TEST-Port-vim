@@ -1,0 +1,101 @@
+--- upstream/test_writefile.vim
++++ human68k/test_writefile.vim
+@@ -914,7 +914,7 @@
+   write ++bin Xwbfile2
+   write ++nobin Xwbfile3
+   call assert_equal(0z616161, readblob('Xwbfile2'))
+-  if has('win32')
++  if has('win32') || has('human68k')
+     call assert_equal(0z6161610D.0A, readblob('Xwbfile3'))
+   else
+     call assert_equal(0z6161610A, readblob('Xwbfile3'))
+--- upstream/test_buffer.vim
++++ human68k/test_buffer.vim
+@@ -260,9 +260,10 @@
+   " first open the file in a buffer
+   new XsplitCleanup
+   let bnr = bufnr()
++  let swap_fixture = swapname()
+   close
+   " create the swap file
+-  call writefile([], '.XsplitCleanup.swp', 'D')
++  call writefile([], swap_fixture, 'D')
+   " Remove the catch-all that runtest.vim adds
+   au! SwapExists
+   augroup BufTest
+--- upstream/test_backup.vim
++++ human68k/test_backup.vim
+@@ -9,12 +9,12 @@
+   " backup file is only created after
+   " writing a second time (before overwriting)
+   :w! Xbackup.txt
+-  let l = readfile('Xbackup.txt~')
++  let l = readfile('Xbackup.tx~')
+   call assert_equal(['line1', 'line2'], l)
+   bw!
+   set backup&vim backupdir&vim backupskip&vim
+   call delete('Xbackup.txt')
+-  call delete('Xbackup.txt~')
++  call delete('Xbackup.tx~')
+ endfunc
+ 
+ func Test_backup_backupskip()
+@@ -26,14 +26,15 @@
+   " backup file is only created after
+   " writing a second time (before overwriting)
+   :w! Xbackup.txt
+-  call assert_false(filereadable('Xbackup.txt~'))
++  call assert_false(filereadable('Xbackup.tx~'))
+   bw!
+   set backup&vim backupdir&vim backupskip&vim
+   call delete('Xbackup.txt')
+-  call delete('Xbackup.txt~')
++  call delete('Xbackup.tx~')
+ endfunc
+ 
+ func Test_backup2()
++  throw 'Skipped: Human68k filename limit (18+3) cannot represent the complete absolute path encoded into one backup filename; compact backup names are tested separately'
+   set backup backupdir=.// backupskip=
+   new
+   call setline(1, ['line1', 'line2', 'line3'])
+@@ -42,7 +43,7 @@
+   " backup file is only created after
+   " writing a second time (before overwriting)
+   :w! Xbackup.txt
+-  sp *Xbackup.txt~
++  sp *Xbackup.tx~
+   call assert_equal(['line1', 'line2', 'line3'], getline(1,'$'))
+   let f = expand('%')
+   call assert_match('%testdir%Xbackup.txt\~', f)
+@@ -54,6 +55,7 @@
+ endfunc
+ 
+ func Test_backup2_backupcopy()
++  throw 'Skipped: Human68k filename limit (18+3) cannot represent the complete absolute path encoded into one backup filename; compact backup names are tested separately'
+   set backup backupdir=.// backupcopy=yes backupskip=
+   new
+   call setline(1, ['line1', 'line2', 'line3'])
+@@ -62,7 +64,7 @@
+   " backup file is only created after
+   " writing a second time (before overwriting)
+   :w! Xbackup.txt
+-  sp *Xbackup.txt~
++  sp *Xbackup.tx~
+   call assert_equal(['line1', 'line2', 'line3'], getline(1,'$'))
+   let f = expand('%')
+   call assert_match('%testdir%Xbackup.txt\~', f)
+--- upstream/test_conceal.vim
++++ human68k/test_conceal.vim
+@@ -352,9 +352,9 @@
+     :q!
+ 
+   [CODE]
+-  call writefile(code, 'XTest_conceal_curpos', 'D')
+-
+-  if RunVim([], [], '-s XTest_conceal_curpos')
++  call writefile(code, 'Xconceal_curpos', 'D')
++
++  if RunVim([], [], '-s Xconceal_curpos')
+     call assert_equal([
+           \ '2:1', '2:17', '2:20', '3:1', '3:17', '3:20', '5:8', '5:25',
+           \ '5:28', '6:8', '6:25', '6:28', '8:1', '8:9', '8:17', '8:25',

@@ -1,0 +1,90 @@
+
+
+From test_listdict.vim:
+Test_deep_nested_dict() matches $TEST_SKIP_PAT
+Test_deep_nested_dict_list_mixed() matches $TEST_SKIP_PAT
+Test_deep_nested_list() matches $TEST_SKIP_PAT
+Test_deep_nested_listdict_compare() matches $TEST_SKIP_PAT
+Executed Test_deepcopy_null_item()                 in   0.160000 seconds
+Executed Test_dict()                               in   0.240000 seconds
+Executed Test_dict_assign()                        in   0.200000 seconds
+Executed Test_dict_big()                           in   4.500000 seconds
+Executed Test_dict_compound_assign_index_once()    in   0.080000 seconds
+Executed Test_dict_cycle_garbagecollect()          in   0.120000 seconds
+Executed Test_dict_deepcopy()                      in   0.250000 seconds
+Executed Test_dict_deepcopy_inner_cycle()          in   0.230000 seconds
+Executed Test_dict_extend_self_actions()           in   0.240000 seconds
+Executed Test_dict_func()                          in   0.050000 seconds
+Executed Test_dict_func_arg_alias()                in   0.080000 seconds
+Executed Test_dict_func_remove()                   in   0.340000 seconds
+Executed Test_dict_func_remove_in_use()            in   0.100000 seconds
+Executed Test_dict_identity()                      in   0.240000 seconds
+Executed Test_dict_item_lock_map()                 in   0.110000 seconds
+Executed Test_dict_item_lock_unlet()               in   0.110000 seconds
+Executed Test_dict_item_refcount()                 in   0.110000 seconds
+Executed Test_dict_items_edit_result()             in   0.050000 seconds
+Executed Test_dict_key_conversion()                in   0.080000 seconds
+Executed Test_dict_literal_keys()                  in   0.050000 seconds
+Executed Test_dict_lock_extend()                   in   0.050000 seconds
+Executed Test_dict_lock_filter()                   in   0.110000 seconds
+Executed Test_dict_lock_map()                      in   0.110000 seconds
+Executed Test_dict_lock_operator()                 in   0.050000 seconds
+Executed Test_dict_lock_unlet()                    in   0.050000 seconds
+Executed Test_dict_lockvar_zero_scope_var()        in   0.070000 seconds
+Executed Test_dict_remove_while_listing_vars()     in   0.110000 seconds
+Executed Test_dict_scope_var_extend()              in   0.060000 seconds
+Executed Test_dict_scope_var_extend_overwrite()    in   0.050000 seconds
+Executed Test_dict_scope_var_remove()              in   0.050000 seconds
+Executed Test_dict_unlet()                         in   0.110000 seconds
+Executed Test_extendnew_leak()                     in   0.340000 seconds
+Executed Test_for_loop_change_list()               in   0.060000 seconds
+Executed Test_for_loop_remove_current_item()       in   0.050000 seconds
+Executed Test_func_arg_list()                      in   0.040000 seconds
+Executed Test_id_with_dict()                       in   0.040000 seconds
+Executed Test_indexof()                            in   0.100000 seconds
+Executed Test_indexof_change_list()                in   0.080000 seconds
+Executed Test_let_lock_list()                      in   0.080000 seconds
+Executed Test_let_lock_list_items()                in   0.040000 seconds
+Executed Test_list_add()                           in   0.140000 seconds
+Executed Test_list_assign()                        in   0.370000 seconds
+Executed Test_list_compare_strict()                in   0.050000 seconds
+Executed Test_list_copy_nested_sharing()           in   0.040000 seconds
+Executed Test_list_create()                        in   0.060000 seconds
+Executed Test_list_func_remove()                   in   0.280000 seconds
+Executed Test_list_func_remove_range_mixed_items() in   0.140000 seconds
+Executed Test_list_identity()                      in   0.150000 seconds
+Executed Test_list_index_number_limits()           in   0.110000 seconds
+Executed Test_list_item_compound_assign()          in   0.120000 seconds
+Executed Test_list_item_lock_map()                 in   0.110000 seconds
+Executed Test_list_items()                         in   0.050000 seconds
+Executed Test_list_length_as_index()               in   1.210000 seconds
+Executed Test_list_locked_builtins()               in   0.070000 seconds
+Executed Test_list_locked_var()                    in   1.070000 seconds
+Executed Test_list_locked_var_unlet()              in   0.350000 seconds
+Executed Test_list_range_assign()                  in   0.470000 seconds
+Executed Test_list_self_reference()                in   0.050000 seconds
+Executed Test_list_slice()                         in   0.170000 seconds
+Executed Test_list_unlet()                         in   0.510000 seconds
+Executed Test_listdict_compare()                   in   0.220000 seconds
+Executed Test_listdict_compare_complex()           in   0.180000 seconds
+Executed Test_listdict_extend()                    in   1.220000 seconds
+Executed Test_listdict_extendnew()                 in   0.060000 seconds
+Executed Test_listdict_index()                     in   1.560000 seconds
+Executed Test_lock_var_unlet()                     in   0.070000 seconds
+Executed Test_lockvar_script_autoload()            in   0.080000 seconds
+Executed Test_null_dict()                          in   0.300000 seconds
+Executed Test_null_list()                          in   0.390000 seconds
+Executed Test_null_list_add_assign()               in   0.070000 seconds
+Executed Test_recursive_listdict_compare()         in   0.050000 seconds
+Executed Test_reduce()                             in   0.890000 seconds
+Executed Test_reverse_sort_uniq()                  in   0.660000 seconds
+Executed Test_scope_dict()                         in   0.220000 seconds
+Executed Test_script_local_dict_func()             in   0.050000 seconds
+Executed Test_str_split()                          in   0.250000 seconds
+Executed Test_string_items()                       in   0.050000 seconds
+Executed Test_unclosed_nested_dict_parse_time()    in   0.070000 seconds
+Filtered 4 tests with $TEST_FILTER and $TEST_SKIP_PAT
+Executed 78 tests                        in  27.750000 seconds
+1 FAILED:
+Found errors in Test_list_length_as_index():
+Caught exception in Test_list_length_as_index(): Vim(defcompile):E117: Unknown function: test_null_job @ command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_list_length_as_index[257]..<SNR>9_CheckDefAndScriptSuccess[1]..<SNR>9_CheckDefSuccess[6]..script W:/src3/testdir/XdefSuccess147[7]..function Func, line 3

@@ -1,0 +1,89 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_swap_split_win()",
+      "Test_swap_auto_delete()",
+      "Test_swap_recover()",
+      "Test_swap_symlink()",
+      "Test_swapchoice()",
+      "Test_missing_swap_file()",
+      "Test_swap_directory()",
+      "Test_no_swap_file()",
+      "Test_swap_prompt_splitwin()",
+      "Test_preserve()",
+      "Test_missing_dir()",
+      "Test_swapfile_delete()",
+      "Test_swap_recover_ext()",
+      "Test_swap_group()",
+      "Test_swapname()",
+      "Test_swapinfo()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_swap_directory()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_swap_directory(): only works on Unix",
+    "test": "Test_swap_directory()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_swap_group()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_swap_group(): only works on Unix",
+    "test": "Test_swap_group()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_swap_prompt_splitwin()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_swap_prompt_splitwin(): cannot run Vim in a terminal window",
+    "test": "Test_swap_prompt_splitwin()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_swap_recover()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_swap_recover()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_swap_recover_ext()",
+    "event": "begin"
+  },
+  {
+    "fail": 0,
+    "pending_errors": [
+      "Test timed out: Test_swap_recover_ext() after 45 seconds",
+      "",
+      "Test caused Vim to exit: Test_swap_recover_ext()"
+    ],
+    "done": 4,
+    "skipped": [
+      "SKIPPED Test_swap_directory(): only works on Unix",
+      "SKIPPED Test_swap_group(): only works on Unix",
+      "SKIPPED Test_swap_prompt_splitwin(): cannot run Vim in a terminal window"
+    ],
+    "errors": [],
+    "event": "finish"
+  }
+]

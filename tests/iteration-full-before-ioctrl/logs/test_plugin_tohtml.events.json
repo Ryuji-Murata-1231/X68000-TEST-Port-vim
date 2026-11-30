@@ -1,0 +1,50 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_tohtml_basic_no_css()",
+      "Test_tohtml_basic()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_tohtml_basic()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_tohtml_basic()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_tohtml_basic(): Vim(write):E212: Can't open file for writing (Test_tohtml_basic.c.html) @ command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_tohtml_basic[2]..<SNR>8_setup_basic, line 29"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_tohtml_basic_no_css()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_tohtml_basic_no_css()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_tohtml_basic_no_css(): Vim(call):E482: Can't create file Test_tohtml_basic_no_css.c @ command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_tohtml_basic_no_css[3]..<SNR>8_setup_basic, line 26"
+    ],
+    "event": "end"
+  },
+  {
+    "fail": 2,
+    "pending_errors": [],
+    "done": 2,
+    "skipped": [],
+    "errors": [
+      "Found errors in Test_tohtml_basic():",
+      "Caught exception in Test_tohtml_basic(): Vim(write):E212: Can't open file for writing (Test_tohtml_basic.c.html) @ command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_tohtml_basic[2]..<SNR>8_setup_basic, line 29",
+      "Found errors in Test_tohtml_basic_no_css():",
+      "Caught exception in Test_tohtml_basic_no_css(): Vim(call):E482: Can't create file Test_tohtml_basic_no_css.c @ command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_tohtml_basic_no_css[3]..<SNR>8_setup_basic, line 26"
+    ],
+    "event": "finish"
+  }
+]

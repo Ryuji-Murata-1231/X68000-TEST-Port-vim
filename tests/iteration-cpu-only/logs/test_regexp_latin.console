@@ -1,0 +1,60 @@
+[0m[H[2J[>5l[31;1H[7mE303: Unable to open swap file for "test_regexp_latin.vim", recovery impossible[0m"test_regexp_latin.vim" [31;25H[KExecuting Test_backref()
+[31;25H[unix] 1259L, 50574B
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_backref:[0m
+line    5:
+[7mE65: Illegal back reference[0m
+line    6:
+[7mE65: Illegal back referenceExecuting Test_column_success_failure()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_column_success_failure:[0m
+line    7:
+[7mE71: Invalid character after \%[0m
+line    8:
+[7mE71: Invalid character after \%[0m
+line    9:
+[7mE71: Invalid character after \%[0m
+line   10:
+[7mE71: Invalid character after \%[0m
+line   11:
+[7mE71: Invalid character after \%[0m
+line   15:
+[7mE1273: (NFA regexp) missing value in '\%v'[0m
+[7mE383: Invalid search string: \%v[0m
+line   16:
+[7mE1273: (NFA regexp) missing value in '\%v'[0m
+[7mE383: Invalid search string: \%>v[0m
+line   17:
+[7mE1273: (NFA regexp) missing value in '\%c'[0m
+[7mE383: Invalid search string: \%c[0m
+line   18:
+[7mE1273: (NFA regexp) missing value in '\%c'[0m
+[7mE383: Invalid search string: \%<c[0m
+line   19:
+[7mE1273: (NFA regexp) missing value in '\%l'[0m
+[7mE383: Invalid search string: \%lExecuting Test_compare_column_matchstr()
+Executing Test_compare_columns()
+Executing Test_eow_with_optional()
+Executing Test_equivalence_re1()
+Executing Test_equivalence_re2()
+run68 exec error: ƒƒCƒ“ƒƒ‚ƒŠ(ƒX[ƒp[ƒoƒCƒU—Ìˆæ)($00000000)‚©‚ç‚Ì“Ç‚Ýž‚Ý‚ÅƒoƒXƒGƒ‰[‚ª”­¶‚µ‚Ü‚µ‚½B PC=19B680
+** EXECUTED INSTRUCTION HISTORY **
+ADDRESS OPCODE                    MNEMONIC
+-------------------------------------------------------
+$0019b9a2 5284                    addq.l  #1,d4
+$0019b9a4 b6fc 0000               cmpa.w  #$0,a3
+$0019b9a8 6600 fcc2               bne.w   $19B66C
+$0019b66c 70f7                    moveq.l #-9,d0
+$0019b66e b0af 0060               cmp.l   96(a7),d0
+$0019b672 6f00 0346               ble.w   $19B9BA
+$0019b676 2245                    movea.l d5,a1
+$0019b678 7401                    moveq.l #1,d2
+$0019b67a 42af 0030               clr.l   48(a7)
+$0019b67e 2055                    movea.l (a5),a0
+ƒAƒhƒŒƒXF$0019b680
+D0-D7=FFFFFFF7,00000006,00000001,00000001,00000002,00000000,00000001,00000000
+A0-A7=FFFFFC03,00000000,00000002,00396140,0032689C,00000000,0019B7F0,00326778
+  PC=0019B680    SR=0004
+$0019b680 b0fc fc1b               cmpa.w  #$fc1b,a0
+(run68)quit

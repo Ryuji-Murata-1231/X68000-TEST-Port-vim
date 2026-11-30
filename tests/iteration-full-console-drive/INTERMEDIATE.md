@@ -1,0 +1,1 @@
+Intermediate diagnostic: 323 files, 217 PASS / 61 SKIP / 45 FAIL. Frozen vim.x 44313926 and pre-ALLCLOSE run68x. Later code and fixture fixes are not represented by this run. This is preserved failure evidence, not the final validation.

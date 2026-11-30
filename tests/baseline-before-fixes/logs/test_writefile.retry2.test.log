@@ -1,0 +1,17 @@
+
+
+From test_writefile.vim:
+Found errors in Test_write_BufWritePre_cd_away():
+Caught exception in Test_write_BufWritePre_cd_away(): Vim(cd):E344: Can't find directory "Xcdaway" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src/testdir6/runtest.vim[646]..function RunTheTest[64]..Test_write_BufWritePre_cd_away, line 4
+Found errors in Test_write_backup_symlink():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir6/runtest.vim[646]..function RunTheTest[64]..Test_write_backup_symlink line 11: Expected 'link' but got 'file'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir6/runtest.vim[646]..function RunTheTest[64]..Test_write_backup_symlink line 12: Expected 'Xwbsfile' but got 'Xwbsfile.bak'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir6/runtest.vim[646]..function RunTheTest[64]..Test_write_backup_symlink line 16: Expected True but got 0
+Found errors in Test_write_binary_file():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir6/runtest.vim[646]..function RunTheTest[64]..Test_write_binary_file line 10: Expected 0z6161610A but got 0z6161610D.0A
+Found errors in Test_write_pipe_to_cmd():
+Caught exception in Test_write_pipe_to_cmd(): Vim(call):E484: Can't open file Xptfile @ command line..script E:/X68_DEV/projects/vim/t/src/testdir6/runtest.vim[646]..function RunTheTest[64]..Test_write_pipe_to_cmd, line 5
+Found errors in Test_write_readonly():
+Caught exception in Test_write_readonly(): Vim(write):E207: Can't delete backup file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir6/runtest.vim[646]..function RunTheTest[64]..Test_write_readonly, line 11
+Found errors in Test_write_readonly_dir():
+Caught exception in Test_write_readonly_dir(): Vim(elseif):E282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir6/v971498/1" @ command line..script E:/X68_DEV/projects/vim/t/src/testdir6/runtest.vim[646]..function RunTheTest[64]..Test_write_readonly_dir[4]..CheckNotRoot[1]..IsRoot, line 3

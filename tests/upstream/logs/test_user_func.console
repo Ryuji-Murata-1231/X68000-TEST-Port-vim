@@ -1,0 +1,245 @@
+[0m[H[2J[>5l[31;1H[7mE303: Unable to open swap file for "test_user_func.vim", recovery impossible[0m"test_user_func.vim" [31;22H[KExecuting Test_add_funcref_to_global_scope()
+Executing Test_default_arg()
+[31;22H[unix] 1140L, 29496B
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_default_arg:[0m
+line    3:
+[7mE118: Too many arguments for function: Log[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_default_arg[20]..MakeBadFunc:[0m
+line    1:
+[7mE989: Non-default argument follows default argument[0m
+line    2:
+[7mE193: :endfunction not inside a function[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_default_arg:[0m
+line   21:
+[7mE1068: No white space allowed before ',':  ,) | endf[0m[31;1H[K[31;1H
+line   36:
+[7mE121: Undefined variable: s:undefined[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_default_arg[36]..<SNR>8_f:[0m
+line    1:
+[7mE121: Undefined variable: a:x[0m
+0[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_default_arg:[0m
+line   45:
+[7mE121: Undefined variable: s:undefinedExecuting Test_default_argument_expression_error_while_inside_of_a_try_block()
+Executing Test_defer()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_defer:[0m
+line    9:
+[7mE488: Trailing characters: ->Another()[0m
+line   10:
+[7mE488: Trailing characters: .member[0m
+line   18:
+[7mE1300: Cannot use a partial with dictionary for :deferExecuting Test_defer_after_exception()
+Executing Test_defer_alloc_fail()
+[0m"E:/X68_DEV/projects/vim/tests/upstream/work/src/alloc.h" [unix] 52L, 1245B
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_defer_alloc_fail[10]..CallWithDef[0m
+[30;96H[7me[31;1Hr:[0m
+line    1:
+[7mE342: Out of memory!  (allocating 62 bytes)Executing Test_defer_garbagecollect()
+Executing Test_defer_in_funcref()
+Executing Test_defer_quitall_autocmd()
+Executing Test_defer_quitall_def()
+[0m
+2 buffers wiped outExecuting Test_defer_quitall_func()
+Executing Test_defer_quitall_in_expr_func()
+Executing Test_defer_throw()
+Executing Test_defer_wrong_arguments()
+
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_defer_wrong_arguments:[0m
+line    1:
+[7mE119: Not enough arguments for function: delete[0m
+line    2:
+[7mE119: Not enough arguments for function: FuncIndex[0m
+line    3:
+[7mE118: Too many arguments for function: delete[0m
+line    4:
+[7mE118: Too many arguments for function: FuncIndex[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_defer_wrong_arguments[12]..<SNR>9_[0m
+[30;96H[7mC[31;1HheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/XScriptFa[0m
+[30;96H[7mi[31;1Hlure1[4]..function DeferFunc0:[0m
+line    1:
+[7mE119: Not enough arguments for function: delete[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_defer_wrong_arguments[19]..<SNR>9_[0m
+[30;96H[7mC[31;1HheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/XScriptFa[0m
+[30;96H[7mi[31;1Hlure2[4]..function DeferFunc3:[0m
+line    1:
+[7mE118: Too many arguments for function: delete[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_defer_wrong_arguments[26]..<SNR>9_[0m
+[30;96H[7mC[31;1HheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/XScriptFa[0m
+[30;96H[7mi[31;1Hlure3[4]..function DeferFunc2:[0m
+line    1:
+[7mE1013: Argument 1: type mismatch, expected string but got number[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_defer_wrong_arguments[38]..<SNR>9_[0m
+[30;96H[7mC[31;1HheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/XScriptFa[0m
+[30;96H[7mi[31;1Hlure4[4]..function DeferUserFunc0:[0m
+line    1:
+[7mE119: Not enough arguments for function: g:FuncOneArg()[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_defer_wrong_arguments[45]..<SNR>9_[0m
+[30;96H[7mC[31;1HheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/XScriptFa[0m
+[30;96H[7mi[31;1Hlure5[4]..function DeferUserFunc2:[0m
+line    1:
+[7mE118: Too many arguments for function: g:FuncOneArg(1, 2)[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/tests/upstream/work[0m
+[30;96H[7m/[31;1Hsrc/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_defer_wrong_arguments[52]..<SNR>9_[0m
+[30;96H[7mC[31;1HheckScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/XScriptFa[0m
+[30;96H[7mi[31;1Hlure6[4]..function DeferUserFunc1:[0m
+line    1:
+[7mE1013: Argument 1: type mismatch, expected string but got numberExecuting Test_del_func()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_del_func:[0m
+line    1:
+[7mE117: Unknown function: Xabc[0m
+line    3:
+[7mE718: Funcref required[0m
+[7mE718: Funcref required[0m
+line   10:
+[7mE475: Invalid argument: g:1Executing Test_delfunction_force()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_delfunction_force:[0m
+line   10:
+[7mE131: Cannot delete function Test_delfunction_force: It is in useExecuting Test_endfunction_trailing()
+Executing Test_failed_call_in_try()
+Executing Test_func_arg_error()
+[0m
+[7mW22: Text found after :endfunction: garbage[0mline 36:   redir @a[31;20H[K[31;1H
+line 37:   call Xtest(123, repeat('x', 100))
+calling Xtest(123, 'xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+[30;96Hx[31;1Hxx')
+line 1:     echo a:a1 .. a:a2
+123xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+[30;96Hx[31;1Hxxxxxxx
+Xtest returning #0
+continuing in Test_endfunction_trailing
+line 38:   redir END
+line 39:   call assert_match('calling Xtest(123, ''xxxxxxx.*x\.\.\.x.*xxxx'')', getreg('a'))
+line 40:   delfunc Xtest
+line 41:   set verbose=0
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_func_arg_error:[0m
+line    2:
+[7mE118: Too many arguments for function: min[0m
+line    3:
+[7mE699: Too many arguments[0m[31;1H[K[31;1H
+line    4:
+[7mE740: Too many arguments for function min(0,1,2,3,4,5,6,7,8,9,1,2,3,4,5,6,7,8,9,0,1)[0m
+line   11:
+[7mE725: Calling dict function without Dictionary: XfuncExecuting Test_func_curly_brace_invalid_name()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_func_curly_brace_invalid_name[6].[0m
+[30;96H[7m.[31;1HFail:[0m
+line    1:
+[7mE475: Invalid argument: Foo()bar[0m
+line    2:
+[7mE193: :endfunction not inside a functionExecuting Test_func_def_error()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_func_def_error:[0m
+line    1:
+[7mE124: Missing '(': Xfunc abc ()[0m
+line    2:
+[7mE125: Illegal argument: [0m
+line    3:
+[7mE128: Function name must start with a capital or "s:": xfunc()[0m
+line   24:
+[7mE717: Dictionary entry already exists[0m[31;1H[K[31;1H:func d.F1()
+line   25:
+[7mE717: Dictionary entry already exists[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_func_def_error[29]..script E:/X68[0m
+[30;96H[7m_[31;1HDEV/projects/vim/tests/upstream/work/src/testdir2/Xscript:[0m
+line    1:
+[7mE746: Function name does not match script file name: foo#Bar[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_func_def_error:[0m
+line   32:
+[7mE53: Unmatched \%([0m
+Executing Test_func_dict()
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_func_dict:[0m
+line   11:
+[7mE716: Key not present in Dictionary: "nonexist"Executing Test_func_dict_bracket_key()
+Executing Test_func_range()
+Executing Test_func_return_in_try_verbose()
+Executing Test_funccall_garbage_collect()
+Executing Test_funcdef_alloc_failure()
+[0m"E:/X68_DEV/projects/vim/tests/upstream/work/src/alloc.h" [unix] 52L, 1245B
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_funcdef_alloc_failure[9]..script [0m
+[30;96H[7m:[31;1Hsource buffer=6:[0m
+line    2:
+[7mE342: Out of memory!  (allocating 62 bytes)[0m
+line    3:
+[7mE193: :endfunction not inside a function[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_funcdef_alloc_failure:[0m
+line   11:
+[7mE117: Unknown function: Xtestfunc[0m"E:/X68_DEV/projects/vim/tests/upstream/work/src/alloc.h" [unix] 52L, 1245B
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_funcdef_alloc_failure[20]..script[0m
+[30;96H[7m [31;1H:source buffer=6:[0m
+line    2:
+[7mE342: Out of memory!  (allocating 62 bytes)[0m
+line    3:
+[7mE193: :enddef not inside a functionExecuting Test_function_defined_line()
+[0m
+2 buffers wiped outExecuting Test_function_list()
+
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_function_list:[0m
+line    1:
+[7mE123: Undefined function: XabcExecuting Test_method_with_linebreaks()
+Executing Test_multidefer_with_exception()
+Executing Test_return_outside_func()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_multidefer_with_exception[35]..Fo[0m
+[30;96H[7mo[31;1H[5]..SecondDeferWithExcept[2]..Except[2]..command line..script E:/X68_DEV/projects/vim/tests/up[0m
+[30;96H[7ms[31;1Htream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_multidefer_with_excepti[0m
+[30;96H[7mo[31;1Hn[35]..Foo[5]..SecondDeferWithExcept[2]..Except:[0m
+line    2:
+[7mE605: Exception not caught: InnerException[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_return_outside_func[2]..script E:[0m
+[30;96H[7m/[31;1HX68_DEV/projects/vim/tests/upstream/work/src/testdir2/Xscript:[0m
+line    1:
+[7mE133: :return not inside a functionExecuting Test_script_local_func()
+[0m[31;1H[K[31;1H:call <SNR>8_DoNothing()|call <SNR>8_DoLast()|delfunc <SNR>8_DoNothing|delfunc <SNR>8_DoLast[31;93H[>5h[31;93HExecuting Test_sfile_in_function()
+Executing Test_user_func()
+[31;1H
+[>5l2 buffers wiped out
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_user_func:[0m
+line   39:
+[7mE704: Funcref variable name must start with a capital: max[0m
+line   43:
+[7mE705: Variable name conflicts with existing function: Expr1Executing Test_user_method()
+[0m
+2 buffers wiped out
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir2/runtest.vim[699]..function FinishTesting[3]..Delete_Xtest_Files:[0m
+line   12:
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/v969283/4"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/v969283/5"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/v969283/6"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/v969283/7"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/v969283/8"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/v969283/9"[0m[31;69H[K[31;1H"test.log" [New][31;17H[K[31;12H[K[31;12H[New] 15L, 2056B written
+Executed 36 tests
+6 FAILED:"messages" [New][31;12H[K[31;12H[New] 54L, 3440B written[>5h[0m

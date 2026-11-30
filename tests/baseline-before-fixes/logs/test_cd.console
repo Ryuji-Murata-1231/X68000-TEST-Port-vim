@@ -1,0 +1,44 @@
+[0m[H[2J[>5l[31;1H"test_cd.vim" [unix] 489L, 13237BExecuting Test_cd_completion()
+:cd XCompl...Dir1/ XComplDir2/:"cd XComplDir1/ XComplDir2/:"[31;1H[K[31;1H:chdir XCompl...Dir1/ XComplDir2/:"chdir XComplDir1/ XComplDir2/:"[31;1H[K[31;1H:lcd XCompl...Dir1/ XComplDir2/:"lcd XComplDir1/ XComplDir2/:"[31;1H[K[31;1H:lchdir XCompl...Dir1/ XComplDir2/:"lchdir XComplDir1/ XComplDir2/:"[31;1H[K[31;1H:tcd XCompl...Dir1/ XComplDir2/:"tcd XComplDir1/ XComplDir2/:"[31;1H[K[31;1H:tchdir XCompl...Dir1/ XComplDir2/:"tchdir XComplDir1/ XComplDir2/:"[31;1H[K[31;1H:cd XCompl...Dir1/ XComplDir2/ XComplDir3/:"cd XComplDir1/ XComplDir2/ XComplDir3/:"[31;1H[K[31;1H:chdir XCompl...Dir1/ XComplDir2/ XComplDir3/:"chdir XComplDir1/ XComplDir2/ XComplDir3/:"[31;1H[K[31;1H:lcd XCompl...Dir1/ XComplDir2/ XComplDir3/:"lcd XComplDir1/ XComplDir2/ XComplDir3/:"[31;1H[K[31;1H:lchdir XCompl...Dir1/ XComplDir2/ XComplDir3/:"lchdir XComplDir1/ XComplDir2/ XComplDir3/:"[31;1H[K[31;1H:tcd XCompl...Dir1/ XComplDir2/ XComplDir3/:"tcd XComplDir1/ XComplDir2/ XComplDir3/:"[31;1H[K[31;1H:tchdir XCompl...Dir1/ XComplDir2/ XComplDir3/:"tchdir XComplDir1/ XComplDir2/ XComplDir3/:"Executing Test_cd_from_non_existing_dir()
+Executing Test_cd_large_path()
+
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_cd_large_path:[0m
+line    2:
+[7mE344: Can't find directory "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx[0m
+[30;96H[7mx[31;1Hxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx[0m
+[30;96H[7mx[31;1Hxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx[0m
+[30;96H[7mx[31;1Hxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx[0m
+[30;96H[7mx[31;1Hxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx[0m
+[30;96H[7mx[31;1Hxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx[0m
+[30;96H[7mx[31;1Hxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx[0m
+[30;96H[7mx[31;1Hxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx[0m
+[30;96H[7mx[31;1Hxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx[0m
+[30;96H[7mx[31;1Hxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx[0m
+[30;96H[7mx[31;1Hxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx[0m
+[7mE472: Command failedExecuting Test_cd_minus()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_cd_minus:[0m
+line   14:
+[7mE344: Can't find directory "/nonexistent" in cdpath[0m
+[7mE472: Command failed[0m[>5h[31;1HExecuting Test_cd_no_arg()
+Executing Test_cd_preserve_symlinks()
+[31;1H[31;1HExecuting Test_cd_preserve_symlinks_other_dir()
+Executing Test_cd_preserve_symlinks_relative_bufname()
+Executing Test_cd_shorten_bufname_with_duplicate_slashes()
+[>5l[31;1H"Xexistingdir//foo/bar" [New DIRECTORY]Executing Test_cd_symlinks()
+[>5h[31;40HExecuting Test_cd_unknown_dir()
+Executing Test_cd_up_and_down()
+Executing Test_chdir_func()
+Executing Test_getcwd_actual_dir()
+[>5l[31;2Hfile.txt" [New][31;17H[KExecuting Test_lcd_split()
+Executing Test_lcd_win_execute()
+[31;6H" [New][31;13H[KExecuting Test_prev_dir()
+[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[699]..function FinishTesting[3]..Delete_Xtest_Files:[0m
+line   12:
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir0/v969109/0"[0m[31;69H[K[31;1H"test.log" [New][31;17H[K[31;12H[K[31;12H[New] 28L, 4062B written
+Executed 17 tests
+10 FAILED:"messages" [New][31;12H[K[31;12H[New] 51L, 4831B written[>5h[0m

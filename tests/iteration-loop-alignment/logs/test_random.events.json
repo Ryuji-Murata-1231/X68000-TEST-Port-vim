@@ -1,0 +1,62 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_srand()",
+      "Test_issue_5587()",
+      "Test_Rand()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_Rand()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_Rand()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_Rand line 11: Expected not equal to [2149800934, 3245143007, 3509280586, 4020681781]"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_issue_5587()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_issue_5587()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_srand()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_srand()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_srand line 13: Expected range 0 - 4, but got 10"
+    ],
+    "event": "end"
+  },
+  {
+    "fail": 2,
+    "pending_errors": [],
+    "done": 3,
+    "skipped": [],
+    "errors": [
+      "Found errors in Test_Rand():",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_Rand line 11: Expected not equal to [2149800934, 3245143007, 3509280586, 4020681781]",
+      "Found errors in Test_srand():",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_srand line 13: Expected range 0 - 4, but got 10"
+    ],
+    "event": "finish"
+  }
+]

@@ -1,0 +1,13 @@
+
+
+From test_true_false.vim:
+Executed Test_if()                                 in   0.060000 seconds
+Executed Test_non_zero_arg()                       in   0.110000 seconds
+Executed Test_true_false_arg()                     in   0.470000 seconds
+Executed 3 tests                         in   1.230000 seconds
+1 FAILED:
+Found errors in Test_non_zero_arg():
+command line..script M:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_non_zero_arg[6]..Try_arg_non_zero line 7: result for v:true is not "foo%" but "foo\%": Expected '"foo%"' but got '"foo\\%"'
+command line..script M:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_non_zero_arg[6]..Try_arg_non_zero line 7: result for 1 is not "foo%" but "foo\%": Expected '"foo%"' but got '"foo\\%"'
+command line..script M:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_non_zero_arg[6]..Try_arg_non_zero line 7: result for " " is not "foo%" but "foo\%": Expected '"foo%"' but got '"foo\\%"'
+command line..script M:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_non_zero_arg[6]..Try_arg_non_zero line 7: result for "0" is not "foo%" but "foo\%": Expected '"foo%"' but got '"foo\\%"'

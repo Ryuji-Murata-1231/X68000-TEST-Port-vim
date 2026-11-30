@@ -1,0 +1,172 @@
+[0m[H[2J[>5l[24;1H"test_undo.vim" [unix] 1278L, 35122B00:00 Executing Test_U_command()
+00:00 Executing Test_cmd_in_reg_undo()
+"test_undo.vim" [unix] 1278L, 35122B2 changes; before #1  0 seconds ago[24;36H[K00:00 Executing Test_corrupted_undofile()
+00:01 Executing Test_global_local_undolevels()
+[24;1H
+Finished reading undo file Xundo"one" [New][24;12H[K[24;1H
+6 fewer lines; before #8  0 seconds ago"two" [New][24;12H[K[24;1H
+3 fewer lines; before #11  0 seconds ago"three" [New][24;14H[K00:01 Executing Test_insert_expr()
+[24;1H
+2 buffers wiped out
+3 buffers wiped out[24;1H[K[24;1H=setline('.','1234')1 line less; before #4  0 seconds ago[24;22H3[24;1H[K[24;1H=setline('.','1234')1 line less; before #7  0 seconds ago[24;1H[K[24;1H=string(123)00:01 Executing Test_load_existing_undofile()
+1 line less; before #9  0 seconds ago"samples/test_undo.txt"[24;25H[K00:01 Executing Test_redo_empty_line()
+00:01 Executing Test_redo_multibyte_in_insert_mode()
+00:01 Executing Test_redo_repeat_numbered_register()
+00:02 Executing Test_restore_cursor_position_after_undo()
+[24;25H[unix] 3L, 14B1 line less; before #3  2024/11/28 06:03:02[24;22H2[24;43H1[24;22H1[24;43H01 more line; after #1  2024/11/28 06:03:0[24;43H[K[24;21H2[24;42H1[24;21H3[24;42H21 line less; before #1  0 seconds ago[24;38H[K[24;1H"samples/test_undo.txt"[24;25H[K00:02 Executing Test_rundo_errors()
+[24;25H[unix] 3L, 14B
+three2 more lines; before #1  0 seconds ago
+[1m[37m[41mError detected while processing command line..script J:/src2/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_rundo_errors:[0m
+[33mline    1:[0m
+[1m[37m[41mE822: Cannot open undo file for reading: XfileDoesNotExist[0m
+[33mline    4:[0m
+[1m[37m[41mE823: Not an undo file: Xundofile00:02 Executing Test_undo_0()
+00:02 Executing Test_undo_after_write()
+00:02 Executing Test_undo_append()
+00:02 Executing Test_undo_del_chars()
+[0m
+1 line less; before #1  0 seconds ago
+1 line less; before #2  0 seconds ago
+1 line less; before #3  0 seconds ago
+1 more line; after #3  0 seconds ago
+2 changes; after #2  0 seconds ago
+1 line less; before #2  0 seconds ago
+1 more line; after #2  0 seconds ago
+2 changes; after #1  0 seconds ago
+1 line less; before #1  0 seconds ago
+1 more line; after #1  0 seconds ago[24;70H11 line less; before #1  0 seconds ago[24;70H[K[24;70H1 
+2 buffers wiped out1 change; before #3  0 seconds ago[24;19H21
+[1m[37m[41mError detected while processing command line..script J:/src2/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_undo_del_chars:[0m
+[33mline   17:[0m
+[1m[37m[41mE492: Not an editor command: BackOne('123-456')[0m1 change; before #6  1 second ago[24;34H[K[24;19H54[24;9Hs; after #31[24;9H; before #21
+[33mline   33:[0m
+[1m[37m[41mE492: Not an editor command: BackOne('123-456')[0m3 changes; after #6  1 second ago[24;34H[K[24;12Hbefore #7  0 seconds ago00:02 Executing Test_undo_line_backspace_after_insert_cmd_cursor_movement()
+00:02 Executing Test_undo_line_backspace_after_insert_cmd_edit()
+00:03 Executing Test_undo_line_backspace_after_insert_func_edit()
+00:03 Executing Test_undo_mark()
+00:03 Executing Test_undo_range_normal()
+00:03 Executing Test_undo_redo_noop()
+00:03 Executing Test_undo_write()
+
+3 changes; before #1  3 seconds ago
+3 changes; after #6  3 seconds ago
+3 changes; after #9  0 seconds ago1 more line; before #2  0 seconds ago1 line less[24;22H11 change; before #2  0 seconds ago[24;35H[K[24;3Hline less; before #4  0 seconds ago
+2 changes; before #2  0 seconds ago
+[1m[37m[41mError detected while processing command line..script J:/src2/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_undo_redo_noop:[0m
+[33mline    2:[0m
+[1m[37m[41mE830: Undo number 2 not found[0m
+Already at oldest change
+Already at newest change"Xtest" [New][24;14H[K[24;9H[K[24;9H[New] 1L, 13B written[24;9H[K[24;9H3L, 23B written1 line less; before #4  0 seconds ago
+2 fewer lines; before #2  0 seconds ago
+1 line less; before #1  0 seconds ago
+1 more line; after #1  0 seconds ago
+2 more lines; after #3  0 seconds ago
+1 more line; after #4  0 seconds ago
+[1m[37m[41mError detected while processing command line..script J:/src2/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_undo_write:[0m
+[33mline   27:[0m
+[1m[37m[41mE475: Invalid argument: xyz00:03 Executing Test_undofile()
+00:04 Executing Test_undofile_2()
+[0m"Xtestfile" [New][24;18H[K[24;13H[K[24;13H[New] 2L, 20B written[24;13H[K[24;13H2L, 20B
+1 change; before #2  0 seconds ago"Xtestfile" [24;13H[K[24;13H2L, 20B[24;13H[K[24;13H2L, 20B written[24;13H[K[24;13H2L, 20B
+Already at oldest change"Xtestfile" [24;13H[K[24;13H4L, 21B written[24;13H[K[24;13H4L, 21B1 more line; before #7  0 seconds ago[24;22H65
+1 line less; before #8  0 seconds ago"Xtestfile" [24;14H[K00:04 Executing Test_undofile_branches()
+[24;13H4L, 21B1 more line; before #7  0 seconds ago[24;22H65432"Xubranches.txt" [New][24;25H[K[24;18H[K[24;18H[New] 1L, 10B written[24;18H[K00:04 Executing Test_undofile_cryptmethod_blowfish()
+[24;18H1L, 10B
+Finished reading undo file Xubranches.undo"Xtestfile" [New][24;18H[K[24;1H
+Warning: Using a weak encryption method; see :help 'cm'
+Enter encryption key: ******
+Enter same key again: ******
+[23;1H"Xtestfile" [23;13H[K[23;13H[New][blowfish] 5L, 26B written[23;13H[K[23;1HNeed encryption key for "Xtestfile"
+Warning: Using a weak encryption method; see :help 'cm'
+Enter encryption key: ******
+"Xtestfile" [blowfish] 5L, 26B00:17 Executing Test_undofile_cryptmethod_blowfish2()
+
+1 change; before #4  0 seconds ago
+1 more line; before #3  0 seconds ago
+1 change; before #2  0 seconds ago"Xtestfile" [New][24;18H[K[24;1H
+Enter encryption key: *******
+Enter same key again: *******
+[23;1H"Xtestfile" [23;13H[K[23;13H[New][blowfish2] 5L, 26B written[23;13H[K[23;1HNeed encryption key for "Xtestfile"
+Enter encryption key: *******
+"Xtestfile" [blowfish2] 5L, 26B00:26 Executing Test_undofile_cryptmethod_zip()
+[23;1H1 change; before #4  0 seconds ago[24;1H[K[23;3Hmore line; before #3  0 seconds ago1 change; before #2  0 seconds ago[23;35H[K[23;1H"Xtestfile" [New][23;18H[K[24;1HWarning: Using a weak encryption method; see :help 'cm'
+Enter encryption key: ******
+Enter same key again: ******
+[23;1H"Xtestfile" [23;13H[K[23;13H[New][crypted] 3L, 18B written[23;13H[K[23;1HNeed encryption key for "Xtestfile"
+Warning: Using a weak encryption method; see :help 'cm'
+Enter encryption key: ******
+"Xtestfile" [crypted] 3L, 18B00:27 Executing Test_undofile_duplicate_seq()
+[23;1H1 more line; before #4  0 seconds ago[24;1H[K[23;22H3"Xudupseq.txt" [New][23;21H[K[23;16H[K[23;16H[New] 1L, 7B written
+[1m[37m[41mError detected while processing command line..script J:/src2/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_undofile_duplicate_seq:[0m
+[33mline   50:[0m
+[1m[37m[41mE825: Corrupted undo file (duplicate uh_seq): Xudupseq.undo00:31 Executing Test_undofile_earlier()
+[0m[24;53H[K[24;1H"XfileEarlier" [New][24;21H[K[24;16H[K[24;16H[New] 3L, 17B written[24;16H[K[24;16H3L, 17B00:32 Executing Test_undofile_header_cycle()
+
+Finished reading undo file Xundofile
+3 fewer lines; before #1  2026/11/30 01:55:14"Xucycle.txt" [New][24;20H[K[24;15H[K[24;15H[New] 1L, 5B written
+[1m[37m[41mError detected while processing command line..script J:/src2/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_undofile_header_cycle:[0m
+[33mline   30:[0m
+[1m[37m[41mE825: Corrupted undo file (header links): Xucycle.undo00:34 Executing Test_undofile_missing_oldhead()
+[0m[24;53H[K[24;1H"Xunoold.txt" [New][24;20H[K[24;15H[K[24;15H[New] 1L, 5B written
+[1m[37m[41mError detected while processing command line..script J:/src2/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_undofile_missing_oldhead:[0m
+[33mline   22:[0m
+[1m[37m[41mE825: Corrupted undo file (header links): Xunoold.undo00:35 Executing Test_undofile_next()
+[0m[24;53H[K[24;1H"Xfoo.txt" [New][24;17H[K[24;12H[K[24;12H[New] 1L, 5B written[24;12H[K[24;12H1L, 5B00:35 Executing Test_undofile_reversed_header_chain()
+"Xurevchain.txt" [New][24;18H[K[24;18H[New] 1L, 5B written
+[1m[37m[41mError detected while processing command line..script J:/src2/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_undofile_reversed_header_chain:[0m
+[33mline   28:[0m
+[1m[37m[41mE825: Corrupted undo file (header links): Xurevchain.undo00:38 Executing Test_undofile_truncated()
+[0m[24;53H[K[24;1H
+[1m[37m[41mError detected while processing command line..script J:/src2/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_undofile_truncated:[0m
+[33mline   10:[0m
+[1m[37m[41mE825: Corrupted undo file (hash): Xundofile[0m
+[1m[37m[41mE825: Corrupted undo file (line lnum/col): Xundofile[0m
+[1m[37m[41mE825: Corrupted undo file (num_head): Xundofile[0m
+[1m[37m[41mE825: Corrupted undo file (truncated): Xundofile[0m
+[1m[37m[41mE825: Corrupted undo file (truncated): Xundofile[0m
+[1m[37m[41mE825: Corrupted undo file (truncated): Xundofile[0m
+[1m[37m[41mE825: Corrupted undo file (truncated): Xundofile[0m
+[1m[37m[41mE825: Corrupted undo file (truncated): Xundofile[0m
+[1m[37m[41mE825: Corrupted undo file (truncated): Xundofile[0m
+[1m[37m[41mE825: Corrupted undo file (truncated): Xundofile[0m
+[1m[37m[41mE825: Corrupted undo file (truncated): Xundofile[0m
+[1m[37m[41mE825: Corrupted undo file (truncated): Xundofile[0m
+[1m[37m[41mE825: Corrupted undo file (truncated): Xundofile[0m
+[1m[37m[41mE825: Corrupted undo file (truncated): Xundofile[0m
+[1m[37m[41mE825: Corrupted undo file (truncated): Xundofile00:38 Executing Test_undofile_zero_headers()
+[0m"Xuzero.txt" [24;14H[K[24;14H[unix] 2L, 12B[24;14H[K[24;14H[unix] 2L, 12B00:38 Executing Test_undojoin()
+00:38 Executing Test_undojoin_after_undo()
+
+Finished reading undo file Xuzero.undo1 line less; before #2  0 seconds ago[24;38H[K[24;1H2 fewer lines; before #3  0 seconds ago1 line less; before #1  0 seconds ago[24;38H[K[24;1H
+[1m[37m[41mError detected while processing command line..script J:/src2/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_undojoin_after_undo:[0m
+[33mline    3:[0m
+[1m[37m[41mE790: undojoin is not allowed after undo00:38 Executing Test_undojoin_noop()
+[0m[24;1H[K[24;1H:undojoinAlready at oldest change[24;1H[K[24;1H:undojoin00:38 Executing Test_undojoin_redo()
+[24;1H[K[24;1H:undojoin | redoAlready at newest change00:38 Executing Test_undolist()
+1 change; before #2  0 seconds ago"Xundolist.txt" [24;18H[K[24;17H[New] 1L, 22B written00:39 Executing Test_undotree()
+
+1 change; before #2  0 seconds ago
+1 change; before #3  0 seconds ago"Xtest" [24;9H[K00:39 Executing Test_undotree_bufnr()
+[24;9H[New] 1L, 5B written
+[1m[37m[41mError detected while processing command line..script J:/src2/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_undotree_bufnr:[0m
+[33mline   42:[0m
+[1m[37m[41mE158: Invalid buffer name: -1[0m
+[33mline   43:[0m
+[1m[37m[41mE158: Invalid buffer name: nosuchbuf[0m"nosuchbuf" [New][24;18H[K00:39 Executing Test_wundo_errors()
+[24;1H
+[1m[37m[41mError detected while processing command line..script J:/src2/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_wundo_errors:[0m
+[33mline    3:[0m
+[1m[37m[41mE828: Cannot open undo file for writing: Xdoesnotexist/Xundofile[0m[24;53H[K[24;1H"test_undo.res" [New][24;22H[K[24;17H[K[24;17H[New] 0L, 0B written
+[34m^[[0m[1mExecuted 44 tests[24;47Hin  39.580000 seconds[34m^[[0m[0m"messages" [New][24;18H[K[24;12H[K[24;12H[New] 50L, 3449B written[>5h[0m

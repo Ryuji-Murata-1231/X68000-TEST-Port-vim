@@ -1,0 +1,12 @@
+
+
+From test_shell.vim:
+Found errors in Test_shellslash():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_shellslash line 18: cmd /c ssl: Pattern '^.\\+/[^/]\\+$' does not match 'E:\\X68_DEV\\projects\\vim\\tests\\upstream\\work\\src\\testdir1\\v968779\\1'
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_shellslash line 18: powershell -Command ssl: Pattern '^.\\+/[^/]\\+$' does not match 'E:\\X68_DEV\\projects\\vim\\tests\\upstream\\work\\src\\testdir1\\v968779\\3'
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_shellslash line 18: pwsh -Command ssl: Pattern '^.\\+/[^/]\\+$' does not match 'E:\\X68_DEV\\projects\\vim\\tests\\upstream\\work\\src\\testdir1\\v968779\\5'
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_shellslash line 18: pwsh -c ssl: Pattern '^.\\+/[^/]\\+$' does not match 'E:\\X68_DEV\\projects\\vim\\tests\\upstream\\work\\src\\testdir1\\v968779\\7'
+command line..script E:\X68_DEV\projects\vim\tests\upstream\work\src\testdir1\runtest.vim[646]..function RunTheTest[64]..Test_shellslash line 15: sh -c nossl: Pattern '^.\\+/[^/]\\+$' does not match 'E:\\X68_DEV\\projects\\vim\\tests\\upstream\\work\\src\\testdir1\\v968779\\8'
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_shellslash line 18: sh -c ssl: Pattern '^.\\+/[^/]\\+$' does not match 'E:\\X68_DEV\\projects\\vim\\tests\\upstream\\work\\src\\testdir1\\v968779\\9'
+Found errors in Test_shellxquote():
+Caught exception in Test_shellxquote(): Vim(call):E482: Can't create file Xtestshell @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_shellxquote, line 7

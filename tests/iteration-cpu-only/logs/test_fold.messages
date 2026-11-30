@@ -1,0 +1,91 @@
+
+
+From test_fold.vim:
+Executed Test_address_fold_new_default_commentstring()
+Executed Test_address_fold_old_default_commentstring()
+Executed Test_address_offsets()
+Executed Test_combining_folds_indent()
+Executed Test_combining_folds_marker()
+Executed Test_cursor_down_fold_eob()
+Executed Test_cursor_fold_marker_undo()
+Executed Test_expand_fold_at_bottom_of_buffer()
+Executed Test_fold_create_delete()
+Executed Test_fold_create_delete_create()
+Executed Test_fold_create_marker_in_C()
+Executed Test_fold_delete_first_line()
+Executed Test_fold_delete_recursive_fold()
+Executed Test_fold_delete_with_marker()
+Executed Test_fold_delete_with_marker_and_whichwrap()
+Executed Test_fold_error()
+Executed Test_fold_expr()
+Executed Test_fold_expr_error()
+Executed Test_fold_indent()
+Executed Test_fold_jump()
+Executed Test_fold_last_line_with_pagedown()
+Executed Test_fold_manual()
+Executed Test_fold_marker()
+Executed Test_fold_merge_recursive()
+Executed Test_fold_move()
+Executed Test_fold_move_foldlevel()
+Executed Test_fold_relative_move()
+Executed Test_fold_screenrow_motion()
+Executed Test_fold_split()
+Executed Test_fold_syntax()
+    Skipped
+Executed Test_foldclose_opt()
+Executed Test_foldclosed_with_winid()
+Executed Test_foldcolumn_linebreak_control_char()
+Executed Test_foldcolumn_multibyte_char()
+Executed Test_folddoopen_folddoclosed()
+Executed Test_foldexpr_2()
+Executed Test_foldexpr_compiled()
+Executed Test_foldexpr_end_fold()
+Executed Test_foldexpr_foldlevel()
+Executed Test_foldexpr_in_modeline()
+Executed Test_foldexpr_no_interrupt_addsub()
+Executed Test_foldexpr_return_empty_string()
+Executed Test_foldexpr_scriptlocal_func()
+Executed Test_foldminlines_per_window()
+Executed Test_foldopen_exception()
+Executed Test_folds_marker_in_comment()
+Executed Test_folds_marker_in_comment2()
+    Skipped
+Executed Test_folds_with_rnu()
+    Skipped
+Executed Test_foldtext_and_fillchars_rightleft()
+Executed Test_foldtext_in_modeline()
+Executed Test_foldtext_recursive()
+Executed Test_foldtext_scriptlocal_func()
+Executed Test_foldtextresult()
+    Skipped
+Executed Test_foldtextresult_rightleft()
+Executed Test_indent_append_blank_small_fold_close()
+Executed Test_indent_append_under_blank_line()
+Executed Test_indent_fold()
+Executed Test_indent_fold2()
+Executed Test_indent_fold_max()
+Executed Test_indent_fold_tabstop()
+Executed Test_indent_fold_with_read()
+Executed Test_indent_one_line_fold_close()
+Executed Test_indent_with_L_command()
+    Skipped
+Executed Test_manual_fold_with_filter()
+Executed Test_move_folds_around_indent()
+Executed Test_move_folds_around_manual()
+Executed Test_move_no_folds()
+    Skipped
+Executed Test_sort_closed_fold()
+Executed Test_undo_fold_deletion()
+Executed Test_update_folds_expr_read()
+Executed 70 tests
+2 FAILED:
+Found errors in Test_foldexpr_in_modeline():
+Caught exception in Test_foldexpr_in_modeline(): Vim(call):E482: Can't create file Xmodelinefoldexpr_write @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_foldexpr_in_modeline[51]..Check_foldexpr_in_modeline, line 1
+Found errors in Test_foldtext_in_modeline():
+Caught exception in Test_foldtext_in_modeline(): Vim(call):E482: Can't create file Xmodelinefoldtext_write @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_foldtext_in_modeline[50]..Check_foldtext_in_modeline, line 1
+SKIPPED Test_foldclose_opt(): cannot make screendumps
+SKIPPED Test_folds_with_rnu(): cannot make screendumps
+SKIPPED Test_foldtext_and_fillchars_rightleft(): rightleft feature missing
+SKIPPED Test_foldtextresult_rightleft(): rightleft feature missing
+SKIPPED Test_manual_fold_with_filter(): cat program not executable
+SKIPPED Test_sort_closed_fold(): sort program not executable

@@ -1,0 +1,144 @@
+
+
+From test_plugin_netrw.vim:
+    Skipped
+Executed Test_netrw_FileUrlEdit_pipe_injection()   in   3.550000 seconds
+Executed Test_netrw_Home_tilde()                   in   2.600000 seconds
+Executed Test_netrw_NetrwMaps_CR_dirname()         in   2.520000 seconds
+Executed Test_netrw_RFC2396()                      in   2.410000 seconds
+Executed Test_netrw_a_empty_buffer_fastpath_wipe() in   2.570000 seconds
+Executed Test_netrw_bookmark_goto_delete_prompt()  in   2.450000 seconds
+Executed Test_netrw_bookmark_marked_file()         in   2.610000 seconds
+    Skipped
+Executed Test_netrw_check_UNC_paths()              in   2.420000 seconds
+Executed Test_netrw_dircopy_default()              in   2.910000 seconds
+    Skipped
+Executed Test_netrw_dircopy_powershell()           in   2.470000 seconds
+    Skipped
+Executed Test_netrw_dircopy_pwsh()                 in   2.420000 seconds
+Executed Test_netrw_dircopy_rename_default()       in   2.500000 seconds
+    Skipped
+Executed Test_netrw_dircopy_rename_powershell()    in   2.420000 seconds
+    Skipped
+Executed Test_netrw_dircopy_rename_pwsh()          in   2.420000 seconds
+Executed Test_netrw_filecopy_default()             in   3.030000 seconds
+    Skipped
+Executed Test_netrw_filecopy_powershell()          in   2.420000 seconds
+    Skipped
+Executed Test_netrw_filecopy_pwsh()                in   2.480000 seconds
+Executed Test_netrw_filemove_default()             in   2.700000 seconds
+    Skipped
+Executed Test_netrw_filemove_powershell()          in   2.440000 seconds
+    Skipped
+Executed Test_netrw_filemove_pwsh()                in   2.630000 seconds
+Executed Test_netrw_forward_slashes()              in   3.060000 seconds
+Executed Test_netrw_home_setting()                 in   2.510000 seconds
+Executed Test_netrw_hostname()                     in   3.640000 seconds
+Executed Test_netrw_injection()                    in   2.650000 seconds
+    Skipped
+Executed Test_netrw_lcd_failure()                  in   2.520000 seconds
+    Skipped
+Executed Test_netrw_local_rm_injection()           in   2.540000 seconds
+Executed Test_netrw_markings_match_pattern_rebuild() in   2.810000 seconds
+    Skipped
+Executed Test_netrw_mf_command_injection()         in   2.630000 seconds
+Executed Test_netrw_mkdir_default()                in   4.830000 seconds
+    Skipped
+Executed Test_netrw_mkdir_powershell()             in   2.930000 seconds
+    Skipped
+Executed Test_netrw_mkdir_pwsh()                   in   3.090000 seconds
+Executed Test_netrw_obtain_local()                 in   3.220000 seconds
+Executed Test_netrw_obtain_reject_evil_hostname()  in   3.090000 seconds
+    Skipped
+Executed Test_netrw_open_backslash_file()          in   2.980000 seconds
+Executed Test_netrw_open_no_dir_arg()              in   3.580000 seconds
+Executed Test_netrw_parse_regular_usernames()      in 134.640000 seconds
+Executed Test_netrw_parse_remote_simple()          in   3.010000 seconds
+Executed Test_netrw_parse_special_char_user()      in   3.100000 seconds
+Executed Test_netrw_parse_ssh_config_entries()     in   3.080000 seconds
+Executed Test_netrw_reject_evil_hostname()         in   3.360000 seconds
+    Skipped
+Executed Test_netrw_tempfile_suffix_injection()    in   2.950000 seconds
+Executed Test_netrw_unmark_all()                   in   3.270000 seconds
+Executed 42 tests                        in 254.900000 seconds
+11 FAILED:
+Found errors in Test_netrw_Home_tilde():
+command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_netrw_Home_tilde line 2: Pattern 'Netrw Directory Listing' does not match ''
+Found errors in Test_netrw_NetrwMaps_CR_dirname():
+Caught exception in Test_netrw_NetrwMaps_CR_dirname(): Vim(call):E739: Cannot create directory: W:/src3/testdir/v149913/0/evil<CR>:let g:netrw_pwn=1<CR> @ command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_netrw_NetrwMaps_CR_dirname, line 4
+Found errors in Test_netrw_a_empty_buffer_fastpath_wipe():
+command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_netrw_a_empty_buffer_fastpath_wipe line 10: Expected 14 but got 13
+Found errors in Test_netrw_bookmark_goto_delete_prompt():
+Caught exception in Test_netrw_bookmark_goto_delete_prompt(): Vim(let):E121: Undefined variable: g:netrw_home @ command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_netrw_bookmark_goto_delete_prompt, line 1
+Found errors in Test_netrw_dircopy_default():
+command line..script W:\src3\testdir\runtest.vim[646]..function RunTheTest[64]..Test_netrw_dircopy_default[2]..<SNR>8_test_netrw_dircopy[5]..<SNR>8_netrw_dircopy line 23: File copy failed for testfile0.txt: E485: Can't read file W:/src3/testdir/XfakeHOME\target\test_dir\testfile0.txt
+command line..script W:\src3\testdir\runtest.vim[646]..function RunTheTest[64]..Test_netrw_dircopy_default[2]..<SNR>8_test_netrw_dircopy[5]..<SNR>8_netrw_dircopy line 23: File copy failed for testfile1.txt: E485: Can't read file W:/src3/testdir/XfakeHOME\target\test_dir\testfile1.txt
+command line..script W:\src3\testdir\runtest.vim[646]..function RunTheTest[64]..Test_netrw_dircopy_default[2]..<SNR>8_test_netrw_dircopy[5]..<SNR>8_netrw_dircopy line 23: File copy failed for testfile2.txt: E485: Can't read file W:/src3/testdir/XfakeHOME\target\test_dir\testfile2.txt
+command line..script W:\src3\testdir\runtest.vim[646]..function RunTheTest[64]..Test_netrw_dircopy_default[2]..<SNR>8_test_netrw_dircopy[5]..<SNR>8_netrw_dircopy line 23: File copy failed for testfile3.txt: E485: Can't read file W:/src3/testdir/XfakeHOME\target\test_dir\testfile3.txt
+command line..script W:\src3\testdir\runtest.vim[646]..function RunTheTest[64]..Test_netrw_dircopy_default[2]..<SNR>8_test_netrw_dircopy[5]..<SNR>8_netrw_dircopy line 23: File copy failed for testfile4.txt: E485: Can't read file W:/src3/testdir/XfakeHOME\target\test_dir\testfile4.txt
+command line..script W:\src3\testdir\runtest.vim[646]..function RunTheTest[64]..Test_netrw_dircopy_default[2]..<SNR>8_test_netrw_dircopy[5]..<SNR>8_netrw_dircopy line 23: File copy failed for testfile5.txt: E485: Can't read file W:/src3/testdir/XfakeHOME\target\test_dir\testfile5.txt
+command line..script W:\src3\testdir\runtest.vim[646]..function RunTheTest[64]..Test_netrw_dircopy_default[2]..<SNR>8_test_netrw_dircopy[5]..<SNR>8_netrw_dircopy line 23: File copy failed for testfile6.txt: E485: Can't read file W:/src3/testdir/XfakeHOME\target\test_dir\testfile6.txt
+command line..script W:\src3\testdir\runtest.vim[646]..function RunTheTest[64]..Test_netrw_dircopy_default[2]..<SNR>8_test_netrw_dircopy[5]..<SNR>8_netrw_dircopy line 23: File copy failed for testfile7.txt: E485: Can't read file W:/src3/testdir/XfakeHOME\target\test_dir\testfile7.txt
+command line..script W:\src3\testdir\runtest.vim[646]..function RunTheTest[64]..Test_netrw_dircopy_default[2]..<SNR>8_test_netrw_dircopy[5]..<SNR>8_netrw_dircopy line 23: File copy failed for testfile8.txt: E485: Can't read file W:/src3/testdir/XfakeHOME\target\test_dir\testfile8.txt
+command line..script W:\src3\testdir\runtest.vim[646]..function RunTheTest[64]..Test_netrw_dircopy_default[2]..<SNR>8_test_netrw_dircopy[5]..<SNR>8_netrw_dircopy line 23: File copy failed for testfile9.txt: E485: Can't read file W:/src3/testdir/XfakeHOME\target\test_dir\testfile9.txt
+command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_netrw_dircopy_default[2]..<SNR>8_test_netrw_dircopy[9]..<SNR>8_netrw_dircopy line 23: File copy failed for testfile0.txt: E485: Can't read file W:/src3/testdir/XfakeHOME/target/test_dir/testfile0.txt
+command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_netrw_dircopy_default[2]..<SNR>8_test_netrw_dircopy[9]..<SNR>8_netrw_dircopy line 23: File copy failed for testfile1.txt: E485: Can't read file W:/src3/testdir/XfakeHOME/target/test_dir/testfile1.txt
+command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_netrw_dircopy_default[2]..<SNR>8_test_netrw_dircopy[9]..<SNR>8_netrw_dircopy line 23: File copy failed for testfile2.txt: E485: Can't read file W:/src3/testdir/XfakeHOME/target/test_dir/testfile2.txt
+command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_netrw_dircopy_default[2]..<SNR>8_test_netrw_dircopy[9]..<SNR>8_netrw_dircopy line 23: File copy failed for testfile3.txt: E485: Can't read file W:/src3/testdir/XfakeHOME/target/test_dir/testfile3.txt
+command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_netrw_dircopy_default[2]..<SNR>8_test_netrw_dircopy[9]..<SNR>8_netrw_dircopy line 23: File copy failed for testfile4.txt: E485: Can't read file W:/src3/testdir/XfakeHOME/target/test_dir/testfile4.txt
+command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_netrw_dircopy_default[2]..<SNR>8_test_netrw_dircopy[9]..<SNR>8_netrw_dircopy line 23: File copy failed for testfile5.txt: E485: Can't read file W:/src3/testdir/XfakeHOME/target/test_dir/testfile5.txt
+command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_netrw_dircopy_default[2]..<SNR>8_test_netrw_dircopy[9]..<SNR>8_netrw_dircopy line 23: File copy failed for testfile6.txt: E485: Can't read file W:/src3/testdir/XfakeHOME/target/test_dir/testfile6.txt
+command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_netrw_dircopy_default[2]..<SNR>8_test_netrw_dircopy[9]..<SNR>8_netrw_dircopy line 23: File copy failed for testfile7.txt: E485: Can't read file W:/src3/testdir/XfakeHOME/target/test_dir/testfile7.txt
+command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_netrw_dircopy_default[2]..<SNR>8_test_netrw_dircopy[9]..<SNR>8_netrw_dircopy line 23: File copy failed for testfile8.txt: E485: Can't read file W:/src3/testdir/XfakeHOME/target/test_dir/testfile8.txt
+command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_netrw_dircopy_default[2]..<SNR>8_test_netrw_dircopy[9]..<SNR>8_netrw_dircopy line 23: File copy failed for testfile9.txt: E485: Can't read file W:/src3/testdir/XfakeHOME/target/test_dir/testfile9.txt
+Found errors in Test_netrw_dircopy_rename_default():
+command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_netrw_dircopy_rename_default[2]..Test_NetrwMarkFileCopy_SameDir[38]..Test_NetrwMarkFileCopy_SameDir line 21: File copy in same dir failed: E485: Can't read file W:/src3/testdir/XfakeHOME/newfilename.txt
+Caught exception in Test_netrw_dircopy_rename_default(): Vim(call):E486: Pattern not found: \<input( @ command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_netrw_dircopy_rename_default[2]..Test_NetrwMarkFileCopy_SameDir, line 38
+Found errors in Test_netrw_filecopy_default():
+command line..script W:\src3\testdir\runtest.vim[646]..function RunTheTest[64]..Test_netrw_filecopy_default[2]..<SNR>8_test_netrw_filecopy[5]..<SNR>8_netrw_filecopy line 21: File copy failed for testfile0.txt: E485: Can't read file W:/src3/testdir/XfakeHOME\target\testfile0.txt
+command line..script W:\src3\testdir\runtest.vim[646]..function RunTheTest[64]..Test_netrw_filecopy_default[2]..<SNR>8_test_netrw_filecopy[6]..<SNR>8_netrw_filecopy line 21: File copy failed for testfile0.txt: E485: Can't read file W:/src3/testdir/XfakeHOME\target\testfile0.txt
+command line..script W:\src3\testdir\runtest.vim[646]..function RunTheTest[64]..Test_netrw_filecopy_default[2]..<SNR>8_test_netrw_filecopy[6]..<SNR>8_netrw_filecopy line 21: File copy failed for testfile1.txt: E485: Can't read file W:/src3/testdir/XfakeHOME\target\testfile1.txt
+command line..script W:\src3\testdir\runtest.vim[646]..function RunTheTest[64]..Test_netrw_filecopy_default[2]..<SNR>8_test_netrw_filecopy[6]..<SNR>8_netrw_filecopy line 21: File copy failed for testfile2.txt: E485: Can't read file W:/src3/testdir/XfakeHOME\target\testfile2.txt
+command line..script W:\src3\testdir\runtest.vim[646]..function RunTheTest[64]..Test_netrw_filecopy_default[2]..<SNR>8_test_netrw_filecopy[6]..<SNR>8_netrw_filecopy line 21: File copy failed for testfile3.txt: E485: Can't read file W:/src3/testdir/XfakeHOME\target\testfile3.txt
+command line..script W:\src3\testdir\runtest.vim[646]..function RunTheTest[64]..Test_netrw_filecopy_default[2]..<SNR>8_test_netrw_filecopy[6]..<SNR>8_netrw_filecopy line 21: File copy failed for testfile4.txt: E485: Can't read file W:/src3/testdir/XfakeHOME\target\testfile4.txt
+command line..script W:\src3\testdir\runtest.vim[646]..function RunTheTest[64]..Test_netrw_filecopy_default[2]..<SNR>8_test_netrw_filecopy[6]..<SNR>8_netrw_filecopy line 21: File copy failed for testfile5.txt: E485: Can't read file W:/src3/testdir/XfakeHOME\target\testfile5.txt
+command line..script W:\src3\testdir\runtest.vim[646]..function RunTheTest[64]..Test_netrw_filecopy_default[2]..<SNR>8_test_netrw_filecopy[6]..<SNR>8_netrw_filecopy line 21: File copy failed for testfile6.txt: E485: Can't read file W:/src3/testdir/XfakeHOME\target\testfile6.txt
+command line..script W:\src3\testdir\runtest.vim[646]..function RunTheTest[64]..Test_netrw_filecopy_default[2]..<SNR>8_test_netrw_filecopy[6]..<SNR>8_netrw_filecopy line 21: File copy failed for testfile7.txt: E485: Can't read file W:/src3/testdir/XfakeHOME\target\testfile7.txt
+command line..script W:\src3\testdir\runtest.vim[646]..function RunTheTest[64]..Test_netrw_filecopy_default[2]..<SNR>8_test_netrw_filecopy[6]..<SNR>8_netrw_filecopy line 21: File copy failed for testfile8.txt: E485: Can't read file W:/src3/testdir/XfakeHOME\target\testfile8.txt
+command line..script W:\src3\testdir\runtest.vim[646]..function RunTheTest[64]..Test_netrw_filecopy_default[2]..<SNR>8_test_netrw_filecopy[6]..<SNR>8_netrw_filecopy line 21: File copy failed for testfile9.txt: E485: Can't read file W:/src3/testdir/XfakeHOME\target\testfile9.txt
+command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_netrw_filecopy_default[2]..<SNR>8_test_netrw_filecopy[10]..<SNR>8_netrw_filecopy line 21: File copy failed for testfile0.txt: E485: Can't read file W:/src3/testdir/XfakeHOME/target/testfile0.txt
+command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_netrw_filecopy_default[2]..<SNR>8_test_netrw_filecopy[11]..<SNR>8_netrw_filecopy line 21: File copy failed for testfile0.txt: E485: Can't read file W:/src3/testdir/XfakeHOME/target/testfile0.txt
+command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_netrw_filecopy_default[2]..<SNR>8_test_netrw_filecopy[11]..<SNR>8_netrw_filecopy line 21: File copy failed for testfile1.txt: E485: Can't read file W:/src3/testdir/XfakeHOME/target/testfile1.txt
+command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_netrw_filecopy_default[2]..<SNR>8_test_netrw_filecopy[11]..<SNR>8_netrw_filecopy line 21: File copy failed for testfile2.txt: E485: Can't read file W:/src3/testdir/XfakeHOME/target/testfile2.txt
+command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_netrw_filecopy_default[2]..<SNR>8_test_netrw_filecopy[11]..<SNR>8_netrw_filecopy line 21: File copy failed for testfile3.txt: E485: Can't read file W:/src3/testdir/XfakeHOME/target/testfile3.txt
+command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_netrw_filecopy_default[2]..<SNR>8_test_netrw_filecopy[11]..<SNR>8_netrw_filecopy line 21: File copy failed for testfile4.txt: E485: Can't read file W:/src3/testdir/XfakeHOME/target/testfile4.txt
+command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_netrw_filecopy_default[2]..<SNR>8_test_netrw_filecopy[11]..<SNR>8_netrw_filecopy line 21: File copy failed for testfile5.txt: E485: Can't read file W:/src3/testdir/XfakeHOME/target/testfile5.txt
+command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_netrw_filecopy_default[2]..<SNR>8_test_netrw_filecopy[11]..<SNR>8_netrw_filecopy line 21: File copy failed for testfile6.txt: E485: Can't read file W:/src3/testdir/XfakeHOME/target/testfile6.txt
+command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_netrw_filecopy_default[2]..<SNR>8_test_netrw_filecopy[11]..<SNR>8_netrw_filecopy line 21: File copy failed for testfile7.txt: E485: Can't read file W:/src3/testdir/XfakeHOME/target/testfile7.txt
+command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_netrw_filecopy_default[2]..<SNR>8_test_netrw_filecopy[11]..<SNR>8_netrw_filecopy line 21: File copy failed for testfile8.txt: E485: Can't read file W:/src3/testdir/XfakeHOME/target/testfile8.txt
+command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_netrw_filecopy_default[2]..<SNR>8_test_netrw_filecopy[11]..<SNR>8_netrw_filecopy line 21: File copy failed for testfile9.txt: E485: Can't read file W:/src3/testdir/XfakeHOME/target/testfile9.txt
+Found errors in Test_netrw_filemove_default():
+Caught exception in Test_netrw_filemove_default(): Vim(call):E484: Can't open file W:/src3/testdir/XfakeHOME\target\testfile0.txt @ command line..script W:\src3\testdir\runtest.vim[646]..function RunTheTest[64]..Test_netrw_filemove_default[2]..<SNR>8_test_netrw_filemove[5]..<SNR>8_netrw_filemove, line 21
+Found errors in Test_netrw_obtain_local():
+Caught exception in Test_netrw_obtain_local(): Vim(call):E484: Can't open file Xobtainfile @ command line..script W:\src3\testdir\runtest.vim[646]..function RunTheTest[64]..Test_netrw_obtain_local, line 10
+Found errors in Test_netrw_open_no_dir_arg():
+command line..script W:\src3\testdir\runtest.vim[646]..function RunTheTest[64]..Test_netrw_open_no_dir_arg line 6: Expected 'W:/src3/testdir/v149913/1\\' but got 'W:/src3/testdir/'
+Found errors in Test_netrw_reject_evil_hostname():
+command line..script W:\src3\testdir\runtest.vim[646]..function RunTheTest[64]..Test_netrw_reject_evil_hostname line 3: Pattern 'Rejecting invalid hostname' does not match 'your <W:/src3/testdir/v149913/> directory is missing!'
+SKIPPED Test_netrw_FileUrlEdit_pipe_injection(): only works on Unix
+SKIPPED Test_netrw_check_UNC_paths(): only works on MS-Windows
+SKIPPED Test_netrw_dircopy_powershell(): powershell desktop is missing
+SKIPPED Test_netrw_dircopy_pwsh(): powershell core is missing
+SKIPPED Test_netrw_dircopy_rename_powershell(): powershell desktop is missing
+SKIPPED Test_netrw_dircopy_rename_pwsh(): powershell core is missing
+SKIPPED Test_netrw_filecopy_powershell(): powershell desktop is missing
+SKIPPED Test_netrw_filecopy_pwsh(): powershell core is missing
+SKIPPED Test_netrw_filemove_powershell(): powershell desktop is missing
+SKIPPED Test_netrw_filemove_pwsh(): powershell core is missing
+SKIPPED Test_netrw_lcd_failure(): only works on Unix
+SKIPPED Test_netrw_local_rm_injection(): only works on Unix
+SKIPPED Test_netrw_mf_command_injection(): only works on Unix
+SKIPPED Test_netrw_mkdir_powershell(): powershell desktop is missing
+SKIPPED Test_netrw_mkdir_pwsh(): powershell core is missing
+SKIPPED Test_netrw_open_backslash_file(): only works on Unix
+SKIPPED Test_netrw_tempfile_suffix_injection(): only works on Unix

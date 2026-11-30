@@ -1,0 +1,62 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_tutor_link()",
+      "Test_mark()",
+      "Test_auto_enable_interactive()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_auto_enable_interactive()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_auto_enable_interactive()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_auto_enable_interactive[1]..tutor#TutorCmd[38]..SwapExists Autocommands for \"*\"..function HandleSwapExists line 13: Unexpected swap file: E:/X68_DEV/projects/vim/tests/upstream/work/runtime/tutor/en/.vim-01-beginner.tutor.swp",
+      "Caught exception in Test_auto_enable_interactive(): Vim(drop):E303: Unable to open swap file for \"E:/X68_DEV/projects/vim/tests/upstream/work/runtime/tutor/en/vim-01-beginner.tutor\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_auto_enable_interactive[1]..tutor#TutorCmd, line 38"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_mark()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_mark(): cannot make screendumps",
+    "test": "Test_mark()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_tutor_link()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_tutor_link()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 1,
+    "pending_errors": [],
+    "done": 3,
+    "skipped": [
+      "SKIPPED Test_mark(): cannot make screendumps"
+    ],
+    "errors": [
+      "Found errors in Test_auto_enable_interactive():",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_auto_enable_interactive[1]..tutor#TutorCmd[38]..SwapExists Autocommands for \"*\"..function HandleSwapExists line 13: Unexpected swap file: E:/X68_DEV/projects/vim/tests/upstream/work/runtime/tutor/en/.vim-01-beginner.tutor.swp",
+      "Caught exception in Test_auto_enable_interactive(): Vim(drop):E303: Unable to open swap file for \"E:/X68_DEV/projects/vim/tests/upstream/work/runtime/tutor/en/vim-01-beginner.tutor\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_auto_enable_interactive[1]..tutor#TutorCmd, line 38"
+    ],
+    "event": "finish"
+  }
+]

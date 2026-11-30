@@ -1,0 +1,17 @@
+
+
+From test_json.vim:
+Executed Test_js_decode()
+Executed Test_js_encode()
+Executed Test_json_decode()
+Executed Test_json_decode_depth()
+Executed Test_json_encode()
+Executed Test_json_encode_control_text()
+Executed Test_json_encode_depth()
+Executed Test_json_encode_long()
+Executed 8 tests
+2 FAILED:
+Found errors in Test_json_decode():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_json_decode line 52: Expected 'caf�' but got 'café'
+Found errors in Test_json_encode():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_json_encode line 31: Expected '"café"' but got '"caf�"'

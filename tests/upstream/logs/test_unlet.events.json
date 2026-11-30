@@ -1,0 +1,106 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_unlet_complete()",
+      "Test_existing()",
+      "Test_unlet_env()",
+      "Test_unlet_nonexisting_key()",
+      "Test_not_existing()",
+      "Test_unlet_fails()",
+      "Test_read_only()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_existing()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_existing()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_not_existing()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_not_existing()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_read_only()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_read_only()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_unlet_complete()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_unlet_complete()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_unlet_env()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_unlet_env()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_unlet_env(): Vim(for):E282: Cannot read from \"E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/v969216/0\" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_unlet_env, line 5"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_unlet_fails()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_unlet_fails()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_unlet_nonexisting_key()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_unlet_nonexisting_key()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 1,
+    "pending_errors": [],
+    "done": 7,
+    "skipped": [],
+    "errors": [
+      "Found errors in Test_unlet_env():",
+      "Caught exception in Test_unlet_env(): Vim(for):E282: Cannot read from \"E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/v969216/0\" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_unlet_env, line 5"
+    ],
+    "event": "finish"
+  }
+]

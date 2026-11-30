@@ -1,0 +1,19 @@
+
+
+From test_expand_func.vim:
+Executed Test_expand()
+Executed Test_expand_SID()
+Executed Test_expand_long_str()
+Executed Test_expand_sfile_and_stack()
+Executed Test_expand_sflnum()
+Executed Test_expand_slnum()
+Executed Test_expand_wildignore()
+Executed 7 tests
+2 FAILED:
+Found errors in Test_expand_long_str():
+Caught exception in Test_expand_long_str(): Vim(call):E339: Pattern too long @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_expand_long_str, line 2
+Found errors in Test_expand_sfile_and_stack():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_expand_sfile_and_stack line 3: Pattern 'script .*testdir/runtest.vim\\[\\d\\+\\]\\.\\.function RunTheTest\\[\\d\\+\\]\\.\\.Test_expand_sfile_and_stack$' does not match 'command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_expand_sfile_and_stack'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_expand_sfile_and_stack line 4: Pattern 'script .*testdir/runtest.vim\\[\\d\\+\\]\\.\\.function RunTheTest\\[\\d\\+\\]\\.\\.Test_expand_sfile_and_stack\\[4\\]$' does not match 'command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_expand_sfile_and_stack[4]'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_expand_sfile_and_stack line 7: Pattern 'script .*testdir/runtest.vim\\[\\d\\+\\]\\.\\.function RunTheTest\\[\\d\\+\\]\\.\\.Test_expand_sfile_and_stack\\[7\\]\\.\\.<SNR>\\d\\+_expand_sfile$' does not match 'command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_expand_sfile_and_stack[7]..<SNR>8_expand_sfile'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_expand_sfile_and_stack line 11: Pattern 'script .*testdir/runtest.vim\\[\\d\\+\\]\\.\\.function RunTheTest\\[\\d\\+\\]\\.\\.Test_expand_sfile_and_stack$' does not match 'command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_expand_sfile_and_stack'

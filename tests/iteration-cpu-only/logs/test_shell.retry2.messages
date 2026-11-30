@@ -1,0 +1,28 @@
+
+
+From test_shell.vim:
+Test_set_shell() matches $TEST_SKIP_PAT
+Test_shell() matches $TEST_SKIP_PAT
+Test_shell_filter_buffer_with_nul_bytes() matches $TEST_SKIP_PAT
+Test_shell_no_prevcmd() matches $TEST_SKIP_PAT
+Test_shell_options() matches $TEST_SKIP_PAT
+Test_shell_repeat() matches $TEST_SKIP_PAT
+Executed Test_shellescape()
+Executed Test_shellquote()
+Executed Test_shellslash()
+Executed Test_shellxquote()
+    Skipped
+Executed Test_silent_shell_output_kept()
+Filtered 6 tests with $TEST_FILTER and $TEST_SKIP_PAT
+Executed 5 tests
+2 FAILED:
+Found errors in Test_shellslash():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_shellslash line 18: cmd /c ssl: Pattern '^.\\+/[^/]\\+$' does not match 'E:\\X68_DEV\\projects\\vim\\t\\src\\testdir1\\v969940\\1'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_shellslash line 18: powershell -Command ssl: Pattern '^.\\+/[^/]\\+$' does not match 'E:\\X68_DEV\\projects\\vim\\t\\src\\testdir1\\v969940\\3'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_shellslash line 18: pwsh -Command ssl: Pattern '^.\\+/[^/]\\+$' does not match 'E:\\X68_DEV\\projects\\vim\\t\\src\\testdir1\\v969940\\5'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_shellslash line 18: pwsh -c ssl: Pattern '^.\\+/[^/]\\+$' does not match 'E:\\X68_DEV\\projects\\vim\\t\\src\\testdir1\\v969940\\7'
+command line..script E:\X68_DEV\projects\vim\t\src\testdir1\runtest.vim[646]..function RunTheTest[64]..Test_shellslash line 15: sh -c nossl: Pattern '^.\\+/[^/]\\+$' does not match 'E:\\X68_DEV\\projects\\vim\\t\\src\\testdir1\\v969940\\8'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_shellslash line 18: sh -c ssl: Pattern '^.\\+/[^/]\\+$' does not match 'E:\\X68_DEV\\projects\\vim\\t\\src\\testdir1\\v969940\\9'
+Found errors in Test_shellxquote():
+Caught exception in Test_shellxquote(): Vim(call):E482: Can't create file Xtestshell @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_shellxquote, line 7
+SKIPPED Test_silent_shell_output_kept(): cannot make screendumps

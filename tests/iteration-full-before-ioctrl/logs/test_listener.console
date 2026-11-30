@@ -1,0 +1,113 @@
+[0m[H[2J[>5l[31;1H"test_listener.vim" [unix] 1038L, 30222B03:42 Executing Test_a_callback_may_not_add_a_listener()
+
+[1m[37m[41mError detected while processing command line..script W:/src0/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_a_callback_may_not_add_a_listener[15]..ListenerWotAdds_listener:[0m
+[33mline    2:[0m
+[1m[37m[41mE1569: Cannot use listener_add in a listener callback[0m[H[2J[1;1Hone
+two
+three three
+[1m[34m~                                                                                               [5;1H~                                                                                               [6;1H~                                                                                               [7;1H~                                                                                               [8;1H~                                                                                               [9;1H~                                                                                               [10;1H~                                                                                               [11;1H~                                                                                               [12;1H~                                                                                               [13;1H~                                                                                               [14;1H~                                                                                               [0m[15;1H[1m[7m[No Name] [+]                                                                 1,1            All[0m[17;1H[1m[34m~                                                                                               [18;1H~                                                                                               [19;1H~                                                                                               [20;1H~                                                                                               [21;1H~                                                                                               [22;1H~                                                                                               [23;1H~                                                                                               [24;1H~                                                                                               [25;1H~                                                                                               [26;1H~                                                                                               [27;1H~                                                                                               [28;1H~                                                                                               [29;1H~                                                                                               [0m[30;1H[7m[No Name]                                                                     0,0-1          All[>5h[1;1H[0m[>5l[31;1H[1m[37m[41mE1569: Cannot use listener_add in a listener callback[0m[H[2J[1;1Hone
+two two
+three three
+[1m[34m~                                                                                               [5;1H~                                                                                               [6;1H~                                                                                               [7;1H~                                                                                               [8;1H~                                                                                               [9;1H~                                                                                               [10;1H~                                                                                               [11;1H~                                                                                               [12;1H~                                                                                               [13;1H~                                                                                               [14;1H~                                                                                               [0m[15;1H[1m[7m[No Name] [+]                                                                 1,1            All[0m[17;1H[1m[34m~                                                                                               [18;1H~                                                                                               [19;1H~                                                                                               [20;1H~                                                                                               [21;1H~                                                                                               [22;1H~                                                                                               [23;1H~                                                                                               [24;1H~                                                                                               [25;1H~                                                                                               [26;1H~                                                                                               [27;1H~                                                                                               [28;1H~                                                                                               [29;1H~                                                                                               [0m[30;1H[7m[No Name]                                                                     0,0-1          All[>5h[1;1H[0m03:43 Executing Test_callbacks_do_not_recurse()
+[>5lone one[2;5H[K[3;7H[K[>5h[1;1H03:43 Executing Test_change_list_is_locked()
+[>5l[31;1H[1m[37m[41mError detected while processing command line..script W:/src0/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_change_list_is_locked[8]..<lambda>3[1]..<SNR>8_EvilStoreList:[0m
+[33mline    9:[0m
+[1m[37m[41mE741: Value is locked: add() argument[0m
+[33mline   10:[0m
+[1m[37m[41mE741: Value is locked: remove() argument[0m
+[1m[37m[41mError detected while processing command line..script W:/src0/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_change_list_is_locked[8]..<lambda>3[1]..<SNR>8_EvilStoreList[11]..Modify_d[0m
+[30;96H[1m[37m[41mi[31;1Hct_in_list:[0m
+[33mline    1:[0m
+[1m[37m[41mE741: Value is locked: a:the_list[0][a:key] = a:the_list[0][a:key] + 1[0m
+[1m[37m[41mE741: Value is locked: a:the_list[0][a:key] = a:the_list[0][a:key] + 1[0m
+[1m[37m[41mE741: Value is locked: a:the_list[0][a:key] = a:the_list[0][a:key] + 1[0m
+[1m[37m[41mE741: Value is locked: a:the_list[0][a:key] = a:the_list[0][a:key] + 1[0m
+[1m[37m[41mError detected while processing command line..script W:/src0/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_change_list_is_locked[8]..<lambda>3[1]..<SNR>8_EvilStoreList[15]..Modify_l[0m
+[30;96H[1m[37m[41mi[31;1Hst_entry:[0m
+[33mline    1:[0m
+[1m[37m[41mE741: Value is locked: a:the_list[0] = 42[0m[1;1Hasdfasdf[1;9H[K[2;1Htwo[2;4H[K[12;1H[1m[34m~                                                                                               [13;1H~                                                                                               [14;1H~                                                                                               [0m[15;1H[1m[7m[No Name] [+]                                                                 1,1            All[0m[16;1H[K[17;1H[1m[34m~                                                                                               [18;1H~                                                                                               [19;1H~                                                                                               [20;1H~                                                                                               [21;1H~                                                                                               [22;1H~                                                                                               [23;1H~                                                                                               [24;1H~                                                                                               [25;1H~                                                                                               [26;1H~                                                                                               [27;1H~                                                                                               [28;1H~                                                                                               [29;1H~                                                                                               [0m[30;1H[7m[No Name]                                                                     0,0-1          All[>5h[1;1H[0m03:43 Executing Test_change_list_is_locked_unbuffered()
+[>5l[31;2H[1m[37m[41mrror detected while processing command line..script W:/src0/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_change_list_is_locked_unbuffered[7]..<lambda>4[1]..<SNR>8_EvilStoreList:[0m
+[33mline    9:[0m
+[1m[37m[41mE741: Value is locked: add() argument[0m
+[33mline   10:[0m
+[1m[37m[41mE741: Value is locked: remove() argument[0m
+[1m[37m[41mError detected while processing command line..script W:/src0/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_change_list_is_locked_unbuffered[7]..<lambda>4[1]..<SNR>8_EvilStoreList[11[0m
+[30;96H[1m[37m[41m][31;1H..Modify_dict_in_list:[0m
+[33mline    1:[0m
+[1m[37m[41mE741: Value is locked: a:the_list[0][a:key] = a:the_list[0][a:key] + 1[0m
+[1m[37m[41mE741: Value is locked: a:the_list[0][a:key] = a:the_list[0][a:key] + 1[0m
+[1m[37m[41mE741: Value is locked: a:the_list[0][a:key] = a:the_list[0][a:key] + 1[0m
+[1m[37m[41mE741: Value is locked: a:the_list[0][a:key] = a:the_list[0][a:key] + 1[0m
+[1m[37m[41mError detected while processing command line..script W:/src0/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_change_list_is_locked_unbuffered[7]..<lambda>4[1]..<SNR>8_EvilStoreList[15[0m
+[30;96H[1m[37m[41m][31;1H..Modify_list_entry:[0m
+[33mline    1:[0m
+[1m[37m[41mE741: Value is locked: a:the_list[0] = 42[0m[1;1Hasdfasdf[1;9H[K[2;1Htwo[2;4H[K[12;1H[1m[34m~                                                                                               [13;1H~                                                                                               [14;1H~                                                                                               [0m[15;1H[1m[7m[No Name] [+]                                                                 1,1            All[0m[16;1H[K[17;1H[1m[34m~                                                                                               [18;1H~                                                                                               [19;1H~                                                                                               [20;1H~                                                                                               [21;1H~                                                                                               [22;1H~                                                                                               [23;1H~                                                                                               [24;1H~                                                                                               [25;1H~                                                                                               [26;1H~                                                                                               [27;1H~                                                                                               [28;1H~                                                                                               [29;1H~                                                                                               [0m[30;1H[7m[No Name]                                                                     0,0-1          All[>5h[1;1H[0m03:43 Executing Test_changes_can_be_unbuffered()
+[>5lone[1;4H[K[2;5Htwo
+three three[3;12H[K[>5h[1;1H03:44 Executing Test_clean_up_after_last_listener_removed()
+[>5l[>5h[>5l[>5h03:44 Executing Test_col_after_deletion_moved_cur()
+03:44 Executing Test_listener_add_in_sandbox()
+[>5l[31;2H[1m[37m[41mrror detected while processing command line..script W:/src0/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_listener_add_in_sandbox:[0m
+[33mline    1:[0m
+[1m[37m[41mE48: Not allowed in sandbox[0m
+[33mline    4:[0m
+[1m[37m[41mE48: Not allowed in sandbox[0m
+[33mline    7:[0m
+[1m[37m[41mE48: Not allowed in sandbox[0m
+[33mline    8:[0m
+[1m[37m[41mE48: Not allowed in sandbox03:44 Executing Test_listener_add_one_arg_vim9()
+03:45 Executing Test_listener_args()
+[0m
+[1m[37m[41mError detected while processing command line..script W:/src0/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_listener_args:[0m
+[33mline   58:[0m
+[1m[37m[41mE921: Invalid callback argument[0m
+[33mline   59:[0m
+[1m[37m[41mE730: Using a List as a String[0m
+[1m[37m[41mE158: Invalid buffer name: [0m
+[33mline   60:[0m
+[1m[37m[41mE730: Using a List as a String[0m
+[1m[37m[41mE158: Invalid buffer name: [0m
+[33mline   62:[0m
+[1m[37m[41mE119: Not enough arguments for function: listener_add03:45 Executing Test_listener_blockwise_paste()
+[0mblock of 3 lines yanked[31;24H[K03:45 Executing Test_listener_caches_buffer_line()
+[31;1H[K[31;1H/{}03:45 Executing Test_listener_cleared_newbuf()
+2 buffers wiped out03:45 Executing Test_listener_garbage_collect()
+03:46 Executing Test_listener_no_text_by_default()
+03:46 Executing Test_listener_options_argument()
+[1m[37m[41mError detected while processing command line..script W:/src0/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_listener_options_argument:[0m
+[33mline   20:[0m
+[1m[37m[41mE745: Using a List as a Number03:46 Executing Test_listener_text()
+03:46 Executing Test_listener_text_join()
+03:46 Executing Test_listener_text_size_limit()
+03:46 Executing Test_listener_text_unbuffered()
+03:47 Executing Test_listener_text_whole_buffer()
+03:49 Executing Test_listener_undo_delete_all()
+03:49 Executing Test_listener_undo_line_number()
+03:49 Executing Test_listening()
+[0m
+3000 more lines; before #2  1 second ago
+4 more lines; before #2  0 seconds ago2
+1 line less; before #2  0 seconds ago[0m[1;1Hone one[1;8H[K[2;1Htwo[2;4H[K[3;1H[1m[34m~                                                                                               [4;1H~                                                                                               [5;1H~                                                                                               [6;1H~                                                                                               [7;1H~                                                                                               [8;1H~                                                                                               [9;1H~                                                                                               [10;1H~                                                                                               [11;1H~                                                                                               [12;1H~                                                                                               [13;1H~                                                                                               [14;1H~                                                                                               [0m[15;1H[1m[7m[No Name] [+]                                                                 1,1            All[0m[16;1H[K[17;1H[1m[34m~                                                                                               [18;1H~                                                                                               [19;1H~                                                                                               [20;1H~                                                                                               [21;1H~                                                                                               [22;1H~                                                                                               [23;1H~                                                                                               [24;1H~                                                                                               [25;1H~                                                                                               [26;1H~                                                                                               [27;1H~                                                                                               [28;1H~                                                                                               [29;1H~                                                                                               [0m[30;1H[7m[No Name]                                                                     0,0-1          All[0m[31;1H[K[>5h[1;1H[>5l[1;8Hsome[15;82H[1m[7m1[>5h[1;11H[0m[>5l[1;8H[K[3;1Hthree[3;6H[K[>5h[1;7H[>5l
+
+four[3;5H[K[>5h[3;4H[>5l[1;1Hasdfasdf[>5h[3;4H03:50 Executing Test_listening_other_buf()
+[>5l[1;1Hhello[1;6H[K[3;1H[1m[34m~                                                                                               [0m[15;79H[1m[7m2,3 [>5h[2;3H[0m03:50 Executing Test_new_listener_does_not_receive_ood_changes()
+[>5l[1;1Hone one
+two two
+three[3;6H[K[15;79H[1m[7m1,1[>5h[1;1H[0m03:50 Executing Test_no_change_for_empty_undo()
+[>5l[31;1H2 fewer lines; before #2  0 seconds ago03:50 Executing Test_redraw_listener_partial()
+03:50 Executing Test_redraw_listening()
+03:50 Executing Test_redraw_no_redraw()
+03:50 Executing Test_redraw_remove_in_callback()
+03:51 Executing Test_remove_listener_in_callback()
+03:51 Executing Test_remove_one_listener_in_callback()
+"test_listener.res" [New][31;27H[K[31;21H[K[31;21H[New] 0L, 0B written
+[34m^[[0m[1mExecuted 33 tests[31;47Hin   9.420000 seconds[34m^[[0m[0m"messages" [New][31;18H[K[31;12H[K[31;12H[New] 45L, 3001B written[>5h[0m

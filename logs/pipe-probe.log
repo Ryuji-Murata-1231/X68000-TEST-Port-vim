@@ -1,0 +1,10 @@
+Temporary Human68k test drive: J: -> E:/X68_DEV/projects/vim/t
+Traceback (most recent call last):
+  File "/c/Users/gunda/Documents/ChatGPT/X68000_TEST_vim/probe_pipes.py", line 11, in <module>
+    print(p.returncode,(td/'PIPE.OUT').read_text())
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/pathlib/__init__.py", line 788, in read_text
+    return f.read()
+           ~~~~~~^^
+  File "<frozen codecs>", line 325, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0x8f in position 1: invalid start byte

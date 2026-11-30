@@ -1,0 +1,37 @@
+{
+  "command": "make test via x68.ps1",
+  "launcher_command_exit_code": 1,
+  "recipe_exit_code": 1,
+  "all_323_files_attempted": true,
+  "completion_pass": {
+    "reason": "Continue functions not reached after early Vim exit; do not retry already called failing functions",
+    "additional_attempts": 4,
+    "files": [
+      "test_textformat.vim",
+      "test_mksession.vim",
+      "test_writefile.vim",
+      "test_vim9_builtin.vim"
+    ]
+  },
+  "all_discovered_named_functions_attempted": true,
+  "report_counts_verified": true,
+  "raw_console_files_present": true,
+  "csv_rows_verified": 7377,
+  "upstream_source_unchanged": true,
+  "vim_x_unchanged": true,
+  "deployed_vim_x_identical": true,
+  "vim_x_sha256": "75f71265620c4f145634a92fd616c9fd10e2b5273fe19b84dd1ad71e93ae68a3",
+  "file_counts": {
+    "PASS": 102,
+    "FAIL": 161,
+    "SKIP": 59,
+    "INCOMPLETE": 1
+  },
+  "case_counts": {
+    "PASS": 5217,
+    "FAIL": 995,
+    "SKIP": 1042,
+    "ABORT": 12,
+    "TIMEOUT": 55
+  }
+}

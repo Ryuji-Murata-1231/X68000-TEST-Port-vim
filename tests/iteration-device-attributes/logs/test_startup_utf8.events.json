@@ -1,0 +1,74 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_read_stdin_utf8()",
+      "Test_detect_fifo()",
+      "Test_detect_ambiwidth()",
+      "Test_read_fifo_utf8()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_detect_ambiwidth()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_detect_ambiwidth(): cannot run Vim in a terminal window",
+    "test": "Test_detect_ambiwidth()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_detect_fifo()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_detect_fifo(): only works on Unix",
+    "test": "Test_detect_fifo()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_read_fifo_utf8()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_read_fifo_utf8(): only works on Unix",
+    "test": "Test_read_fifo_utf8()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_read_stdin_utf8()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_read_stdin_utf8()",
+    "skipped": false,
+    "errors": [
+      "command line..script J:/src17/testdir/runtest.vim[666]..function RunTheTest[65]..Test_read_stdin_utf8 line 18: Expected ['テスト', '€ÀÈÌÒÙ'] but got ['']"
+    ],
+    "event": "end"
+  },
+  {
+    "fail": 1,
+    "pending_errors": [],
+    "done": 4,
+    "skipped": [
+      "SKIPPED Test_detect_ambiwidth(): cannot run Vim in a terminal window",
+      "SKIPPED Test_detect_fifo(): only works on Unix",
+      "SKIPPED Test_read_fifo_utf8(): only works on Unix"
+    ],
+    "errors": [
+      "Found errors in Test_read_stdin_utf8():",
+      "command line..script J:/src17/testdir/runtest.vim[666]..function RunTheTest[65]..Test_read_stdin_utf8 line 18: Expected ['テスト', '€ÀÈÌÒÙ'] but got ['']"
+    ],
+    "event": "finish"
+  }
+]

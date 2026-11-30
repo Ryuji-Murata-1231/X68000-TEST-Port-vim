@@ -1,0 +1,53 @@
+
+
+From test_cmdline.vim:
+Found errors in Test_cmd_backtick():
+Caught exception in Test_cmd_backtick(): Vim(argadd):E282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir2/v969078/0" @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_cmd_backtick, line 6
+Found errors in Test_cmd_bang():
+Caught exception in Test_cmd_bang(): Vim(call):E484: Can't open file Xresult @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_cmd_bang, line 20
+Found errors in Test_cmd_bang_E135():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_cmd_bang_E135 line 7: Expected 'E135:' but got 'E485: Can''t read file E:/X68_DEV/projects/vim/t/src/testdir2/v969078/2': 2,3!echo "x"
+Found errors in Test_cmd_bang_args():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_cmd_bang_args line 3: Expected 0 but got -11
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_cmd_bang_args line 8: Expected 0 but got -11
+Caught exception in Test_cmd_bang_args(): Vim(!):E485: Can't read file E:/X68_DEV/projects/vim/t/src/testdir2/v969078/4 @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_cmd_bang_args, line 12
+Found errors in Test_cmdline_compl_env_var_wildcard():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_cmdline_compl_env_var_wildcard line 9: Pattern '\\[x\\]/file\\.txt$' does not match '"e $XWILD/fi'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_cmdline_compl_env_var_wildcard line 10: Expected ['E:/X68_DEV/projects/vim/t/src/testdir2/v969078/5/[x]/file.txt'] but got []
+Found errors in Test_cmdline_complete_languages():
+Caught exception in Test_cmdline_complete_languages(): Vim(append):E282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir2/v969078/6" @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_cmdline_complete_languages, line 13
+Found errors in Test_cmdline_complete_various():
+Caught exception in Test_cmdline_complete_various(): Vim(cd):E344: Can't find directory "Xcwdir" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_cmdline_complete_various, line 31
+Found errors in Test_cmdline_complete_wildoptions():
+Caught exception in Test_cmdline_complete_wildoptions(): Vim(append):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_cmdline_complete_wildoptions, line 2
+Found errors in Test_cmdline_complete_with_space():
+Caught exception in Test_cmdline_complete_with_space(): Vim(cd):E344: Can't find directory "Xspc" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_cmdline_complete_with_space, line 3
+Found errors in Test_cmdline_expand_cur_alt_file():
+Caught exception in Test_cmdline_expand_cur_alt_file(): Vim(file):E303: Unable to open swap file for "http://some.com/file.txt", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_cmdline_expand_cur_alt_file, line 2
+Found errors in Test_cmdline_expand_home():
+Caught exception in Test_cmdline_expand_home(): Vim(cd):E344: Can't find directory "Xexpdir" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_cmdline_expand_home, line 4
+Found errors in Test_complete_wildmenu():
+Caught exception in Test_complete_wildmenu(): Vim(cd):E344: Can't find directory "Xwilddir1/Xdir2" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_complete_wildmenu, line 57
+Found errors in Test_expand_star_star():
+Caught exception in Test_expand_star_star(): Vim(find):E345: Can't find file "a/b/c/fileXname" in path @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_expand_star_star, line 3
+Found errors in Test_fuzzy_completion_bufname():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_fuzzy_completion_bufname[3]..SwapExists Autocommands for "*"..function HandleSwapExists line 13: Unexpected swap file: .SomeRandomFileWithLetters.txt.swp
+Caught exception in Test_fuzzy_completion_bufname(): Vim(edit):E303: Unable to open swap file for "SomeRandomFileWithLetters.txt", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_fuzzy_completion_bufname, line 3
+Found errors in Test_fuzzy_completion_bufname_fullpath():
+Caught exception in Test_fuzzy_completion_bufname_fullpath(): Vim(cd):E344: Can't find directory "Xcmd/Xstate" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_fuzzy_completion_bufname_fullpath, line 5
+Found errors in Test_fuzzy_completion_lang():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_fuzzy_completion_lang line 7: Expected '"lang POSIX' but got '"lang psx'
+Found errors in Test_getcompletion():
+Caught exception in Test_getcompletion(): Vim(let):E433: No tags file @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_getcompletion, line 251
+Found errors in Test_recalling_cmdline_with_mappings():
+Caught exception in Test_recalling_cmdline_with_mappings(): Vim(!):E485: Can't read file E:/X68_DEV/projects/vim/t/src/testdir2/v969078/8 @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_recalling_cmdline_with_mappings, line 40
+Found errors in Test_setcmdline():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_setcmdline line 57: Expected 'let foo=0' but got '"DoCmd January February Mars'
+Found errors in Test_shellcmd_completion():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_shellcmd_completion line 17: Expected ['Xfile.exe', 'Xautodir/', 'Xcmd/', 'XfakeHOME/', 'Xpathdir/', 'Xwilddir1/'] but got ['Xautodir/', 'Xcmd/', 'XfakeHOME/', 'Xpathdir/', 'Xwilddir1/']
+Found errors in Test_wildmenu_dirstack():
+Caught exception in Test_wildmenu_dirstack(): Vim(cd):E344: Can't find directory "Xwildmenu/dir2/dir3/dir4" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_wildmenu_dirstack, line 14
+Found errors in Test_wildmenu_with_list_full():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_wildmenu_with_list_full line 15: Expected 'XwildA  XwildB' but got 'XwildA      XwildB      Xwilddir1/'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_wildmenu_with_list_full line 16: Expected 'XwildA  XwildB' but got 'XwildA  XwildB  Xwilddir1/'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_wildmenu_with_list_full line 27: Expected 'XwildA  XwildB' but got 'XwildA      XwildB      Xwilddir1/'

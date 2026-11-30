@@ -1,0 +1,48 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_find_completion_backtick_in_path()",
+      "Test_find_complete()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_find_complete()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_find_complete()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_find_complete(): Vim(cd):E344: Can't find directory \"Xfind\" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_find_complete, line 9"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_find_completion_backtick_in_path()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_find_completion_backtick_in_path(): only works on Unix",
+    "test": "Test_find_completion_backtick_in_path()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 1,
+    "pending_errors": [],
+    "done": 2,
+    "skipped": [
+      "SKIPPED Test_find_completion_backtick_in_path(): only works on Unix"
+    ],
+    "errors": [
+      "Found errors in Test_find_complete():",
+      "Caught exception in Test_find_complete(): Vim(cd):E344: Can't find directory \"Xfind\" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_find_complete, line 9"
+    ],
+    "event": "finish"
+  }
+]

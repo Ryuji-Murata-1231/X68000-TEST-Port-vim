@@ -1,0 +1,8 @@
+
+
+From test_regexp_latin.vim:
+Found errors in Test_pattern_compile_speed():
+Caught exception in Test_pattern_compile_speed(): Vim(set):E342: Out of memory!  (allocating 3545664 bytes) @ command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_pattern_compile_speed, line 6
+Found errors in Test_regexp_recursion_limit():
+command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_regexp_recursion_limit line 2: command did not fail: call matchstr('x', '%#=2' .. nested)
+command line..script W:/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_regexp_recursion_limit line 3: command did not fail: call matchstr('x', '%#=1' .. nested)

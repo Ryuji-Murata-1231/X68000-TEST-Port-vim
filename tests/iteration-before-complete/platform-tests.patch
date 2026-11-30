@@ -1,0 +1,11 @@
+--- upstream/test_writefile.vim
++++ human68k/test_writefile.vim
+@@ -914,7 +914,7 @@
+   write ++bin Xwbfile2
+   write ++nobin Xwbfile3
+   call assert_equal(0z616161, readblob('Xwbfile2'))
+-  if has('win32')
++  if has('win32') || has('human68k')
+     call assert_equal(0z6161610D.0A, readblob('Xwbfile3'))
+   else
+     call assert_equal(0z6161610A, readblob('Xwbfile3'))

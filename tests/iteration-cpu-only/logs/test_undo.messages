@@ -1,0 +1,79 @@
+
+
+From test_undo.vim:
+Executed Test_U_command()
+Executed Test_cmd_in_reg_undo()
+Executed Test_corrupted_undofile()
+Executed Test_global_local_undolevels()
+Executed Test_insert_expr()
+Executed Test_load_existing_undofile()
+Executed Test_redo_empty_line()
+Executed Test_redo_multibyte_in_insert_mode()
+Executed Test_redo_repeat_numbered_register()
+Executed Test_restore_cursor_position_after_undo()
+Executed Test_rundo_errors()
+Executed Test_undo_0()
+    Skipped
+Executed Test_undo_after_write()
+Executed Test_undo_append()
+Executed Test_undo_del_chars()
+Executed Test_undo_line_backspace_after_insert_cmd_cursor_movement()
+Executed Test_undo_line_backspace_after_insert_cmd_edit()
+Executed Test_undo_line_backspace_after_insert_func_edit()
+Executed Test_undo_mark()
+Executed Test_undo_range_normal()
+Executed Test_undo_redo_noop()
+Executed Test_undo_write()
+Executed Test_undofile()
+Executed Test_undofile_2()
+Executed Test_undofile_branches()
+Executed Test_undofile_cryptmethod_blowfish()
+Executed Test_undofile_cryptmethod_blowfish2()
+Executed Test_undofile_cryptmethod_zip()
+Executed Test_undofile_duplicate_seq()
+Executed Test_undofile_earlier()
+Executed Test_undofile_header_cycle()
+Executed Test_undofile_missing_oldhead()
+Executed Test_undofile_next()
+Executed Test_undofile_reversed_header_chain()
+Executed Test_undofile_truncated()
+Executed Test_undofile_zero_headers()
+Executed Test_undojoin()
+Executed Test_undojoin_after_undo()
+Executed Test_undojoin_noop()
+Executed Test_undojoin_redo()
+Executed Test_undolist()
+Executed Test_undotree()
+Executed Test_undotree_bufnr()
+Executed Test_wundo_errors()
+Executed 44 tests
+7 FAILED:
+Found errors in Test_undofile():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_undofile line 19: Expected 'Xundodir/E:%X68_DEV%projects%vim%t%src%testdir3%Xundofoo' but got 'Xundodir/E%%X68_DEV%projects%vim%t%src%testdir3%Xundofoo'
+Found errors in Test_undofile_cryptmethod_blowfish():
+Caught exception in Test_undofile_cryptmethod_blowfish(): Vim(set):E817: Blowfish big/little endian use wrong @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_undofile_cryptmethod_blowfish, line 2
+Found errors in Test_undofile_cryptmethod_blowfish2():
+Caught exception in Test_undofile_cryptmethod_blowfish2(): Vim(set):E817: Blowfish big/little endian use wrong @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_undofile_cryptmethod_blowfish2, line 2
+Found errors in Test_undofile_cryptmethod_zip():
+Caught exception in Test_undofile_cryptmethod_zip(): Vim(set):E817: Blowfish big/little endian use wrong @ command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_undofile_cryptmethod_zip, line 30
+Found errors in Test_undofile_next():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_undofile_next line 10: Expected 'xy' but got 'xyz'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_undofile_next line 12: Expected 'x' but got 'xyz'
+Found errors in Test_undofile_truncated():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_undofile_truncated line 10: command did not fail: rundo Xundofile
+Found errors in Test_undofile_zero_headers():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_undofile_zero_headers line 23: Expected '' but got 'File contents changed, cannot use undo info'
+SKIPPED Test_undo_after_write(): cannot make screendumps

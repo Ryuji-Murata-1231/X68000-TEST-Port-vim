@@ -1,0 +1,30 @@
+[0m[H[2J[>5l[31;1H[7mE303: Unable to open swap file for "test_filter_map.vim", recovery impossible[0m"test_filter_map.vim" [31;23H[KExecuting Test_filter_and_modify()
+[31;23H[unix] 496L, 19332B
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_filter_and_modify:[0m
+line    3:
+[7mE741: Value is locked: remove() argument[0m
+line    6:
+[7mE741: Value is locked: remove() argument[0m
+line    9:
+[7mE741: Value is locked: remove() argumentExecuting Test_filter_dict_many_items()
+run68 exec error: ÉÅÉCÉìÉÅÉÇÉä(ÉXÅ[ÉpÅ[ÉoÉCÉUóÃàÊ)($00000008)Ç©ÇÁÇÃì«Ç›çûÇ›Ç≈ÉoÉXÉGÉâÅ[Ç™î≠ê∂ÇµÇ‹ÇµÇΩÅB PC=0FD8EE
+** EXECUTED INSTRUCTION HISTORY **
+ADDRESS OPCODE                    MNEMONIC
+-------------------------------------------------------
+$000fd948 588f                    addq.l  #4,a7
+$000fd94a 5285                    addq.l  #1,d5
+$000fd94c 7010                    moveq.l #16,d0
+$000fd94e d1ae ff8a               add.l   d0,-118(a6)
+$000fd952 be85                    cmp.l   d5,d7
+$000fd954 668a                    bne.b   $0FD8E0
+$000fd8e0 226e ff8a               movea.l -118(a6),a1
+$000fd8e4 2069 fff8               movea.l -8(a1),a0
+$000fd8e8 7007                    moveq.l #7,d0
+$000fd8ea b0a8 0008               cmp.l   8(a0),d0
+ÉAÉhÉåÉXÅF$000fd8ee
+D0-D7=00000007,00000000,00000009,00000000,00000000,00000007,003278EA,000003E8
+A0-A7=00000000,00344E68,0032791D,003BFF28,00344DF0,0002885C,0032795C,003278C0
+  PC=000FD8EE    SR=0000
+$000fd8ee 6616                    bne.b   $0FD906
+(run68)quit

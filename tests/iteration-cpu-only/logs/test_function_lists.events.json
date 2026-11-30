@@ -1,0 +1,50 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_function_arguments()",
+      "Test_function_lists()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_function_arguments()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_function_arguments()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_function_arguments(): Vim(else):E581: :else without :if:       else @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_function_arguments[60]..<SNR>8_ParseHelpArgs, line 29"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_function_lists()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_function_lists()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_function_lists(): Vim(read):E484: Can't open file ../evalfunc.c @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_function_lists, line 9"
+    ],
+    "event": "end"
+  },
+  {
+    "fail": 2,
+    "pending_errors": [],
+    "done": 2,
+    "skipped": [],
+    "errors": [
+      "Found errors in Test_function_arguments():",
+      "Caught exception in Test_function_arguments(): Vim(else):E581: :else without :if:       else @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_function_arguments[60]..<SNR>8_ParseHelpArgs, line 29",
+      "Found errors in Test_function_lists():",
+      "Caught exception in Test_function_lists(): Vim(read):E484: Can't open file ../evalfunc.c @ command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_function_lists, line 9"
+    ],
+    "event": "finish"
+  }
+]

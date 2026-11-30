@@ -1,0 +1,167 @@
+[0m[H[2J[>5l[31;1H"test_menu.vim" [unix] 659L, 24084B30:30 Executing Test_autocmd_MenuPopup()
+[2;1H[30m[45mFoo [1;1H[0m
+[30m[47mFoo [1;1H[0m
+[30m[45mFoo [1;1H[0m
+[30m[47mFoo [1;1H[0m
+[30m[45mFoo [1;1H[0m
+[30m[47mFoo [1;1H[0m
+[30m[45mFoo [1;1H[0m
+[30m[47mFoo [1;1H30:30 Executing Test_buffer_menu_special_buffers()
+[31;1H[0m:[0m[H[2J[2;1H[1m[34m~                                                                                               [3;1H~                                                                                               [4;1H~                                                                                               [5;1H~                                                                                               [6;1H~                                                                                               [7;1H~                                                                                               [8;1H~                                                                                               [9;1H~                                                                                               [10;1H~                                                                                               [11;1H~                                                                                               [12;1H~                                                                                               [13;1H~                                                                                               [14;1H~                                                                                               [15;1H~                                                                                               [16;1H~                                                                                               [17;1H~                                                                                               [18;1H~                                                                                               [19;1H~                                                                                               [20;1H~                                                                                               [21;1H~                                                                                               [0m[22;1H[7m[No Name]                                                                     0,0-1          All[0m[23;1H[1m[34m:
+~                                                                                               [25;1H~                                                                                               [26;1H~                                                                                               [27;1H~                                                                                               [28;1H~                                                                                               [29;1H~                                                                                               [0m[30;1H[1m[7m[Command Line]                                                                1,0-1          All[>5h[23;2H[>5l[31;1H[0m:let cmdline_buffer_menus=execute('nmenu Buffers')[23;2H[>5h[>5l[31;1H[K[31;1H:q[31;1H[K30:31 Executing Test_emenu_cmd()
+[31;86H2 30:31 Executing Test_load_menu()
+30:32 Executing Test_menu_commands()
+:let g:did_menu = 'normal'[31;1H[K[31;1H:menu Test.FooB...ar[31;18H[K[31;18H:"menu Test.FooBar:"[31;1H[K[31;1H:let g:did_menu = 'visual'[31;1H[K[31;1H:let g:did_menu = 'select'[31;1H[K[31;1H:let g:did_menu = 'op-pending'[31;1H[K[31;1H:let g:did_menu = 'terminal'[31;1H[K[31;1H:let g:did_menu = 'insert'[31;1H[K[31;1H:let g:did_menu = 'cmdline'
+[1m[37m[41mError detected while processing command line..script W:/src1/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_menu_commands:[0m
+[33mline   28:[0m
+[1m[37m[41mE335: Menu not defined for Normal mode[0m
+[33mline   30:[0m
+[1m[37m[41mE335: Menu not defined for Visual mode[0m
+[33mline   33:[0m
+[1m[37m[41mE335: Menu not defined for Select mode[0m
+[33mline   35:[0m
+[1m[37m[41mE335: Menu not defined for Op-pending mode[0m
+[33mline   37:[0m
+[1m[37m[41mE335: Menu not defined for Insert mode[0m
+[33mline   39:[0m
+[1m[37m[41mE335: Menu not defined for Cmdline mode[0m
+[33mline   41:[0m
+[1m[37m[41mE335: Menu not defined for Terminal mode[0m
+[33mline   44:[0m
+[1m[37m[41mE334: Menu not found: Test.FooBar[0m
+[33mline   47:[0m
+[1m[37m[41mE333: Menu path must lead to a menu item30:32 Executing Test_menu_errors()
+[0m
+[1m[37m[41mError detected while processing command line..script W:/src1/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_menu_errors:[0m
+[33mline    4:[0m
+[1m[37m[41mE475: Invalid argument: .Test.Foo :ls<CR>[0m
+[33mline    5:[0m
+[1m[37m[41mE330: Menu path must not lead to a sub-menu[0m
+[33mline    6:[0m
+[1m[37m[41mE331: Must not add menu items directly to menu bar[0m
+[33mline    7:[0m
+[1m[37m[41mE488: Trailing characters: abc[0m
+[33mline    8:[0m
+[1m[37m[41mE792: Empty menu name[0m
+[33mline    9:[0m
+[1m[37m[41mE792: Empty menu name[0m
+[33mline   10:[0m
+[1m[37m[41mE327: Part of menu-item path is not sub-menu[0m
+[33mline   11:[0m
+[1m[37m[41mE332: Separator cannot be part of a menu path[0m
+[33mline   12:[0m
+[1m[37m[41mE332: Separator cannot be part of a menu path[0m
+[33mline   13:[0m
+[1m[37m[41mE327: Part of menu-item path is not sub-menu[0m
+[33mline   14:[0m
+[1m[37m[41mE329: No menu "T"[0m
+[33mline   15:[0m
+[1m[37m[41mE327: Part of menu-item path is not sub-menu[0m
+[33mline   16:[0m
+[1m[37m[41mE328: Menu only exists in another mode[0m
+[33mline   17:[0m
+[1m[37m[41mE329: No menu "Bar"[0m
+[33mline   18:[0m
+[1m[37m[41mE327: Part of menu-item path is not sub-menu[0m
+[33mline   19:[0m
+[1m[37m[41mE328: Menu only exists in another mode[0m
+[33mline   20:[0m
+[1m[37m[41mE475: Invalid argument: x Test.Foo[0m
+[33mline   21:[0m
+[1m[37m[41mE327: Part of menu-item path is not sub-menu[0m
+[1m[37m[41mE334: Menu not found: Test.Foo.Bar[0m
+[33mline   22:[0m
+[1m[37m[41mE474: Invalid argument30:32 Executing Test_menu_expand()
+[0m[31;1H[K[31;1H:emenu Xmenu.A...1[31;17H[K[31;17H[30;1H[1m[7mA1.  A2.  A3.  A4.  [0m[30m[43mA1.[0m[30;21H[1m[7m                                                                            [31;17H[0m...A1B1[30;1H[1m[7mA1B1  A1B2  A1B3  A1B4[0m[30m[43mA1B1[31;21H[0m[30;1H[1m[7mA1B1[0m[30;7H[30m[43mA1B2[0m[31;20H2x[31;21H[K[31;21H:"emenu Xmenu.A1.A1B2:"[31;1H[K[31;1H:emenu Xmenu.A...1[31;17H[K[31;17H[30;3H[1m[7m.  A2.  A3.  A4.  [0m[30m[43mA1.[0m[30;21H[1m[7m  [31;17H[30;1HA1.[0m[30;6H[30m[43mA2.[0m[31;15H2.[30;6H[1m[7mA2.[0m[30;11H[30m[43mA3.[0m[31;15H3....A3B1[30;2H[1m[7m3B1  A3B2  A3B3  A3B4[0m[30m[43mA3B1[31;21H[0m... A3B2 A3B3 A3B4:"emenu Xmenu.A3.A3B1 A3B2 A3B3 A3B4:"[31;1H[K[31;1H:emenu Xmenu.A...1[31;17H[K[31;17H[30;1H[1m[7mA1.  A2.  A3.  A4.  [0m[30m[43mA1.[0m[30;21H[1m[7m  [31;17H[0m...A1B1[30;1H[1m[7mA1B1  A1B2  A1B3  A1B4[0m[30m[43mA1B1[31;21H[0m...[31;17H[K[31;17H[30;1H[1m[7mA1.  A2.  A3.  A4.  [0m[30m[43mA1.[0m[30;21H[1m[7m  [31;17H[30;1HA1.[0m[30;6H[30m[43mA2.[0m[31;15H2.[30;6H[1m[7mA2.[0m[30;11H[30m[43mA3.[0m[31;15H3.[30;11H[1m[7mA3.[0m[30;6H[30m[43mA2.[0m[31;15H2....A2B1[30;2H[1m[7m2B1  A2B2  A2B3  A2B4[0m[30m[43mA2B1[31;21H[0m... A2B2 A2B3 A2B4:"emenu Xmenu.A2.A2B1 A2B2 A2B3 A2B4:"[31;1H[K[31;1H:emenu Xmenu.A...1[31;17H[K[31;17H[30;1H[1m[7mA1.  A2.  A3.  A4.  [0m[30m[43mA1.[0m[30;21H[1m[7m  [31;17H[0m...A1B1[30;1H[1m[7mA1B1  A1B2  A1B3  A1B4[0m[30m[43mA1B1[31;21H[0m...[31;17H[K[31;17H[30;1H[1m[7mA1.  A2.  A3.  A4.  [0m[30m[43mA1.[0m[30;21H[1m[7m  [31;17H[0m...[31;8HDummy[31;14H[K[31;14H[30;1H[1m[7mDummy.  Xmenu.  [0m[30m[43mDummy.[0m[30;17H[1m[7m  [31;14H[0m...[31;14H[K[31;14H[30;1H[1m[7mDummy.[0m[30m[43mDummy.[31;14H[0m... Xmenu.:"emenu Dummy. Xmenu.:"[31;1H[K[31;1H:popup Xmenu....A1 A2 A3 A4:"popup Xmenu.A1 A2 A3 A4:"[31;1H[K[31;1H:menu enable Xmenu....A1. A2. A3. A4.:"menu enable Xmenu.A1. A2. A3. A4.:"[31;1H[K[31;1H:menu disable Xmenu....A1. A2. A3. A4.:"menu disable Xmenu.A1. A2. A3. A4.:"[31;1H[K[31;1H:menu xyz.:"menu xyz.:"[31;1H[K[31;1H:menu Xmenu.A1.A1B1.xyz.:"menu Xmenu.A1.A1B1.xyz.:"[31;1H[K[31;1H:popup Xmenu....foo:"popup Xmenu.foo:"30:32 Executing Test_menu_icon()
+30:32 Executing Test_menu_info()
+
+[1m[37m[41mError detected while processing command line..script W:/src1/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_menu_info:[0m
+[33mline   29:[0m
+[1m[37m[41mE730: Using a List as a String[0m
+[33mline   30:[0m
+[1m[37m[41mE730: Using a List as a String30:33 Executing Test_menu_special()
+[0m[31;1H[K[31;1H:emenu n Test.Sign[31;1H[K[31;1H:emenu n Test.Sign30:33 Executing Test_only_modifier()
+30:33 Executing Test_popup_menu()
+30:33 Executing Test_popup_menu_truncated()
+[1;1H[30m[45m0  
+1  
+2  
+3  
+4  
+5  
+6  
+7  
+8  
+9  
+10 
+11 
+12 
+13 
+14 
+15 
+16 
+17 
+18 
+19 
+20 
+21 
+22 
+23 
+24 
+25 
+26 
+27 
+28 
+29 [1;1H
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9 
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29 [1;1H30:33 Executing Test_popupmenu_cmdline()
+30:33 Executing Test_show_menus()
+30:33 Executing Test_tmenu()
+30:34 Executing Test_translate_menu()
+30:34 Executing Test_unmenu_range_errors()
+[0m[31;1H[1m[37m[41mError detected while processing command line..script W:/src1/testdir/runtest.vim[646]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[64]..Test_unmenu_range_errors:[0m
+[33mline    2:[0m
+[1m[37m[41mE481: No range allowed: 42unmenu[0m
+[1m[37m[41mE481: No range allowed: 42aunmenu[0m
+[1m[37m[41mE481: No range allowed: 42cunmenu[0m
+[1m[37m[41mE481: No range allowed: 42iunmenu[0m
+[1m[37m[41mE481: No range allowed: 42nunmenu[0m
+[1m[37m[41mE481: No range allowed: 42sunmenu[0m
+[1m[37m[41mE481: No range allowed: 42tunmenu[0m
+[1m[37m[41mE481: No range allowed: 42tlunmenu[0m
+[1m[37m[41mE481: No range allowed: 42vunmenu[0m
+[1m[37m[41mE481: No range allowed: 42xunmenu30:35 Executing Test_unmenu_while_listing_menus()
+[0m"test_menu.res" [New][31;22H[K[31;17H[K[31;17H[New] 0L, 0B written
+[34m^[[0m[1mExecuted 19 tests[31;47Hin   5.240000 seconds[34m^[[0m[0m"messages" [New][31;18H[K[31;12H[K[31;12H[New] 29L, 1724B written[>5h[0m

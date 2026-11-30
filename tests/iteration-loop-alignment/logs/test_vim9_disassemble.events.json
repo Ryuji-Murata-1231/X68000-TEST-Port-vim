@@ -1,0 +1,1797 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_debugged()",
+      "Test_disassemble_function()",
+      "Test_disassemble_const_expr()",
+      "Test_disassemble_store_range()",
+      "Test_disassemble_negate_number()",
+      "Test_disassemble_null_tuple()",
+      "Test_disassemble_tuple_const()",
+      "Test_disassemble_tuple_item_type()",
+      "Test_disassemble_cexpr()",
+      "Test_disassemble_enum_type()",
+      "Test_disassemble_typealias_static_type()",
+      "Test_disassemble_blob_add()",
+      "Test_debug_try_catch()",
+      "Test_disassemble_member_initializer()",
+      "Test_disassemble_import_autoload_autoload()",
+      "Test_disassemble_blob_index_slice()",
+      "Test_disassemble_list_slice()",
+      "Test_disassemble_defer()",
+      "Test_disassemble_execute()",
+      "Test_checktype_float()",
+      "Test_disassemble_tuple_default_value()",
+      "Test_disassemble_script_heredoc()",
+      "Test_disassemble_class_variable()",
+      "Test_disassemble_store_index()",
+      "Test_disassemble_tuple_generic_func()",
+      "Test_disassemble_lambda_call_types()",
+      "Test_silent_return()",
+      "Test_disassemble_dict_member()",
+      "Test_disassemble_range_only()",
+      "Test_disassemble_store_member()",
+      "Test_disassemble_typecast()",
+      "Test_disassemble_echomsg()",
+      "Test_disassemble_nextcmd()",
+      "Test_disassemble_seachpair()",
+      "Test_disassemble_iput_expr()",
+      "Test_disassemble_tuple_object_member()",
+      "Test_disassemble_substitute_expr()",
+      "Test_disassemble_object_string()",
+      "Test_disassemble_compare()",
+      "Test_disassemble_yank_range()",
+      "Test_disassemble_for_loop()",
+      "Test_disassemble_enum_interface()",
+      "Test_disassemble_dict_store_unlet()",
+      "Test_funcref_with_class()",
+      "Test_disassemble_load()",
+      "Test_disassemble_tuple_for()",
+      "Test_disassemble_tuple_in_list_and_dict()",
+      "Test_disassemble_tuple_script_var()",
+      "Test_disassemble_for_loop_unpack()",
+      "Test_disassemble_compound_op_in_closure()",
+      "Test_disassemble_tuple_compare()",
+      "Test_disassemble_put_range()",
+      "Test_disassemble_string_slice()",
+      "Test_disassemble_computing()",
+      "Test_disassemble_object_empty()",
+      "Test_disassemble_put_expr()",
+      "Test_display_func()",
+      "Test_debug_elseif()",
+      "Test_disassemble_falsy_op()",
+      "Test_disassemble_compare_const()",
+      "Test_disassemble_typealias_value()",
+      "Test_disassemble_exec_expr()",
+      "Test_disassemble_typealias_object_any()",
+      "Test_disassemble_redir_var()",
+      "Test_disassemble_string_interp()",
+      "Test_disassemble_push()",
+      "Test_disassemble_add_list_blob()",
+      "Test_disassemble_dict_typed_nested()",
+      "Test_disassemble_enum_compare()",
+      "Test_disassemble_tuple_string()",
+      "Test_shuffle()",
+      "Test_disassemble_import_autoload()",
+      "Test_disassemble_lambda()",
+      "Test_disassemble_lambda_with_type()",
+      "Test_disassemble_enum_import()",
+      "Test_disassemble_assign_tuple_set_type()",
+      "Test_disassemble_bitshift()",
+      "Test_disassemble_iput_range()",
+      "Test_disassemble_any_slice()",
+      "Test_disassemble_list_assign()",
+      "Test_disassemble_for_loop_eval()",
+      "Test_disassemble_unlet()",
+      "Test_silent_while()",
+      "Test_disassemble_call()",
+      "Test_disassemble_class_function()",
+      "Test_disassemble_and_or()",
+      "Test_disassemble_closure_arg()",
+      "Test_disassemble_interface_variable_access()",
+      "Test_disassemble_auto_init()",
+      "Test_disassemble_pcall()",
+      "Test_disassemble_tuple_typecheck()",
+      "Test_disassemble_enum_value()",
+      "Test_disassemble_return_bool()",
+      "Test_disassemble_nested_func()",
+      "Test_profiled()",
+      "Test_disassemble_compare_class_object()",
+      "Test_disassemble_store()",
+      "Test_disassemble_methodcall()",
+      "Test_debug_for()",
+      "Test_disassemble_substitute()",
+      "Test_disassemble_loop_with_closure_after_loop()",
+      "Test_disassemble_skipped_member_call()",
+      "Test_silent_if()",
+      "Test_disassemble_list_index()",
+      "Test_disassemble_update_instr()",
+      "Test_disassemble_list_add()",
+      "Test_disassemble_lock_local()",
+      "Test_disassemble_call_default()",
+      "Test_disassemble_tuple_builtins()",
+      "Test_disassemble_enum_constructor()",
+      "Test_disassemble_tuple_indexing()",
+      "Test_disassemble_concat()",
+      "Test_disassemble_any_index()",
+      "Test_silent_for()",
+      "Test_disassemble_object_cast()",
+      "Test_disassemble_using_script_local_funcref()",
+      "Test_disassemble_for_loop_continue()",
+      "Test_disassemble_has_shortcircuit()",
+      "Test_disassemble_dict_stack()",
+      "Test_disassemble_ifargnotset()",
+      "Test_disassemble_interface_static_member()",
+      "Test_disassemble_tuple_concatenate()",
+      "Test_disassemble_tuple_unpack()",
+      "Test_disassemble_channel()",
+      "Test_disassemble_return_in_if()",
+      "Test_disassemble_nested_def_list()",
+      "Test_disassemble_invert_bool()",
+      "Test_disassemble_return_legacy()",
+      "Test_silent()",
+      "Test_disassemble_closure()",
+      "Test_disassemble_closure_in_loop()",
+      "Test_disassemble_typealias_import()",
+      "Test_disassemble_string_index()",
+      "Test_disassemble_typealias()",
+      "Test_disassemble_new()",
+      "Test_disassemble_and_constant()",
+      "Test_disassemble_list_assign_with_op()",
+      "Test_disassemble_tuple_index_forms()",
+      "Test_disassemble_enum_method()",
+      "Test_disassemble_using_script_local_var_in_obj_init()",
+      "Test_debug_elseif_constant()",
+      "Test_vim9script_forward_func()",
+      "Test_simplify_const_expr()",
+      "Test_disassemble_object_len()",
+      "Test_disassemble_try()",
+      "Test_disassemble_tuple_bool()",
+      "Test_disassemble_after_reload()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_checktype_float()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_checktype_float()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_debug_elseif()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_debug_elseif()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_debug_elseif_constant()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_debug_elseif_constant()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_debug_for()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_debug_for()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_debug_try_catch()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_debug_try_catch()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_debugged()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_debugged()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_add_list_blob()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_add_list_blob()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_after_reload()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_after_reload()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_and_constant()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_and_constant()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_and_or()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_and_or()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_any_index()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_any_index()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_any_slice()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_any_slice()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_assign_tuple_set_type()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_assign_tuple_set_type()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_auto_init()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_auto_init()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_bitshift()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_bitshift()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_blob_add()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_blob_add()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_blob_index_slice()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_blob_index_slice()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_call()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_call()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_call_default()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_call_default()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_cexpr()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_cexpr()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_channel()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_disassemble_channel(): channel feature missing",
+    "test": "Test_disassemble_channel()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_class_function()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_class_function()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_class_variable()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_class_variable()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_closure()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_closure()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_closure_arg()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_closure_arg()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_closure_in_loop()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_closure_in_loop()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_compare()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_compare()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_compare_class_object()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_compare_class_object()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_compare_const()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_compare_const()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_compound_op_in_closure()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_compound_op_in_closure()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_computing()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_computing()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_concat()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_concat()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_const_expr()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_const_expr()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_defer()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_defer()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_dict_member()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_dict_member()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_dict_stack()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_dict_stack()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_dict_store_unlet()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_dict_store_unlet()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_dict_typed_nested()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_dict_typed_nested()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_echomsg()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_echomsg()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_enum_compare()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_enum_compare()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_enum_constructor()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_enum_constructor()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_enum_import()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_enum_import()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_enum_interface()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_enum_interface()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_enum_method()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_enum_method()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_enum_type()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_enum_type()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_enum_value()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_enum_value()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_exec_expr()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_exec_expr()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_execute()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_execute()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_falsy_op()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_falsy_op()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_for_loop()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_for_loop()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_for_loop_continue()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_for_loop_continue()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_for_loop_eval()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_for_loop_eval()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_for_loop_unpack()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_for_loop_unpack()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_function()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_function()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_has_shortcircuit()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_has_shortcircuit()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_ifargnotset()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_ifargnotset()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_import_autoload()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_import_autoload()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_import_autoload_autoload()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_import_autoload_autoload()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_interface_static_member()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_interface_static_member()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_interface_variable_access()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_interface_variable_access()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_invert_bool()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_invert_bool()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_iput_expr()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_iput_expr()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_iput_range()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_iput_range()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_lambda()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_lambda()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_lambda_call_types()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_lambda_call_types()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_lambda_with_type()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_lambda_with_type()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_list_add()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_list_add()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_list_assign()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_list_assign()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_list_assign_with_op()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_list_assign_with_op()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_list_index()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_list_index()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_list_slice()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_list_slice()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_load()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_load()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_lock_local()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_lock_local()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_loop_with_closure_after_loop()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_loop_with_closure_after_loop()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_disassemble_loop_with_closure_after_loop line 63: Pattern '<SNR>\\\\d\\\\+_Fn\\\\_s*for i in \"a\"\\\\_s*0 STORE -1 in $0\\\\_s*1 PUSHS \"a\"\\\\_s*2 FOR $0 -> 6\\\\_s*3 STORE $2\\\\_s*var v1 = 0\\\\_s*4 STORE 0 in $3\\\\_s*endfor\\\\_s*5 JUMP -> 2\\\\_s*6 DROP\\\\_s*var idx = 1\\\\_s*7 STORE 1 in $4\\\\_s*while idx > 0\\\\_s*8 LOAD $4\\\\_s*9 PUSHNR 0\\\\_s*10 COMPARENR >\\\\_s*11 WHILE $5 -> 17\\\\_s*idx -= 1\\\\_s*12 LOAD $4\\\\_s*13 PUSHNR 1\\\\_s*14 OPNR -\\\\_s*15 STORE $4\\\\_s*endwhile\\\\_s*16 JUMP -> 8\\\\_s*var s = \"abc\"\\\\_s*17 PUSHS \"abc\"\\\\_s*18 STORE $6\\\\_s*for j in range(2)\\\\_s*19 STORE -1 in $7\\\\_s*20 PUSHNR 2\\\\_s*21 BCALL range(argc 1)\\\\_s*22 FOR $7 -> 29\\\\_s*23 STORE $9\\\\_s*var k = 0\\\\_s*24 STORE 0 in $10\\\\_s*g:Ref = () => j\\\\_s*25 FUNCREF <lambda>\\\\d\\\\+ vars  $10-$10\\\\_s*26 STOREG g:Ref\\\\_s*endfor\\\\_s*27 ENDLOOP ref $8 save $10-$10 depth 0\\\\_s*28 JUMP -> 22\\\\_s*29 DROP\\\\_s*30 RETURN void' does not match '\\n<SNR>43_Fn\\n  for i in \"a\"\\n   0 STORE -1 in $0\\n   1 PUSHS \"a\"\\n   2 FOR $0 -> 6\\n   3 STORE $2\\n\\n\\n    var v1 = 0\\n   4 STORE 0 in $3\\n\\n\\n  endfor\\n   5 JUMP -> 2\\n   6 DROP\\n\\n\\n  var idx = 1\\n   7 STORE 1 in $4\\n\\n\\n  while idx > 0\\n   8 LOAD $4\\n   9 PUSHNR 0\\n  10 COMPARENR >\\n  11 WHILE $5 -> 0\\n\\n\\n    idx -= 1\\n  12 LOAD $4\\n  13 PUSHNR 1\\n  14 OPNR -\\n  15 STORE $4\\n\\n\\n  endwhile\\n  16 JUMP -> 8\\n\\n\\n  var s = \"abc\"\\n  17 PUSHS \"abc\"\\n  18 STORE $6\\n\\n\\n  for j in range(2)\\n  19 STORE -1 in $7\\n  20 PUSHNR 2\\n  21 BCALL range(argc 1)\\n  22 FOR $7 -> 29\\n  23 STORE $9\\n\\n\\n    var k = 0\\n  24 STORE 0 in $10\\n\\n\\n    g:Ref = () => j\\n  25 FUNCREF <lambda>17 vars  $10-$10\\n  26 STOREG g:Ref\\n\\n\\n  endfor\\n  27 ENDLOOP ref $8 save $10-$10 depth 0\\n  28 JUMP -> 22\\n  29 DROP\\n  30 RETURN void'"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_member_initializer()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_member_initializer()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_methodcall()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_methodcall()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_negate_number()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_negate_number()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_nested_def_list()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_nested_def_list()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_nested_func()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_nested_func()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_new()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_new()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_nextcmd()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_nextcmd()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_null_tuple()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_null_tuple()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_object_cast()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_object_cast()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_object_empty()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_object_empty()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_object_len()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_object_len()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_object_string()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_object_string()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_pcall()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_pcall()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_push()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_push()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_put_expr()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_put_expr()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_put_range()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_put_range()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_range_only()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_range_only()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_redir_var()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_redir_var()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_return_bool()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_return_bool()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_return_in_if()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_return_in_if()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_return_legacy()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_return_legacy()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_script_heredoc()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_script_heredoc()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_seachpair()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_seachpair()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_skipped_member_call()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_skipped_member_call()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_store()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_store()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_store_index()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_store_index()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_store_member()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_store_member()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_store_range()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_store_range()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_string_index()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_string_index()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_string_interp()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_string_interp()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_string_slice()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_string_slice()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_substitute()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_substitute()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_substitute_expr()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_substitute_expr()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_try()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_try()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_tuple_bool()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_tuple_bool()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_tuple_builtins()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_tuple_builtins()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_tuple_compare()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_tuple_compare()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_tuple_concatenate()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_tuple_concatenate()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_tuple_const()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_tuple_const()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_tuple_default_value()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_tuple_default_value()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_tuple_for()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_tuple_for()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_tuple_generic_func()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_tuple_generic_func()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_tuple_in_list_and_dict()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_tuple_in_list_and_dict()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_tuple_index_forms()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_tuple_index_forms()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_tuple_indexing()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_tuple_indexing()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_tuple_item_type()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_tuple_item_type()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_tuple_object_member()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_tuple_object_member()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_tuple_script_var()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_tuple_script_var()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_tuple_string()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_tuple_string()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_tuple_typecheck()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_tuple_typecheck()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_tuple_unpack()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_tuple_unpack()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_typealias()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_typealias()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_typealias_import()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_typealias_import()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_typealias_object_any()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_typealias_object_any()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_typealias_static_type()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_typealias_static_type()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_typealias_value()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_typealias_value()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_typecast()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_typecast()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_unlet()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_unlet()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_update_instr()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_update_instr()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_using_script_local_funcref()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_using_script_local_funcref()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_using_script_local_var_in_obj_init()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_using_script_local_var_in_obj_init()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_disassemble_using_script_local_var_in_obj_init(): Vim(call):E482: Can't create file Xscriptlocalobjinit.vim @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_disassemble_using_script_local_var_in_obj_init, line 8"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_disassemble_yank_range()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_disassemble_yank_range()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_display_func()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_display_func()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_funcref_with_class()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_funcref_with_class()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_profiled()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_profiled(): profile feature missing",
+    "test": "Test_profiled()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_shuffle()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_shuffle()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_silent()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_silent()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_silent_for()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_silent_for()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_silent_if()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_silent_if()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_silent_return()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_silent_return()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_silent_while()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_silent_while()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_silent_while line 13: Pattern '<SNR>\\\\d*_SilentWhile\\\\_s*silent while g:not\\\\_s*0 CMDMOD silent\\\\_s*\\\\d LOADG g:not\\\\_s*\\\\d COND2BOOL\\\\_s*\\\\d CMDMOD_REV\\\\_s*\\\\d WHILE $0 -> 6\\\\_s*endwhile\\\\_s*\\\\d JUMP -> 0\\\\_s*6 RETURN void\\\\_s*' does not match '\\n<SNR>8_SilentWhile\\n  silent while g:not\\n   0 CMDMOD silent\\n   1 LOADG g:not\\n   2 COND2BOOL\\n   3 CMDMOD_REV\\n   4 WHILE $0 -> 0\\n\\n\\n  endwhile\\n   5 JUMP -> 0\\n   6 RETURN void'"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_simplify_const_expr()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_simplify_const_expr()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_vim9script_forward_func()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_vim9script_forward_func()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 3,
+    "pending_errors": [],
+    "done": 147,
+    "skipped": [
+      "SKIPPED Test_disassemble_channel(): channel feature missing",
+      "SKIPPED Test_profiled(): profile feature missing"
+    ],
+    "errors": [
+      "Found errors in Test_disassemble_loop_with_closure_after_loop():",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_disassemble_loop_with_closure_after_loop line 63: Pattern '<SNR>\\\\d\\\\+_Fn\\\\_s*for i in \"a\"\\\\_s*0 STORE -1 in $0\\\\_s*1 PUSHS \"a\"\\\\_s*2 FOR $0 -> 6\\\\_s*3 STORE $2\\\\_s*var v1 = 0\\\\_s*4 STORE 0 in $3\\\\_s*endfor\\\\_s*5 JUMP -> 2\\\\_s*6 DROP\\\\_s*var idx = 1\\\\_s*7 STORE 1 in $4\\\\_s*while idx > 0\\\\_s*8 LOAD $4\\\\_s*9 PUSHNR 0\\\\_s*10 COMPARENR >\\\\_s*11 WHILE $5 -> 17\\\\_s*idx -= 1\\\\_s*12 LOAD $4\\\\_s*13 PUSHNR 1\\\\_s*14 OPNR -\\\\_s*15 STORE $4\\\\_s*endwhile\\\\_s*16 JUMP -> 8\\\\_s*var s = \"abc\"\\\\_s*17 PUSHS \"abc\"\\\\_s*18 STORE $6\\\\_s*for j in range(2)\\\\_s*19 STORE -1 in $7\\\\_s*20 PUSHNR 2\\\\_s*21 BCALL range(argc 1)\\\\_s*22 FOR $7 -> 29\\\\_s*23 STORE $9\\\\_s*var k = 0\\\\_s*24 STORE 0 in $10\\\\_s*g:Ref = () => j\\\\_s*25 FUNCREF <lambda>\\\\d\\\\+ vars  $10-$10\\\\_s*26 STOREG g:Ref\\\\_s*endfor\\\\_s*27 ENDLOOP ref $8 save $10-$10 depth 0\\\\_s*28 JUMP -> 22\\\\_s*29 DROP\\\\_s*30 RETURN void' does not match '\\n<SNR>43_Fn\\n  for i in \"a\"\\n   0 STORE -1 in $0\\n   1 PUSHS \"a\"\\n   2 FOR $0 -> 6\\n   3 STORE $2\\n\\n\\n    var v1 = 0\\n   4 STORE 0 in $3\\n\\n\\n  endfor\\n   5 JUMP -> 2\\n   6 DROP\\n\\n\\n  var idx = 1\\n   7 STORE 1 in $4\\n\\n\\n  while idx > 0\\n   8 LOAD $4\\n   9 PUSHNR 0\\n  10 COMPARENR >\\n  11 WHILE $5 -> 0\\n\\n\\n    idx -= 1\\n  12 LOAD $4\\n  13 PUSHNR 1\\n  14 OPNR -\\n  15 STORE $4\\n\\n\\n  endwhile\\n  16 JUMP -> 8\\n\\n\\n  var s = \"abc\"\\n  17 PUSHS \"abc\"\\n  18 STORE $6\\n\\n\\n  for j in range(2)\\n  19 STORE -1 in $7\\n  20 PUSHNR 2\\n  21 BCALL range(argc 1)\\n  22 FOR $7 -> 29\\n  23 STORE $9\\n\\n\\n    var k = 0\\n  24 STORE 0 in $10\\n\\n\\n    g:Ref = () => j\\n  25 FUNCREF <lambda>17 vars  $10-$10\\n  26 STOREG g:Ref\\n\\n\\n  endfor\\n  27 ENDLOOP ref $8 save $10-$10 depth 0\\n  28 JUMP -> 22\\n  29 DROP\\n  30 RETURN void'",
+      "Found errors in Test_disassemble_using_script_local_var_in_obj_init():",
+      "Caught exception in Test_disassemble_using_script_local_var_in_obj_init(): Vim(call):E482: Can't create file Xscriptlocalobjinit.vim @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_disassemble_using_script_local_var_in_obj_init, line 8",
+      "Found errors in Test_silent_while():",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_silent_while line 13: Pattern '<SNR>\\\\d*_SilentWhile\\\\_s*silent while g:not\\\\_s*0 CMDMOD silent\\\\_s*\\\\d LOADG g:not\\\\_s*\\\\d COND2BOOL\\\\_s*\\\\d CMDMOD_REV\\\\_s*\\\\d WHILE $0 -> 6\\\\_s*endwhile\\\\_s*\\\\d JUMP -> 0\\\\_s*6 RETURN void\\\\_s*' does not match '\\n<SNR>8_SilentWhile\\n  silent while g:not\\n   0 CMDMOD silent\\n   1 LOADG g:not\\n   2 COND2BOOL\\n   3 CMDMOD_REV\\n   4 WHILE $0 -> 0\\n\\n\\n  endwhile\\n   5 JUMP -> 0\\n   6 RETURN void'"
+    ],
+    "event": "finish"
+  }
+]

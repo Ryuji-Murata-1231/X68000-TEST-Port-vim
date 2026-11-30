@@ -1,0 +1,72 @@
+--- before/os_x68k.c
++++ after/os_x68k.c
+@@ -83,6 +83,31 @@
+ }
+ static int saved_break = -1;
+ static int saved_stdin = -1;
++/* Human68k's default Left is ^H, indistinguishable from Backspace.
++ * Keep the DOS/FEP input path, but give the four arrows distinct terminal
++ * sequences while Vim owns the console. Never change F1/ASK bindings. */
++static char saved_arrow_keys[4][6];
++static int arrow_keys_active;
++static void setup_arrow_keys(void)
++{
++    static const char keys[4][6] = {
++        "\033[A", "\033[D", "\033[C", "\033[B"
++    }; /* DOS FNCKEY 25=Up, 26=Left, 27=Right, 28=Down. */
++    int i;
++    if (arrow_keys_active) return;
++    for (i=0; i<4; ++i) {
++        _dos_fnckeygt(25+i, saved_arrow_keys[i]);
++        _dos_fnckeyst(25+i, keys[i]);
++    }
++    arrow_keys_active=TRUE;
++}
++static void restore_arrow_keys(void)
++{
++    int i;
++    if (!arrow_keys_active) return;
++    for (i=0; i<4; ++i) _dos_fnckeyst(25+i, saved_arrow_keys[i]);
++    arrow_keys_active=FALSE;
++}
+ static unsigned long ticks(void)
+ {
+     struct iocs_time t = _iocs_ontime();
+@@ -180,6 +205,7 @@
+ }
+ static void restore_console(void)
+ {
++    restore_arrow_keys();
+     if (saved_break >= 0) { _dos_breakck(saved_break); saved_break = -1; }
+     if (saved_stdin >= 0) { _dos_ioctrlst(0, saved_stdin); saved_stdin = -1; }
+ }
+@@ -277,6 +303,7 @@
+         _dos_ioctrlst(0, saved_stdin | 0x20); /* binary console input */
+         saved_break = _dos_breakck(-1);
+         _dos_breakck(0);
++        setup_arrow_keys();
+         atexit(restore_console);
+     }
+     /* A relative ./ swap entry is resolved beside the edited file by
+@@ -554,6 +581,13 @@
+     malloc_trim(0);
+     struct x68_redirect redirected;
+     if (x68_redirect_handles(&redirected)==FAIL) {
++        if (isatty(0)) {
++            saved_stdin=_dos_ioctrlgt(0);
++            _dos_ioctrlst(0,saved_stdin|0x20);
++            saved_break=_dos_breakck(-1); _dos_breakck(0);
++            setup_arrow_keys();
++        }
++        if (was_raw) settmode(TMODE_RAW);
+         vim_free(environment); emsg("Cannot redirect Human68k standard handles"); return -1;
+     }
+     rc=_dos_exec2(0,name,args,environment);
+@@ -567,6 +601,7 @@
+         saved_stdin=_dos_ioctrlgt(0);
+         _dos_ioctrlst(0,saved_stdin|0x20);
+         saved_break=_dos_breakck(-1); _dos_breakck(0);
++        setup_arrow_keys();
+     }
+     if (was_raw) settmode(TMODE_RAW);
+     return rc;

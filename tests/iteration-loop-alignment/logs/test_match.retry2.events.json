@@ -1,0 +1,56 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_match_in_linebreak()",
+      "Test_setmatches_pos_refcount()",
+      "Test_match()",
+      "Test_matchaddpos_using_negative_priority()",
+      "Test_matchadd_error()",
+      "Test_match_error()",
+      "Test_matchdelete_other_window()",
+      "Test_matchdelete_redraw()",
+      "Test_matchaddpos_error()",
+      "Test_matchadd_other_window()",
+      "Test_matchdelete_error()",
+      "Test_matchaddpos_range_position()",
+      "Test_matchclear_other_window()",
+      "Test_matchaddpos_out_of_range()",
+      "Test_matchaddpos_dump()",
+      "Test_match_with_incsearch()",
+      "Test_matchaddpos_otherwin()",
+      "Test_match_tab_with_linebreak()",
+      "Test_matchaddpos()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_matchaddpos_dump()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_matchaddpos_dump(): cannot make screendumps",
+    "test": "Test_matchaddpos_dump()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_matchaddpos_error()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_matchaddpos_error()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_matchaddpos_error line 8: Expected 'E290:' but got 'E28: No such highlight group name: Error': call matchaddpos('Error', [{}])"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_matchaddpos_otherwin()",
+    "event": "begin"
+  }
+]

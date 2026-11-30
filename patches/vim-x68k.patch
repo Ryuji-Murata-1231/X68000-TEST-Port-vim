@@ -1,0 +1,1095 @@
+--- a/src/ui.c
++++ b/src/ui.c
+@@ -427,6 +427,8 @@
+ 
+ 	// Wait for a character to be typed or another event, such as the winch
+ 	// signal or an event on the monitored file descriptors.
++	if (wtime >= 0 && wait_time < 0)
++	    wait_time = 0;
+ 	did_call_wait_func = TRUE;
+ 	if (wait_func(wait_time, &interrupted, FALSE))
+ 	{
+--- a/src/vim9script.c
++++ b/src/vim9script.c
+@@ -464,7 +464,7 @@
+ 	res = handle_import_fname(from_name, is_autoload, &sid);
+ 	vim_free(from_name);
+     }
+-    else if (mch_isFullName(tv.vval.v_string))
++    else if (mch_isFullName(tv.vval.v_string) || vim_ispathsep(*tv.vval.v_string))
+     {
+ 	// Absolute path: "/tmp/name.vim"
+ 	res = handle_import_fname(tv.vval.v_string, is_autoload, &sid);
+--- a/src/search.c
++++ b/src/search.c
+@@ -43,7 +43,7 @@
+ static void cmdline_search_stat(int dirc, pos_T *pos, pos_T *cursor_pos, int show_top_bot_msg, char_u *msgbuf, size_t msgbuflen, int recompute, int maxcount, long timeout);
+ static void update_search_stat(int dirc, pos_T *pos, pos_T *cursor_pos, searchstat_T *stat, int recompute, int maxcount, long timeout);
+ 
+-#define SEARCH_STAT_DEF_TIMEOUT 40L
++#define SEARCH_STAT_DEF_TIMEOUT 2000L
+ // 'W ':  2 +
+ // '[>9999/>9999]': 13 + 1 (NUL)
+ #define SEARCH_STAT_BUF_LEN 16
+--- a/src/option.c
++++ b/src/option.c
+@@ -875,7 +875,7 @@
+ 	    // the cast to long is required for Manx C, long_i is needed for
+ 	    // MSVC
+ 	    *(int *)varp = (int)(long)(long_i)options[opt_idx].def_val[dvi];
+-#ifdef UNIX
++#if defined(UNIX) && !defined(X68K)
+ 	    // 'modeline' defaults to off for root
+ 	    if (options[opt_idx].indir == PV_ML && getuid() == ROOT_UID)
+ 		*(int *)varp = FALSE;
+--- a/src/fuzzy.c
++++ b/src/fuzzy.c
+@@ -1175,6 +1175,14 @@
+ 	}
+     }
+ 
++    // setup_match_struct truncates the candidate. The full-string
++    // precheck may have matched characters beyond that boundary. Reject
++    // an impossible bounded subsequence before allocating the DP matrix.
++    int matched=0;
++    for (int h=0;h<m && matched<n;++h)
++        if (match.lower_needle[matched]==match.lower_haystack[h]) ++matched;
++    if (matched<n) return SCORE_MIN;
++
+     // ensure n * MATCH_MAX_LEN * 2 won't overflow
+     if ((size_t)n > (SIZE_MAX / sizeof(score_t)) / MATCH_MAX_LEN / 2)
+ 	return SCORE_MIN;
+--- a/src/misc1.c
++++ b/src/misc1.c
+@@ -2451,7 +2451,7 @@
+     }
+ 
+     // Add the redirection stuff
+-    command = make_filter_cmd(cmd, infile, tempname);
++    command = vim_strsave(cmd);
+     if (command == NULL)
+ 	goto done;
+ 
+@@ -2460,7 +2460,7 @@
+      * Don't check timestamps here.
+      */
+     ++no_check_timestamps;
+-    call_shell(command, SHELL_DOOUT | SHELL_EXPAND | flags);
++    x68_call_shell_with_io(command, infile, tempname, SHELL_DOOUT | SHELL_EXPAND | flags);
+     --no_check_timestamps;
+ 
+     vim_free(command);
+--- a/src/screen.c
++++ b/src/screen.c
+@@ -3167,6 +3167,7 @@
+     static void
+ clear_TabPageIdxs(void)
+ {
++    if (TabPageIdxs==NULL) return; // screen allocation can fail on 12 MiB
+     int		scol;
+ 
+     for (scol = 0; scol < Columns; ++scol)
+--- a/src/session.c
++++ b/src/session.c
+@@ -1024,60 +1024,22 @@
+     static char_u *
+ get_view_file(int c)
+ {
+-    int		len = 0;
+-    char_u	*p, *s;
+     char_u	*retval;
+-    char_u	*sname;
+ 
+     if (curbuf->b_ffname == NULL)
+     {
+ 	emsg(_(e_no_file_name));
+ 	return NULL;
+     }
+-    sname = home_replace_save(NULL, curbuf->b_ffname);
+-    if (sname == NULL)
+-	return NULL;
+-
+-    // We want a file name without separators, because we're not going to make
+-    // a directory.
+-    // "normal" path separator	-> "=+"
+-    // "="			-> "=="
+-    // ":" path separator	-> "=-"
+-    for (p = sname; *p; ++p)
+-	if (*p == '=' || vim_ispathsep(*p))
+-	    ++len;
+-    retval = alloc(STRLEN(sname) + len + STRLEN(p_vdir) + 9);
+-    if (retval != NULL)
+-    {
+-	STRCPY(retval, p_vdir);
+-	add_pathsep(retval);
+-	s = retval + STRLEN(retval);
+-	for (p = sname; *p; ++p)
+-	{
+-	    if (*p == '=')
+-	    {
+-		*s++ = '=';
+-		*s++ = '=';
+-	    }
+-	    else if (vim_ispathsep(*p))
+-	    {
+-		*s++ = '=';
+-# if defined(BACKSLASH_IN_FILENAME) || defined(AMIGA) || defined(VMS)
+-		if (*p == ':')
+-		    *s++ = '-';
+-		else
+-# endif
+-		    *s++ = '+';
+-	    }
+-	    else
+-		*s++ = *p;
+-	}
+-	*s++ = '=';
+-	*s++ = c;
+-	STRCPY(s, ".vim");
+-    }
+-
+-    vim_free(sname);
++    char_u *compact=x68_path_hash_name(curbuf->b_ffname);
++    if (compact==NULL) return NULL;
++    retval=alloc(STRLEN(p_vdir)+24);
++    if (retval!=NULL) {
++        STRCPY(retval,p_vdir);
++        add_pathsep(retval);
++        vim_snprintf((char *)retval+STRLEN(retval),23,"%s%c.vim",compact,c ? c : 'd');
++    }
++    vim_free(compact);
+     return retval;
+ }
+ 
+--- a/src/vim9cmds.c
++++ b/src/vim9cmds.c
+@@ -386,7 +386,12 @@
+ 	isn_T	    *isn;
+ 
+ 	isn = ((isn_T *)instr->ga_data) + cur->el_end_label;
+-	isn->isn_arg.jump.jump_where = jump_where;
++	if (isn->isn_type == ISN_WHILE)
++            isn->isn_arg.whileloop.while_end = jump_where;
++        else if (isn->isn_type == ISN_FOR)
++            isn->isn_arg.forloop.for_end = jump_where;
++        else
++            isn->isn_arg.jump.jump_where = jump_where;
+ 	*el = cur->el_next;
+ 	vim_free(cur);
+     }
+--- a/src/syntax.c
++++ b/src/syntax.c
+@@ -5685,7 +5685,7 @@
+     // Make 'cpoptions' empty, to avoid the 'l' flag
+     cpo_save = p_cpo;
+     p_cpo = empty_option;
+-    ci->sp_prog = vim_regcomp(ci->sp_pattern, RE_MAGIC);
++    ci->sp_prog = vim_regcomp(ci->sp_pattern, RE_MAGIC | RE_X68_FILE);
+     p_cpo = cpo_save;
+ 
+     if (ci->sp_prog == NULL)
+@@ -5874,7 +5874,7 @@
+ 		cpo_save = p_cpo;
+ 		p_cpo = empty_option;
+ 		curwin->w_s->b_syn_linecont_prog =
+-		       vim_regcomp(curwin->w_s->b_syn_linecont_pat, RE_MAGIC);
++		       vim_regcomp(curwin->w_s->b_syn_linecont_pat, RE_MAGIC | RE_X68_FILE);
+ 		p_cpo = cpo_save;
+ #ifdef FEAT_PROFILE
+ 		syn_clear_time(&curwin->w_s->b_syn_linecont_time);
+@@ -6031,7 +6031,7 @@
+ 		     */
+ 		    *name = '^';
+ 		    STRCAT(name, "$");
+-		    regmatch.regprog = vim_regcomp(name, RE_MAGIC);
++		    regmatch.regprog = vim_regcomp(name, RE_MAGIC | RE_X68_FILE);
+ 		    if (regmatch.regprog == NULL)
+ 		    {
+ 			failed = TRUE;
+--- a/src/autocmd.c
++++ b/src/autocmd.c
+@@ -1438,7 +1438,7 @@
+ 		    reg_pat = file_pat_to_reg_pat(pat, endpat,
+ 							 &ap->allow_dirs, TRUE);
+ 		    if (reg_pat != NULL)
+-			ap->reg_prog = vim_regcomp(reg_pat, RE_MAGIC);
++			ap->reg_prog = vim_regcomp(reg_pat, RE_MAGIC | RE_X68_FILE);
+ 		    vim_free(reg_pat);
+ 		    if (reg_pat == NULL || ap->reg_prog == NULL)
+ 		    {
+--- a/src/ex_docmd.c
++++ b/src/ex_docmd.c
+@@ -8462,7 +8462,7 @@
+     char_u	*new_dir;
+ 
+     new_dir = eap->arg;
+-#if !defined(UNIX) && !defined(VMS)
++#if (!defined(UNIX) && !defined(VMS)) || defined(X68K)
+     // for non-UNIX ":cd" means: print current directory unless 'cdhome' is set
+     if (*new_dir == NUL && !p_cdh)
+     {
+--- a/src/locale.c
++++ b/src/locale.c
+@@ -420,7 +420,9 @@
+ 
+     // Find all available locales by running command "locale -a".  If this
+     // doesn't work we won't have completion.
+-# ifndef MSWIN
++# ifdef X68K
++    locale_list=vim_strsave((char_u *)"C\nPOSIX\n");
++# elif !defined(MSWIN)
+     locale_list = get_cmd_output((char_u *)"locale -a",
+ 						    NULL, SHELL_SILENT, NULL);
+ # else
+--- a/src/strings.c
++++ b/src/strings.c
+@@ -156,7 +156,7 @@
+     int		fish_like;
+     char_u	*shname;
+     int		powershell;
+-#ifdef MSWIN
++#if defined(MSWIN) || defined(X68K)
+     int		double_quotes;
+ #endif
+ 
+@@ -173,17 +173,17 @@
+     // PowerShell uses its own version for quoting single quotes
+     shname = gettail(p_sh);
+     powershell = strstr((char *)shname, "pwsh") != NULL;
+-#ifdef MSWIN
++#if defined(MSWIN) || defined(X68K)
+     powershell = powershell || strstr((char *)shname, "powershell") != NULL;
+     // PowerShell only accepts single quotes so override shellslash.
+-    double_quotes = !powershell && !p_ssl;
++    double_quotes = !powershell;
+ #endif
+ 
+     // First count the number of extra bytes required.
+     length = (unsigned)STRLEN(string) + 3;  // two quotes and a trailing NUL
+     for (p = string; *p != NUL; MB_PTR_ADV(p))
+     {
+-#ifdef MSWIN
++#if defined(MSWIN) || defined(X68K)
+ 	if (double_quotes)
+ 	{
+ 	    if (*p == '"')
+@@ -221,7 +221,7 @@
+ 	d = escaped_string;
+ 
+ 	// add opening quote
+-#ifdef MSWIN
++#if defined(MSWIN) || defined(X68K)
+ 	if (double_quotes)
+ 	    *d++ = '"';
+ 	else
+@@ -230,7 +230,7 @@
+ 
+ 	for (p = string; *p != NUL; )
+ 	{
+-#ifdef MSWIN
++#if defined(MSWIN) || defined(X68K)
+ 	    if (double_quotes)
+ 	    {
+ 		if (*p == '"')
+@@ -288,7 +288,7 @@
+ 	}
+ 
+ 	// add terminating quote and finish with a NUL
+-#ifdef MSWIN
++#if defined(MSWIN) || defined(X68K)
+ 	if (double_quotes)
+ 	    *d++ = '"';
+ 	else
+@@ -626,6 +626,18 @@
+     int		b;
+ 
+     p = string;
++    // CP932 ASCII searches dominate syntax scanning. Inline the DBCS table
++    // instead of calling mb_ptr2len for each byte; never inspect a trail byte.
++    if (enc_dbcs && c > 0 && c <= 255)
++    {
++        while ((b = *p) != NUL)
++        {
++            if (b == c) return p;
++            if (b < 0x80) ++p;
++            else p += MB_BYTE2LEN(b) == 2 && p[1] != NUL ? 2 : 1;
++        }
++        return NULL;
++    }
+     if (enc_utf8 && c > 0 && c < 0x80)
+ 	return vim_strbyte(string, c);
+     if (enc_utf8 && c >= 0x80)
+--- a/src/ex_cmds.c
++++ b/src/ex_cmds.c
+@@ -1400,7 +1400,7 @@
+ 	msg_putchar('\n');
+ 
+     // Create the shell command in allocated memory.
+-    cmd_buf = make_filter_cmd(cmd, itmp, otmp);
++    cmd_buf = vim_strsave(cmd);
+     if (cmd_buf == NULL)
+ 	goto filterend;
+ 
+@@ -1437,7 +1437,7 @@
+      * like ":r !cat" hangs.
+      * Pass on the SHELL_DOOUT flag when the output is being redirected.
+      */
+-    if (call_shell(cmd_buf, SHELL_FILTER | SHELL_COOKED | shell_flags))
++    if (x68_call_shell_with_io(cmd_buf, itmp, otmp, SHELL_FILTER | SHELL_COOKED | shell_flags))
+     {
+ 	redraw_later_clear();
+ 	wait_return(FALSE);
+@@ -1772,7 +1772,7 @@
+     apply_autocmds(EVENT_SHELLCMDPOST, NULL, NULL, FALSE, curbuf);
+ }
+ 
+-#if !defined(UNIX)
++#if !defined(UNIX) || defined(X68K)
+     static char_u *
+ find_pipe(char_u *cmd)
+ {
+@@ -1806,7 +1806,7 @@
+     char_u	*buf;
+     long_u	len;
+     int		is_powershell = FALSE;
+-#ifdef UNIX
++#if defined(UNIX) && !defined(X68K) && !defined(X68K)
+     int		is_fish_shell;
+ #endif
+ 
+@@ -1814,7 +1814,7 @@
+     if (shell_name == NULL)
+ 	return NULL;
+ 
+-#if defined(UNIX)
++#if defined(UNIX) && !defined(X68K)
+     // Account for fish's different syntax for subshells
+     is_fish_shell = fnamecmp(shell_name, "fish") == 0;
+     if (is_fish_shell)
+@@ -1860,7 +1860,7 @@
+     }
+     else
+     {
+-#if defined(UNIX)
++#if defined(UNIX) && !defined(X68K)
+ 	// Put braces around the command (for concatenated commands) when
+ 	// redirecting input and/or output.
+ 	if (itmp != NULL || otmp != NULL)
+@@ -1924,8 +1924,13 @@
+ 	}
+ #endif
+     }
+-    if (otmp != NULL)
+-	append_redir(buf, (int)len, p_srr, otmp);
++    if (otmp != NULL) {
++        char_u *tail=buf+STRLEN(buf);
++        append_redir(buf, (int)len, p_srr, otmp);
++        // COMMAND.X echo treats a space before '>' as literal output.
++        if (tail[0]==' ' && tail[1]=='>')
++            mch_memmove(tail,tail+1,STRLEN(tail));
++    }
+ 
+     return buf;
+ }
+--- a/src/regexp.c
++++ b/src/regexp.c
+@@ -1883,7 +1883,13 @@
+ 	else
+ 	    return vim_strchr(s, c);
+ 
+-    if (has_mbyte)
++    if (enc_dbcs)
++    {
++        for (p=s; *p != NUL; p += MB_BYTE2LEN(*p) == 2 && p[1] != NUL ? 2 : 1)
++            if (*p == c || *p == cc)
++                return p;
++    }
++    else if (has_mbyte)
+     {
+ 	for (p = s; *p != NUL; p += (*mb_ptr2len)(p))
+ 	{
+@@ -3102,6 +3108,9 @@
+     bt_regengine.expr = expr;
+     nfa_regengine.expr = expr;
+ #endif
++    if (regexp_engine == AUTOMATIC_ENGINE && (enc_dbcs || (re_flags & RE_X68_FILE)))
++        regexp_engine = BACKTRACKING_ENGINE;
++
+     // reg_iswordc() uses rex.reg_buf
+     rex.reg_buf = curbuf;
+ 
+@@ -3231,6 +3240,7 @@
+ {
+     int		result;
+     regexec_T	rex_save;
++    int x68_charged;
+     int		rex_in_use_save = rex_in_use;
+ 
+     // Cannot use the same prog recursively, it contains state.
+@@ -3239,6 +3249,7 @@
+ 	emsg(_(e_cannot_use_pattern_recursively));
+ 	return FALSE;
+     }
++    x68_charged = x68_regexp_enter(timeout_flag);
+     rmp->regprog->re_in_use = TRUE;
+ 
+     if (rex_in_use)
+@@ -3294,6 +3305,7 @@
+     if (rex_in_use)
+ 	rex = rex_save;
+ 
++    x68_regexp_leave(x68_charged);
+     return result > 0;
+ }
+ 
+@@ -3361,6 +3373,7 @@
+ {
+     int		result;
+     regexec_T	rex_save;
++    int x68_charged;
+     int		rex_in_use_save = rex_in_use;
+ 
+     // Cannot use the same prog recursively, it contains state.
+@@ -3369,6 +3382,7 @@
+ 	emsg(_(e_cannot_use_pattern_recursively));
+ 	return FALSE;
+     }
++    x68_charged = x68_regexp_enter(timeout_flag);
+     rmp->regprog->re_in_use = TRUE;
+ 
+     if (rex_in_use)
+@@ -3429,5 +3443,6 @@
+     if (rex_in_use)
+ 	rex = rex_save;
+ 
++    x68_regexp_leave(x68_charged);
+     return result <= 0 ? 0 : result;
+ }
+--- a/src/regexp_bt.c
++++ b/src/regexp_bt.c
+@@ -2671,7 +2671,7 @@
+ 
+ 	// When the r.e. starts with BOW, it is faster to look for a regmust
+ 	// first. Used a lot for "#" and "*" commands. (Added by mool).
+-	if ((flags & SPSTART || OP(scan) == BOW || OP(scan) == EOW)
++	if (((re_flags & RE_X68_FILE) || flags & SPSTART || OP(scan) == BOW || OP(scan) == EOW)
+ 							  && !(flags & HASNL))
+ 	{
+ 	    size_t  scanlen;
+@@ -3281,7 +3281,7 @@
+     static int
+ bt_did_time_out(int *timed_out)
+ {
+-    if (*timeout_flag)
++    if (x68_timeout_expired(timeout_flag))
+     {
+ 	if (timed_out != NULL)
+ 	{
+--- a/src/regexp_nfa.c
++++ b/src/regexp_nfa.c
+@@ -306,6 +306,7 @@
+     // Some items blow up in size, such as [A-z].  Add more space for that.
+     // When it is still not enough realloc_post_list() will be used.
+     nstate_max += 1000;
++    if (nstate_max > 65536) nstate_max=65536; // grow only as parsing actually needs space
+ 
+     // Size for postfix representation of expr.
+     postfix_size = sizeof(int) * nstate_max;
+@@ -538,6 +539,8 @@
+     // For weird patterns the number of states can be very high. Increasing by
+     // 50% seems a reasonable compromise between memory use and speed.
+     new_max = nstate_max * 3 / 2;
++    if ((nfa_re_flags & RE_AUTO) && (size_t)new_max * sizeof(int) > 1024*1024)
++        return FAIL; // compact backtracking fallback, before allocation failure
+     new_start = ALLOC_MULT(int, new_max);
+     if (new_start == NULL)
+ 	return FAIL;
+@@ -4262,7 +4265,7 @@
+     static int
+ nfa_did_time_out(void)
+ {
+-    if (*timeout_flag)
++    if (x68_timeout_expired(timeout_flag))
+     {
+ 	if (nfa_timed_out != NULL)
+ 	{
+@@ -7588,6 +7591,8 @@
+ 
+     // allocate the regprog with space for the compiled regexp
+     prog_size = offsetof(nfa_regprog_T, state) + sizeof(nfa_state_T) * nstate;
++    if ((re_flags & RE_AUTO) && prog_size > 1024*1024)
++        goto fail; // retain the compact BT fallback before a huge NFA allocation
+     prog = alloc(prog_size);
+     if (prog == NULL)
+ 	goto fail;
+--- a/src/evalfunc.c
++++ b/src/evalfunc.c
+@@ -7859,7 +7859,7 @@
+ #endif
+ 		},
+ 	{"unix",
+-#ifdef UNIX
++#if defined(UNIX) && !defined(X68K)
+ 		1
+ #else
+ 		0
+@@ -8156,7 +8156,7 @@
+ 		},
+ 	{"footer", 0},
+ 	{"fork",
+-#if !defined(USE_SYSTEM) && defined(UNIX)
++#if !defined(USE_SYSTEM) && defined(UNIX) && !defined(X68K)
+ 		1
+ #else
+ 		0
+@@ -8242,7 +8242,14 @@
+ 		0
+ #endif
+ 		},
+-	{"iconv",
++	{"human68k",
++#ifdef X68K
++        1
++#else
++        0
++#endif
++        },
++        {"iconv",
+ #if defined(HAVE_ICONV_H) && defined(USE_ICONV)
+ 		1
+ #else
+@@ -11318,6 +11325,13 @@
+ 	*x = vim_time();
+ #endif
+ 	*x ^= mch_get_pid();
++#ifdef X68K
++        // IOCS has 10 ms resolution. Distinguish repeated no-argument seeds
++        // within one tick; this is the existing non-cryptographic fallback.
++        static UINT32_T seed_sequence;
++        *x ^= x68_seed_ticks();
++        *x ^= ++seed_sequence * 0x9e3779b9U;
++#endif
+     }
+ }
+ 
+--- a/src/vim.h
++++ b/src/vim.h
+@@ -266,6 +266,9 @@
+ #if (defined(UNIX) || defined(VMS)) \
+ 	&& (!defined(MACOS_X) || defined(HAVE_CONFIG_H))
+ # include "os_unix.h"	    // bring lots of system header files
++# ifdef X68K
++#  include "os_x68k.h"
++# endif
+ #elif !defined(PROTO)
+   // For all non-Unix systems: use old-fashioned signal().
+ # define mch_signal(signum, sighandler) signal(signum, sighandler)
+@@ -1759,7 +1762,7 @@
+  * Cygwin doesn't have a global way of making open() use binary I/O.
+  * Use O_BINARY for all open() calls.
+  */
+-#ifdef __CYGWIN__
++#if defined(__CYGWIN__) || defined(X68K)
+ # define O_EXTRA    O_BINARY
+ #else
+ # define O_EXTRA    0
+@@ -2581,8 +2584,8 @@
+ // This must come after including proto.h.
+ // For VMS this is defined in macros.h.
+ #if !defined(MSWIN) && !defined(VMS) && !defined(PROTO)
+-# define mch_open(n, m, p)	open((n), (m), (p))
+-# define mch_fopen(n, p)	fopen((n), (p))
++# define mch_open(n, m, p) open((n), (m)|O_BINARY, (p))
++# define mch_fopen(n, p) x68_fopen((n), (p))
+ #endif
+ 
+ #include "globals.h"	    // global variables and messages
+--- a/src/term.c
++++ b/src/term.c
+@@ -285,6 +285,20 @@
+ /*
+  * Standard ANSI terminal, default for Unix.
+  */
++static tcap_entry_T builtin_x68k[] = {
++    {(int)KS_CE, "\033[K"}, {(int)KS_CL, "\033[H\033[2J"},
++    {(int)KS_CM, "\033[%i%d;%dH"}, {(int)KS_ME, "\033[0m"},
++    {(int)KS_MR, "\033[7m"}, {(int)KS_MD, "\033[1m"},
++    {(int)KS_MS, "y"}, {(int)KS_LE, "\b"},
++    {(int)KS_CCO, "8"}, {(int)KS_CAF, "\033[3%dm"},
++    {(int)KS_CAB, "\033[4%dm"}, {(int)KS_OP, "\033[0m"},
++    /* Human68k: >5h hides, >5l shows (opposite of DEC ?25h/l). */
++    {(int)KS_VI, "\033[>5h"}, {(int)KS_VE, "\033[>5l"},
++    {K_UP, "\033[A"}, {K_DOWN, "\033[B"},
++    {K_RIGHT, "\033[C"}, {K_LEFT, "\033[D"},
++    {K_BS, "\010"}, {K_DEL, "\177"}, {K_S_TAB, "\033[Z"},
++    {(int)KS_NAME, NULL}
++};
+ static tcap_entry_T builtin_ansi[] = {
+     {(int)KS_CE,	"\033[K"},
+     {(int)KS_AL,	"\033[L"},
+@@ -1433,6 +1447,9 @@
+ } builtin_tcap_T;
+ 
+ builtin_tcap_T builtin_terminals[] = {
++#ifdef X68K
++    {"x68k", builtin_x68k},
++#endif
+     // Unix and Generic
+     {"ansi",	    builtin_ansi},
+     {"vt320",	    builtin_vt320},
+@@ -1495,7 +1512,11 @@
+ #endif
+ 
+ #if defined(UNIX)
+-# define DEFAULT_TERM	(char_u *)"ansi"
++# ifdef X68K
++#  define DEFAULT_TERM (char_u *)"x68k"
++# else
++#  define DEFAULT_TERM (char_u *)"ansi"
++# endif
+ #endif
+ 
+ #ifdef VMS
+--- a/src/cmdexpand.c
++++ b/src/cmdexpand.c
+@@ -4117,7 +4117,7 @@
+     else
+     {
+ 	// For an absolute name we don't use $PATH.
+-	if (!mch_isFullName(pat))
++	if (!mch_isFullName(pat) && !vim_ispathsep(*pat))
+ 	    path = vim_getenv((char_u *)"PATH", &mustfree);
+ 	if (path == NULL)
+ 	    path = (char_u *)"";
+@@ -4149,7 +4149,7 @@
+ 	}
+ 	else
+ 	{
+-#if defined(MSWIN)
++#if defined(MSWIN) || defined(X68K)
+ 	    e = vim_strchr(s, ';');
+ #else
+ 	    e = vim_strchr(s, ':');
+@@ -4519,7 +4519,7 @@
+ 
+     filelen = STRLEN(file);
+ 
+-#if defined(MSWIN)
++#if defined(MSWIN) || defined(X68K)
+     // Using the platform's path separator (\) makes vim incorrectly
+     // treat it as an escape character, use '/' instead.
+ # define TMP_PATHSEPSTR "/"
+--- a/src/mbyte.c
++++ b/src/mbyte.c
+@@ -662,7 +662,11 @@
+ 	    n = 1;
+ 	else
+ 	{
+-#if defined(MSWIN) || defined(WIN32UNIX)
++#if defined(X68K)
++            n = enc_dbcs == DBCS_JPN
++                ? (((i >= 0x81 && i <= 0x9f) || (i >= 0xe0 && i <= 0xfc)) ? 2 : 1)
++                : ((i & 0x80) ? 2 : 1);
++#elif defined(MSWIN) || defined(WIN32UNIX)
+ 	    // enc_dbcs is set by setting 'fileencoding'.  It becomes a Windows
+ 	    // CodePage identifier, which we can pass directly in to Windows
+ 	    // API
+@@ -4895,6 +4899,9 @@
+     char_u *
+ enc_locale(void)
+ {
++#ifdef X68K
++    return enc_canonize((char_u *)"cp932");
++#endif
+ #ifdef MSWIN
+     char	buf[50];
+     long	acp = GetACP();
+--- a/src/fileio.c
++++ b/src/fileio.c
+@@ -3778,6 +3778,15 @@
+     int		fnamelen, extlen;
+ 
+     extlen = (int)STRLEN(ext);
++    if (shortname && fname!=NULL) {
++        char_u *tail=gettail(fname);
++        if (tail[0]=='h' && STRLEN(tail)==17) {
++            int i;
++            for (i=1;i<17;++i)
++                if (!((tail[i]>='0' && tail[i]<='9') || (tail[i]>='a' && tail[i]<='f'))) break;
++            if (i==17) shortname=FALSE; // generated native 18+3-safe name
++        }
++    }
+ 
+     /*
+      * If there is no file name we must get the name of the current directory
+@@ -3879,7 +3888,7 @@
+ 	 * If the extension doesn't start with '.', and there already is an
+ 	 * extension, it may need to be truncated
+ 	 */
+-	else if ((int)(ptrlen - (e - retval)) + extlen > 4)
++	else if ((int)(ptrlen - (e - ptr)) + extlen > 4)
+ 	    s = e + 4 - extlen;
+     }
+ #ifdef MSWIN
+@@ -3971,6 +3980,16 @@
+     int
+ vim_rename(char_u *from, char_u *to)
+ {
++#ifdef X68K
++    // Human68k has no inode IDs. Resolve ./ spelling before deleting a
++    // destination that may be the source itself; preserve case-only rename.
++    char_u *full_from=FullName_save(from,FALSE);
++    char_u *full_to=FullName_save(to,FALSE);
++    int same=full_from && full_to && fnamecmp(full_from,full_to)==0
++        && STRCMP(gettail(from),gettail(to))==0;
++    vim_free(full_from); vim_free(full_to);
++    if (same) return 0;
++#endif
+     int		n;
+     int		ret;
+ #ifdef AMIGA
+@@ -3998,7 +4017,7 @@
+     if (mch_stat((char *)from, &st) < 0)
+ 	return -1;
+ 
+-#ifdef UNIX
++#if defined(UNIX) && !defined(X68K)
+     {
+ 	stat_T	st_to;
+ 
+--- a/src/bufwrite.c
++++ b/src/bufwrite.c
+@@ -1407,8 +1407,7 @@
+ 			// E.g. silly link, or file name-length reached.
+ 			// If we don't check here, we either ruin the file
+ 			// when copying or erase it after writing. jw.
+-			if (st_new.st_dev == st_old.st_dev
+-					    && st_new.st_ino == st_old.st_ino)
++			if (fnamecmp(backup, fname) == 0)
+ 			{
+ 			    VIM_CLEAR(backup);	// no backup file to delete
+ 			    // may try again with 'shortname' set
+--- a/src/buffer.c
++++ b/src/buffer.c
+@@ -3921,7 +3921,7 @@
+     buf_T	*buf,
+     stat_T	*stp)
+ {
+-    return (buf->b_dev_valid
++    return (FALSE /* Human68k has no inode identity */ && buf->b_dev_valid
+ 	    && stp->st_dev == buf->b_dev
+ 	    && stp->st_ino == buf->b_ino);
+ }
+--- a/src/filepath.c
++++ b/src/filepath.c
+@@ -1470,7 +1470,8 @@
+     if (in_vim9script() && check_for_string_arg(argvars, 0) == FAIL)
+ 	return;
+ 
+-    rettv->vval.v_number = mch_isFullName(tv_get_string_strict(&argvars[0]));
++    char_u *path=tv_get_string_strict(&argvars[0]);
++    rettv->vval.v_number = path && (vim_ispathsep(*path) || mch_isFullName(path));
+ }
+ 
+ /*
+@@ -2320,6 +2321,7 @@
+ 
+     rettv->v_type = VAR_STRING;
+     rettv->vval.v_string = vim_tempname(x, FALSE);
++    if (rettv->vval.v_string) slash_adjust(rettv->vval.v_string);
+ 
+     // Advance 'x' to use A-Z and 0-9, so that there are at least 34 different
+     // names.  Skip 'I' and 'O', they are used for shell redirection.
+@@ -2920,7 +2922,9 @@
+     }
+     if (r1 != 0 || r2 != 0)
+ 	return FPC_DIFFX;
+-    if (st1.st_dev == st2.st_dev && st1.st_ino == st2.st_ino)
++    if (vim_FullName(exp1, full1, MAXPATHL, FALSE) == OK
++        && vim_FullName(s2, full2, MAXPATHL, FALSE) == OK
++        && fnamecmp(full1, full2) == 0)
+ 	return FPC_SAME;
+     return FPC_DIFF;
+ #else
+@@ -3029,7 +3033,7 @@
+ {
+     char_u  *retval;
+ 
+-#if defined(MSWIN)
++#if defined(MSWIN) || defined(X68K)
+     // may skip "c:"
+     if (SAFE_isalpha(path[0]) && path[1] == ':')
+ 	retval = path + 2;
+@@ -3059,7 +3063,7 @@
+     int
+ vim_ispathsep(int c)
+ {
+-#ifdef UNIX
++#if defined(UNIX) && !defined(X68K)
+     return (c == '/');	    // UNIX has ':' inside file names
+ #else
+ # ifdef BACKSLASH_IN_FILENAME
+@@ -4173,7 +4177,7 @@
+ 		p = expand_env_save_opt(p, TRUE, (char_u *)PATH_ESC_WILDCARDS);
+ 		if (p == NULL)
+ 		    p = pat[i];
+-#ifdef UNIX
++#if defined(UNIX) && !defined(X68K)
+ 		/*
+ 		 * On Unix, if expand_env() can't expand an environment
+ 		 * variable, use the shell to do that.  Discard previously
+--- a/src/findfile.c
++++ b/src/findfile.c
+@@ -101,7 +101,7 @@
+ 
+     // for unix use inode etc for comparison (needed because of links), else
+     // use filename.
+-#ifdef UNIX
++#if defined(UNIX) && !defined(X68K)
+     int			ffv_dev_valid;	// ffv_dev and ffv_ino were set
+     dev_t		ffv_dev;	// device number
+     ino_t		ffv_ino;	// inode number
+@@ -1454,7 +1454,7 @@
+     size_t		wc_pathlen)
+ {
+     ff_visited_T	*vp;
+-#ifdef UNIX
++#if defined(UNIX) && !defined(X68K)
+     stat_T		st;
+     int			url = FALSE;
+ #endif
+@@ -1465,7 +1465,7 @@
+     {
+ 	vim_strncpy(ff_expand_buffer.string, fname, fnamelen);
+ 	ff_expand_buffer.length = fnamelen;
+-#ifdef UNIX
++#if defined(UNIX) && !defined(X68K)
+ 	url = TRUE;
+ #endif
+     }
+@@ -1473,7 +1473,7 @@
+     {
+ 	ff_expand_buffer.string[0] = NUL;
+ 	ff_expand_buffer.length = 0;
+-#ifdef UNIX
++#if defined(UNIX) && !defined(X68K)
+ 	if (mch_stat((char *)fname, &st) < 0)
+ 	    return FAIL;
+ #else
+@@ -1487,7 +1487,7 @@
+     for (vp = *visited_list; vp != NULL; vp = vp->ffv_next)
+     {
+ 	if (
+-#ifdef UNIX
++#if defined(UNIX) && !defined(X68K)
+ 		!url ? (vp->ffv_dev_valid && vp->ffv_dev == st.st_dev
+ 						  && vp->ffv_ino == st.st_ino)
+ 		     :
+@@ -1510,7 +1510,7 @@
+     if (vp == NULL)
+ 	return OK;
+ 
+-#ifdef UNIX
++#if defined(UNIX) && !defined(X68K)
+     if (!url)
+     {
+ 	vp->ffv_dev_valid = TRUE;
+@@ -1523,7 +1523,7 @@
+ 	vp->ffv_dev_valid = FALSE;
+ #endif
+ 	STRCPY(vp->ffv_fname, ff_expand_buffer.string);
+-#ifdef UNIX
++#if defined(UNIX) && !defined(X68K)
+     }
+ #endif
+     if (wc_path != NULL)
+@@ -2323,7 +2323,7 @@
+     int
+ vim_ispathlistsep(int c)
+ {
+-#ifdef UNIX
++#if defined(UNIX) && !defined(X68K)
+     return (c == ':');
+ #else
+     return (c == ';');	// might not be right for every system...
+@@ -2781,7 +2781,7 @@
+     }
+     start = p;	    // remember start after "c:/" or "/" or "///"
+     p_end = p + STRLEN(p);
+-# ifdef UNIX
++# if defined(UNIX) && !defined(X68K)
+     // Posix says that "//path" is unchanged but "///path" is "/path".
+     if (start > filename + 2)
+     {
+@@ -2860,7 +2860,7 @@
+ 		    // link that refers to a non-existent file.
+ 		    saved_char = p[-1];
+ 		    p[-1] = NUL;
+-# ifdef UNIX
++# if defined(UNIX) && !defined(X68K)
+ 		    if (mch_lstat((char *)filename, &st) < 0)
+ # else
+ 			if (mch_stat((char *)filename, &st) < 0)
+@@ -2892,7 +2892,7 @@
+ 			else
+ 			    stripping_disabled = TRUE;
+ 			*tail = saved_char;
+-# ifdef UNIX
++# if defined(UNIX) && !defined(X68K)
+ 			if (do_strip)
+ 			{
+ 			    stat_T	new_st;
+--- a/src/memline.c
++++ b/src/memline.c
+@@ -2225,10 +2225,11 @@
+     if (fixed_fname.string == NULL)
+ 	return NULL;
+ 
+-    for (p = fixed_fname.string; *p != NUL; MB_PTR_ADV(p))
+-	if (vim_ispathsep(*p))
+-	    *p = '%';
+-    fixed_fname.length = (size_t)(p - fixed_fname.string);
++    char_u *compact=x68_path_hash_name(fixed_fname.string);
++    vim_free(fixed_fname.string);
++    if (compact==NULL) return NULL;
++    fixed_fname.string=compact;
++    fixed_fname.length=STRLEN(compact);
+ 
+     // remove one trailing slash
+     p = &dir_end[-1];
+@@ -4779,7 +4780,7 @@
+     char_u	*dir_name)
+ {
+     char_u	*r, *s;
+-    char_u	*fname_res = fname;
++    char_u	*fname_res = fname != NULL && path_with_url(fname) ? gettail(fname) : fname;
+ #ifdef HAVE_READLINK
+     char_u	fname_buf[MAXPATHL];
+ 
+@@ -4884,13 +4885,13 @@
+ 		TRUE, &retval);
+     }
+ 
+-#ifdef MSWIN
++#if defined(MSWIN) || defined(X68K)
+     if (retval.string != NULL)
+     {
+ 	char_u	*t;
+ 
+ 	for (t = gettail(retval.string); *t != NUL; MB_PTR_ADV(t))
+-	    if (*t == ':')
++	    if (*t == ':' || (X68K && (*t < 32 || vim_strchr((char_u *)"*?<>|",*t)!=NULL)))
+ 		*t = '%';
+     }
+ #endif
+@@ -5012,11 +5013,11 @@
+     int		r;
+     char_u	*buf_fname = buf->b_fname;
+ 
+-#if !defined(UNIX)
++#if !defined(UNIX) || defined(X68K)
+ # define CREATE_DUMMY_FILE
+     FILE	*dummyfd = NULL;
+ 
+-# ifdef MSWIN
++# if defined(MSWIN) || defined(X68K)
+     if (buf_fname != NULL && !mch_isFullName(buf_fname)
+ 				       && vim_strchr(gettail(buf_fname), ':'))
+     {
+@@ -5138,7 +5139,7 @@
+ 			     * Both files exist now. If mch_stat() returns the
+ 			     * same device and inode they are the same file.
+ 			     */
+-			    if (mch_fstat(f1, &s1) != -1
++			    if (FALSE /* no inode identities on Human68k */ && mch_fstat(f1, &s1) != -1
+ 				    && mch_fstat(f2, &s2) != -1
+ 				    && s1.st_dev == s2.st_dev
+ 				    && s1.st_ino == s2.st_ino)
+@@ -5493,7 +5494,7 @@
+ 	mch_remove(buf_fname);
+     }
+ #endif
+-#ifdef MSWIN
++#if defined(MSWIN) || defined(X68K)
+     if (buf_fname != buf->b_fname)
+ 	vim_free(buf_fname);
+ #endif
+--- a/src/viminfo.c
++++ b/src/viminfo.c
+@@ -3235,8 +3235,7 @@
+ 		    // when modname() gave the same file back.  E.g.  silly
+ 		    // link, or file name-length reached.  Try again with
+ 		    // shortname set.
+-		    if (!shortname && st_new.st_dev == st_old.st_dev
+-						&& st_new.st_ino == st_old.st_ino)
++		    if (!shortname && fnamecmp(tempname, fname) == 0)
+ 		    {
+ 			VIM_CLEAR(tempname);
+ 			shortname = TRUE;
+--- a/src/version.c
++++ b/src/version.c
+@@ -253,7 +253,7 @@
+ #endif
+ 	"-footer",
+ 	// only interesting on Unix systems
+-#if !defined(USE_SYSTEM) && defined(UNIX)
++#if !defined(USE_SYSTEM) && defined(UNIX) && !defined(X68K)
+ 	"+fork()",
+ #endif
+ #ifdef FEAT_GETTEXT
+--- a/src/optiondefs.h
++++ b/src/optiondefs.h
+@@ -1207,6 +1207,8 @@
+ # if defined(MSWIN)
+ 			    // may be changed to "grep -n" in os_win32.c
+ 			    (char_u *)"findstr /n",
++# elif defined(X68K)
++                            (char_u *)"internal",
+ # elif defined(UNIX)
+ 			    // Add an extra file name so that grep will always
+ 			    // insert a file name in the match line.
+@@ -2319,7 +2321,7 @@
+ # if defined(MSWIN)
+ 			    (char_u *)"",	// set in set_init_1()
+ # else
+-			    (char_u *)"sh",
++			    (char_u *)"command.x",
+ # endif
+ #endif // VMS
+ 				(char_u *)0L} SCTX_INIT},
+@@ -2329,7 +2331,7 @@
+ #if defined(MSWIN)
+ 			    (char_u *)"/c",
+ #else
+-			    (char_u *)"-c",
++			    (char_u *)"/c",
+ #endif
+ 				(char_u *)0L} SCTX_INIT},
+     {"shellpipe",   "sp",   P_STRING|P_VI_DEF|P_SECURE,
+@@ -2337,7 +2339,7 @@
+ 			    (char_u *)&p_sp, PV_NONE, did_set_shellpipe_redir, NULL,
+ 			    {
+ # if defined(UNIX)
+-			    (char_u *)"| tee",
++			    (char_u *)">",
+ # else
+ 			    (char_u *)">",
+ # endif
+@@ -2401,7 +2403,7 @@
+ 			    SCTX_INIT},
+     {"shortname",   "sn",   P_BOOL|P_VI_DEF,
+ 			    (char_u *)&p_sn, PV_SN, NULL, NULL,
+-			    {(char_u *)FALSE, (char_u *)0L} SCTX_INIT},
++			    {(char_u *)TRUE, (char_u *)0L} SCTX_INIT},
+     {"showbreak",   "sbr",  P_STRING|P_VI_DEF|P_RALL,
+ #ifdef FEAT_LINEBREAK
+ 			    (char_u *)&p_sbr, PV_SBR, did_set_showbreak, NULL,
+@@ -2695,7 +2697,7 @@
+ #endif
+ 			    SCTX_INIT},
+     {"termresize", "trz", P_STRING|P_VI_DEF,
+-#ifdef UNIX
++#if defined(UNIX) && !defined(X68K)
+ 			    (char_u *)&p_trz, PV_NONE, did_set_termresize, expand_set_termresize,
+ 			    {(char_u *)"", (char_u *)0}
+ #else

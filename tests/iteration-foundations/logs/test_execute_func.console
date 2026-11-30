@@ -1,0 +1,73 @@
+[0m[H[2J[>5l[31;1H[7mE303: Unable to open swap file for "test_execute_func.vim", recovery impossible[0m"test_execute_func.vim" [31;25H[KExecuting Test_execute_does_not_change_col()
+Executing Test_execute_func_with_null()
+[31;25H[unix] 228L, 6132B
+abcdxyz
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_execute_func_with_null:[0m
+line    3:
+[7mE731: Using a Dictionary as a String[0m
+line    4:
+[7mE976: Using a Blob as a String[0m
+line    5:
+[7mE729: Using a Funcref as a StringExecuting Test_execute_list()
+Executing Test_execute_not_silent()
+Executing Test_execute_string()
+X68CMD idx=600 len=12 text=[doesnotexist] endifidx=151 table=[endif] cmp=1 bytes=646f65736e6f746578697374
+X68BAD cmd=[doesnotexist] idx=600 line=15 src=Test_execute_string
+X68CMD idx=600 len=4 text=[burp] endifidx=151 table=[endif] cmp=3 bytes=62757270
+X68BAD cmd=[burp] idx=600 line=21 src=Test_execute_string
+X68BAD cmd=[.4] idx=600 line=22 src=Test_execute_string
+[0m
+abcd234
+xyz
+this
+theend
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_execute_string:[0m
+line   15:
+[7mE492: Not an editor command: doesnotexist[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_execute_string[16]..NestedRedir:[0m
+line    1:
+[7mE930: Cannot use :redir inside execute()[0m
+broken
+line    3:
+[7mE930: Cannot use :redir inside execute()[0m
+something
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_execute_string:[0m
+line   22:
+[7mE492: Not an editor command: 3.4[0m
+x
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_execute_string[24]..<SNR>9_CheckDefExecAndScriptFail[0m
+[30;96H[7mu[31;1Hre[13]..<SNR>9_CheckDefExecFailure[7]..Func:[0m
+line    2:
+[7mE1013: Argument 2: type mismatch, expected string but got float[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir0/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_execute_string[24]..<SNR>9_CheckDefExecAndScriptFai[0m
+[30;96H[7ml[31;1Hure[14]..<SNR>9_CheckScriptFailure[6]..script E:/X68_DEV/projects/vim/t/src/testdir0/XScriptFai[0m
+[30;96H[7ml[31;1Hure2:[0m
+line    2:
+[7mE1174: String required for argument 2Executing Test_win_execute()
+[0m[H[2J[1;1Hthe new window
+[1m~ [2;16H                                                                                 [3;1H~                                                                                               [4;1H~                                                                                               [5;1H~                                                                                               [6;1H~                                                                                               [7;1H~                                                                                               [8;1H~                                                                                               [9;1H~                                                                                               [10;1H~                                                                                               [11;1H~                                                                                               [12;1H~                                                                                               [13;1H~                                                                                               [14;1H~                                                                                               [0m[15;1H[7m[No Name] [+]                                                                 1,1            All[0m[17;1H[1m~                                                                                               [18;1H~                                                                                               [19;1H~                                                                                               [20;1H~                                                                                               [21;1H~                                                                                               [22;1H~                                                                                               [23;1H~                                                                                               [24;1H~                                                                                               [25;1H~                                                                                               [26;1H~                                                                                               [27;1H~                                                                                               [28;1H~                                                                                               [29;1H~                                                                                               [0m[30;1H[1m[7m[No Name]                                                                     0,0-1          All[0m[2;3H[7mthe popup win[>5h[16;1H[0m[>5l[31;1H"Xother" [New]Executing Test_win_execute_on_startup()
+X68CMD idx=600 len=21 text=[CheckRunVimInTerminal] endifidx=151 table=[endif] cmp=34 bytes=436865636b52756e56696d496e5465726d696e61
+Executing Test_win_execute_other_tab()
+Executing Test_win_execute_tabpagewinnr()
+Executing Test_win_execute_update_ruler()
+X68CMD idx=600 len=12 text=[CheckFeature quickfix] endifidx=151 table=[endif] cmp=34 bytes=436865636b4665617475726520717569636b6669
+X68CMD idx=600 len=14 text=[MissingFeature a:name] endifidx=151 table=[endif] cmp=24 bytes=4d697373696e674665617475726520613a6e616d
+
+2 buffers wiped out[0m[1;1H19[1;3H[K[2;1H20[2;3H[K[3;1H21[3;3H[K[4;1H22[4;3H[K[5;1H23[5;3H[K[6;1H24[6;3H[K[7;1H25[7;3H[K[8;1H26[8;3H[K[9;1H27[9;3H[K[10;1H28[10;3H[K[11;1H29[11;3H[K[12;1H30[12;3H[K[13;1H31[13;3H[K[14;1H32[14;3H[K[15;1H[7m[No Name] [+]                                                                 20,1            3%[0m[16;1H10[16;3H[K[17;1H11[17;3H[K[18;1H12[18;3H[K[19;1H13[19;3H[K[20;1H14[20;3H[K[21;1H15[21;3H[K[22;1H16[22;3H[K[23;1H17[23;3H[K[24;1H18[24;3H[K[25;1H19[25;3H[K[26;1H20[26;3H[K[27;1H21[27;3H[K[28;1H22[28;3H[K[29;1H23[29;3H[K[30;1H[1m[7m[No Name] [+]                                                                 20,1            2%[0m[31;1H[K[>5h[25;1H[>5l[15;79H[7m100,1[>5h[25;1H[0mExecuting Test_win_execute_visual_redraw()
+[>5l[31;86H1x1[1;1H[K[2;2H[K[2;1H[1m~[0m[3;2H[K[3;1H[1m~[0m[4;2H[K[4;1H[1m~[0m[5;2H[K[5;1H[1m~[0m[6;2H[K[6;1H[1m~[0m[7;2H[K[7;1H[1m~[0m[8;2H[K[8;1H[1m~[0m[9;2H[K[9;1H[1m~[0m[10;2H[K[10;1H[1m~[0m[11;2H[K[11;1H[1m~[0m[12;2H[K[12;1H[1m~[0m[13;2H[K[13;1H[1m~[0m[14;2H[K[14;1H[1m~[0m
+[1m[7m[No Name]                                                                     0,0-1          All[0m[16;1Ha[16;2H[K[17;1Hb[17;2H[K[18;1Hc[18;2H[K[19;2H[K[19;1H[1m~[0m[20;2H[K[20;1H[1m~[0m[21;2H[K[21;1H[1m~[0m[22;2H[K[22;1H[1m~[0m[23;2H[K[23;1H[1m~[0m[24;2H[K[24;1H[1m~[0m[25;2H[K[25;1H[1m~[0m[26;2H[K[26;1H[1m~[0m[27;2H[K[27;1H[1m~[0m[28;2H[K[28;1H[1m~[0m[29;2H[K[29;1H[1m~[0m
+[7m[No Name] [+]                                                                 3,1            All[>5h[1;1H[0m[>5l[31;86H   1x1   1x1[1;1Ha
+b
+c[15;1H[7m[No Name] [+]                                                                 3,1            All[0m[16;1H[K[17;1H[1m~
+~[0m[30;1H[1m[7m[No Name]                                                                     0,0-1          All[16;1H[>5h[0m[>5l[31;86H   "test.log" [New][31;12H[K[31;12H[New] 5L, 298B written
+Executed 11 tests
+1 FAILED:"messages" [New][31;12H[KX68QUIT cmd=[qall!] line=69 src=FinishTesting
+X68GETOUT code=0 caller=89824 exexit=1
+[31;12H[New] 20L, 835B writtenX68EXIT code=0 caller=89824 heap=401900/9257452
+[>5h[0m

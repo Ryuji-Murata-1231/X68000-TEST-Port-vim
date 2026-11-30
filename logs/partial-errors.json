@@ -1,0 +1,1798 @@
+[
+  [
+    "test_breakindent.vim",
+    "Test_linebreak_list()",
+    [
+      "Caught exception in Test_linebreak_list(): Vim(edit):E303: Unable to open swap file for \"E:/X68_DEV/projects/vim/t/runtime/doc/index.txt\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_linebreak_list, line 4"
+    ]
+  ],
+  [
+    "test_cd.vim",
+    "Test_cd_from_non_existing_dir()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cd_from_non_existing_dir line 12: command did not fail: pwd",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cd_from_non_existing_dir line 13: Expected '' but got 'E:/X68_DEV/projects/vim/t/src0/testdir/Xdeleted_dir'"
+    ]
+  ],
+  [
+    "test_cd.vim",
+    "Test_cd_no_arg()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cd_no_arg line 11: Pattern 'E:/X68_DEV/projects/vim/t/src0/testdir' does not match ''"
+    ]
+  ],
+  [
+    "test_cd.vim",
+    "Test_cd_preserve_symlinks_relative_bufname()",
+    [
+      "Caught exception in Test_cd_preserve_symlinks_relative_bufname(): Vim(edit):E303: Unable to open swap file for \"E:/X68_DEV/projects/vim/t/src0/testdir/Xcdrel/a/foo.txt\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cd_preserve_symlinks_relative_bufname, line 9"
+    ]
+  ],
+  [
+    "test_cd.vim",
+    "Test_cd_shorten_bufname_with_duplicate_slashes()",
+    [
+      "Caught exception in Test_cd_shorten_bufname_with_duplicate_slashes(): Vim(new):E303: Unable to open swap file for \"Xexistingdir//foo/bar\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cd_shorten_bufname_with_duplicate_slashes, line 3"
+    ]
+  ],
+  [
+    "test_cd.vim",
+    "Test_cd_unknown_dir()",
+    [
+      "Caught exception in Test_cd_unknown_dir(): Vim(edit):E303: Unable to open swap file for \"Xa/Xb.txt\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cd_unknown_dir, line 4"
+    ]
+  ],
+  [
+    "test_cd.vim",
+    "Test_getcwd_actual_dir()",
+    [
+      "Caught exception in Test_getcwd_actual_dir(): Vim(edit):E303: Unable to open swap file for \"file.txt\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_getcwd_actual_dir, line 7"
+    ]
+  ],
+  [
+    "test_cd.vim",
+    "Test_lcd_win_execute()",
+    [
+      "Caught exception in Test_lcd_win_execute(): Vim(edit):E303: Unable to open swap file for \"file\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_lcd_win_execute, line 7"
+    ]
+  ],
+  [
+    "test_cmdwin.vim",
+    "Test_cmdwin_freed_buffer_ptr()",
+    [
+      "Caught exception in Test_cmdwin_freed_buffer_ptr(): Vim(file):E302: Could not rename swap file @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cmdwin_freed_buffer_ptr[5]..BufEnter Autocommands for \"*\""
+    ]
+  ],
+  [
+    "test_compiler.vim",
+    "Test_compiler_commandline()",
+    [
+      "Caught exception in Test_compiler_commandline(): Vim(call):Human68k command line exceeds 255 bytes @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_compiler_commandline, line 1"
+    ]
+  ],
+  [
+    "test_compiler.vim",
+    "Test_compiler_spotbugs_makeprg()",
+    [
+      "Caught exception in Test_compiler_spotbugs_makeprg(): Vim(call):E482: Can't create file Xspotbugs/tests/𐌂1$1𐌉𐌉1.class @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_compiler_spotbugs_makeprg, line 137"
+    ]
+  ],
+  [
+    "test_compiler.vim",
+    "Test_compiler_spotbugs_properties()",
+    [
+      "Caught exception in Test_compiler_spotbugs_properties(): Vim(edit):E303: Unable to open swap file for \"Xspotbugs/src/𐌄.java\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_compiler_spotbugs_properties, line 20"
+    ]
+  ],
+  [
+    "test_compiler.vim",
+    "Test_compiler_without_arg()",
+    [
+      "Caught exception in Test_compiler_without_arg(): Vim(call):E684: List index out of range: 0 @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_compiler_without_arg, line 4"
+    ]
+  ],
+  [
+    "test_diffmode.vim",
+    "Test_diff_maintains_change_mark()",
+    [
+      "Caught exception in Test_diff_maintains_change_mark(): Vim(diffthis):E97: Cannot create diffs @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_diff_maintains_change_mark[21]..DiffMaintainsChangeMark, line 10"
+    ]
+  ],
+  [
+    "test_diffmode.vim",
+    "Test_diff_manipulations()",
+    [
+      "Caught exception in Test_diff_manipulations(): Vim(split):E97: Cannot create diffs @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_diff_manipulations, line 2"
+    ]
+  ],
+  [
+    "test_diffmode.vim",
+    "Test_diff_move_to()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_diff_move_to line 8: Expected 2 but got 1",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_diff_move_to line 10: Expected 9 but got 1",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_diff_move_to line 12: Expected 11 but got 1",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_diff_move_to line 14: Expected 9 but got 1",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_diff_move_to line 16: Expected 5 but got 1",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_diff_move_to line 18: Expected 2 but got 1"
+    ]
+  ],
+  [
+    "test_diffmode.vim",
+    "Test_diffopt_context()",
+    [
+      "Caught exception in Test_diffopt_context(): Vim(set):E97: Cannot create diffs @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_diffopt_context, line 8"
+    ]
+  ],
+  [
+    "test_diffmode.vim",
+    "Test_diffopt_icase()",
+    [
+      "Caught exception in Test_diffopt_icase(): Vim(redraw):E97: Cannot create diffs @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_diffopt_icase[2]..Common_icase_test, line 11"
+    ]
+  ],
+  [
+    "test_diffmode.vim",
+    "Test_diffopt_iwhite()",
+    [
+      "Caught exception in Test_diffopt_iwhite(): Vim(redraw):E97: Cannot create diffs @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_diffopt_iwhite[2]..Common_iwhite_test, line 13"
+    ]
+  ],
+  [
+    "test_diffmode.vim",
+    "Test_patchexpr()",
+    [
+      "Caught exception in Test_patchexpr(): Vim(split):E303: Unable to open swap file for \"E:/X68_DEV/projects/vim/t/src0/testdir/v978578/19\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_patchexpr, line 13"
+    ]
+  ],
+  [
+    "test_diffmode.vim",
+    "Test_vert_split()",
+    [
+      "Caught exception in Test_vert_split(): Vim(split):E97: Cannot create diffs @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_vert_split[2]..Common_vert_split, line 22"
+    ]
+  ],
+  [
+    "test_environ.vim",
+    "Test_environ()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_environ line 2: Expected 0 but got 1"
+    ]
+  ],
+  [
+    "test_environ.vim",
+    "Test_external_env()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_external_env line 8: Expected 'HelloWorld' but got '$FOO'"
+    ]
+  ],
+  [
+    "test_file_perm.vim",
+    "Test_file_perm()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_file_perm line 11: Expected 'rwx------' but got 'rw-rw-rw-'"
+    ]
+  ],
+  [
+    "test_find_complete.vim",
+    "Test_find_complete()",
+    [
+      "Caught exception in Test_find_complete(): Vim(find):E303: Unable to open swap file for \"./Xfind/file.txt\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_find_complete, line 42"
+    ]
+  ],
+  [
+    "test_float_func.vim",
+    "Test_sin()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_sin line 8: Expected '-0.0' but got '0.0'"
+    ]
+  ],
+  [
+    "test_float_func.vim",
+    "Test_tan()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_tan line 8: Expected '-0.0' but got '0.0'"
+    ]
+  ],
+  [
+    "test_format.vim",
+    "Test_printf_pos_float()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_printf_pos_float[118]..<SNR>9_CheckLegacyAndVim9Success[1]..<SNR>9_CheckTransLegacySuccess[1]..<SNR>9_CheckLegacySuccess[7]..Func line 23: Expected '-0.000000' but got '0.000000'",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_printf_pos_float[118]..<SNR>9_CheckLegacyAndVim9Success[1]..<SNR>9_CheckTransLegacySuccess[1]..<SNR>9_CheckLegacySuccess[7]..Func line 25: Expected '-0.0' but got '0.0'",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_printf_pos_float[118]..<SNR>9_CheckLegacyAndVim9Success[1]..<SNR>9_CheckTransLegacySuccess[1]..<SNR>9_CheckLegacySuccess[7]..Func line 27: Expected '-0.0' but got '0.0'",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_printf_pos_float[118]..<SNR>9_CheckLegacyAndVim9Success[2]..<SNR>9_CheckTransDefSuccess[1]..<SNR>9_CheckDefSuccess[7]..Func line 23: Expected '-0.000000' but got '0.000000'",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_printf_pos_float[118]..<SNR>9_CheckLegacyAndVim9Success[2]..<SNR>9_CheckTransDefSuccess[1]..<SNR>9_CheckDefSuccess[7]..Func line 25: Expected '-0.0' but got '0.0'",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_printf_pos_float[118]..<SNR>9_CheckLegacyAndVim9Success[2]..<SNR>9_CheckTransDefSuccess[1]..<SNR>9_CheckDefSuccess[7]..Func line 27: Expected '-0.0' but got '0.0'",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_printf_pos_float[118]..<SNR>9_CheckLegacyAndVim9Success[3]..<SNR>9_CheckTransVim9Success[1]..<SNR>9_CheckScriptSuccess[6]..script E:/X68_DEV/projects/vim/t/src0/testdir/XScriptSuccess303 line 24: Expected '-0.000000' but got '0.000000'",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_printf_pos_float[118]..<SNR>9_CheckLegacyAndVim9Success[3]..<SNR>9_CheckTransVim9Success[1]..<SNR>9_CheckScriptSuccess[6]..script E:/X68_DEV/projects/vim/t/src0/testdir/XScriptSuccess303 line 26: Expected '-0.0' but got '0.0'",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_printf_pos_float[118]..<SNR>9_CheckLegacyAndVim9Success[3]..<SNR>9_CheckTransVim9Success[1]..<SNR>9_CheckScriptSuccess[6]..script E:/X68_DEV/projects/vim/t/src0/testdir/XScriptSuccess303 line 28: Expected '-0.0' but got '0.0'"
+    ]
+  ],
+  [
+    "test_getcwd.vim",
+    "Test_GetCwd_lcd_shellslash()",
+    [
+      "Caught exception in Test_GetCwd_lcd_shellslash(): Vim(lcd):E344: Can't find directory \"/\" in cdpath @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_GetCwd_lcd_shellslash, line 3"
+    ]
+  ],
+  [
+    "test_indent.vim",
+    "Test_indent_overflow_count()",
+    [
+      "Caught exception in Test_indent_overflow_count(): Vim(normal):E342: Out of memory!  (allocating 268435466 bytes) @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_indent_overflow_count, line 4"
+    ]
+  ],
+  [
+    "test_listener.vim",
+    "Test_listener_text_size_limit()",
+    [
+      "Caught exception in Test_listener_text_size_limit(): Vim(call):E342: Out of memory!  (allocating 5242881 bytes) @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_listener_text_size_limit, line 15"
+    ]
+  ],
+  [
+    "test_match.vim",
+    "Test_matchaddpos()",
+    [
+      "Caught exception in Test_matchaddpos(): Vim(call):E342: Out of memory!  (allocating 11832 bytes) @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_matchaddpos[1]..script E:/X68_DEV/projects/vim/t/runtime/syntax/syntax.vim[44].."
+    ]
+  ],
+  [
+    "test_mksession.vim",
+    "Test_mksession_arglocal_localdir()",
+    [
+      "Caught exception in Test_mksession_arglocal_localdir(): Vim(argument):E303: Unable to open swap file for \"Xb.txt\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_mksession_arglocal_localdir, line 29"
+    ]
+  ],
+  [
+    "test_mksession.vim",
+    "Test_mksession_large_winheight()",
+    [
+      "Caught exception in Test_mksession_large_winheight(): Vim(mksession):E190: Cannot open \"Xtest_mks_winheight.out\" for writing @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_mksession_large_winheight, line 3"
+    ]
+  ],
+  [
+    "test_mksession.vim",
+    "Test_mksession_legacy_expr_mappings()",
+    [
+      "Caught exception in Test_mksession_legacy_expr_mappings(): Vim(call):E482: Can't create file E:/X68_DEV/projects/vim/t/src0/testdir/rtdir/pack/test/opt/dummy/plugin/dummy.vim @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_mksession_legacy_expr_mappings, line 15"
+    ]
+  ],
+  [
+    "test_mksession.vim",
+    "Test_mksession_localmappings()",
+    [
+      "Caught exception in Test_mksession_localmappings(): Vim(mksession):E190: Cannot open \"XSession_mapping_local_&\" for writing @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_mksession_localmappings, line 28"
+    ]
+  ],
+  [
+    "test_mksession.vim",
+    "Test_mksession_preserve_option_script_version_set_from_script()",
+    [
+      "Caught exception in Test_mksession_preserve_option_script_version_set_from_script(): Vim(call):E482: Can't create file E:/X68_DEV/projects/vim/t/src0/testdir/rtdir/pack/test/opt/test_option_script_version/ftplugin/vim9test_lang.vim @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_mksession_preserve_option_script_version_set_from_script, line 31"
+    ]
+  ],
+  [
+    "test_mksession.vim",
+    "Test_mksession_sesdir()",
+    [
+      "Caught exception in Test_mksession_sesdir(): Vim(setlocal):E303: Unable to open swap file for \"[No Name]\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_mksession_sesdir[10]..script E:/X68_DEV/projects/vim/t/src0/testdir/Xproj/Xtest_mks2.out, line 150"
+    ]
+  ],
+  [
+    "test_mksession.vim",
+    "Test_mksession_tcd_multiple_tabs()",
+    [
+      "Caught exception in Test_mksession_tcd_multiple_tabs(): Vim(setlocal):E303: Unable to open swap file for \"[No Name]\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_mksession_tcd_multiple_tabs[26]..script E:/X68_DEV/projects/vim/t/src0/testdir/Xtopdir/Xwindir1/Xtest_mks.out, line 172"
+    ]
+  ],
+  [
+    "test_mksession.vim",
+    "Test_mksession_tcd_single_tabs()",
+    [
+      "Caught exception in Test_mksession_tcd_single_tabs(): Vim(setlocal):E303: Unable to open swap file for \"[No Name]\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_mksession_tcd_single_tabs[15]..script E:/X68_DEV/projects/vim/t/src0/testdir/Xtopdir2/Xtest_tcd_single, line 155"
+    ]
+  ],
+  [
+    "test_mksession.vim",
+    "Test_mksession_vim9_expr_mappings()",
+    [
+      "Caught exception in Test_mksession_vim9_expr_mappings(): Vim(call):E482: Can't create file E:/X68_DEV/projects/vim/t/src0/testdir/rtdir/pack/test/opt/dummy9/plugin/dummy9.vim @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_mksession_vim9_expr_mappings, line 13"
+    ]
+  ],
+  [
+    "test_mksession.vim",
+    "Test_mksession_winminheight()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_mksession_winminheight line 24: Expected 3 but got 1",
+      "Caught exception in Test_mksession_winminheight(): Vim(tabclose):E784: Cannot close last tab page @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_mksession_winminheight, line 26"
+    ]
+  ],
+  [
+    "test_mksession.vim",
+    "Test_mkview_file()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_mkview_file line 17: Expected [0, 1497, 1, 0] but got [0, 1497, 17, 0]"
+    ]
+  ],
+  [
+    "test_mksession.vim",
+    "Test_mkview_loadview_jumplist()",
+    [
+      "Caught exception in Test_mkview_loadview_jumplist(): Vim(mkview):E190: Cannot open \"Xviewdir/E=-=+X68_DEV=+projects=+vim=+t=+src0=+testdir=+Xfile1=\" for writing @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_mkview_loadview_jumplist[11]..BufWinLeave Autocommands for \"*\""
+    ]
+  ],
+  [
+    "test_mksession.vim",
+    "Test_mkview_loadview_with_viewdir()",
+    [
+      "Caught exception in Test_mkview_loadview_with_viewdir(): Vim(mkview):E190: Cannot open \"Xviewdir/E=-=+X68_DEV=+projects=+vim=+t=+runtime=+doc=+starting.txt=1.vim\" for writing @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_mkview_loadview_with_viewdir, line 8"
+    ]
+  ],
+  [
+    "test_options_all.vim",
+    "Test_opt_set_termresize()",
+    [
+      "Caught exception in Test_opt_set_termresize(): Vim(set):E474: Invalid argument: termresize=xxx @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_opt_set_termresize, line 6"
+    ]
+  ],
+  [
+    "test_plugin_glvs.vim",
+    "Test_glvs_default_tar_xz()",
+    [
+      "Caught exception in SetUp() before Test_glvs_default_tar_xz(): Vim(split):E303: Unable to open swap file for \"E:/X68_DEV/projects/vim/t/src0/testdir/XfakeHOME/.vim/doc/tags\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[43]..SetUp, line 12"
+    ]
+  ],
+  [
+    "test_plugin_glvs.vim",
+    "Test_glvs_default_vba_gz()",
+    [
+      "Caught exception in SetUp() before Test_glvs_default_vba_gz(): Vim(split):E303: Unable to open swap file for \"E:/X68_DEV/projects/vim/t/src0/testdir/XfakeHOME/.vim/doc/tags\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[43]..SetUp, line 12"
+    ]
+  ],
+  [
+    "test_plugin_glvs.vim",
+    "Test_glvs_default_vim_bz2()",
+    [
+      "Caught exception in SetUp() before Test_glvs_default_vim_bz2(): Vim(split):E303: Unable to open swap file for \"E:/X68_DEV/projects/vim/t/src0/testdir/XfakeHOME/.vim/doc/tags\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[43]..SetUp, line 12"
+    ]
+  ],
+  [
+    "test_plugin_glvs.vim",
+    "Test_glvs_default_vmb()",
+    [
+      "Caught exception in SetUp() before Test_glvs_default_vmb(): Vim(split):E303: Unable to open swap file for \"E:/X68_DEV/projects/vim/t/src0/testdir/XfakeHOME/.vim/doc/tags\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[43]..SetUp, line 12",
+      "Caught exception in Test_glvs_default_vmb(): Vim(split):E303: Unable to open swap file for \"E:/X68_DEV/projects/vim/t/src0/testdir/XfakeHOME/.vim/GetLatest/GetLatestVimScripts.dat\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_glvs_default_vmb[5]..SelectScript, line 2"
+    ]
+  ],
+  [
+    "test_plugin_glvs.vim",
+    "Test_glvs_powershell_tar_xz()",
+    [
+      "Caught exception in SetUp() before Test_glvs_powershell_tar_xz(): Vim(split):E303: Unable to open swap file for \"E:/X68_DEV/projects/vim/t/src0/testdir/XfakeHOME/.vim/doc/tags\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[43]..SetUp, line 12"
+    ]
+  ],
+  [
+    "test_plugin_glvs.vim",
+    "Test_glvs_powershell_vba_gz()",
+    [
+      "Caught exception in SetUp() before Test_glvs_powershell_vba_gz(): Vim(split):E303: Unable to open swap file for \"E:/X68_DEV/projects/vim/t/src0/testdir/XfakeHOME/.vim/doc/tags\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[43]..SetUp, line 12"
+    ]
+  ],
+  [
+    "test_plugin_glvs.vim",
+    "Test_glvs_powershell_vim_bz2()",
+    [
+      "Caught exception in SetUp() before Test_glvs_powershell_vim_bz2(): Vim(split):E303: Unable to open swap file for \"E:/X68_DEV/projects/vim/t/src0/testdir/XfakeHOME/.vim/doc/tags\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[43]..SetUp, line 12"
+    ]
+  ],
+  [
+    "test_plugin_glvs.vim",
+    "Test_glvs_powershell_vmb()",
+    [
+      "Caught exception in SetUp() before Test_glvs_powershell_vmb(): Vim(split):E303: Unable to open swap file for \"E:/X68_DEV/projects/vim/t/src0/testdir/XfakeHOME/.vim/doc/tags\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[43]..SetUp, line 12"
+    ]
+  ],
+  [
+    "test_plugin_glvs.vim",
+    "Test_glvs_pwsh_tar_xz()",
+    [
+      "Caught exception in SetUp() before Test_glvs_pwsh_tar_xz(): Vim(split):E303: Unable to open swap file for \"E:/X68_DEV/projects/vim/t/src0/testdir/XfakeHOME/.vim/doc/tags\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[43]..SetUp, line 12"
+    ]
+  ],
+  [
+    "test_plugin_glvs.vim",
+    "Test_glvs_pwsh_vba_gz()",
+    [
+      "Caught exception in SetUp() before Test_glvs_pwsh_vba_gz(): Vim(split):E303: Unable to open swap file for \"E:/X68_DEV/projects/vim/t/src0/testdir/XfakeHOME/.vim/doc/tags\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[43]..SetUp, line 12"
+    ]
+  ],
+  [
+    "test_plugin_glvs.vim",
+    "Test_glvs_pwsh_vim_bz2()",
+    [
+      "Caught exception in SetUp() before Test_glvs_pwsh_vim_bz2(): Vim(split):E303: Unable to open swap file for \"E:/X68_DEV/projects/vim/t/src0/testdir/XfakeHOME/.vim/doc/tags\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[43]..SetUp, line 12"
+    ]
+  ],
+  [
+    "test_plugin_glvs.vim",
+    "Test_glvs_pwsh_vmb()",
+    [
+      "Caught exception in SetUp() before Test_glvs_pwsh_vmb(): Vim(split):E303: Unable to open swap file for \"E:/X68_DEV/projects/vim/t/src0/testdir/XfakeHOME/.vim/doc/tags\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[43]..SetUp, line 12"
+    ]
+  ],
+  [
+    "test_popupwin.vim",
+    "Test_popupwin_buffer_with_swapfile()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_popupwin_buffer_with_swapfile line 12: Expected 1 but got 0"
+    ]
+  ],
+  [
+    "test_random.vim",
+    "Test_Rand()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_Rand line 11: Expected not equal to [2922911816, 41207074, 1539282195, 918785166]"
+    ]
+  ],
+  [
+    "test_random.vim",
+    "Test_srand()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_srand line 13: Expected range 0 - 4, but got 10"
+    ]
+  ],
+  [
+    "test_regexp_utf8.vim",
+    "Test_classes_re1()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_classes_re1[2]..<SNR>8_classes_test line 138: Expected '#$%+,-./0123456789=ABCDEFGHIJKLMNOPQRSTUVWXYZ_abcdefghijklmnopqrstuvwxyz~ ¡¢£¤¥¦§¨©ª«¬­®¯°±²³´µ¶·¸¹º»¼½¾¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖ×ØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõö÷øùúûüýþÿ' but got '!#$%+,-./0123456789:=@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\\\]_abcdefghijklmnopqrstuvwxyz{}~ ¡¢£¤¥¦§¨©ª«¬­®¯°±²³´µ¶·¸¹º»¼½¾¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖ×ØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõö÷øùúûüýþÿ'"
+    ]
+  ],
+  [
+    "test_regexp_utf8.vim",
+    "Test_classes_re2()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_classes_re2[2]..<SNR>8_classes_test line 138: Expected '#$%+,-./0123456789=ABCDEFGHIJKLMNOPQRSTUVWXYZ_abcdefghijklmnopqrstuvwxyz~ ¡¢£¤¥¦§¨©ª«¬­®¯°±²³´µ¶·¸¹º»¼½¾¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖ×ØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõö÷øùúûüýþÿ' but got '!#$%+,-./0123456789:=@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\\\]_abcdefghijklmnopqrstuvwxyz{}~ ¡¢£¤¥¦§¨©ª«¬­®¯°±²³´µ¶·¸¹º»¼½¾¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖ×ØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõö÷øùúûüýþÿ'"
+    ]
+  ],
+  [
+    "test_rename.vim",
+    "Test_rename_copy()",
+    [
+      "Caught exception in Test_rename_copy(): Vim(call):E484: Can't open file Xrenamedir/Xrenamefile @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_rename_copy, line 12"
+    ]
+  ],
+  [
+    "test_rename.vim",
+    "Test_rename_same_dir()",
+    [
+      "Caught exception in Test_rename_same_dir(): Vim(call):E739: Cannot create directory: Xrenamedir @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_rename_same_dir, line 1"
+    ]
+  ],
+  [
+    "test_rename.vim",
+    "Test_rename_same_file()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_rename_same_file line 8: Expected 0 but got -1",
+      "Caught exception in Test_rename_same_file(): Vim(call):E484: Can't open file Xrename @ command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_rename_same_file, line 9"
+    ]
+  ],
+  [
+    "test_search_stat.vim",
+    "Test_search_stat_option()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 13: Expected {'incomplete': 2, 'total': 1000} but got {'incomplete': 1, 'total': 69} - 3 equal items omitted",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 17: Expected {'incomplete': 2, 'total': 1000} but got {'incomplete': 1, 'total': 92} - 3 equal items omitted",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 21: Expected {'incomplete': 2, 'total': 1000} but got {'incomplete': 1, 'total': 103} - 3 equal items omitted",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 31: Pattern 'fo\\\\*\\\\\\\\(bar\\\\\\\\?\\\\\\\\)\\\\\\\\?\\\\s\\\\+\\\\[2/>999\\\\]' does not match '\\n/fo*\\\\(bar\\\\?\\\\)\\\\?\\[  occurs 51 times]\\n\\n/fo*\\\\(bar\\\\?\\\\)\\\\?\\[  occurs 45 times][?/??]'",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 32: Expected {'incomplete': 2, 'total': 1000} but got {'incomplete': 1, 'total': 27} - 3 equal items omitted",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 48: Pattern '.\\\\s\\\\+\\\\[>999/>999\\\\]' does not match '\\n/.\\[  occurs 64 times]\\n\\n/.\\[  occurs 58 times][?/??]'",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 49: Expected {'current': 1000, 'incomplete': 2, 'total': 1000} but got {'current': 62, 'incomplete': 1, 'total': 62} - 2 equal items omitted",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 52: Expected {'exact_match': 1, 'current': 27992, 'incomplete': 0, 'total': 28000} but got {'exact_match': 0, 'current': 961, 'incomplete': 1, 'total': 961} - 1 equal item omitted",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 55: Expected {'incomplete': 0, 'total': 28000} but got {'incomplete': 1, 'total': 935} - 3 equal items omitted",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 61: Pattern '.\\\\s\\\\+W \\\\[1/>999\\\\]' does not match '\\n/.\\[  occurs 64 times]\\n\\n/.\\[  occurs 56 times]W [?/??]'",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 62: Expected {'total': 1000, 'incomplete': 2} but got {'total': 60, 'incomplete': 1} - 3 equal items omitted",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 65: Expected {'total': 28000, 'incomplete': 0} but got {'total': 967, 'incomplete': 1} - 3 equal items omitted",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 68: Expected {'exact_match': 1, 'current': 27991, 'total': 28000, 'incomplete': 0} but got {'exact_match': 0, 'current': 957, 'total': 957, 'incomplete': 1} - 1 equal item omitted",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 76: Pattern '.\\\\s\\\\+\\\\[2/>999\\\\]' does not match '\\n/.\\[  occurs 64 times]\\n\\n/.\\[  occurs 58 times][?/??]'",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 80: Pattern '.\\\\s\\\\+\\\\[>999/>999\\\\]' does not match '\\n?.\\[  occurs 64 times]\\n\\n?.\\[  occurs 56 times]W [?/??]'",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 85: Pattern '.\\\\s\\\\+\\\\[2/>500\\\\]' does not match '\\n/.\\[  occurs 64 times]\\n\\n/.\\[  occurs 58 times][?/??]'",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 89: Pattern '.\\\\s\\\\+\\\\[>500/>500\\\\]' does not match '\\n?.\\[  occurs 64 times]\\n\\n?.\\[  occurs 56 times]W [?/??]'",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 133: Pattern '?foobar\\\\s\\\\+W \\\\[>999/>999\\\\]' does not match '\\n?foobar\\[  occurs 59 times]\\n\\n?foobar\\[  occurs 51 times]W [?/??]'",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 134: Pattern 'W \\\\[>999/>999\\\\]' does not match '?foobar\\[  occurs 51 times]W [?/??]'"
+    ]
+  ],
+  [
+    "test_buffer.vim",
+    "Test_buflist_alloc_failure()",
+    [
+      "Caught exception in Test_buflist_alloc_failure(): Vim(split):E303: Unable to open swap file for \"E:/X68_DEV/projects/vim/t/src1/alloc.h\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_buflist_alloc_failure[4]..GetAllocId, line 1"
+    ]
+  ],
+  [
+    "test_excmd.vim",
+    "Test_append_cmd_skipped()",
+    [
+      "Caught exception in Test_append_cmd_skipped(): Vim(call):E482: Can't create file Xappend_skipped_def @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_append_cmd_skipped, line 59"
+    ]
+  ],
+  [
+    "test_expand_func.vim",
+    "Test_expand_long_str()",
+    [
+      "Caught exception in Test_expand_long_str(): Vim(call):E342: Out of memory!  (allocating 10004200 bytes) @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_expand_long_str, line 2"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_al_file()",
+    [
+      "Caught exception in Test_al_file(): Vim(call):E342: Out of memory!  (allocating 15312 bytes) @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_al_file[5].."
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_app_file()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_app_file line 5: Expected 'erlang' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_app_file line 10: Expected 'erlang' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_app_file line 23: Expected 'erlang' but got ''"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_as_file()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_as_file line 9: Expected 'kawasaki_as' but got ''"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_autoconf_file()",
+    [
+      "Caught exception in Test_autoconf_file(): Vim(split):E303: Unable to open swap file for \"foo.m4\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_autoconf_file, line 9"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_backup_strip()",
+    [
+      "Caught exception in Test_backup_strip(): Vim(call):E482: Can't create file Xdetect.js~~~~~~~~~~~ @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_backup_strip, line 3"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_bas_file()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_bas_file line 25: Expected 'freebasic' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_bas_file line 30: Expected 'freebasic' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_bas_file line 35: Expected 'freebasic' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_bas_file line 42: Expected 'qb64' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_bas_file line 47: Expected 'qb64' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_bas_file line 54: Expected 'vb' but got ''"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_cfg_file()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cfg_file line 10: Expected 'other' but got 'cfg'",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cfg_file line 19: Expected 'rapid' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cfg_file line 19: Expected 'rapid' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cfg_file line 19: Expected 'rapid' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cfg_file line 19: Expected 'rapid' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cfg_file line 19: Expected 'rapid' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cfg_file line 19: Expected 'rapid' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cfg_file line 19: Expected 'rapid' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cfg_file line 19: Expected 'rapid' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cfg_file line 19: Expected 'rapid' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cfg_file line 19: Expected 'rapid' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cfg_file line 19: Expected 'rapid' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cfg_file line 19: Expected 'rapid' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cfg_file line 19: Expected 'rapid' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cfg_file line 19: Expected 'rapid' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cfg_file line 19: Expected 'rapid' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cfg_file line 19: Expected 'rapid' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cfg_file line 19: Expected 'rapid' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cfg_file line 19: Expected 'rapid' but got ''"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_cls_file()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cls_file line 5: Expected 'st' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cls_file line 12: Expected 'vb' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cls_file line 18: Expected 'objectscript' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cls_file line 26: Expected 'objectscript' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cls_file line 31: Expected 'objectscript' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cls_file line 36: Expected 'objectscript' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cls_file line 41: Expected 'objectscript' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cls_file line 46: Expected 'objectscript' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cls_file line 53: Expected 'tex' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cls_file line 58: Expected 'tex' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cls_file line 65: Expected 'rexx' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cls_file line 70: Expected 'rexx' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cls_file line 75: Expected 'rexx' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cls_file line 80: Expected 'rexx' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cls_file line 87: Expected 'vb' but got ''"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_cmd_file()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cmd_file line 10: Expected 'rexx' but got 'dosbatch'"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_conf_type()",
+    [
+      "Caught exception in Test_conf_type(): Vim(call):E1091: Function is not compiled: dist#script#DetectFiletype @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_conf_type[6]..BufRead Autocommands for \"*\"..script E:/X68_DEV/projects/vim/t/runtime/scripts.vim, line 27"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_cucumber_code_injection()",
+    [
+      "Caught exception in Test_cucumber_code_injection(): Skipped: ruby feature missing @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cucumber_code_injection[1]..CheckFeature, line 5"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_d_file()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_d_file line 5: Expected 'd' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_d_file line 10: Expected 'dtrace' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_d_file line 15: Expected 'dtrace' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_d_file line 20: Expected 'dtrace' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_d_file line 25: Expected 'd' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_d_file line 30: Expected 'd' but got ''"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_dat_file()",
+    [
+      "Caught exception in Test_dat_file(): Vim(call):E1091: Function is not compiled: dist#script#DetectFiletype @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_dat_file[5]..BufRead Autocommands for \"*\"..script E:/X68_DEV/projects/vim/t/runtime/scripts.vim, line 27"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_cls_file()",
+    [
+      "Caught exception in Test_cls_file(): Vim(call):E342: Out of memory!  (allocating 20880 bytes) @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cls_file[4].."
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_dep3patch_file()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_dep3patch_file line 14: Expected 'diff' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_dep3patch_file line 21: Expected 'dep3patch' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_dep3patch_file line 28: Expected 'dep3patch' but got ''"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_detection()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_detection line 6: Expected 'vim' but got ''"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_dsp_file()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_dsp_file line 12: Expected 'make' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_dsp_file line 20: Expected 'faust' but got ''"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_emptybuf_ftdetect()",
+    [
+      "Caught exception in Test_emptybuf_ftdetect(): Vim(call):E1091: Function is not compiled: dist#script#DetectFiletype @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_emptybuf_ftdetect[4]..BufRead Autocommands for \"*\"..script E:/X68_DEV/projects/vim/t/runtime/scripts.vim, line 27"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_ex_file()",
+    [
+      "Caught exception in Test_ex_file(): Vim(call):E1091: Function is not compiled: dist#script#DetectFiletype @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_ex_file[4]..BufRead Autocommands for \"*\"..script E:/X68_DEV/projects/vim/t/runtime/scripts.vim, line 27"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_f_file()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_f_file line 5: Expected 'fortran' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_f_file line 10: Expected 'forth' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_f_file line 20: Expected 'forth' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_f_file line 25: Expected 'forth' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_f_file line 30: Expected 'forth' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_f_file line 37: Expected 'forth' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_f_file line 42: Expected 'forth' but got ''"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_filetype_detection()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.uit: Expected 'uil' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.uil: Expected 'uil' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.fal: Expected 'falcon' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.ecd: Expected 'ecd' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: .reminders: Expected 'remind' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.remind: Expected 'remind' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.rem: Expected 'remind' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: .reminders-file: Expected 'remind' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.elv: Expected 'elvish' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.feature: Expected 'cucumber' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: .neomuttrc: Expected 'neomuttrc' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: .neomuttrc-file: Expected 'neomuttrc' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /.neomutt/neomuttrc: Expected 'neomuttrc' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /.neomutt/neomuttrc-file: Expected 'neomuttrc' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: Neomuttrc-file: Expected 'neomuttrc' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: any/.neomutt/neomuttrc: Expected 'neomuttrc' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: any/.neomutt/neomuttrc-file: Expected 'neomuttrc' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: neomuttrc: Expected 'neomuttrc' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: neomuttrc-file: Expected 'neomuttrc' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.slang: Expected 'shaderslang' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: gdbinit: Expected 'gdb' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: cuda-gdbinit: Expected 'gdb' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: .config/gdbearlyinit: Expected 'gdb' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.tsx: Expected 'typescriptreact' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: .gtkrc-file: Expected 'gtkrc' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: gtkrc-file: Expected 'gtkrc' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.swift.gyb: Expected 'swiftgyb' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.abc: Expected 'abc' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.prql: Expected 'prql' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.sil: Expected 'sil' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.sqlj: Expected 'sqlj' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.abnf: Expected 'abnf' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.mch: Expected 'b' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.ref: Expected 'b' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.imp: Expected 'b' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.qc: Expected 'c' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.c: Expected 'c' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.mdh: Expected 'c' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.epro: Expected 'c' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.d: Expected 'd' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.hdl: Expected 'vhdl' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.vhd: Expected 'vhdl' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.vhdl: Expected 'vhdl' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.vbe: Expected 'vhdl' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.vst: Expected 'vhdl' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.vhdl_123: Expected 'vhdl' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.vho: Expected 'vhdl' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: some.vhdl_1: Expected 'vhdl' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: some.vhdl_1-file: Expected 'vhdl' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.ijs: Expected 'j' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: fdrupstream.log: Expected 'upstreamlog' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: upstream.log: Expected 'upstreamlog' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: UPSTREAM.LOG: Expected 'upstreamlog' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: upstream.file.log: Expected 'upstreamlog' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: UPSTREAM.FILE.LOG: Expected 'upstreamlog' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.upstream.log: Expected 'upstreamlog' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: FILE.UPSTREAM.LOG: Expected 'upstreamlog' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: UPSTREAM-file.log: Expected 'upstreamlog' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: UPSTREAM-FILE.LOG: Expected 'upstreamlog' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.r: Expected 'r' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: .Rhistory: Expected 'r' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: .Rprofile: Expected 'r' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: Rprofile: Expected 'r' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: Rprofile.site: Expected 'r' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.mgl: Expected 'mgl' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.vsh: Expected 'v' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.vv: Expected 'v' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.mgp: Expected 'mgp' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.hack: Expected 'hack' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.hackpartial: Expected 'hack' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.fc: Expected 'func' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.jsx: Expected 'javascriptreact' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.wks: Expected 'wks' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.wks.in: Expected 'wks' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.wks.inc: Expected 'wks' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.sexp: Expected 'sexplib' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.gel: Expected 'gel' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.kv: Expected 'kivy' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: namedfile.conf: Expected 'named' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: rndcfile.conf: Expected 'named' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: named-file.conf: Expected 'named' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: named.conf: Expected 'named' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: rndc-file.conf: Expected 'named' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: rndc-file.key: Expected 'named' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: rndc.conf: Expected 'named' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: rndc.key: Expected 'named' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.gretl: Expected 'gretl' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /etc/initng/any/file.i: Expected 'initng' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.ii: Expected 'initng' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: any/etc/initng/any/file.i: Expected 'initng' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.bat: Expected 'dosbatch' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.heex: Expected 'heex' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: denyhosts.conf: Expected 'denyhosts' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /etc/login.access: Expected 'loginaccess' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: any/etc/login.access: Expected 'loginaccess' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.cdc: Expected 'cdc' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /.icewm/menu: Expected 'icemenu' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: any/.icewm/menu: Expected 'icemenu' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.sage: Expected 'sage' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.cdl: Expected 'cdl' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.janet: Expected 'janet' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: changelog.Debian: Expected 'debchangelog' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: changelog.dch: Expected 'debchangelog' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: NEWS.Debian: Expected 'debchangelog' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: NEWS.dch: Expected 'debchangelog' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/auth: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/cron: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/daemon: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/debug: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/kern: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/lpr: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/mail: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/messages: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/news/news: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/syslog: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/user: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/auth.log: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/cron.log: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/daemon.log: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/debug.log: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/kern.log: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/lpr.log: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/mail.log: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/messages.log: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/news/news.log: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/syslog.log: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/user.log: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/auth.err: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/cron.err: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/daemon.err: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/debug.err: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/kern.err: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/lpr.err: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/mail.err: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/messages.err: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/news/news.err: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/syslog.err: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/user.err: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/auth.info: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/cron.info: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/daemon.info: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/debug.info: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/kern.info: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/lpr.info: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/mail.info: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/messages.info: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/news/news.info: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/syslog.info: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/user.info: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/auth.warn: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/cron.warn: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/daemon.warn: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/debug.warn: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/kern.warn: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/lpr.warn: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/mail.warn: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/messages.warn: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/news/news.warn: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/syslog.warn: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/user.warn: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/auth.crit: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/cron.crit: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/daemon.crit: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/debug.crit: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/kern.crit: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/lpr.crit: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/mail.crit: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/messages.crit: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/news/news.crit: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/syslog.crit: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/user.crit: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/auth.notice: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/cron.notice: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/daemon.notice: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/debug.notice: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/kern.notice: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/lpr.notice: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/mail.notice: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/messages.notice: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/news/news.notice: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/syslog.notice: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: /log/user.notice: Expected 'messages' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: file.move: Expected 'move' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: lftp.conf: Expected 'lftp' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: .lftprc: Expected 'lftp' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: anylftp/rc: Expected 'lftp' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems line 18: with file name: lftp/rc: Expected 'lftp' but got ''",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Caught exception in Test_filetype_detection(): Vim(new):E83: Cannot allocate buffer, using other one... @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_detection[8]..<SNR>8_CheckItems, line 8"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_filetype_indent_off()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_indent_off line 4: Expected ['filetype detection:ON  plugin:OFF  indent:ON'] but got ['\\nfiletype detection:ON  plugin:OFF  indent:ON']",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filetype_indent_off line 8: Expected ['filetype detection:ON  plugin:OFF  indent:OFF'] but got ['\\nfiletype detection:ON  plugin:OFF  indent:OFF']"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_foam_file()",
+    [
+      "Caught exception in Test_foam_file(): Vim(split):E83: Cannot allocate buffer, using other one... @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_foam_file, line 6"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_frm_file()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_frm_file line 5: Expected 'form' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_frm_file line 12: Expected 'form' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_frm_file line 20: Expected 'vb' but got ''"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_git_file()",
+    [
+      "Caught exception in Test_git_file(): Vim(split):E303: Unable to open swap file for \"Xrepo.git/HEAD\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_git_file, line 6"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_grc_file()",
+    [
+      "Caught exception in Test_grc_file(): Vim(call):E1028: Compiling :def function failed @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_grc_file[4]..BufRead Autocommands for \"*\"..script E:/X68_DEV/projects/vim/t/runtime/scripts.vim[27]..function dist#script#DetectFiletype[4]..<SNR>12_DetectFromHashBang[38]..dist#script#Exe2filetype, line 114"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_haredoc_file()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_haredoc_file line 13: Expected 'haredoc' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_haredoc_file line 23: Expected 'haredoc' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_haredoc_file line 33: Expected 'haredoc' but got ''"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_hook_file()",
+    [
+      "Caught exception in Test_hook_file(): Vim(call):E1091: Function is not compiled: dist#script#DetectFiletype @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_hook_file[4]..BufRead Autocommands for \"*\"..script E:/X68_DEV/projects/vim/t/runtime/scripts.vim, line 27"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_html_file()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_html_file line 7: Expected 'htmlangular' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_html_file line 14: Expected 'htmlangular' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_html_file line 21: Expected 'htmlangular' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_html_file line 28: Expected 'html' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_html_file line 43: Expected 'htmldjango' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_html_file line 54: Expected 'superhtml' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_html_file line 75: Expected 'superhtml' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_html_file line 82: Expected 'html' but got ''"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_i_file()",
+    [
+      "Caught exception in Test_i_file(): Vim(call):E1091: Function is not compiled: dist#script#DetectFiletype @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_i_file[5]..BufRead Autocommands for \"*\"..script E:/X68_DEV/projects/vim/t/runtime/scripts.vim, line 27"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_inc_file()",
+    [
+      "Caught exception in Test_inc_file(): Vim(call):E1091: Function is not compiled: dist#script#DetectFiletype @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_inc_file[5]..BufRead Autocommands for \"*\"..script E:/X68_DEV/projects/vim/t/runtime/scripts.vim, line 27"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_info_file()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_info_file line 5: Expected 'info' but got ''"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_int_file()",
+    [
+      "Caught exception in Test_int_file(): Vim(call):E1091: Function is not compiled: dist#script#DetectFiletype @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_int_file[5]..BufRead Autocommands for \"*\"..script E:/X68_DEV/projects/vim/t/runtime/scripts.vim, line 27"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_lsl_file()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_lsl_file line 5: Expected 'lsl' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_lsl_file line 12: Expected 'larch' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_lsl_file line 20: Expected 'larch' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_lsl_file line 25: Expected 'larch' but got ''"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_m4_file()",
+    [
+      "Caught exception in Test_m4_file(): Vim(split):E303: Unable to open swap file for \"plain.m4\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_m4_file, line 10"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_m4_format()",
+    [
+      "Caught exception in Test_m4_format(): Vim(split):E303: Unable to open swap file for \"alocal.m4\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_m4_format, line 6"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_mac_file()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_mac_file line 6: Expected 'asm' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_mac_file line 12: Expected 'objectscript_routine' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_mac_file line 17: Expected 'foo' but got ''"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_make_file()",
+    [
+      "Caught exception in Test_make_file(): Vim(call):E1091: Function is not compiled: dist#script#DetectFiletype @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_make_file[5]..BufRead Autocommands for \"*\"..script E:/X68_DEV/projects/vim/t/runtime/scripts.vim, line 27"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_map_file()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_map_file line 6: Expected 'lnkmap' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_map_file line 12: Expected 'map' but got ''"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_mm_file()",
+    [
+      "Caught exception in Test_mm_file(): Vim(call):E1091: Function is not compiled: dist#script#DetectFiletype @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_mm_file[4]..BufRead Autocommands for \"*\"..script E:/X68_DEV/projects/vim/t/runtime/scripts.vim, line 27"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_mod_file()",
+    [
+      "Caught exception in Test_mod_file(): Vim(call):E1091: Function is not compiled: dist#script#DetectFiletype @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_mod_file[5]..BufRead Autocommands for \"*\"..script E:/X68_DEV/projects/vim/t/runtime/scripts.vim, line 27"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_nroff_file()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_nroff_file line 5: Expected 'nroff' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_nroff_file line 10: Expected 'nroff' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_nroff_file line 15: Expected 'nroff' but got ''"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_org_file()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_org_file line 5: Expected 'org' but got ''"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_other_type()",
+    [
+      "Caught exception in Test_other_type(): Vim(call):E1091: Function is not compiled: dist#script#DetectFiletype @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_other_type[8]..BufRead Autocommands for \"*\"..script E:/X68_DEV/projects/vim/t/runtime/scripts.vim, line 27"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_pacmanlog()",
+    [
+      "Caught exception in Test_pacmanlog(): Vim(call):E1091: Function is not compiled: dist#script#DetectFiletype @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_pacmanlog[4]..BufRead Autocommands for \"*\"..script E:/X68_DEV/projects/vim/t/runtime/scripts.vim, line 27"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_patch_file()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_patch_file line 5: Expected 'diff' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_patch_file line 10: Expected 'gitsendemail' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_patch_file line 15: Expected 'gitsendemail' but got ''"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_perl_file()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_perl_file line 10: Expected 'perl' but got ''"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_pl_file()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_pl_file line 6: Expected 'prolog' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_pl_file line 11: Expected 'prolog' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_pl_file line 16: Expected 'prolog' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_pl_file line 21: Expected 'prolog' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_pl_file line 27: Expected 'perl' but got ''"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_pp_file()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_pp_file line 5: Expected 'puppet' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_pp_file line 10: Expected 'pascal' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_pp_file line 17: Expected 'pascal' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_pp_file line 22: Expected 'pascal' but got ''"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_prg_file()",
+    [
+      "Caught exception in Test_prg_file(): Vim(call):E1091: Function is not compiled: dist#script#DetectFiletype @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_prg_file[11]..BufRead Autocommands for \"*\"..script E:/X68_DEV/projects/vim/t/runtime/scripts.vim, line 27"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_pro_file()",
+    [
+      "Caught exception in Test_pro_file(): Vim(call):E1091: Function is not compiled: dist#script#DetectFiletype @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_pro_file[5]..BufRead Autocommands for \"*\"..script E:/X68_DEV/projects/vim/t/runtime/scripts.vim, line 27"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_sa_file()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_sa_file line 5: Expected 'tiasm' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_sa_file line 10: Expected 'sather' but got ''"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_sc_file()",
+    [
+      "Caught exception in Test_sc_file(): Vim(call):E1091: Function is not compiled: dist#script#DetectFiletype @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_sc_file[5]..BufRead Autocommands for \"*\"..script E:/X68_DEV/projects/vim/t/runtime/scripts.vim, line 27"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_scd_file()",
+    [
+      "Caught exception in Test_scd_file(): Vim(call):E1091: Function is not compiled: dist#script#DetectFiletype @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_scd_file[4]..BufRead Autocommands for \"*\"..script E:/X68_DEV/projects/vim/t/runtime/scripts.vim, line 27"
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_sig_file()",
+    [
+      "Caught exception in Test_sig_file(): Vim(call):E342: Out of memory!  (allocating 18096 bytes) @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_sig_file[4].."
+    ]
+  ],
+  [
+    "test_filetype.vim",
+    "Test_sil_file()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_sil_file line 4: Expected 'sil' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_sil_file line 18: Expected 'sil' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_sil_file line 25: Expected 'sile' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_sil_file line 30: Expected 'sile' but got ''"
+    ]
+  ],
+  [
+    "test_autochdir.vim",
+    "Test_acd_win_execute()",
+    [
+      "Caught exception in Test_acd_win_execute(): Vim(new):E303: Unable to open swap file for \"file\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_acd_win_execute, line 7"
+    ]
+  ],
+  [
+    "test_autochdir.vim",
+    "Test_set_filename()",
+    [
+      "Caught exception in Test_set_filename(): Vim(write):E303: Unable to open swap file for \"samples/Xtest\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_set_filename, line 10"
+    ]
+  ],
+  [
+    "test_autochdir.vim",
+    "Test_set_filename_other_window()",
+    [
+      "Caught exception in Test_set_filename_other_window(): Vim(bwipeout):E303: Unable to open swap file for \"Xb/bbb.txt\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_set_filename_other_window, line 17"
+    ]
+  ],
+  [
+    "test_autochdir.vim",
+    "Test_verbose_pwd()",
+    [
+      "Caught exception in Test_verbose_pwd(): Vim(split):E303: Unable to open swap file for \"Xautodir/local.txt\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_verbose_pwd, line 8"
+    ]
+  ],
+  [
+    "test_blob.vim",
+    "Test_blob_alloc_failure()",
+    [
+      "Caught exception in Test_blob_alloc_failure(): Vim(split):E303: Unable to open swap file for \"E:/X68_DEV/projects/vim/t/src2/alloc.h\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_blob_alloc_failure[2]..GetAllocId, line 1"
+    ]
+  ],
+  [
+    "test_cmdline.vim",
+    "Test_buffer_completion()",
+    [
+      "Caught exception in Test_buffer_completion(): Vim(edit):E303: Unable to open swap file for \"Xbuf_complete/Foobar.c\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_buffer_completion, line 5"
+    ]
+  ],
+  [
+    "test_cmdline.vim",
+    "Test_cmdline_complete_various()",
+    [
+      "Caught exception in Test_cmdline_complete_various(): Vim(edit):E303: Unable to open swap file for \"\\{someFile}\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cmdline_complete_various, line 155"
+    ]
+  ],
+  [
+    "test_cmdline.vim",
+    "Test_cmdline_expand_cur_alt_file()",
+    [
+      "Caught exception in Test_cmdline_expand_cur_alt_file(): Vim(file):E303: Unable to open swap file for \"http://some.com/file.txt\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cmdline_expand_cur_alt_file, line 2"
+    ]
+  ],
+  [
+    "test_cmdline.vim",
+    "Test_complete_wildmenu()",
+    [
+      "Caught exception in Test_complete_wildmenu(): Vim(edit):E303: Unable to open swap file for \"Xwilddir1/Xtestfile1\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_complete_wildmenu, line 9"
+    ]
+  ],
+  [
+    "test_cmdline.vim",
+    "Test_expand_star_star()",
+    [
+      "Caught exception in Test_expand_star_star(): Vim(find):E303: Unable to open swap file for \"a/b/c/fileXname\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_expand_star_star, line 3"
+    ]
+  ],
+  [
+    "test_expr.vim",
+    "Test_printf_float()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_printf_float[106]..<SNR>9_CheckLegacyAndVim9Success[1]..<SNR>9_CheckTransLegacySuccess[1]..<SNR>9_CheckLegacySuccess[7]..Func line 36: Expected '-0.000000' but got '0.000000'",
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_printf_float[106]..<SNR>9_CheckLegacyAndVim9Success[1]..<SNR>9_CheckTransLegacySuccess[1]..<SNR>9_CheckLegacySuccess[7]..Func line 38: Expected '-0.0' but got '0.0'",
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_printf_float[106]..<SNR>9_CheckLegacyAndVim9Success[1]..<SNR>9_CheckTransLegacySuccess[1]..<SNR>9_CheckLegacySuccess[7]..Func line 40: Expected '-0.0' but got '0.0'",
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_printf_float[106]..<SNR>9_CheckLegacyAndVim9Success[2]..<SNR>9_CheckTransDefSuccess[1]..<SNR>9_CheckDefSuccess[7]..Func line 36: Expected '-0.000000' but got '0.000000'",
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_printf_float[106]..<SNR>9_CheckLegacyAndVim9Success[2]..<SNR>9_CheckTransDefSuccess[1]..<SNR>9_CheckDefSuccess[7]..Func line 38: Expected '-0.0' but got '0.0'",
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_printf_float[106]..<SNR>9_CheckLegacyAndVim9Success[2]..<SNR>9_CheckTransDefSuccess[1]..<SNR>9_CheckDefSuccess[7]..Func line 40: Expected '-0.0' but got '0.0'",
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_printf_float[106]..<SNR>9_CheckLegacyAndVim9Success[3]..<SNR>9_CheckTransVim9Success[1]..<SNR>9_CheckScriptSuccess[6]..script E:/X68_DEV/projects/vim/t/src2/testdir/XScriptSuccess115 line 37: Expected '-0.000000' but got '0.000000'",
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_printf_float[106]..<SNR>9_CheckLegacyAndVim9Success[3]..<SNR>9_CheckTransVim9Success[1]..<SNR>9_CheckScriptSuccess[6]..script E:/X68_DEV/projects/vim/t/src2/testdir/XScriptSuccess115 line 39: Expected '-0.0' but got '0.0'",
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_printf_float[106]..<SNR>9_CheckLegacyAndVim9Success[3]..<SNR>9_CheckTransVim9Success[1]..<SNR>9_CheckScriptSuccess[6]..script E:/X68_DEV/projects/vim/t/src2/testdir/XScriptSuccess115 line 41: Expected '-0.0' but got '0.0'"
+    ]
+  ],
+  [
+    "test_filter_cmd.vim",
+    "Test_filter_cmd_with_filter()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filter_cmd_with_filter line 9: Expected 'a|b' but got '\"a|b\" '"
+    ]
+  ],
+  [
+    "test_filter_cmd.vim",
+    "Test_filter_commands()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filter_commands line 22: Pattern '^\\\\s*helplang=\\\\w*$' does not match '  helplang=en   helpfile=E:/X68_DEV/projects/vim/t/runtime/doc/help.txt'",
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_filter_commands line 28: Expected [' 1 /path/vim.c:  '] but got [' 1 E:/path/vim.c:  ']"
+    ]
+  ],
+  [
+    "test_fnamemodify.vim",
+    "Test_fnamemodify()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify line 50: Expected '''abc def''' but got '\"abc def\"'",
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify line 51: Expected '''abc\" \"def''' but got '\"abc\"\" \"\"def\"'",
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify line 52: Expected '''abc\"%\"def''' but got '\"abc\"\"%\"\"def\"'",
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify line 53: Expected '''abc''\\\\'''' ''\\\\''''def''' but got '\"abc'' ''def\"'",
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify line 54: Expected '''abc''\\\\''''%''\\\\''''def''' but got '\"abc''%''def\"'",
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify line 57: Expected 'test_alot,''test_alot'',test_alot.vim' but got 'test_alot,\"test_alot\",test_alot.vim'",
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify line 60: Expected '''abc\\ndef''' but got '\"abc\\ndef\"'",
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify line 62: Expected '''abc\\\\\\ndef''' but got '\"abc\\\\\\ndef\"'"
+    ]
+  ],
+  [
+    "test_functions.vim",
+    "Test_executable_single_character_dir()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_executable_single_character_dir line 29: Expected True but got 0",
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_executable_single_character_dir line 30: Expected True but got 0",
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_executable_single_character_dir line 31: Expected True but got 0"
+    ]
+  ],
+  [
+    "test_functions.vim",
+    "Test_exepath()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_exepath line 13: Expected not equal to ''"
+    ]
+  ],
+  [
+    "test_functions.vim",
+    "Test_glob_symlinks()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_glob_symlinks line 15: Expected ['Xglob1', 'XglobBad', 'XglobOk'] but got ['Xglob1']",
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_glob_symlinks line 16: Expected ['Xglob1', 'XglobOk'] but got ['Xglob1']",
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_glob_symlinks line 19: Expected ['XglobOk'] but got []",
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_glob_symlinks line 21: Expected ['XglobBad'] but got []",
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_glob_symlinks line 22: Expected 'rw-rw-rw-' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_glob_symlinks line 23: Expected 0 but got -1",
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_glob_symlinks line 27: Expected ['XglobOk'] but got []"
+    ]
+  ],
+  [
+    "test_functions.vim",
+    "Test_hlexists()",
+    [
+      "Caught exception in Test_hlexists(): Vim(call):E342: Out of memory!  (allocating 9048 bytes) @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_hlexists[5]..script E:/X68_DEV/projects/vim/t/runtime/syntax/syntax.vim[44].."
+    ]
+  ],
+  [
+    "test_functions.vim",
+    "Test_input_func()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_input_func line 44: Expected 'vim test_functions.vim' but got 'vim test_functions.'"
+    ]
+  ],
+  [
+    "test_functions.vim",
+    "Test_libcall_libcallnr()",
+    [
+      "Caught exception in Test_libcall_libcallnr(): Skipped: libcall feature missing @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_libcall_libcallnr[1]..CheckFeature, line 5"
+    ]
+  ],
+  [
+    "test_functions.vim",
+    "Test_matchbufline()",
+    [
+      "Caught exception in Test_matchbufline(): Vim:E492: Not an editor command: VAR bnr = bufnr() @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_matchbufline[93]..<SNR>10_CheckLegacyAndVim9Success[1]..<SNR>10_CheckTransLegacySuccess[1]..<SNR>10_CheckLegacySuccess[7]..Func, line 4"
+    ]
+  ],
+  [
+    "test_functions.vim",
+    "Test_matchlist()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_matchlist line 1: Expected ['acd', 'a', '', 'c', 'd', '', '', '', '', ''] but got []",
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_matchlist line 2: Expected ['d', '', '', '', 'd', '', '', '', '', ''] but got []"
+    ]
+  ],
+  [
+    "test_functions.vim",
+    "Test_matchstrlist()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_matchstrlist[47]..<SNR>10_CheckLegacyAndVim9Success[1]..<SNR>10_CheckTransLegacySuccess[1]..<SNR>10_CheckLegacySuccess[7]..Func line 12: Expected [{'byteidx': 2, 'idx': 0, 'text': 'it'}] but got []",
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_matchstrlist[47]..<SNR>10_CheckLegacyAndVim9Success[1]..<SNR>10_CheckTransLegacySuccess[1]..<SNR>10_CheckLegacySuccess[7]..Func line 33: Expected [{'byteidx': 0, 'submatches': ['a', '', 'c', 'd', '', '', '', '', ''], 'idx': 0, 'text': 'acd'}] but got []",
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_matchstrlist[47]..<SNR>10_CheckLegacyAndVim9Success[3]..<SNR>10_CheckTransVim9Success[1]..<SNR>10_CheckScriptSuccess[6]..script E:/X68_DEV/projects/vim/t/src2/testdir/XScriptSuccess39 line 13: Expected [{'byteidx': 2, 'idx': 0, 'text': 'it'}] but got []",
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_matchstrlist[47]..<SNR>10_CheckLegacyAndVim9Success[3]..<SNR>10_CheckTransVim9Success[1]..<SNR>10_CheckScriptSuccess[6]..script E:/X68_DEV/projects/vim/t/src2/testdir/XScriptSuccess39 line 34: Expected [{'byteidx': 0, 'submatches': ['a', '', 'c', 'd', '', '', '', '', ''], 'idx': 0, 'text': 'acd'}] but got []",
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_matchstrlist[64]..<SNR>10_CheckSourceFailure[1]..<SNR>10_CheckSourceScriptFailure line 6: ['vim9script', 'def Foo()', '  # non string items', '  assert_equal([], matchstrlist([0z10, {''a'': ''x''}], ''x''))', 'enddef', 'Foo()']: Expected 'E1013: Argument 1: type mismatch, expected list<string> but got list<any>' but got 'E1091: Function is not compiled: <SNR>71_Foo': ['vim9script', 'def Foo()', '  # non string items', '  assert_equal([], matchstrlist([0z10, {''a'': ''x''}], ''x''))', 'enddef', 'Foo()']"
+    ]
+  ],
+  [
+    "test_functions.vim",
+    "Test_mode_screendump()",
+    [
+      "Caught exception in Test_mode_screendump(): Skipped: cannot make screendumps @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_mode_screendump[1]..CheckScreendump, line 3"
+    ]
+  ],
+  [
+    "test_functions.vim",
+    "Test_screen_functions()",
+    [
+      "Caught exception in Test_screen_functions(): Vim(call):E484: Can't open file Xresult @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_screen_functions, line 25"
+    ]
+  ],
+  [
+    "test_gf.vim",
+    "Test_gf_subdirs_wildcard()",
+    [
+      "Caught exception in Test_gf_subdirs_wildcard(): Vim(call):E303: Unable to open swap file for \"[No Name]\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_gf_subdirs_wildcard, line 12"
+    ]
+  ],
+  [
+    "test_gf.vim",
+    "Test_gf_url()",
+    [
+      "Caught exception in Test_gf_url(): Vim(wincmd):E303: Unable to open swap file for \"demo://remote_file\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_gf_url, line 35"
+    ]
+  ],
+  [
+    "test_gf.vim",
+    "Test_gf_with_suffixesadd()",
+    [
+      "Caught exception in Test_gf_with_suffixesadd(): Vim(call):E303: Unable to open swap file for \"[No Name]\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_gf_with_suffixesadd, line 15"
+    ]
+  ],
+  [
+    "test_help.vim",
+    "Test_helptag_navigation()",
+    [
+      "Caught exception in Test_helptag_navigation(): Vim(split):E303: Unable to open swap file for \"E:/X68_DEV/projects/vim/t/src2/testdir/v979134/0/test.txt\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_helptag_navigation, line 6"
+    ]
+  ],
+  [
+    "test_ins_complete.vim",
+    "Test_CompleteDone_vevent_keys()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_CompleteDone_vevent_keys line 78: Expected 'Theater' but got ''"
+    ]
+  ],
+  [
+    "test_autocmd.vim",
+    "Test_SwapExists_set_other_buf_modified()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_SwapExists_set_other_buf_modified line 30: Expected ['', '  readonly', 'nomodified'] but got ['', 'noreadonly', 'nomodified']"
+    ]
+  ],
+  [
+    "test_autocmd.vim",
+    "Test_autocmd_SessLoadPre()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_autocmd_SessLoadPre[51]..WaitForAssert[2]..<SNR>4_WaitForCommon[11]..<lambda>5 line 1: Expected True but got 0",
+      "Caught exception in Test_autocmd_SessLoadPre(): Vim(let):E484: Can't open file XerrorsPost @ command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_autocmd_SessLoadPre, line 53"
+    ]
+  ],
+  [
+    "test_autocmd.vim",
+    "Test_autocmd_blast_badd()",
+    [
+      "Caught exception in Test_autocmd_blast_badd(): Vim(call):E484: Can't open file XerrorsBlast @ command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_autocmd_blast_badd, line 13"
+    ]
+  ],
+  [
+    "test_autocmd.vim",
+    "Test_autocmd_bufwipe_in_SessLoadPost()",
+    [
+      "Caught exception in Test_autocmd_bufwipe_in_SessLoadPost(): Vim(let):E484: Can't open file XerrorsBwipe @ command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_autocmd_bufwipe_in_SessLoadPost, line 25"
+    ]
+  ],
+  [
+    "test_autocmd.vim",
+    "Test_autocmd_bufwipe_in_SessLoadPost2()",
+    [
+      "Caught exception in Test_autocmd_bufwipe_in_SessLoadPost2(): Vim(let):E484: Can't open file XerrorsPost @ command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_autocmd_bufwipe_in_SessLoadPost2, line 31"
+    ]
+  ],
+  [
+    "test_autocmd.vim",
+    "Test_bufunload_all()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_bufunload_all line 26: Expected True but got 0"
+    ]
+  ],
+  [
+    "test_cmdmods.vim",
+    "Test_cmdmod_completion()",
+    [
+      "Caught exception in Test_cmdmod_completion(): Vim(edit):E303: Unable to open swap file for \"../ex_docmd.c\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cmdmod_completion[1]..<lambda>1, line 2"
+    ]
+  ],
+  [
+    "test_cmdmods.vim",
+    "Test_cmdmods_array()",
+    [
+      "Caught exception in Test_cmdmods_array(): Vim(edit):E303: Unable to open swap file for \"../ex_docmd.c\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cmdmods_array[7]..<lambda>1, line 2"
+    ]
+  ],
+  [
+    "test_cpoptions.vim",
+    "Test_cpo_ampersand()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cpo_ampersand line 8: Expected 1 but got 0"
+    ]
+  ],
+  [
+    "test_cpoptions.vim",
+    "Test_cpo_d()",
+    [
+      "Caught exception in Test_cpo_d(): Vim(edit):E303: Unable to open swap file for \"XdirCpoD/Xfile\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_cpo_d, line 7"
+    ]
+  ],
+  [
+    "test_delete.vim",
+    "Test_recursive_delete()",
+    [
+      "Caught exception in Test_recursive_delete(): Vim(split):E303: Unable to open swap file for \"Xrecdel/Xfile\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_recursive_delete, line 4"
+    ]
+  ],
+  [
+    "test_edit.vim",
+    "Test_edit_CTRL_L()",
+    [
+      "Caught exception in Test_edit_CTRL_L(): Vim(call):E342: Out of memory!  (allocating 16008 bytes) @ command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_edit_CTRL_L[32]..script E:/X68_DEV/projects/vim/t/runtime/syntax/syntax.vim[44].."
+    ]
+  ],
+  [
+    "test_expand.vim",
+    "Test_expandcmd()",
+    [
+      "command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_expandcmd line 41: command did not fail: let x = expandcmd(\"`=axbycz`\", #{errmsg: 1})"
+    ]
+  ],
+  [
+    "test_expand.vim",
+    "Test_with_directories()",
+    [
+      "Caught exception in Test_with_directories(): Vim(split):E303: Unable to open swap file for \"Xdir1/file\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_with_directories, line 8"
+    ]
+  ],
+  [
+    "test_fold.vim",
+    "Test_foldexpr_in_modeline()",
+    [
+      "Caught exception in Test_foldexpr_in_modeline(): Vim(call):E482: Can't create file Xmodelinefoldexpr_write @ command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_foldexpr_in_modeline[51]..Check_foldexpr_in_modeline, line 1"
+    ]
+  ],
+  [
+    "test_fold.vim",
+    "Test_foldtext_in_modeline()",
+    [
+      "Caught exception in Test_foldtext_in_modeline(): Vim(call):E482: Can't create file Xmodelinefoldtext_write @ command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_foldtext_in_modeline[50]..Check_foldtext_in_modeline, line 1"
+    ]
+  ],
+  [
+    "test_let.vim",
+    "Test_let_heredoc_fails()",
+    [
+      "Caught exception in Test_let_heredoc_fails(): Vim(call):E482: Can't create file XheredocMissingMarker @ command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_let_heredoc_fails, line 131"
+    ]
+  ]
+]

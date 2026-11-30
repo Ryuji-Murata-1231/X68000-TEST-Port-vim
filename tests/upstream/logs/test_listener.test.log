@@ -1,0 +1,10 @@
+
+
+From test_listener.vim:
+Found errors in Test_listener_text_size_limit():
+Caught exception in Test_listener_text_size_limit(): Vim(call):E342: Out of memory!  (allocating 5242881 bytes) @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_listener_text_size_limit, line 15
+Found errors in Test_listener_text_whole_buffer():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_listener_text_whole_buffer line 11: Expected [[{'lnum': 1, 'col': 1, 'added': -3000, 'end': 3001, 'text': []}]] but got [[{'lnum': 1, 'col': 1, 'added': -1910, 'end': 1911, 'text': []}]]
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_listener_text_whole_buffer line 24: Expected 2999 but got 1909
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_listener_text_whole_buffer line 25: Expected 3000 but got 1910
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_listener_text_whole_buffer line 26: Expected 'line 1' but got 'line 1091'

@@ -1,0 +1,23 @@
+
+
+From test_delete.vim:
+Executed Test_delete_errors()                      in   0.040000 seconds
+    Skipped
+Executed Test_delete_ml_get_errors()               in   0.050000 seconds
+Executed Test_dir_delete()                         in   0.060000 seconds
+Executed Test_file_delete()                        in   0.060000 seconds
+Executed Test_recursive_delete()                   in   0.060000 seconds
+    Skipped
+Executed Test_symlink_delete()                     in   0.040000 seconds
+    Skipped
+Executed Test_symlink_dir_delete()                 in   0.060000 seconds
+    Skipped
+Executed Test_symlink_recursive_delete()           in   0.060000 seconds
+Executed 8 tests                         in   1.350000 seconds
+1 FAILED:
+Found errors in Test_recursive_delete():
+Caught exception in Test_recursive_delete(): Vim(split):E303: Unable to open swap file for "Xrecdel/Xfile", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_recursive_delete, line 4
+SKIPPED Test_delete_ml_get_errors(): cannot make screendumps
+SKIPPED Test_symlink_delete(): only works on Unix
+SKIPPED Test_symlink_dir_delete(): only works on Unix
+SKIPPED Test_symlink_recursive_delete(): only works on Unix

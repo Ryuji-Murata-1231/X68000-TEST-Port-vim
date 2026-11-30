@@ -1,0 +1,39 @@
+
+
+From test_trycatch.vim:
+Executed Test_BufEnter_exception()
+Executed Test_after_exception_no_endif_error()
+Executed Test_builtin_func_error()
+Executed Test_catch_from_nested_try()
+Executed Test_catch_number_string()
+Executed Test_empty_catch()
+Executed Test_error_in_catch_and_finally()
+Executed Test_finally()
+Executed Test_finally_after_continue()
+Executed Test_finally_after_throw()
+Executed Test_finally_cmd_return()
+Executed Test_finally_return()
+Executed Test_leave_block_in_endtry_not_called()
+Executed Test_multi_catch()
+Executed Test_reload_in_try_catch()
+Executed Test_throw_across_commands()
+Executed Test_throw_builtin_func()
+Executed Test_throw_echo()
+Executed Test_throw_from_catch()
+Executed Test_throw_from_finally()
+Executed Test_throw_func()
+Executed Test_throw_ifelsewhile()
+Executed Test_throw_inactive_cond()
+Executed Test_throw_let()
+Executed Test_throwreturn()
+Executed Test_try_catch_errors()
+Executed Test_try_catch_nextcmd()
+Executed Test_try_catch_verbose()
+Executed Test_try_endtry_inside_block()
+Executed Test_user_command_function_call_with_endtry()
+Executed Test_user_command_throw_in_function_call()
+Executed Test_user_command_try_catch()
+Executed 32 tests
+1 FAILED:
+Found errors in Test_error_in_catch_and_finally():
+Caught exception in Test_error_in_catch_and_finally(): Vim(call):E482: Can't create file XtestCatchAndFinally @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_error_in_catch_and_finally, line 8

@@ -1,0 +1,149 @@
+[0m[H[2J[>5l[31;1H[7mE303: Unable to open swap file for "test_writefile.vim", recovery impossible[0m"test_writefile.vim" [31;22H[KExecuting Test_patchmode()
+[31;22H[unix] 1036L, 30588B"Xpafile" [unix] 1L, 4B[31;11H[K[31;11H[unix] 1L, 4B written[31;11H[K[31;11H[unix] 1L, 6B written
+2 buffers wiped out"Xpafile" [New][31;17H[K[31;11H[KExecuting Test_read_write_bin()
+[31;11H[New] 1L, 5B written"XNoEolSetEol" [31;17H[K[31;16H[noeol][unix] 1L, 5B[31;16H[KExecuting Test_readwrite_file_with_bom()
+[31;16H[unix] 1L, 6B written"Xrwtest1" [31;12H[K[31;12H[converted][unix] 1L, 12B"Xrwfile2[31;12H[K[31;12H[converted][New][unix] 1L, 12B written"Xrwtest3[31;12H[K[31;12H[converted][New][unix] 1L, 12B written
+3 buffers wiped out"Xrwtest1" [31;12H[K[31;12H[unix] 1L, 9B"Xrwfile2[31;12H[K[31;12H[converted][unix] 1L, 6B written"Xrwtest3[31;12H[K[31;12H[unix] 1L, 9B written
+3 buffers wiped out"Xrwtest1" [31;12H[K[31;12H[converted][unix] 1L, 17B"Xrwfile2[31;12H[K[31;12H[converted][unix] 1L, 17B written"Xrwtest3[31;12H[K[31;12H[unix] 1L, 17B written
+3 buffers wiped out"Xrwtest1" [31;12H[K[31;12H[converted][unix] 1L, 8B"Xrwfile2[31;12H[K[31;12H[converted][unix] 1L, 6B written"Xrwtest3[31;12H[K[31;12H[converted][unix] 1L, 8B written
+3 buffers wiped out"Xrwtest1" [31;12H[K[31;12H[converted][unix] 1L, 10B"Xrwfile2[31;12H[K[31;12H[converted][unix] 1L, 8B written"Xrwtest3[31;12H[K[31;12H[converted][unix] 1L, 10B written
+3 buffers wiped out"Xrwtest1" [31;12H[K[31;12H[converted][unix] 1L, 10B"Xrwfile2[31;12H[K[31;12H[converted][unix] 1L, 6B written"Xrwtest3[31;12H[K[31;12H[converted][unix] 1L, 10B written
+3 buffers wiped out"Xrwtest1" [31;12H[K[31;12H[converted][unix] 1L, 12B"Xrwfile2[31;12H[K[31;12H[converted][unix] 1L, 8B written"Xrwtest3[31;12H[KExecuting Test_saveas()
+[31;12H[converted][unix] 1L, 12B written
+3 buffers wiped out
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir6/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_saveas:[0m
+line    1:
+[7mE471: Argument required[0m"Xsafile" [31;11H[K[31;11H[unix] 1L, 3B
+line    6:
+[7mE139: File is loaded in another buffer[0m"Xsaveas.pl" [31;14H[K[31;14H[New] 0L, 0B written
+5 buffers wiped out
+No matching autocommands: filetypedetect BufRead
+line   21:
+[7mE676: No matching autocommands for buftype=nofile bufferExecuting Test_wq_quitpre_autocommand()
+[0m"Xsomefile" [New][31;18H[K[31;13H[K[31;13H[New] 1L, 7B writtenExecuting Test_write_BufWritePre_cd_away()
+Executing Test_write_acwrite_error()
+"Xwaefile" [New][31;17H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir6/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_write_acwrite_error:[0m
+line    4:
+[7mE676: No matching autocommands for buftype=acwrite buffer[0m
+line    5:
+[7mE676: No matching autocommands for buftype=acwrite buffer[0m
+line    6:
+[7mE676: No matching autocommands for buftype=acwrite bufferExecuting Test_write_autocmd_add_remove_lines()
+[0m
+2 buffers wiped out"Xwaafile" [New][31;17H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir6/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_write_autocmd_add_remove_lines:[0m
+line    9:
+[7mE204: Autocommand changed number of lines in unexpected way[0m"Xwaafile" [31;12H[K[31;12H[New] 4L, 20B written[31;12H[K[31;12H2L, 10B writtenExecuting Test_write_autocmd_unloadbuf_lockmark()
+
+2 buffers wiped out"Xwaufile" [New][31;17H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir6/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_write_autocmd_unloadbuf_lockmark[5]..BufWrite Autoc[0m
+[30;96H[7mo[31;1Hmmands for "Xwaufile":[0m
+[7mE32: No file name[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir6/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_write_autocmd_unloadbuf_lockmark:[0m
+line    5:
+[7mE203: Autocommands deleted or unloaded buffer to be writtenExecuting Test_write_backup_symlink()
+[0m
+2 buffers wiped out[>5h[31;20H[>5l[31;1H"Xwbsfile" [31;12H[K[31;12H[unix] 1L, 5B[31;12H[KExecuting Test_write_binary_file()
+[31;12H[unix] 1L, 5B written
+2 buffers wiped out"Xwbfile1" [31;12H[K[31;12H[noeol] 1L, 3B[31;9H2[31;12H[K[31;12H[New][noeol][unix] 1L, 3B written[31;9H3[31;12H[KExecuting Test_write_defer_delete_chdir()
+Executing Test_write_errors()
+[31;12H[New] 1L, 5B written
+3 buffers wiped out"Xwefile"[31;11H[K[31;11H[unix] 3L, 9B
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir6/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_write_errors:[0m
+line    4:
+[7mE140: Use ! to write partial buffer[0m
+line    7:
+[7mE494: Use w or w>>: w > Xtest[0m
+line   12:
+[7mE17: "E:/X68_DEV/projects/vim/t/src/testdir6/Xwerdir1" is a directory[0m
+Already only one window
+line   19:
+[7mE141: No file name for buffer 39[0m"Xwefile" [31;11H[K[31;11H[unix] 3L, 9B
+line   25:
+[7mE45: 'readonly' option is set (add ! to override)[0m"Xwefile" [31;11H[K[31;11H[unix] 3L, 9B
+line   31:
+[7mE505: "Xwefile" is read-only (add ! to override)[0m
+line   41:
+[7mE482: Can't create file <empty>[0m
+line   45:
+[7mE75: Name too long[0m
+line   46:
+[7mE482: Can't create file nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn[0m
+[30;96H[7mn[31;1Hnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn[0m
+[30;96H[7mn[31;1Hnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn[0m
+[30;96H[7mn[31;1Hnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn[0m
+[30;96H[7mn[31;1Hnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn[0m
+[30;96H[7mn[31;1Hnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn[0m
+[30;96H[7mn[31;1Hnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn[0m
+[30;96H[7mn[31;1Hnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn[0m
+[30;96H[7mn[31;1Hnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn[0m
+[30;96H[7mn[31;1Hnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn[0m
+[30;96H[7mn[31;1HnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnExecuting Test_write_file_encoding()
+Executing Test_write_file_mtime()
+Executing Test_write_invalid_encoding()
+[0m
+5 buffers wiped out"Xiefile"[31;11H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir6/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_write_invalid_encoding:[0m
+line    3:
+[7m"Xiefile" E213: Cannot convert (add ! to write without conversion)Executing Test_write_pipe_to_cmd()
+[0m
+2 buffers wiped out
+[>5hExecuting Test_write_quit_split()
+[>5l[0m"Xwqsfile" [New]
+"Xwqsfile" [New] 1L, 9B writtenExecuting Test_write_readonly()
+"Xwro[31;12H[K[31;12H[readonly] 0L, 0B
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir6/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_write_readonly:[0m
+line    5:
+[7mE505: "Xwrofile" is read-only (add ! to override)[0m"Xwrofile" [31;12H[K[31;1H
+line    8:
+[7mE504: "Xwrofile" is read-only (cannot override: "W" in 'cpoptions')[0m"Xwrofile" [31;12H[K[31;12H1L, 7B writtenExecuting Test_write_readonly_dir()
+Executing Test_write_utf16()
+"Xw16[31;12H[K[31;12H[converted][New] 1L, 6B writtenExecuting Test_write_with_deferred_delete()
+Executing Test_write_with_xattr_support()
+Executing Test_writefile()
+
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir6/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_writefile:[0m
+line   14:
+[7mE475: Invalid argument: writefile() first argument must be a List or a BlobExecuting Test_writefile_autowrite()
+[0m[31;69H[K[31;1H"Xa" [New][31;11H[K[31;6H[K[31;6H[New] 1L, 5B written"Xb[31;12H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir6/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_writefile_autowrite:[0m
+line    8:
+[7mE37: No write since last change (add ! to override)[0m"Xb" [31;6H[K[31;6H[New] 1L, 5B written"XX[31;12H[KExecuting Test_writefile_autowrite_nowrite()
+[31;1H
+4 buffers wiped out"Xa" [New][31;11H[K[31;3HXaExecuting Test_writefile_fails_conversion()
+Executing Test_writefile_fails_conversion2()
+Executing Test_writefile_fails_gently()
+
+4 buffers wiped out
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir6/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_writefile_fails_gently:[0m
+line    1:
+[7mE730: Using a List as a String[0m
+line    5:
+[7mE730: Using a List as a String[0m
+line    9:
+[7mE730: Using a List as a String[0m
+line   13:
+[7mE730: Using a List as a StringExecuting Test_writefile_ignore_regexp_error()
+[0m
+"Xt[z-a]est.txt"Executing Test_writefile_sync_arg()
+Executing Test_writefile_sync_dev_stdout()
+ [New] 0L, 0B written
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir6/run[0m
+[30;96H[7mt[31;1Hest.vim[699]..function FinishTesting[3]..Delete_Xtest_Files:[0m
+line   12:
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir6/v971498/3"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/t/src/testdir6/v971498/4"[0m[31;69H[K[31;1H"test.log" [New][31;17H[K[31;12H[K[31;12H[New] 17L, 1986B written
+Executed 32 tests
+6 FAILED:"messages" [New][31;12H[K[31;12H[New] 79L, 4495B written[>5h[0m

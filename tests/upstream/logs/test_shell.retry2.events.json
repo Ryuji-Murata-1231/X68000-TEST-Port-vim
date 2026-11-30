@@ -1,0 +1,104 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_shell_filter_buffer_with_nul_bytes()",
+      "Test_shellescape()",
+      "Test_shell()",
+      "Test_shellxquote()",
+      "Test_shell_repeat()",
+      "Test_shellquote()",
+      "Test_shellslash()",
+      "Test_shell_options()",
+      "Test_shell_no_prevcmd()",
+      "Test_silent_shell_output_kept()",
+      "Test_set_shell()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_shellescape()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_shellescape()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_shellquote()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_shellquote()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_shellslash()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_shellslash()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_shellslash line 18: cmd /c ssl: Pattern '^.\\\\+/[^/]\\\\+$' does not match 'E:\\\\X68_DEV\\\\projects\\\\vim\\\\tests\\\\upstream\\\\work\\\\src\\\\testdir1\\\\v968779\\\\1'",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_shellslash line 18: powershell -Command ssl: Pattern '^.\\\\+/[^/]\\\\+$' does not match 'E:\\\\X68_DEV\\\\projects\\\\vim\\\\tests\\\\upstream\\\\work\\\\src\\\\testdir1\\\\v968779\\\\3'",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_shellslash line 18: pwsh -Command ssl: Pattern '^.\\\\+/[^/]\\\\+$' does not match 'E:\\\\X68_DEV\\\\projects\\\\vim\\\\tests\\\\upstream\\\\work\\\\src\\\\testdir1\\\\v968779\\\\5'",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_shellslash line 18: pwsh -c ssl: Pattern '^.\\\\+/[^/]\\\\+$' does not match 'E:\\\\X68_DEV\\\\projects\\\\vim\\\\tests\\\\upstream\\\\work\\\\src\\\\testdir1\\\\v968779\\\\7'",
+      "command line..script E:\\X68_DEV\\projects\\vim\\tests\\upstream\\work\\src\\testdir1\\runtest.vim[646]..function RunTheTest[64]..Test_shellslash line 15: sh -c nossl: Pattern '^.\\\\+/[^/]\\\\+$' does not match 'E:\\\\X68_DEV\\\\projects\\\\vim\\\\tests\\\\upstream\\\\work\\\\src\\\\testdir1\\\\v968779\\\\8'",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_shellslash line 18: sh -c ssl: Pattern '^.\\\\+/[^/]\\\\+$' does not match 'E:\\\\X68_DEV\\\\projects\\\\vim\\\\tests\\\\upstream\\\\work\\\\src\\\\testdir1\\\\v968779\\\\9'"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_shellxquote()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_shellxquote()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_shellxquote(): Vim(call):E482: Can't create file Xtestshell @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_shellxquote, line 7"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_silent_shell_output_kept()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_silent_shell_output_kept(): cannot make screendumps",
+    "test": "Test_silent_shell_output_kept()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 2,
+    "pending_errors": [],
+    "done": 5,
+    "skipped": [
+      "SKIPPED Test_silent_shell_output_kept(): cannot make screendumps"
+    ],
+    "errors": [
+      "Found errors in Test_shellslash():",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_shellslash line 18: cmd /c ssl: Pattern '^.\\\\+/[^/]\\\\+$' does not match 'E:\\\\X68_DEV\\\\projects\\\\vim\\\\tests\\\\upstream\\\\work\\\\src\\\\testdir1\\\\v968779\\\\1'",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_shellslash line 18: powershell -Command ssl: Pattern '^.\\\\+/[^/]\\\\+$' does not match 'E:\\\\X68_DEV\\\\projects\\\\vim\\\\tests\\\\upstream\\\\work\\\\src\\\\testdir1\\\\v968779\\\\3'",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_shellslash line 18: pwsh -Command ssl: Pattern '^.\\\\+/[^/]\\\\+$' does not match 'E:\\\\X68_DEV\\\\projects\\\\vim\\\\tests\\\\upstream\\\\work\\\\src\\\\testdir1\\\\v968779\\\\5'",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_shellslash line 18: pwsh -c ssl: Pattern '^.\\\\+/[^/]\\\\+$' does not match 'E:\\\\X68_DEV\\\\projects\\\\vim\\\\tests\\\\upstream\\\\work\\\\src\\\\testdir1\\\\v968779\\\\7'",
+      "command line..script E:\\X68_DEV\\projects\\vim\\tests\\upstream\\work\\src\\testdir1\\runtest.vim[646]..function RunTheTest[64]..Test_shellslash line 15: sh -c nossl: Pattern '^.\\\\+/[^/]\\\\+$' does not match 'E:\\\\X68_DEV\\\\projects\\\\vim\\\\tests\\\\upstream\\\\work\\\\src\\\\testdir1\\\\v968779\\\\8'",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_shellslash line 18: sh -c ssl: Pattern '^.\\\\+/[^/]\\\\+$' does not match 'E:\\\\X68_DEV\\\\projects\\\\vim\\\\tests\\\\upstream\\\\work\\\\src\\\\testdir1\\\\v968779\\\\9'",
+      "Found errors in Test_shellxquote():",
+      "Caught exception in Test_shellxquote(): Vim(call):E482: Can't create file Xtestshell @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_shellxquote, line 7"
+    ],
+    "event": "finish"
+  }
+]

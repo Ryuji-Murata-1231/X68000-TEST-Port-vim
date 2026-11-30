@@ -1,0 +1,394 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_xxd_patch()",
+      "Test_xxd_version()",
+      "Test_xxd_max_cols()",
+      "Test_xxd_color_outfile_no_color()",
+      "Test_xxd_usage()",
+      "Test_xxd_patch_with_bitdump()",
+      "Test_xxd_plain_one_line()",
+      "Test_xxd_buffer_overflow()",
+      "Test_xxd_overflow()",
+      "Test_xxd_revert_bit_dump()",
+      "Test_xxd()",
+      "Test_xxd_reverse_long_input()",
+      "Test_xxd_color()",
+      "Test_xxd_ignore_garbage()",
+      "Test_xxd_min_cols()",
+      "Test_xxd_little_endian_with_cols()",
+      "Test_xxd_c0_is_def_cols()",
+      "Test_xxd_roundtrip_large_bit_dump()",
+      "Test_xxd_null_dereference()",
+      "Test_xxd_color_term_unset()",
+      "Test_xxd_color_bits()",
+      "Test_xxd_color2()",
+      "Test_xxd_bit_dump()",
+      "Test_xxd_color_term_dumb()",
+      "Test_xxd_end_of_options()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_xxd()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_xxd()",
+    "skipped": false,
+    "errors": [
+      "command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd line 230: Failed xxd test 17:: Expected ['unsigned char StdIn[] = {', '  0x54, 0x45, 0x53, 0x54, 0x61, 0x62, 0x63, 0x64, 0x30, 0x39, 0x0a', '};', 'unsigned int StdIn_len = 11;'] but got ['  0x54, 0x45, 0x53, 0x54, 0x61, 0x62, 0x63, 0x64, 0x30, 0x39, 0x0a']"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_xxd_bit_dump()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_xxd_bit_dump()",
+    "skipped": false,
+    "errors": [
+      "command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_bit_dump line 3: Pattern '00000000: 00110001 00110010 00110011 00110100 00110101 00110110  123456' does not match ''"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_xxd_buffer_overflow()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_xxd_buffer_overflow(): only works on Unix",
+    "test": "Test_xxd_buffer_overflow()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_xxd_c0_is_def_cols()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_xxd_c0_is_def_cols()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_xxd_c0_is_def_cols(): Vim(read):E485: Can't read file J:/src19/testdir/v153062/56 @ command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_c0_is_def_cols, line 4"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_xxd_color()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_xxd_color()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_xxd_color2()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_xxd_color2(): cannot make screendumps",
+    "test": "Test_xxd_color2()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_xxd_color_bits()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_xxd_color_bits()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_xxd_color_outfile_no_color()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_xxd_color_outfile_no_color(): only works on Unix",
+    "test": "Test_xxd_color_outfile_no_color()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_xxd_color_term_dumb()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_xxd_color_term_dumb(): only works on Unix",
+    "test": "Test_xxd_color_term_dumb()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_xxd_color_term_unset()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_xxd_color_term_unset(): only works on Unix",
+    "test": "Test_xxd_color_term_unset()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_xxd_end_of_options()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_xxd_end_of_options()",
+    "skipped": false,
+    "errors": [
+      "command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_end_of_options line 3: Pattern 'random-file-.*: No such file or directory' does not match ''"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_xxd_ignore_garbage()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_xxd_ignore_garbage()",
+    "skipped": false,
+    "errors": [
+      "command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_ignore_garbage line 3: Pattern 'BB' does not match ''"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_xxd_little_endian_with_cols()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_xxd_little_endian_with_cols()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_xxd_max_cols()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_xxd_max_cols()",
+    "skipped": false,
+    "errors": [
+      "command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_max_cols line 5: Pattern 'invalid number of columns' does not match ''",
+      "command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_max_cols line 5: Pattern 'invalid number of columns' does not match ''",
+      "Caught exception in Test_xxd_max_cols(): Vim(read):E485: Can't read file J:/src19/testdir/v153062/66 @ command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_max_cols, line 4"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_xxd_min_cols()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_xxd_min_cols()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_xxd_min_cols(): Vim(read):E485: Can't read file J:/src19/testdir/v153062/67 @ command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_min_cols, line 4"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_xxd_null_dereference()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_xxd_null_dereference(): only works on Unix",
+    "test": "Test_xxd_null_dereference()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_xxd_overflow()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_xxd_overflow(): only works on Unix",
+    "test": "Test_xxd_overflow()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_xxd_patch()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_xxd_patch()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_xxd_patch_with_bitdump()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_xxd_patch_with_bitdump()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_xxd_plain_one_line()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_xxd_plain_one_line()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_xxd_reverse_long_input()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_xxd_reverse_long_input()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_xxd_revert_bit_dump()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_xxd_revert_bit_dump()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_xxd_revert_bit_dump(): Vim(read):E485: Can't read file J:/src19/testdir/v153062/73 @ command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_revert_bit_dump, line 2"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_xxd_roundtrip_large_bit_dump()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_xxd_roundtrip_large_bit_dump()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_xxd_roundtrip_large_bit_dump(): Vim(read):E485: Can't read file J:/src19/testdir/v153062/74 @ command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_roundtrip_large_bit_dump, line 2"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_xxd_usage()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_xxd_usage()",
+    "skipped": false,
+    "errors": [
+      "command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_usage line 4: Pattern 'Usage:' does not match ''",
+      "command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_usage line 4: Pattern 'Usage:' does not match ''",
+      "command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_usage line 4: Pattern 'Usage:' does not match ''",
+      "command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_usage line 4: Pattern 'Usage:' does not match ''",
+      "command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_usage line 4: Pattern 'Usage:' does not match ''",
+      "command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_usage line 4: Pattern 'Usage:' does not match ''",
+      "command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_usage line 4: Pattern 'Usage:' does not match ''",
+      "command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_usage line 4: Pattern 'Usage:' does not match ''",
+      "command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_usage line 4: Pattern 'Usage:' does not match ''",
+      "command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_usage line 4: Pattern 'Usage:' does not match ''",
+      "command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_usage line 4: Pattern 'Usage:' does not match ''"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_xxd_version()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_xxd_version()",
+    "skipped": false,
+    "errors": [
+      "command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_version line 3: Pattern 'xxd 20\\\\d\\\\d-\\\\d\\\\d-\\\\d\\\\d by Juergen Weigert et al\\\\.' does not match ''"
+    ],
+    "event": "end"
+  },
+  {
+    "fail": 11,
+    "pending_errors": [],
+    "done": 25,
+    "skipped": [
+      "SKIPPED Test_xxd_buffer_overflow(): only works on Unix",
+      "SKIPPED Test_xxd_color2(): cannot make screendumps",
+      "SKIPPED Test_xxd_color_outfile_no_color(): only works on Unix",
+      "SKIPPED Test_xxd_color_term_dumb(): only works on Unix",
+      "SKIPPED Test_xxd_color_term_unset(): only works on Unix",
+      "SKIPPED Test_xxd_null_dereference(): only works on Unix",
+      "SKIPPED Test_xxd_overflow(): only works on Unix"
+    ],
+    "errors": [
+      "Found errors in Test_xxd():",
+      "command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd line 230: Failed xxd test 17:: Expected ['unsigned char StdIn[] = {', '  0x54, 0x45, 0x53, 0x54, 0x61, 0x62, 0x63, 0x64, 0x30, 0x39, 0x0a', '};', 'unsigned int StdIn_len = 11;'] but got ['  0x54, 0x45, 0x53, 0x54, 0x61, 0x62, 0x63, 0x64, 0x30, 0x39, 0x0a']",
+      "Found errors in Test_xxd_bit_dump():",
+      "command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_bit_dump line 3: Pattern '00000000: 00110001 00110010 00110011 00110100 00110101 00110110  123456' does not match ''",
+      "Found errors in Test_xxd_c0_is_def_cols():",
+      "Caught exception in Test_xxd_c0_is_def_cols(): Vim(read):E485: Can't read file J:/src19/testdir/v153062/56 @ command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_c0_is_def_cols, line 4",
+      "Found errors in Test_xxd_end_of_options():",
+      "command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_end_of_options line 3: Pattern 'random-file-.*: No such file or directory' does not match ''",
+      "Found errors in Test_xxd_ignore_garbage():",
+      "command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_ignore_garbage line 3: Pattern 'BB' does not match ''",
+      "Found errors in Test_xxd_max_cols():",
+      "command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_max_cols line 5: Pattern 'invalid number of columns' does not match ''",
+      "command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_max_cols line 5: Pattern 'invalid number of columns' does not match ''",
+      "Caught exception in Test_xxd_max_cols(): Vim(read):E485: Can't read file J:/src19/testdir/v153062/66 @ command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_max_cols, line 4",
+      "Found errors in Test_xxd_min_cols():",
+      "Caught exception in Test_xxd_min_cols(): Vim(read):E485: Can't read file J:/src19/testdir/v153062/67 @ command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_min_cols, line 4",
+      "Found errors in Test_xxd_revert_bit_dump():",
+      "Caught exception in Test_xxd_revert_bit_dump(): Vim(read):E485: Can't read file J:/src19/testdir/v153062/73 @ command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_revert_bit_dump, line 2",
+      "Found errors in Test_xxd_roundtrip_large_bit_dump():",
+      "Caught exception in Test_xxd_roundtrip_large_bit_dump(): Vim(read):E485: Can't read file J:/src19/testdir/v153062/74 @ command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_roundtrip_large_bit_dump, line 2",
+      "Found errors in Test_xxd_usage():",
+      "command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_usage line 4: Pattern 'Usage:' does not match ''",
+      "command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_usage line 4: Pattern 'Usage:' does not match ''",
+      "command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_usage line 4: Pattern 'Usage:' does not match ''",
+      "command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_usage line 4: Pattern 'Usage:' does not match ''",
+      "command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_usage line 4: Pattern 'Usage:' does not match ''",
+      "command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_usage line 4: Pattern 'Usage:' does not match ''",
+      "command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_usage line 4: Pattern 'Usage:' does not match ''",
+      "command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_usage line 4: Pattern 'Usage:' does not match ''",
+      "command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_usage line 4: Pattern 'Usage:' does not match ''",
+      "command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_usage line 4: Pattern 'Usage:' does not match ''",
+      "command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_usage line 4: Pattern 'Usage:' does not match ''",
+      "Found errors in Test_xxd_version():",
+      "command line..script J:/src19/testdir/runtest.vim[666]..function RunTheTest[65]..Test_xxd_version line 3: Pattern 'xxd 20\\\\d\\\\d-\\\\d\\\\d-\\\\d\\\\d by Juergen Weigert et al\\\\.' does not match ''"
+    ],
+    "event": "finish"
+  }
+]

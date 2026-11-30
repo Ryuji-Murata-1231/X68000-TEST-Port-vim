@@ -1,0 +1,2071 @@
+[
+  {
+    "file": "test_environ.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 1.471,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_mac_locale()",
+          "Test_setenv()",
+          "Test_getenv()",
+          "Test_environ()",
+          "Test_special_env()",
+          "Test_external_env()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_environ()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_environ()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_external_env()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_external_env()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_getenv()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_getenv()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_mac_locale()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_mac_locale(): osxdarwin feature missing",
+        "test": "Test_mac_locale()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_setenv()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_setenv()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_special_env()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_special_env()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 6,
+        "skipped": [
+          "SKIPPED Test_mac_locale(): osxdarwin feature missing"
+        ],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": true,
+    "messages": "\r\n\r\nFrom test_environ.vim:\r\nExecuted Test_environ()                            in   0.060000 seconds\r\nExecuted Test_external_env()                       in   0.090000 seconds\r\nExecuted Test_getenv()                             in   0.050000 seconds\r\n    Skipped\r\nExecuted Test_mac_locale()                         in   0.050000 seconds\r\nExecuted Test_setenv()                             in   0.050000 seconds\r\nExecuted Test_special_env()                        in   0.040000 seconds\r\nExecuted 6 tests                         in   1.250000 seconds\r\nSKIPPED Test_mac_locale(): osxdarwin feature missing\r\n"
+  },
+  {
+    "file": "test_expand.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 3.639,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_expandcmd()",
+          "Test_expand_env_pathsep()",
+          "Test_expandcmd_shell_nonomatch()",
+          "Test_with_directories()",
+          "Test_expand_script_source()",
+          "Test_source_sfile()",
+          "Test_expand_filename_multicmd()",
+          "Test_expand_tilde_filename()",
+          "Test_with_tilde()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_expand_env_pathsep()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expand_env_pathsep()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expand_filename_multicmd()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expand_filename_multicmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expand_script_source()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expand_script_source()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expand_tilde_filename()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expand_tilde_filename()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expandcmd()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expandcmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expandcmd_shell_nonomatch()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_expandcmd_shell_nonomatch()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_source_sfile()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_source_sfile()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_with_directories()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_with_directories()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_with_tilde()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_with_tilde()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 9,
+        "skipped": [],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": true,
+    "messages": "\r\n\r\nFrom test_expand.vim:\r\nExecuted Test_expand_env_pathsep()                 in   0.050000 seconds\r\nExecuted Test_expand_filename_multicmd()           in   0.080000 seconds\r\nExecuted Test_expand_script_source()               in   0.090000 seconds\r\nExecuted Test_expand_tilde_filename()              in   0.070000 seconds\r\nExecuted Test_expandcmd()                          in   0.210000 seconds\r\nExecuted Test_expandcmd_shell_nonomatch()          in   0.060000 seconds\r\nExecuted Test_source_sfile()                       in   1.400000 seconds\r\nExecuted Test_with_directories()                   in   0.130000 seconds\r\nExecuted Test_with_tilde()                         in   0.050000 seconds\r\nExecuted 9 tests                         in   3.360000 seconds\r\n"
+  },
+  {
+    "file": "test_fnamemodify.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 1.245,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_fnamemodify()",
+          "Test_fnamemodify_er()",
+          "Test_fnamemodify_fail()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_fnamemodify()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_fnamemodify()",
+        "skipped": false,
+        "errors": [
+          "command line..script V:/src16/testdir/runtest.vim[664]..function RunTheTest[65]..Test_fnamemodify line 71: Expected '\"abc\\ndef\"' but got '\"abc\\\\\\ndef\"'"
+        ],
+        "event": "end"
+      },
+      {
+        "test": "Test_fnamemodify_er()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_fnamemodify_er()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_fnamemodify_fail()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_fnamemodify_fail()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 1,
+        "pending_errors": [],
+        "done": 3,
+        "skipped": [],
+        "errors": [
+          "Found errors in Test_fnamemodify():",
+          "command line..script V:/src16/testdir/runtest.vim[664]..function RunTheTest[65]..Test_fnamemodify line 71: Expected '\"abc\\ndef\"' but got '\"abc\\\\\\ndef\"'"
+        ],
+        "event": "finish"
+      }
+    ],
+    "res": false,
+    "messages": "\r\n\r\nFrom test_fnamemodify.vim:\r\nExecuted Test_fnamemodify()                        in   0.140000 seconds\r\nExecuted Test_fnamemodify_er()                     in   0.060000 seconds\r\nExecuted Test_fnamemodify_fail()                   in   0.040000 seconds\r\nExecuted 3 tests                         in   0.950000 seconds\r\n1 FAILED:\r\nFound errors in Test_fnamemodify():\r\ncommand line..script V:/src16/testdir/runtest.vim[664]..function RunTheTest[65]..Test_fnamemodify line 71: Expected '\"abc\\ndef\"' but got '\"abc\\\\\\ndef\"'\r\n",
+    "test.log": "\r\n\r\nFrom test_fnamemodify.vim:\r\nFound errors in Test_fnamemodify():\r\ncommand line..script V:/src16/testdir/runtest.vim[664]..function RunTheTest[65]..Test_fnamemodify line 71: Expected '\"abc\\ndef\"' but got '\"abc\\\\\\ndef\"'\r\n"
+  },
+  {
+    "file": "test_filter_cmd.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 2.128,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_filter_cmd_with_filter()",
+          "Test_filter_display()",
+          "Test_filter_fails()",
+          "Test_filter()",
+          "Test_filter_commands()",
+          "Test_filter_scriptnames()",
+          "Test_filter_cmd_completion()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_filter()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_filter()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_filter_cmd_completion()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_filter_cmd_completion()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_filter_cmd_with_filter()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_filter_cmd_with_filter()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_filter_commands()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_filter_commands()",
+        "skipped": false,
+        "errors": [
+          "command line..script V:/src16/testdir/runtest.vim[664]..function RunTheTest[65]..Test_filter_commands line 25: Pattern '^\\\\s*helplang=\\\\w*$' does not match '  helplang=en   helpfile=V:/runtime/doc/help.txt'",
+          "command line..script V:/src16/testdir/runtest.vim[664]..function RunTheTest[65]..Test_filter_commands line 31: Expected [' 1 /path/vim.c:  '] but got [' 1 V:/path/vim.c:  ']"
+        ],
+        "event": "end"
+      },
+      {
+        "test": "Test_filter_display()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_filter_display()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_filter_fails()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_filter_fails()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_filter_scriptnames()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_filter_scriptnames()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 1,
+        "pending_errors": [],
+        "done": 7,
+        "skipped": [],
+        "errors": [
+          "Found errors in Test_filter_commands():",
+          "command line..script V:/src16/testdir/runtest.vim[664]..function RunTheTest[65]..Test_filter_commands line 25: Pattern '^\\\\s*helplang=\\\\w*$' does not match '  helplang=en   helpfile=V:/runtime/doc/help.txt'",
+          "command line..script V:/src16/testdir/runtest.vim[664]..function RunTheTest[65]..Test_filter_commands line 31: Expected [' 1 /path/vim.c:  '] but got [' 1 V:/path/vim.c:  ']"
+        ],
+        "event": "finish"
+      }
+    ],
+    "res": false,
+    "messages": "\r\n\r\nFrom test_filter_cmd.vim:\r\nExecuted Test_filter()                             in   0.140000 seconds\r\nExecuted Test_filter_cmd_completion()              in   0.180000 seconds\r\nExecuted Test_filter_cmd_with_filter()             in   0.060000 seconds\r\nExecuted Test_filter_commands()                    in   0.220000 seconds\r\nExecuted Test_filter_display()                     in   0.080000 seconds\r\nExecuted Test_filter_fails()                       in   0.060000 seconds\r\nExecuted Test_filter_scriptnames()                 in   0.050000 seconds\r\nExecuted 7 tests                         in   1.840000 seconds\r\n1 FAILED:\r\nFound errors in Test_filter_commands():\r\ncommand line..script V:/src16/testdir/runtest.vim[664]..function RunTheTest[65]..Test_filter_commands line 25: Pattern '^\\\\s*helplang=\\\\w*$' does not match '  helplang=en   helpfile=V:/runtime/doc/help.txt'\r\ncommand line..script V:/src16/testdir/runtest.vim[664]..function RunTheTest[65]..Test_filter_commands line 31: Expected [' 1 /path/vim.c:  '] but got [' 1 V:/path/vim.c:  ']\r\n",
+    "test.log": "\r\n\r\nFrom test_filter_cmd.vim:\r\nFound errors in Test_filter_commands():\r\ncommand line..script V:/src16/testdir/runtest.vim[664]..function RunTheTest[65]..Test_filter_commands line 25: Pattern '^\\\\s*helplang=\\\\w*$' does not match '  helplang=en   helpfile=V:/runtime/doc/help.txt'\r\ncommand line..script V:/src16/testdir/runtest.vim[664]..function RunTheTest[65]..Test_filter_commands line 31: Expected [' 1 /path/vim.c:  '] but got [' 1 V:/path/vim.c:  ']\r\n"
+  },
+  {
+    "file": "test_rename.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 1.682,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_rename_dir_to_dir()",
+          "Test_rename_same_dir()",
+          "Test_rename_same_file()",
+          "Test_rename_file_ignore_case()",
+          "Test_rename_fails()",
+          "Test_rename_copy()",
+          "Test_rename_file_to_file()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_rename_copy()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_rename_copy()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_rename_dir_to_dir()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_rename_dir_to_dir()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_rename_fails()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_rename_fails()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_rename_file_ignore_case()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_rename_file_ignore_case()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_rename_file_to_file()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_rename_file_to_file()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_rename_same_dir()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_rename_same_dir()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_rename_same_file()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_rename_same_file()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 7,
+        "skipped": [],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": true,
+    "messages": "\r\n\r\nFrom test_rename.vim:\r\nExecuted Test_rename_copy()                        in   0.060000 seconds\r\nExecuted Test_rename_dir_to_dir()                  in   0.070000 seconds\r\nExecuted Test_rename_fails()                       in   0.060000 seconds\r\nExecuted Test_rename_file_ignore_case()            in   0.050000 seconds\r\nExecuted Test_rename_file_to_file()                in   0.050000 seconds\r\nExecuted Test_rename_same_dir()                    in   0.050000 seconds\r\nExecuted Test_rename_same_file()                   in   0.050000 seconds\r\nExecuted 7 tests                         in   1.370000 seconds\r\n"
+  },
+  {
+    "file": "test_cmdmods.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 2.674,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_cmdmods_array()",
+          "Test_cmdmod_completion()",
+          "Test_keep_cmdmods_names()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_cmdmod_completion()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_cmdmod_completion()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_cmdmods_array()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_cmdmods_array()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_keep_cmdmods_names()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_keep_cmdmods_names()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 3,
+        "skipped": [],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": true,
+    "messages": "\r\n\r\nFrom test_cmdmods.vim:\r\nExecuted Test_cmdmod_completion()                  in   0.960000 seconds\r\nExecuted Test_cmdmods_array()                      in   0.750000 seconds\r\nExecuted Test_keep_cmdmods_names()                 in   0.080000 seconds\r\nExecuted 3 tests                         in   2.470000 seconds\r\n"
+  },
+  {
+    "file": "test_function_lists.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 208.671,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_function_arguments()",
+          "Test_function_lists()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_function_arguments()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_function_arguments()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_function_lists()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_function_lists()",
+        "skipped": false,
+        "errors": [
+          "Caught exception in Test_function_lists(): Vim(write):E212: Can't open file for writing (Xsorted_global_functions) @ command line..script V:/src16/testdir/runtest.vim[664]..function RunTheTest[65]..Test_function_lists, line 20"
+        ],
+        "event": "end"
+      },
+      {
+        "fail": 1,
+        "pending_errors": [],
+        "done": 2,
+        "skipped": [],
+        "errors": [
+          "Found errors in Test_function_lists():",
+          "Caught exception in Test_function_lists(): Vim(write):E212: Can't open file for writing (Xsorted_global_functions) @ command line..script V:/src16/testdir/runtest.vim[664]..function RunTheTest[65]..Test_function_lists, line 20"
+        ],
+        "event": "finish"
+      }
+    ],
+    "res": false,
+    "messages": "\r\n\r\nFrom test_function_lists.vim:\r\nExecuted Test_function_arguments()                 in 200.850000 seconds\r\nExecuted Test_function_lists()                     in   6.860000 seconds\r\nExecuted 2 tests                         in 208.380000 seconds\r\n1 FAILED:\r\nFound errors in Test_function_lists():\r\nCaught exception in Test_function_lists(): Vim(write):E212: Can't open file for writing (Xsorted_global_functions) @ command line..script V:/src16/testdir/runtest.vim[664]..function RunTheTest[65]..Test_function_lists, line 20\r\n",
+    "test.log": "\r\n\r\nFrom test_function_lists.vim:\r\nFound errors in Test_function_lists():\r\nCaught exception in Test_function_lists(): Vim(write):E212: Can't open file for writing (Xsorted_global_functions) @ command line..script V:/src16/testdir/runtest.vim[664]..function RunTheTest[65]..Test_function_lists, line 20\r\n"
+  },
+  {
+    "file": "test_popupwin.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 2.225,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_popup_prop_not_visible()",
+          "Test_popup_clipwindow_right_clip()",
+          "Test_popupwin_setbufvar_changing_window_view()",
+          "Test_simple_popup()",
+          "Test_popup_setoptions_other_tab()",
+          "Test_popup_clipwindow_bottom_clip()",
+          "Test_popup_with_syntax_win_execute()",
+          "Test_popup_beval()",
+          "Test_popup_clipwindow_left_clip()",
+          "Test_popupmenu_info_align_menu()",
+          "Test_popup_fitting_scrollbar()",
+          "Test_previewpopup()",
+          "Test_popup_cursorline_vim9()",
+          "Test_popupwin_filter_mode()",
+          "Test_popup_opacity_attr()",
+          "Test_popupwin_filter_redraw()",
+          "Test_popup_setbuf_null()",
+          "Test_popupmenu_info_border()",
+          "Test_popupwin_with_buffer_and_filter()",
+          "Test_popupwin_buf_close()",
+          "Test_popupmenu_info_scroll_keys()",
+          "Test_popup_menu_with_maxwidth()",
+          "Test_popupwin_terminal_buffer_none()",
+          "Test_popupmenu_info_border_mouse()",
+          "Test_popup_hidden()",
+          "Test_win_execute_not_allowed()",
+          "Test_popupmenu_info_hidden()",
+          "Test_popupwin_buffer_with_swapfile()",
+          "Test_popup_firstline_dump()",
+          "Test_popup_opacity_only_cterm_or_gui_set()",
+          "Test_popup_getpos()",
+          "Test_popupwin_splitmove()",
+          "Test_popupwin_garbage_collect()",
+          "Test_popup_close_callback()",
+          "Test_popup_time()",
+          "Test_popup_too_high_scrollbar()",
+          "Test_popup_filter_menu()",
+          "Test_popup_setoptions_title_redraw()",
+          "Test_popup_drag()",
+          "Test_previewpopup_border()",
+          "Test_popupwin_bottom_position_without_decoration()",
+          "Test_popup_option_values()",
+          "Test_popupwin_bufnr()",
+          "Test_popup_settext()",
+          "Test_popup_cursorline()",
+          "Test_popupwin_with_buffer()",
+          "Test_previewpopup_pum_pedit()",
+          "Test_popupwin_atcursor_far_right()",
+          "Test_popup_settext_null()",
+          "Test_popup_dialog()",
+          "Test_popupwin_terminal_buffer()",
+          "Test_popup_with_matches()",
+          "Test_popup_atcursor_pos()",
+          "Test_popup_opacity_textprop_undercurl()",
+          "Test_popup_opacity_terminal_move_no_leftover()",
+          "Test_popup_image_clipwindow_scroll()",
+          "Test_popupwin_filter_input_multibyte()",
+          "Test_bufdel_skips_popupwin_buffer()",
+          "Test_popup_moved()",
+          "Test_popup_menu_filter()",
+          "Test_popupwin_textprop_redraw()",
+          "Test_popup_with_showbreak()",
+          "Test_popupwin_sign()",
+          "Test_popup_firstline()",
+          "Test_popupwin_close_status_redraw()",
+          "Test_popup_opacity_wide_char_overlap()",
+          "Test_popupwin_filter_close_three_errors()",
+          "Test_popup_menu_screenshot()",
+          "Test_popupwin_cancel()",
+          "Test_popup_invalid_arguments()",
+          "Test_popup_atcursor()",
+          "Test_popup_clipwindow_option()",
+          "Test_popup_menu()",
+          "Test_popupwin_width()",
+          "Test_popup_width_longest()",
+          "Test_popup_filter_win_execute()",
+          "Test_previewpopup_border_mouse()",
+          "Test_popupwin_latin1_encoding()",
+          "Test_popupwin_firstline_after_scroll()",
+          "Test_popup_select()",
+          "Test_popup_opacity_tablocal_terminal_close_no_leftover()",
+          "Test_popup_opacity_100_blocks_background()",
+          "Test_popupwin_with_error()",
+          "Test_popup_close_with_mouse()",
+          "Test_popupwin_close_and_redraw_keeps_cursor()",
+          "Test_popup_opacity_settext_no_leftover()",
+          "Test_popup_noscrolloff()",
+          "Test_popupwin_filter_close_wrong_name()",
+          "Test_popup_hide()",
+          "Test_popup_nospace()",
+          "Test_popup_scrolled_width()",
+          "Test_popupwin_double_width()",
+          "Test_popupwin_recycle_bnr()",
+          "Test_popup_image_kept_when_setting_other_options()",
+          "Test_popup_with_syntax_setbufvar()",
+          "Test_popup_setbuf_terminal()",
+          "Test_popup_mask_list_changed()",
+          "Test_popup_setbuf()",
+          "Test_popup_set_firstline()",
+          "Test_popup_wraps()",
+          "Test_popup_without_wrap()",
+          "Test_popupwin_exiting_terminal()",
+          "Test_previewpopup_shadow()",
+          "Test_popup_settext_scrollbar_disappear()",
+          "Test_popup_title()",
+          "Test_popup_drag_minwidth()",
+          "Test_adjust_left_past_screen_width()",
+          "Test_popup_menu_narrow()",
+          "Test_popupmenu_masking()",
+          "Test_popup_clipwindow_hidden()",
+          "Test_set_get_options()",
+          "Test_popup_clipwindow_hide_when_prop_off_screen()",
+          "Test_popup_filter_win_execute_error()",
+          "Test_popup_no_filter_at_hit_enter()",
+          "Test_previewpopup_pum_pbuffer()",
+          "Test_popup_settext_getline()",
+          "Test_popup_all_corners()",
+          "Test_popup_menu_with_scrollbar()",
+          "Test_popup_image_required_params()",
+          "Test_popupmenu_info_noborder()",
+          "Test_popup_image_move()",
+          "Test_popup_close_callback_recursive()",
+          "Test_popup_opacity_zero()",
+          "Test_popup_close_b_nwindows()",
+          "Test_popup_with_border_and_padding()",
+          "Test_popup_menu_wrap()",
+          "Test_popupwin_filter_close_ctrl_c()",
+          "Test_popup_filter()",
+          "Test_popup_scrollbar()",
+          "Test_popup_opacity_vsplit()",
+          "Test_popup_image_update()",
+          "Test_popup_nowrap_with_maxwidth()",
+          "Test_popup_opacity_highlight()",
+          "Test_popup_with_mask()",
+          "Test_notifications()",
+          "Test_popup_opacity_undefined_popup_highlight()",
+          "Test_popup_move()",
+          "Test_popupwin_clears_cmdline_on_hide()",
+          "Test_popup_image_clear_with_empty_dict()",
+          "Test_popup_position_adjust()",
+          "Test_popup_drag_termwin()",
+          "Test_popup_in_tab()",
+          "Test_popup_firstline_cursorline()",
+          "Test_win_execute_closing_curwin()",
+          "Test_popupmenu_info_hidden_does_not_clear_menu()",
+          "Test_popupwin_close_prevwin()",
+          "Test_popupwin_callback_closes_popupwin()",
+          "Test_popup_getwininfo_tabnr()",
+          "Test_popup_image_opacity_overlay()",
+          "Test_popupmenu_info_too_wide()",
+          "Test_popup_clipwindow_top_clip()",
+          "Test_popup_empty()",
+          "Test_popup_valid_arguments()",
+          "Test_popup_opacity_fade_to_background()",
+          "Test_term_popup_bufline()",
+          "Test_popup_with_wrap()",
+          "Test_popupwin_border_at_screen_edge()",
+          "Test_popup_clipwindow_opacity_negative_winrow()",
+          "Test_popup_opacity_global_terminal_close_no_leftover()",
+          "Test_popup_wrap_with_maxwidth()",
+          "Test_popup_conceal_wrap()",
+          "Test_popup_getoptions_other_tab()",
+          "Test_popup_getoptions()",
+          "Test_popupwin_closing_buffer()",
+          "Test_popupwin_cancel_with_without_filter()",
+          "Test_popupwin_filter_mouse()",
+          "Test_popupwin_close_copen_redraw()",
+          "Test_popup_never_behind()",
+          "Test_popup_image_set_and_getoptions()",
+          "Test_popup_opacity_terminal_no_freeze()",
+          "Test_popup_opacity_lowcolor()",
+          "Test_dcs_not_written_as_text_windows_cui()",
+          "Test_popup_filter_normal_cmd()",
+          "Test_popupmenu_info_align_item()",
+          "Test_popupwin_getoptions_tablocal()",
+          "Test_popupwin_terminal_scrollbar()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_popupwin_buffer_with_swapfile()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_popupwin_buffer_with_swapfile()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 1,
+        "skipped": [],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": true,
+    "messages": "\r\n\r\nFrom test_popupwin.vim:\r\nExecuted Test_popupwin_buffer_with_swapfile()      in   0.080000 seconds\r\nFiltered 175 tests with $TEST_FILTER and $TEST_SKIP_PAT\r\nExecuted 1 test                          in   1.820000 seconds\r\n"
+  },
+  {
+    "file": "test_popupwin.vim",
+    "attempt": 2,
+    "exit_code": 0,
+    "elapsed": 2.007,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_popup_prop_not_visible()",
+          "Test_popup_clipwindow_right_clip()",
+          "Test_popupwin_setbufvar_changing_window_view()",
+          "Test_simple_popup()",
+          "Test_popup_setoptions_other_tab()",
+          "Test_popup_clipwindow_bottom_clip()",
+          "Test_popup_with_syntax_win_execute()",
+          "Test_popup_beval()",
+          "Test_popup_clipwindow_left_clip()",
+          "Test_popupmenu_info_align_menu()",
+          "Test_popup_fitting_scrollbar()",
+          "Test_previewpopup()",
+          "Test_popup_cursorline_vim9()",
+          "Test_popupwin_filter_mode()",
+          "Test_popup_opacity_attr()",
+          "Test_popupwin_filter_redraw()",
+          "Test_popup_setbuf_null()",
+          "Test_popupmenu_info_border()",
+          "Test_popupwin_with_buffer_and_filter()",
+          "Test_popupwin_buf_close()",
+          "Test_popupmenu_info_scroll_keys()",
+          "Test_popup_menu_with_maxwidth()",
+          "Test_popupwin_terminal_buffer_none()",
+          "Test_popupmenu_info_border_mouse()",
+          "Test_popup_hidden()",
+          "Test_win_execute_not_allowed()",
+          "Test_popupmenu_info_hidden()",
+          "Test_popupwin_buffer_with_swapfile()",
+          "Test_popup_firstline_dump()",
+          "Test_popup_opacity_only_cterm_or_gui_set()",
+          "Test_popup_getpos()",
+          "Test_popupwin_splitmove()",
+          "Test_popupwin_garbage_collect()",
+          "Test_popup_close_callback()",
+          "Test_popup_time()",
+          "Test_popup_too_high_scrollbar()",
+          "Test_popup_filter_menu()",
+          "Test_popup_setoptions_title_redraw()",
+          "Test_popup_drag()",
+          "Test_previewpopup_border()",
+          "Test_popupwin_bottom_position_without_decoration()",
+          "Test_popup_option_values()",
+          "Test_popupwin_bufnr()",
+          "Test_popup_settext()",
+          "Test_popup_cursorline()",
+          "Test_popupwin_with_buffer()",
+          "Test_previewpopup_pum_pedit()",
+          "Test_popupwin_atcursor_far_right()",
+          "Test_popup_settext_null()",
+          "Test_popup_dialog()",
+          "Test_popupwin_terminal_buffer()",
+          "Test_popup_with_matches()",
+          "Test_popup_atcursor_pos()",
+          "Test_popup_opacity_textprop_undercurl()",
+          "Test_popup_opacity_terminal_move_no_leftover()",
+          "Test_popup_image_clipwindow_scroll()",
+          "Test_popupwin_filter_input_multibyte()",
+          "Test_bufdel_skips_popupwin_buffer()",
+          "Test_popup_moved()",
+          "Test_popup_menu_filter()",
+          "Test_popupwin_textprop_redraw()",
+          "Test_popup_with_showbreak()",
+          "Test_popupwin_sign()",
+          "Test_popup_firstline()",
+          "Test_popupwin_close_status_redraw()",
+          "Test_popup_opacity_wide_char_overlap()",
+          "Test_popupwin_filter_close_three_errors()",
+          "Test_popup_menu_screenshot()",
+          "Test_popupwin_cancel()",
+          "Test_popup_invalid_arguments()",
+          "Test_popup_atcursor()",
+          "Test_popup_clipwindow_option()",
+          "Test_popup_menu()",
+          "Test_popupwin_width()",
+          "Test_popup_width_longest()",
+          "Test_popup_filter_win_execute()",
+          "Test_previewpopup_border_mouse()",
+          "Test_popupwin_latin1_encoding()",
+          "Test_popupwin_firstline_after_scroll()",
+          "Test_popup_select()",
+          "Test_popup_opacity_tablocal_terminal_close_no_leftover()",
+          "Test_popup_opacity_100_blocks_background()",
+          "Test_popupwin_with_error()",
+          "Test_popup_close_with_mouse()",
+          "Test_popupwin_close_and_redraw_keeps_cursor()",
+          "Test_popup_opacity_settext_no_leftover()",
+          "Test_popup_noscrolloff()",
+          "Test_popupwin_filter_close_wrong_name()",
+          "Test_popup_hide()",
+          "Test_popup_nospace()",
+          "Test_popup_scrolled_width()",
+          "Test_popupwin_double_width()",
+          "Test_popupwin_recycle_bnr()",
+          "Test_popup_image_kept_when_setting_other_options()",
+          "Test_popup_with_syntax_setbufvar()",
+          "Test_popup_setbuf_terminal()",
+          "Test_popup_mask_list_changed()",
+          "Test_popup_setbuf()",
+          "Test_popup_set_firstline()",
+          "Test_popup_wraps()",
+          "Test_popup_without_wrap()",
+          "Test_popupwin_exiting_terminal()",
+          "Test_previewpopup_shadow()",
+          "Test_popup_settext_scrollbar_disappear()",
+          "Test_popup_title()",
+          "Test_popup_drag_minwidth()",
+          "Test_adjust_left_past_screen_width()",
+          "Test_popup_menu_narrow()",
+          "Test_popupmenu_masking()",
+          "Test_popup_clipwindow_hidden()",
+          "Test_set_get_options()",
+          "Test_popup_clipwindow_hide_when_prop_off_screen()",
+          "Test_popup_filter_win_execute_error()",
+          "Test_popup_no_filter_at_hit_enter()",
+          "Test_previewpopup_pum_pbuffer()",
+          "Test_popup_settext_getline()",
+          "Test_popup_all_corners()",
+          "Test_popup_menu_with_scrollbar()",
+          "Test_popup_image_required_params()",
+          "Test_popupmenu_info_noborder()",
+          "Test_popup_image_move()",
+          "Test_popup_close_callback_recursive()",
+          "Test_popup_opacity_zero()",
+          "Test_popup_close_b_nwindows()",
+          "Test_popup_with_border_and_padding()",
+          "Test_popup_menu_wrap()",
+          "Test_popupwin_filter_close_ctrl_c()",
+          "Test_popup_filter()",
+          "Test_popup_scrollbar()",
+          "Test_popup_opacity_vsplit()",
+          "Test_popup_image_update()",
+          "Test_popup_nowrap_with_maxwidth()",
+          "Test_popup_opacity_highlight()",
+          "Test_popup_with_mask()",
+          "Test_notifications()",
+          "Test_popup_opacity_undefined_popup_highlight()",
+          "Test_popup_move()",
+          "Test_popupwin_clears_cmdline_on_hide()",
+          "Test_popup_image_clear_with_empty_dict()",
+          "Test_popup_position_adjust()",
+          "Test_popup_drag_termwin()",
+          "Test_popup_in_tab()",
+          "Test_popup_firstline_cursorline()",
+          "Test_win_execute_closing_curwin()",
+          "Test_popupmenu_info_hidden_does_not_clear_menu()",
+          "Test_popupwin_close_prevwin()",
+          "Test_popupwin_callback_closes_popupwin()",
+          "Test_popup_getwininfo_tabnr()",
+          "Test_popup_image_opacity_overlay()",
+          "Test_popupmenu_info_too_wide()",
+          "Test_popup_clipwindow_top_clip()",
+          "Test_popup_empty()",
+          "Test_popup_valid_arguments()",
+          "Test_popup_opacity_fade_to_background()",
+          "Test_term_popup_bufline()",
+          "Test_popup_with_wrap()",
+          "Test_popupwin_border_at_screen_edge()",
+          "Test_popup_clipwindow_opacity_negative_winrow()",
+          "Test_popup_opacity_global_terminal_close_no_leftover()",
+          "Test_popup_wrap_with_maxwidth()",
+          "Test_popup_conceal_wrap()",
+          "Test_popup_getoptions_other_tab()",
+          "Test_popup_getoptions()",
+          "Test_popupwin_closing_buffer()",
+          "Test_popupwin_cancel_with_without_filter()",
+          "Test_popupwin_filter_mouse()",
+          "Test_popupwin_close_copen_redraw()",
+          "Test_popup_never_behind()",
+          "Test_popup_image_set_and_getoptions()",
+          "Test_popup_opacity_terminal_no_freeze()",
+          "Test_popup_opacity_lowcolor()",
+          "Test_dcs_not_written_as_text_windows_cui()",
+          "Test_popup_filter_normal_cmd()",
+          "Test_popupmenu_info_align_item()",
+          "Test_popupwin_getoptions_tablocal()",
+          "Test_popupwin_terminal_scrollbar()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 0,
+        "skipped": [],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": true,
+    "messages": "\r\n\r\nFrom test_popupwin.vim:\r\nTest_popupwin_buffer_with_swapfile() matches $TEST_SKIP_PAT\r\nNO tests match $TEST_FILTER: 'Test_popupwin_buffer_with_swapfile'\r\n"
+  },
+  {
+    "file": "test_plugin_glvs.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 2.566,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_glvs_pwsh_vba_gz()",
+          "Test_glvs_powershell_vmb()",
+          "Test_glvs_default_vba_gz()",
+          "Test_glvs_default_vmb()",
+          "Test_glvs_pwsh_vim_bz2()",
+          "Test_glvs_pwsh_vmb()",
+          "Test_glvs_default_tar_xz()",
+          "Test_glvs_powershell_vim_bz2()",
+          "Test_glvs_default_vim_bz2()",
+          "Test_glvs_powershell_tar_xz()",
+          "Test_glvs_pwsh_tar_xz()",
+          "Test_glvs_powershell_vba_gz()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_glvs_default_tar_xz()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_glvs_default_tar_xz(): Missing tool to decompress .xz files",
+        "test": "Test_glvs_default_tar_xz()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_glvs_default_vba_gz()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_glvs_default_vba_gz(): Missing tool to decompress .bz2 files",
+        "test": "Test_glvs_default_vba_gz()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_glvs_default_vim_bz2()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_glvs_default_vim_bz2(): Missing tool to decompress .bz2 files",
+        "test": "Test_glvs_default_vim_bz2()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_glvs_default_vmb()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_glvs_default_vmb()",
+        "skipped": false,
+        "errors": [
+          "Caught exception in Test_glvs_default_vmb(): Vim(echoerr):GetLatestVimScripts needs echo \"GetLatestVimScripts needs wget or curl\" which apparently is not available on your system @ command line..script V:/src16/testdir/runtest.vim[664]..function RunTheTest[65]..Test_glvs_default_vmb[8]..getscript#GetLatestVimScripts, line 3"
+        ],
+        "event": "end"
+      },
+      {
+        "test": "Test_glvs_powershell_tar_xz()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_glvs_powershell_tar_xz(): Missing tool to decompress .xz files",
+        "test": "Test_glvs_powershell_tar_xz()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_glvs_powershell_vba_gz()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_glvs_powershell_vba_gz(): Missing tool to decompress .bz2 files",
+        "test": "Test_glvs_powershell_vba_gz()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_glvs_powershell_vim_bz2()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_glvs_powershell_vim_bz2(): Missing tool to decompress .bz2 files",
+        "test": "Test_glvs_powershell_vim_bz2()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_glvs_powershell_vmb()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_glvs_powershell_vmb(): powershell desktop is missing",
+        "test": "Test_glvs_powershell_vmb()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_glvs_pwsh_tar_xz()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_glvs_pwsh_tar_xz(): Missing tool to decompress .xz files",
+        "test": "Test_glvs_pwsh_tar_xz()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_glvs_pwsh_vba_gz()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_glvs_pwsh_vba_gz(): Missing tool to decompress .bz2 files",
+        "test": "Test_glvs_pwsh_vba_gz()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_glvs_pwsh_vim_bz2()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_glvs_pwsh_vim_bz2(): Missing tool to decompress .bz2 files",
+        "test": "Test_glvs_pwsh_vim_bz2()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_glvs_pwsh_vmb()",
+        "event": "begin"
+      },
+      {
+        "reason": "SKIPPED Test_glvs_pwsh_vmb(): powershell core is missing",
+        "test": "Test_glvs_pwsh_vmb()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 1,
+        "pending_errors": [],
+        "done": 12,
+        "skipped": [
+          "SKIPPED Test_glvs_default_tar_xz(): Missing tool to decompress .xz files",
+          "SKIPPED Test_glvs_default_vba_gz(): Missing tool to decompress .bz2 files",
+          "SKIPPED Test_glvs_default_vim_bz2(): Missing tool to decompress .bz2 files",
+          "SKIPPED Test_glvs_powershell_tar_xz(): Missing tool to decompress .xz files",
+          "SKIPPED Test_glvs_powershell_vba_gz(): Missing tool to decompress .bz2 files",
+          "SKIPPED Test_glvs_powershell_vim_bz2(): Missing tool to decompress .bz2 files",
+          "SKIPPED Test_glvs_powershell_vmb(): powershell desktop is missing",
+          "SKIPPED Test_glvs_pwsh_tar_xz(): Missing tool to decompress .xz files",
+          "SKIPPED Test_glvs_pwsh_vba_gz(): Missing tool to decompress .bz2 files",
+          "SKIPPED Test_glvs_pwsh_vim_bz2(): Missing tool to decompress .bz2 files",
+          "SKIPPED Test_glvs_pwsh_vmb(): powershell core is missing"
+        ],
+        "errors": [
+          "Found errors in Test_glvs_default_vmb():",
+          "Caught exception in Test_glvs_default_vmb(): Vim(echoerr):GetLatestVimScripts needs echo \"GetLatestVimScripts needs wget or curl\" which apparently is not available on your system @ command line..script V:/src16/testdir/runtest.vim[664]..function RunTheTest[65]..Test_glvs_default_vmb[8]..getscript#GetLatestVimScripts, line 3"
+        ],
+        "event": "finish"
+      }
+    ],
+    "res": false,
+    "messages": "\r\n\r\nFrom test_plugin_glvs.vim:\r\n    Skipped\r\nExecuted Test_glvs_default_tar_xz()                in   0.110000 seconds\r\n    Skipped\r\nExecuted Test_glvs_default_vba_gz()                in   0.100000 seconds\r\n    Skipped\r\nExecuted Test_glvs_default_vim_bz2()               in   0.110000 seconds\r\nExecuted Test_glvs_default_vmb()                   in   0.270000 seconds\r\n    Skipped\r\nExecuted Test_glvs_powershell_tar_xz()             in   0.100000 seconds\r\n    Skipped\r\nExecuted Test_glvs_powershell_vba_gz()             in   0.110000 seconds\r\n    Skipped\r\nExecuted Test_glvs_powershell_vim_bz2()            in   0.110000 seconds\r\n    Skipped\r\nExecuted Test_glvs_powershell_vmb()                in   0.090000 seconds\r\n    Skipped\r\nExecuted Test_glvs_pwsh_tar_xz()                   in   0.090000 seconds\r\n    Skipped\r\nExecuted Test_glvs_pwsh_vba_gz()                   in   0.110000 seconds\r\n    Skipped\r\nExecuted Test_glvs_pwsh_vim_bz2()                  in   0.100000 seconds\r\n    Skipped\r\nExecuted Test_glvs_pwsh_vmb()                      in   0.090000 seconds\r\nExecuted 12 tests                        in   2.270000 seconds\r\n1 FAILED:\r\nFound errors in Test_glvs_default_vmb():\r\nCaught exception in Test_glvs_default_vmb(): Vim(echoerr):GetLatestVimScripts needs echo \"GetLatestVimScripts needs wget or curl\" which apparently is not available on your system @ command line..script V:/src16/testdir/runtest.vim[664]..function RunTheTest[65]..Test_glvs_default_vmb[8]..getscript#GetLatestVimScripts, line 3\r\nSKIPPED Test_glvs_default_tar_xz(): Missing tool to decompress .xz files\r\nSKIPPED Test_glvs_default_vba_gz(): Missing tool to decompress .bz2 files\r\nSKIPPED Test_glvs_default_vim_bz2(): Missing tool to decompress .bz2 files\r\nSKIPPED Test_glvs_powershell_tar_xz(): Missing tool to decompress .xz files\r\nSKIPPED Test_glvs_powershell_vba_gz(): Missing tool to decompress .bz2 files\r\nSKIPPED Test_glvs_powershell_vim_bz2(): Missing tool to decompress .bz2 files\r\nSKIPPED Test_glvs_powershell_vmb(): powershell desktop is missing\r\nSKIPPED Test_glvs_pwsh_tar_xz(): Missing tool to decompress .xz files\r\nSKIPPED Test_glvs_pwsh_vba_gz(): Missing tool to decompress .bz2 files\r\nSKIPPED Test_glvs_pwsh_vim_bz2(): Missing tool to decompress .bz2 files\r\nSKIPPED Test_glvs_pwsh_vmb(): powershell core is missing\r\n",
+    "test.log": "\r\n\r\nFrom test_plugin_glvs.vim:\r\nFound errors in Test_glvs_default_vmb():\r\nCaught exception in Test_glvs_default_vmb(): Vim(echoerr):GetLatestVimScripts needs echo \"GetLatestVimScripts needs wget or curl\" which apparently is not available on your system @ command line..script V:/src16/testdir/runtest.vim[664]..function RunTheTest[65]..Test_glvs_default_vmb[8]..getscript#GetLatestVimScripts, line 3\r\n"
+  },
+  {
+    "file": "test_plugin_tohtml.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 3.44,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_tohtml_basic_no_css()",
+          "Test_tohtml_basic()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_tohtml_basic()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_tohtml_basic()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_tohtml_basic_no_css()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_tohtml_basic_no_css()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 2,
+        "skipped": [],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": true,
+    "messages": "\r\n\r\nFrom test_plugin_tohtml.vim:\r\nExecuted Test_tohtml_basic()                       in   1.420000 seconds\r\nExecuted Test_tohtml_basic_no_css()                in   1.220000 seconds\r\nExecuted 2 tests                         in   3.220000 seconds\r\n"
+  },
+  {
+    "file": "test_random.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 2.017,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_srand()",
+          "Test_issue_5587()",
+          "Test_Rand()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_Rand()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_Rand()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_issue_5587()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_issue_5587()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_srand()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_srand()",
+        "skipped": false,
+        "errors": [
+          "command line..script V:/src16/testdir/runtest.vim[664]..function RunTheTest[65]..Test_srand line 13: Expected range 0 - 4, but got 10"
+        ],
+        "event": "end"
+      },
+      {
+        "fail": 1,
+        "pending_errors": [],
+        "done": 3,
+        "skipped": [],
+        "errors": [
+          "Found errors in Test_srand():",
+          "command line..script V:/src16/testdir/runtest.vim[664]..function RunTheTest[65]..Test_srand line 13: Expected range 0 - 4, but got 10"
+        ],
+        "event": "finish"
+      }
+    ],
+    "res": false,
+    "messages": "\r\n\r\nFrom test_random.vim:\r\nExecuted Test_Rand()                               in   0.070000 seconds\r\nExecuted Test_issue_5587()                         in   0.050000 seconds\r\nExecuted Test_srand()                              in   0.940000 seconds\r\nExecuted 3 tests                         in   1.770000 seconds\r\n1 FAILED:\r\nFound errors in Test_srand():\r\ncommand line..script V:/src16/testdir/runtest.vim[664]..function RunTheTest[65]..Test_srand line 13: Expected range 0 - 4, but got 10\r\n",
+    "test.log": "\r\n\r\nFrom test_random.vim:\r\nFound errors in Test_srand():\r\ncommand line..script V:/src16/testdir/runtest.vim[664]..function RunTheTest[65]..Test_srand line 13: Expected range 0 - 4, but got 10\r\n"
+  },
+  {
+    "file": "test_ins_complete.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 4.863,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_omni_dash()",
+          "Test_complete_add_onechar()",
+          "Test_mapped_ctrl_n_during_complete_function()",
+          "Test_complete_from_unlistedbuf()",
+          "Test_scriptlocal_autoload_func()",
+          "Test_issue_7021()",
+          "Test_ins_complete_invalid_byte()",
+          "Test_cpt_func_callback()",
+          "Test_complete_multiline_marks()",
+          "Test_fuzzy_select_item_when_acl()",
+          "Test_pum_with_folds_two_tabs()",
+          "Test_completefunc_first_call_complete_add()",
+          "Test_complete_func_startcol_redo()",
+          "Test_ins_complete_dedup()",
+          "Test_ins_completeslash()",
+          "Test_pum_position_with_concealed_match()",
+          "Test_omnifunc_callback()",
+          "Test_complete_cpt_func_setglobal()",
+          "Test_CompleteDoneDictNoUserData()",
+          "Test_complete_unloaded_buf_refresh_always()",
+          "Test_complete_with_longest()",
+          "Test_complete_info_completed()",
+          "Test_complete_wholeline()",
+          "Test_compl_feedkeys()",
+          "Test_autocompletedelay()",
+          "Test_recursive_complete_func()",
+          "Test_CompleteDone_vevent_keys()",
+          "Test_autocomplete_longest()",
+          "Test_completeopt_buffer_local()",
+          "Test_longest_preinsert_accept()",
+          "Test_complete_overrun()",
+          "Test_omni_throw()",
+          "Test_complete_across_line()",
+          "Test_complete_fuzzy_match_tie()",
+          "Test_complete_item_refresh_always()",
+          "Test_complete_info_user_defined_fn()",
+          "Test_complete_info_auto()",
+          "Test_no_mapping_for_ctrl_x_key()",
+          "Test_nonkeyword_trigger()",
+          "Test_complete_cmdline()",
+          "Test_completefunc_callback()",
+          "Test_complete_included_file_name()",
+          "Test_complete_special_chars()",
+          "Test_complete_with_multiple_function_sources()",
+          "Test_complete_unreadable_thesaurus_file()",
+          "Test_complete_check_mapped_typed_key()",
+          "Test_call_complete_while_filtering()",
+          "Test_complete_fuzzy_resort()",
+          "Test_completeopt_preinsert()",
+          "Test_complete_fuzzy_collect()",
+          "Test_refresh_always_with_fuzzy()",
+          "Test_register_completion()",
+          "Test_complete_local_expansion()",
+          "Test_completefunc_invalid_data()",
+          "Test_complete_wholeline_unlistedbuf()",
+          "Test_complete_fuzzy_keep_order_as_leader_changes()",
+          "Test_completetimeout_autocompletetimeout()",
+          "Test_complete_undo()",
+          "Test_complete_fuzzy_wholeline_no_hang()",
+          "Test_autocompletedelay_longest_preinsert()",
+          "Test_thesaurusfunc_callback()",
+          "Test_ins_register_preinsert_autocomplete()",
+          "Test_complete_changed_complete_info()",
+          "Test_complete_with_cindent()",
+          "Test_complete_fuzzy_collect_multiwin()",
+          "Test_ins_complete_add()",
+          "Test_fuzzy_filenames_compl_autocompl()",
+          "Test_complete_asked_for_during_delay()",
+          "Test_cpt_func_refresh_always_fail()",
+          "Test_pum_stopped_by_timer()",
+          "Test_complete_opt_fuzzy()",
+          "Test_complete_joinspaces()",
+          "Test_CompleteDoneList()",
+          "Test_scroll_info_window()",
+          "Test_complete_cpt_func_changes_complete()",
+          "Test_complete_func_error()",
+          "Test_complete_mbyte_char_add()",
+          "Test_autocomplete_completeopt_preinsert()",
+          "Test_shortmess()",
+          "Test_ins_complete_files_in_path()",
+          "Test_autocompletedelay_ctrl_k()",
+          "Test_CompleteDoneNone()",
+          "Test_completefunc_args()",
+          "Test_complete_wholeline_unloadedbuf()",
+          "Test_completion_with_mapped_ctrl_r()",
+          "Test_pum_position_with_concealed_rl()",
+          "Test_omni_start_invalid_col()",
+          "Test_cpt_multi_func_refresh_always()",
+          "Test_completefunc_leader()",
+          "Test_smartcase_normal_mode()",
+          "Test_tagfunc_wipes_out_buffer()",
+          "Test_ins_complete()",
+          "Test_helptags_autocomplete_timeout()",
+          "Test_complete_info_hlgroup()",
+          "Test_ins_complete_end_of_line()",
+          "Test_pum_position_with_concealed_wrap()",
+          "Test_cfc_with_longest()",
+          "Test_complete_wrapscan()",
+          "Test_z1_complete_no_history()",
+          "Test_CompleteDone_modify()",
+          "Test_scrollbar_on_wide_char()",
+          "Test_CompleteDoneDict()",
+          "Test_autocompletedelay_ctrl_g_U()",
+          "Test_complete_info_index()",
+          "Test_complete_backwards_default()",
+          "Test_complete_append_selected_match_default()",
+          "Test_complete_info_matches()",
+          "Test_complete_items()",
+          "Test_smartcase_longest()",
+          "Test_complete_match_count()",
+          "Test_ins_compl_tag_sft()",
+          "Test_completion_restart()",
+          "Test_cpt_select_item_refresh_always()",
+          "Test_infercase_very_long_line()",
+          "Test_pum_statusline_ruler()",
+          "Test_complete_reginsert()",
+          "Test_completefunc_error()",
+          "Test_complete_smartindent()",
+          "Test_mouse_scroll_move_during_completion()",
+          "Test_autocompletedelay_no_record()",
+          "Test_complete_longest_match()",
+          "Test_CompleteDone_undo()",
+          "Test_autocomplete_with_auto_format()",
+          "Test_pum_with_preview_win()",
+          "Test_completefunc_info()",
+          "Test_complete_long_word()",
+          "Test_complete_spell()",
+          "Test_complete_fuzzy_omnifunc_backspace()",
+          "Test_complete_stop()",
+          "Test_tagfunc_calls_complete()",
+          "Test_autocomplete_preinsert_null_leader()",
+          "Test_complete_from_unloadedbuf()",
+          "Test_nearest_cpt_option()",
+          "Test_autocomplete_trigger()",
+          "Test_complete_info_selected()",
+          "Test_complete_stopinsert_startinsert()",
+          "Test_autocomplete_timer()",
+          "Test_ins_complete_popup_position()",
+          "Test_pum_position_with_concealed_text()",
+          "Test_completefuzzycollect_with_completeslash()",
+          "Test_complete_erase_firstmatch()",
+          "Test_omni_autoload()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_complete_fuzzy_collect()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_fuzzy_collect()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_complete_fuzzy_collect_multiwin()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_fuzzy_collect_multiwin()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 2,
+        "skipped": [],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": true,
+    "messages": "\r\n\r\nFrom test_ins_complete.vim:\r\nExecuted Test_complete_fuzzy_collect()             in   2.220000 seconds\r\nExecuted Test_complete_fuzzy_collect_multiwin()    in   0.080000 seconds\r\nFiltered 140 tests with $TEST_FILTER and $TEST_SKIP_PAT\r\nExecuted 2 tests                         in   4.300000 seconds\r\n"
+  },
+  {
+    "file": "test_ins_complete.vim",
+    "attempt": 2,
+    "exit_code": 0,
+    "elapsed": 2.016,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_omni_dash()",
+          "Test_complete_add_onechar()",
+          "Test_mapped_ctrl_n_during_complete_function()",
+          "Test_complete_from_unlistedbuf()",
+          "Test_scriptlocal_autoload_func()",
+          "Test_issue_7021()",
+          "Test_ins_complete_invalid_byte()",
+          "Test_cpt_func_callback()",
+          "Test_complete_multiline_marks()",
+          "Test_fuzzy_select_item_when_acl()",
+          "Test_pum_with_folds_two_tabs()",
+          "Test_completefunc_first_call_complete_add()",
+          "Test_complete_func_startcol_redo()",
+          "Test_ins_complete_dedup()",
+          "Test_ins_completeslash()",
+          "Test_pum_position_with_concealed_match()",
+          "Test_omnifunc_callback()",
+          "Test_complete_cpt_func_setglobal()",
+          "Test_CompleteDoneDictNoUserData()",
+          "Test_complete_unloaded_buf_refresh_always()",
+          "Test_complete_with_longest()",
+          "Test_complete_info_completed()",
+          "Test_complete_wholeline()",
+          "Test_compl_feedkeys()",
+          "Test_autocompletedelay()",
+          "Test_recursive_complete_func()",
+          "Test_CompleteDone_vevent_keys()",
+          "Test_autocomplete_longest()",
+          "Test_completeopt_buffer_local()",
+          "Test_longest_preinsert_accept()",
+          "Test_complete_overrun()",
+          "Test_omni_throw()",
+          "Test_complete_across_line()",
+          "Test_complete_fuzzy_match_tie()",
+          "Test_complete_item_refresh_always()",
+          "Test_complete_info_user_defined_fn()",
+          "Test_complete_info_auto()",
+          "Test_no_mapping_for_ctrl_x_key()",
+          "Test_nonkeyword_trigger()",
+          "Test_complete_cmdline()",
+          "Test_completefunc_callback()",
+          "Test_complete_included_file_name()",
+          "Test_complete_special_chars()",
+          "Test_complete_with_multiple_function_sources()",
+          "Test_complete_unreadable_thesaurus_file()",
+          "Test_complete_check_mapped_typed_key()",
+          "Test_call_complete_while_filtering()",
+          "Test_complete_fuzzy_resort()",
+          "Test_completeopt_preinsert()",
+          "Test_complete_fuzzy_collect()",
+          "Test_refresh_always_with_fuzzy()",
+          "Test_register_completion()",
+          "Test_complete_local_expansion()",
+          "Test_completefunc_invalid_data()",
+          "Test_complete_wholeline_unlistedbuf()",
+          "Test_complete_fuzzy_keep_order_as_leader_changes()",
+          "Test_completetimeout_autocompletetimeout()",
+          "Test_complete_undo()",
+          "Test_complete_fuzzy_wholeline_no_hang()",
+          "Test_autocompletedelay_longest_preinsert()",
+          "Test_thesaurusfunc_callback()",
+          "Test_ins_register_preinsert_autocomplete()",
+          "Test_complete_changed_complete_info()",
+          "Test_complete_with_cindent()",
+          "Test_complete_fuzzy_collect_multiwin()",
+          "Test_ins_complete_add()",
+          "Test_fuzzy_filenames_compl_autocompl()",
+          "Test_complete_asked_for_during_delay()",
+          "Test_cpt_func_refresh_always_fail()",
+          "Test_pum_stopped_by_timer()",
+          "Test_complete_opt_fuzzy()",
+          "Test_complete_joinspaces()",
+          "Test_CompleteDoneList()",
+          "Test_scroll_info_window()",
+          "Test_complete_cpt_func_changes_complete()",
+          "Test_complete_func_error()",
+          "Test_complete_mbyte_char_add()",
+          "Test_autocomplete_completeopt_preinsert()",
+          "Test_shortmess()",
+          "Test_ins_complete_files_in_path()",
+          "Test_autocompletedelay_ctrl_k()",
+          "Test_CompleteDoneNone()",
+          "Test_completefunc_args()",
+          "Test_complete_wholeline_unloadedbuf()",
+          "Test_completion_with_mapped_ctrl_r()",
+          "Test_pum_position_with_concealed_rl()",
+          "Test_omni_start_invalid_col()",
+          "Test_cpt_multi_func_refresh_always()",
+          "Test_completefunc_leader()",
+          "Test_smartcase_normal_mode()",
+          "Test_tagfunc_wipes_out_buffer()",
+          "Test_ins_complete()",
+          "Test_helptags_autocomplete_timeout()",
+          "Test_complete_info_hlgroup()",
+          "Test_ins_complete_end_of_line()",
+          "Test_pum_position_with_concealed_wrap()",
+          "Test_cfc_with_longest()",
+          "Test_complete_wrapscan()",
+          "Test_z1_complete_no_history()",
+          "Test_CompleteDone_modify()",
+          "Test_scrollbar_on_wide_char()",
+          "Test_CompleteDoneDict()",
+          "Test_autocompletedelay_ctrl_g_U()",
+          "Test_complete_info_index()",
+          "Test_complete_backwards_default()",
+          "Test_complete_append_selected_match_default()",
+          "Test_complete_info_matches()",
+          "Test_complete_items()",
+          "Test_smartcase_longest()",
+          "Test_complete_match_count()",
+          "Test_ins_compl_tag_sft()",
+          "Test_completion_restart()",
+          "Test_cpt_select_item_refresh_always()",
+          "Test_infercase_very_long_line()",
+          "Test_pum_statusline_ruler()",
+          "Test_complete_reginsert()",
+          "Test_completefunc_error()",
+          "Test_complete_smartindent()",
+          "Test_mouse_scroll_move_during_completion()",
+          "Test_autocompletedelay_no_record()",
+          "Test_complete_longest_match()",
+          "Test_CompleteDone_undo()",
+          "Test_autocomplete_with_auto_format()",
+          "Test_pum_with_preview_win()",
+          "Test_completefunc_info()",
+          "Test_complete_long_word()",
+          "Test_complete_spell()",
+          "Test_complete_fuzzy_omnifunc_backspace()",
+          "Test_complete_stop()",
+          "Test_tagfunc_calls_complete()",
+          "Test_autocomplete_preinsert_null_leader()",
+          "Test_complete_from_unloadedbuf()",
+          "Test_nearest_cpt_option()",
+          "Test_autocomplete_trigger()",
+          "Test_complete_info_selected()",
+          "Test_complete_stopinsert_startinsert()",
+          "Test_autocomplete_timer()",
+          "Test_ins_complete_popup_position()",
+          "Test_pum_position_with_concealed_text()",
+          "Test_completefuzzycollect_with_completeslash()",
+          "Test_complete_erase_firstmatch()",
+          "Test_omni_autoload()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 0,
+        "skipped": [],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": true,
+    "messages": "\r\n\r\nFrom test_ins_complete.vim:\r\nTest_complete_fuzzy_collect() matches $TEST_SKIP_PAT\r\nTest_complete_fuzzy_collect_multiwin() matches $TEST_SKIP_PAT\r\nNO tests match $TEST_FILTER: 'Test_complete_fuzzy_collect'\r\n"
+  },
+  {
+    "file": "test_ins_complete.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 4.411,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_omni_dash()",
+          "Test_complete_add_onechar()",
+          "Test_mapped_ctrl_n_during_complete_function()",
+          "Test_complete_from_unlistedbuf()",
+          "Test_scriptlocal_autoload_func()",
+          "Test_issue_7021()",
+          "Test_ins_complete_invalid_byte()",
+          "Test_cpt_func_callback()",
+          "Test_complete_multiline_marks()",
+          "Test_fuzzy_select_item_when_acl()",
+          "Test_pum_with_folds_two_tabs()",
+          "Test_completefunc_first_call_complete_add()",
+          "Test_complete_func_startcol_redo()",
+          "Test_ins_complete_dedup()",
+          "Test_ins_completeslash()",
+          "Test_pum_position_with_concealed_match()",
+          "Test_omnifunc_callback()",
+          "Test_complete_cpt_func_setglobal()",
+          "Test_CompleteDoneDictNoUserData()",
+          "Test_complete_unloaded_buf_refresh_always()",
+          "Test_complete_with_longest()",
+          "Test_complete_info_completed()",
+          "Test_complete_wholeline()",
+          "Test_compl_feedkeys()",
+          "Test_autocompletedelay()",
+          "Test_recursive_complete_func()",
+          "Test_CompleteDone_vevent_keys()",
+          "Test_autocomplete_longest()",
+          "Test_completeopt_buffer_local()",
+          "Test_longest_preinsert_accept()",
+          "Test_complete_overrun()",
+          "Test_omni_throw()",
+          "Test_complete_across_line()",
+          "Test_complete_fuzzy_match_tie()",
+          "Test_complete_item_refresh_always()",
+          "Test_complete_info_user_defined_fn()",
+          "Test_complete_info_auto()",
+          "Test_no_mapping_for_ctrl_x_key()",
+          "Test_nonkeyword_trigger()",
+          "Test_complete_cmdline()",
+          "Test_completefunc_callback()",
+          "Test_complete_included_file_name()",
+          "Test_complete_special_chars()",
+          "Test_complete_with_multiple_function_sources()",
+          "Test_complete_unreadable_thesaurus_file()",
+          "Test_complete_check_mapped_typed_key()",
+          "Test_call_complete_while_filtering()",
+          "Test_complete_fuzzy_resort()",
+          "Test_completeopt_preinsert()",
+          "Test_complete_fuzzy_collect()",
+          "Test_refresh_always_with_fuzzy()",
+          "Test_register_completion()",
+          "Test_complete_local_expansion()",
+          "Test_completefunc_invalid_data()",
+          "Test_complete_wholeline_unlistedbuf()",
+          "Test_complete_fuzzy_keep_order_as_leader_changes()",
+          "Test_completetimeout_autocompletetimeout()",
+          "Test_complete_undo()",
+          "Test_complete_fuzzy_wholeline_no_hang()",
+          "Test_autocompletedelay_longest_preinsert()",
+          "Test_thesaurusfunc_callback()",
+          "Test_ins_register_preinsert_autocomplete()",
+          "Test_complete_changed_complete_info()",
+          "Test_complete_with_cindent()",
+          "Test_complete_fuzzy_collect_multiwin()",
+          "Test_ins_complete_add()",
+          "Test_fuzzy_filenames_compl_autocompl()",
+          "Test_complete_asked_for_during_delay()",
+          "Test_cpt_func_refresh_always_fail()",
+          "Test_pum_stopped_by_timer()",
+          "Test_complete_opt_fuzzy()",
+          "Test_complete_joinspaces()",
+          "Test_CompleteDoneList()",
+          "Test_scroll_info_window()",
+          "Test_complete_cpt_func_changes_complete()",
+          "Test_complete_func_error()",
+          "Test_complete_mbyte_char_add()",
+          "Test_autocomplete_completeopt_preinsert()",
+          "Test_shortmess()",
+          "Test_ins_complete_files_in_path()",
+          "Test_autocompletedelay_ctrl_k()",
+          "Test_CompleteDoneNone()",
+          "Test_completefunc_args()",
+          "Test_complete_wholeline_unloadedbuf()",
+          "Test_completion_with_mapped_ctrl_r()",
+          "Test_pum_position_with_concealed_rl()",
+          "Test_omni_start_invalid_col()",
+          "Test_cpt_multi_func_refresh_always()",
+          "Test_completefunc_leader()",
+          "Test_smartcase_normal_mode()",
+          "Test_tagfunc_wipes_out_buffer()",
+          "Test_ins_complete()",
+          "Test_helptags_autocomplete_timeout()",
+          "Test_complete_info_hlgroup()",
+          "Test_ins_complete_end_of_line()",
+          "Test_pum_position_with_concealed_wrap()",
+          "Test_cfc_with_longest()",
+          "Test_complete_wrapscan()",
+          "Test_z1_complete_no_history()",
+          "Test_CompleteDone_modify()",
+          "Test_scrollbar_on_wide_char()",
+          "Test_CompleteDoneDict()",
+          "Test_autocompletedelay_ctrl_g_U()",
+          "Test_complete_info_index()",
+          "Test_complete_backwards_default()",
+          "Test_complete_append_selected_match_default()",
+          "Test_complete_info_matches()",
+          "Test_complete_items()",
+          "Test_smartcase_longest()",
+          "Test_complete_match_count()",
+          "Test_ins_compl_tag_sft()",
+          "Test_completion_restart()",
+          "Test_cpt_select_item_refresh_always()",
+          "Test_infercase_very_long_line()",
+          "Test_pum_statusline_ruler()",
+          "Test_complete_reginsert()",
+          "Test_completefunc_error()",
+          "Test_complete_smartindent()",
+          "Test_mouse_scroll_move_during_completion()",
+          "Test_autocompletedelay_no_record()",
+          "Test_complete_longest_match()",
+          "Test_CompleteDone_undo()",
+          "Test_autocomplete_with_auto_format()",
+          "Test_pum_with_preview_win()",
+          "Test_completefunc_info()",
+          "Test_complete_long_word()",
+          "Test_complete_spell()",
+          "Test_complete_fuzzy_omnifunc_backspace()",
+          "Test_complete_stop()",
+          "Test_tagfunc_calls_complete()",
+          "Test_autocomplete_preinsert_null_leader()",
+          "Test_complete_from_unloadedbuf()",
+          "Test_nearest_cpt_option()",
+          "Test_autocomplete_trigger()",
+          "Test_complete_info_selected()",
+          "Test_complete_stopinsert_startinsert()",
+          "Test_autocomplete_timer()",
+          "Test_ins_complete_popup_position()",
+          "Test_pum_position_with_concealed_text()",
+          "Test_completefuzzycollect_with_completeslash()",
+          "Test_complete_erase_firstmatch()",
+          "Test_omni_autoload()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_complete_fuzzy_collect()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_fuzzy_collect()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_complete_fuzzy_collect_multiwin()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_complete_fuzzy_collect_multiwin()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 2,
+        "skipped": [],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": true,
+    "messages": "\r\n\r\nFrom test_ins_complete.vim:\r\nExecuted Test_complete_fuzzy_collect()             in   2.140000 seconds\r\nExecuted Test_complete_fuzzy_collect_multiwin()    in   0.060000 seconds\r\nFiltered 140 tests with $TEST_FILTER and $TEST_SKIP_PAT\r\nExecuted 2 tests                         in   3.960000 seconds\r\n"
+  },
+  {
+    "file": "test_ins_complete.vim",
+    "attempt": 2,
+    "exit_code": 0,
+    "elapsed": 2.116,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_omni_dash()",
+          "Test_complete_add_onechar()",
+          "Test_mapped_ctrl_n_during_complete_function()",
+          "Test_complete_from_unlistedbuf()",
+          "Test_scriptlocal_autoload_func()",
+          "Test_issue_7021()",
+          "Test_ins_complete_invalid_byte()",
+          "Test_cpt_func_callback()",
+          "Test_complete_multiline_marks()",
+          "Test_fuzzy_select_item_when_acl()",
+          "Test_pum_with_folds_two_tabs()",
+          "Test_completefunc_first_call_complete_add()",
+          "Test_complete_func_startcol_redo()",
+          "Test_ins_complete_dedup()",
+          "Test_ins_completeslash()",
+          "Test_pum_position_with_concealed_match()",
+          "Test_omnifunc_callback()",
+          "Test_complete_cpt_func_setglobal()",
+          "Test_CompleteDoneDictNoUserData()",
+          "Test_complete_unloaded_buf_refresh_always()",
+          "Test_complete_with_longest()",
+          "Test_complete_info_completed()",
+          "Test_complete_wholeline()",
+          "Test_compl_feedkeys()",
+          "Test_autocompletedelay()",
+          "Test_recursive_complete_func()",
+          "Test_CompleteDone_vevent_keys()",
+          "Test_autocomplete_longest()",
+          "Test_completeopt_buffer_local()",
+          "Test_longest_preinsert_accept()",
+          "Test_complete_overrun()",
+          "Test_omni_throw()",
+          "Test_complete_across_line()",
+          "Test_complete_fuzzy_match_tie()",
+          "Test_complete_item_refresh_always()",
+          "Test_complete_info_user_defined_fn()",
+          "Test_complete_info_auto()",
+          "Test_no_mapping_for_ctrl_x_key()",
+          "Test_nonkeyword_trigger()",
+          "Test_complete_cmdline()",
+          "Test_completefunc_callback()",
+          "Test_complete_included_file_name()",
+          "Test_complete_special_chars()",
+          "Test_complete_with_multiple_function_sources()",
+          "Test_complete_unreadable_thesaurus_file()",
+          "Test_complete_check_mapped_typed_key()",
+          "Test_call_complete_while_filtering()",
+          "Test_complete_fuzzy_resort()",
+          "Test_completeopt_preinsert()",
+          "Test_complete_fuzzy_collect()",
+          "Test_refresh_always_with_fuzzy()",
+          "Test_register_completion()",
+          "Test_complete_local_expansion()",
+          "Test_completefunc_invalid_data()",
+          "Test_complete_wholeline_unlistedbuf()",
+          "Test_complete_fuzzy_keep_order_as_leader_changes()",
+          "Test_completetimeout_autocompletetimeout()",
+          "Test_complete_undo()",
+          "Test_complete_fuzzy_wholeline_no_hang()",
+          "Test_autocompletedelay_longest_preinsert()",
+          "Test_thesaurusfunc_callback()",
+          "Test_ins_register_preinsert_autocomplete()",
+          "Test_complete_changed_complete_info()",
+          "Test_complete_with_cindent()",
+          "Test_complete_fuzzy_collect_multiwin()",
+          "Test_ins_complete_add()",
+          "Test_fuzzy_filenames_compl_autocompl()",
+          "Test_complete_asked_for_during_delay()",
+          "Test_cpt_func_refresh_always_fail()",
+          "Test_pum_stopped_by_timer()",
+          "Test_complete_opt_fuzzy()",
+          "Test_complete_joinspaces()",
+          "Test_CompleteDoneList()",
+          "Test_scroll_info_window()",
+          "Test_complete_cpt_func_changes_complete()",
+          "Test_complete_func_error()",
+          "Test_complete_mbyte_char_add()",
+          "Test_autocomplete_completeopt_preinsert()",
+          "Test_shortmess()",
+          "Test_ins_complete_files_in_path()",
+          "Test_autocompletedelay_ctrl_k()",
+          "Test_CompleteDoneNone()",
+          "Test_completefunc_args()",
+          "Test_complete_wholeline_unloadedbuf()",
+          "Test_completion_with_mapped_ctrl_r()",
+          "Test_pum_position_with_concealed_rl()",
+          "Test_omni_start_invalid_col()",
+          "Test_cpt_multi_func_refresh_always()",
+          "Test_completefunc_leader()",
+          "Test_smartcase_normal_mode()",
+          "Test_tagfunc_wipes_out_buffer()",
+          "Test_ins_complete()",
+          "Test_helptags_autocomplete_timeout()",
+          "Test_complete_info_hlgroup()",
+          "Test_ins_complete_end_of_line()",
+          "Test_pum_position_with_concealed_wrap()",
+          "Test_cfc_with_longest()",
+          "Test_complete_wrapscan()",
+          "Test_z1_complete_no_history()",
+          "Test_CompleteDone_modify()",
+          "Test_scrollbar_on_wide_char()",
+          "Test_CompleteDoneDict()",
+          "Test_autocompletedelay_ctrl_g_U()",
+          "Test_complete_info_index()",
+          "Test_complete_backwards_default()",
+          "Test_complete_append_selected_match_default()",
+          "Test_complete_info_matches()",
+          "Test_complete_items()",
+          "Test_smartcase_longest()",
+          "Test_complete_match_count()",
+          "Test_ins_compl_tag_sft()",
+          "Test_completion_restart()",
+          "Test_cpt_select_item_refresh_always()",
+          "Test_infercase_very_long_line()",
+          "Test_pum_statusline_ruler()",
+          "Test_complete_reginsert()",
+          "Test_completefunc_error()",
+          "Test_complete_smartindent()",
+          "Test_mouse_scroll_move_during_completion()",
+          "Test_autocompletedelay_no_record()",
+          "Test_complete_longest_match()",
+          "Test_CompleteDone_undo()",
+          "Test_autocomplete_with_auto_format()",
+          "Test_pum_with_preview_win()",
+          "Test_completefunc_info()",
+          "Test_complete_long_word()",
+          "Test_complete_spell()",
+          "Test_complete_fuzzy_omnifunc_backspace()",
+          "Test_complete_stop()",
+          "Test_tagfunc_calls_complete()",
+          "Test_autocomplete_preinsert_null_leader()",
+          "Test_complete_from_unloadedbuf()",
+          "Test_nearest_cpt_option()",
+          "Test_autocomplete_trigger()",
+          "Test_complete_info_selected()",
+          "Test_complete_stopinsert_startinsert()",
+          "Test_autocomplete_timer()",
+          "Test_ins_complete_popup_position()",
+          "Test_pum_position_with_concealed_text()",
+          "Test_completefuzzycollect_with_completeslash()",
+          "Test_complete_erase_firstmatch()",
+          "Test_omni_autoload()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 0,
+        "skipped": [],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": true,
+    "messages": "\r\n\r\nFrom test_ins_complete.vim:\r\nTest_complete_fuzzy_collect() matches $TEST_SKIP_PAT\r\nTest_complete_fuzzy_collect_multiwin() matches $TEST_SKIP_PAT\r\nNO tests match $TEST_FILTER: 'Test_complete_fuzzy_collect'\r\n"
+  }
+]

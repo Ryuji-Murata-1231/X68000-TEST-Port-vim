@@ -1,0 +1,656 @@
+
+
+From test_vim9_builtin.vim:
+Executed Test_InternalFuncRetType()                in   0.090000 seconds
+Executed Test_abs()                                in   0.220000 seconds
+Executed Test_add()                                in   0.250000 seconds
+Executed Test_add_blob()                           in   0.210000 seconds
+Executed Test_add_const()                          in   0.130000 seconds
+Executed Test_add_list()                           in   0.240000 seconds
+Executed Test_and()                                in   0.210000 seconds
+Executed Test_append()                             in   0.360000 seconds
+Executed Test_appendbufline()                      in   0.450000 seconds
+Executed Test_argc()                               in   0.110000 seconds
+Executed Test_arglistid()                          in   0.260000 seconds
+Executed Test_argv()                               in   0.290000 seconds
+Executed Test_assert_beeps()                       in   0.140000 seconds
+Executed Test_assert_equalfile()                   in   0.280000 seconds
+Executed Test_assert_exception()                   in   0.190000 seconds
+Executed Test_assert_fails()                       in   0.370000 seconds
+Executed Test_assert_inrange()                     in   0.380000 seconds
+Executed Test_assert_match()                       in   0.260000 seconds
+Executed Test_assert_nobeep()                      in   0.130000 seconds
+Executed Test_assert_notmatch()                    in   0.260000 seconds
+Executed Test_assert_report()                      in   0.140000 seconds
+Executed Test_autocmd_add()                        in   0.280000 seconds
+Executed Test_autocmd_delete()                     in   0.280000 seconds
+Executed Test_autocmd_get()                        in   0.130000 seconds
+    Skipped
+Executed Test_balloon_show()                       in   0.060000 seconds
+    Skipped
+Executed Test_balloon_split()                      in   0.070000 seconds
+Executed Test_blob2list()                          in   0.140000 seconds
+Executed Test_blob2str()                           in   0.160000 seconds
+    Skipped
+Executed Test_browse()                             in   0.050000 seconds
+Executed Test_browsedir()                          in   0.040000 seconds
+Executed Test_bufadd()                             in   0.040000 seconds
+Executed Test_bufexists()                          in   0.050000 seconds
+Executed Test_buflisted()                          in   0.050000 seconds
+Executed Test_bufload()                            in   0.050000 seconds
+Executed Test_bufloaded()                          in   0.040000 seconds
+Executed Test_bufname()                            in   0.070000 seconds
+Executed Test_bufnr()                              in   0.220000 seconds
+Executed Test_bufwinid()                           in   0.080000 seconds
+Executed Test_bufwinnr()                           in   0.070000 seconds
+Executed Test_byte2line()                          in   0.240000 seconds
+Executed Test_byteidx()                            in   0.320000 seconds
+Executed Test_byteidxcomp()                        in   0.280000 seconds
+Executed Test_call_call()                          in   0.420000 seconds
+Executed Test_call_imports()                       in   0.160000 seconds
+    Skipped
+Executed Test_ch_canread()                         in   0.060000 seconds
+    Skipped
+Executed Test_ch_close()                           in   0.050000 seconds
+    Skipped
+Executed Test_ch_close_in()                        in   0.050000 seconds
+    Skipped
+Executed Test_ch_evalexpr()                        in   0.050000 seconds
+    Skipped
+Executed Test_ch_evalraw()                         in   0.060000 seconds
+    Skipped
+Executed Test_ch_getbufnr()                        in   0.070000 seconds
+    Skipped
+Executed Test_ch_getjob()                          in   0.060000 seconds
+    Skipped
+Executed Test_ch_info()                            in   0.060000 seconds
+    Skipped
+Executed Test_ch_log()                             in   0.060000 seconds
+    Skipped
+Executed Test_ch_logfile()                         in   0.070000 seconds
+    Skipped
+Executed Test_ch_open()                            in   0.060000 seconds
+    Skipped
+Executed Test_ch_read()                            in   0.080000 seconds
+    Skipped
+Executed Test_ch_readblob()                        in   0.070000 seconds
+    Skipped
+Executed Test_ch_readraw()                         in   0.050000 seconds
+    Skipped
+Executed Test_ch_sendexpr()                        in   0.050000 seconds
+    Skipped
+Executed Test_ch_sendraw()                         in   0.060000 seconds
+    Skipped
+Executed Test_ch_setoptions()                      in   0.050000 seconds
+    Skipped
+Executed Test_ch_status()                          in   0.040000 seconds
+Executed Test_char2nr()                            in   0.190000 seconds
+Executed Test_charclass()                          in   0.050000 seconds
+Executed Test_charcol()                            in   0.390000 seconds
+Executed Test_charidx()                            in   0.460000 seconds
+Executed Test_chdir()                              in   0.080000 seconds
+Executed Test_cindent()                            in   0.330000 seconds
+Executed Test_clearmatches()                       in   0.160000 seconds
+Executed Test_col()                                in   1.010000 seconds
+Executed Test_complete()                           in   0.250000 seconds
+Executed Test_complete_add()                       in   0.130000 seconds
+Executed Test_complete_info()                      in   0.240000 seconds
+Executed Test_confirm()                            in   0.480000 seconds
+Executed Test_copy_return_type()                   in   0.280000 seconds
+Executed Test_count()                              in   0.410000 seconds
+    Skipped
+Executed Test_cscope_connection()                  in   0.070000 seconds
+Executed Test_cursor()                             in   0.590000 seconds
+    Skipped
+Executed Test_debugbreak()                         in   0.050000 seconds
+Executed Test_deepcopy()                           in   0.130000 seconds
+Executed Test_delete()                             in   0.380000 seconds
+Executed Test_deletebufline()                      in   0.420000 seconds
+Executed Test_diff()                               in   0.140000 seconds
+Executed Test_diff_filler()                        in   0.350000 seconds
+Executed Test_diff_hlID()                          in   0.310000 seconds
+Executed Test_digraph_get()                        in   0.260000 seconds
+Executed Test_digraph_getlist()                    in   1.550000 seconds
+Executed Test_digraph_set()                        in   0.370000 seconds
+Executed Test_digraph_setlist()                    in   0.260000 seconds
+Executed Test_echoraw()                            in   0.250000 seconds
+Executed Test_escape()                             in   0.410000 seconds
+Executed Test_eval()                               in   0.380000 seconds
+Executed Test_executable()                         in   0.170000 seconds
+Executed Test_execute()                            in   0.360000 seconds
+Executed Test_exepath()                            in   0.220000 seconds
+Executed Test_exists()                             in   0.290000 seconds
+Executed Test_exists_compiled()                    in   0.310000 seconds
+Executed Test_expand()                             in   0.530000 seconds
+Executed Test_expandcmd()                          in   0.310000 seconds
+Executed Test_extend_arg_types()                   in   1.000000 seconds
+Executed Test_extend_const()                       in   0.420000 seconds
+Executed Test_extend_dict_item_type()              in   0.480000 seconds
+Executed Test_extend_dict_type_error_unchanged()   in   0.190000 seconds
+Executed Test_extend_list_item_type()              in   0.500000 seconds
+Executed Test_extend_return_type()                 in   0.030000 seconds
+Executed Test_extend_with_error_function()         in   0.130000 seconds
+Executed Test_extendnew()                          in   1.020000 seconds
+Executed Test_feedkeys()                           in   0.410000 seconds
+Executed Test_filereadable()                       in   0.180000 seconds
+Executed Test_filewritable()                       in   0.180000 seconds
+Executed Test_filter()                             in   1.650000 seconds
+Executed Test_filter_const()                       in   0.200000 seconds
+Executed Test_filter_missing_argument()            in   0.070000 seconds
+Executed Test_filter_return_type()                 in   0.050000 seconds
+Executed Test_filter_wrong_dict_key_type()         in   0.050000 seconds
+Executed Test_finddir()                            in   5.710000 seconds
+Executed Test_findfile()                           in   5.720000 seconds
+Executed Test_flatten()                            in   0.140000 seconds
+Executed Test_flattennew()                         in   0.530000 seconds
+Executed Test_float_funcs_args()                   in   4.390000 seconds
+Executed Test_fnameescape()                        in   0.170000 seconds
+Executed Test_fnamemodify()                        in   0.480000 seconds
+Executed Test_foldclosed()                         in   0.500000 seconds
+Executed Test_foldclosedend()                      in   0.550000 seconds
+Executed Test_foldlevel()                          in   0.520000 seconds
+Executed Test_foldtextresult()                     in   0.450000 seconds
+    Skipped
+Executed Test_foreach()                            in   0.060000 seconds
+Executed Test_fullcommand()                        in   0.060000 seconds
+Executed Test_funcref()                            in   0.510000 seconds
+Executed Test_function()                           in   0.710000 seconds
+Executed Test_garbagecollect()                     in   0.390000 seconds
+Executed Test_get()                                in   0.810000 seconds
+Executed Test_getbufinfo()                         in   0.280000 seconds
+Executed Test_getbufline()                         in   0.910000 seconds
+Executed Test_getbufvar()                          in   0.360000 seconds
+Executed Test_getchangelist()                      in   0.100000 seconds
+Executed Test_getchar()                            in   0.690000 seconds
+Executed Test_getcharpos()                         in   0.470000 seconds
+Executed Test_getcharstr()                         in   0.660000 seconds
+Executed Test_getcompletion()                      in   0.860000 seconds
+Executed Test_getcurpos()                          in   0.220000 seconds
+Executed Test_getcursorcharpos()                   in   0.210000 seconds
+Executed Test_getcwd()                             in   0.590000 seconds
+Executed Test_getenv()                             in   0.080000 seconds
+Executed Test_getfontname()                        in   0.260000 seconds
+Executed Test_getfperm()                           in   0.340000 seconds
+Executed Test_getfsize()                           in   0.330000 seconds
+Executed Test_getftime()                           in   0.390000 seconds
+Executed Test_getftype()                           in   0.510000 seconds
+Executed Test_getjumplist()                        in   0.720000 seconds
+Executed Test_getline()                            in   1.340000 seconds
+Executed Test_getloclist()                         in   0.460000 seconds
+Executed Test_getloclist_return_type()             in   0.060000 seconds
+Executed Test_getmarklist()                        in   0.280000 seconds
+Executed Test_getmatches()                         in   0.330000 seconds
+Executed Test_getpos()                             in   0.560000 seconds
+Executed Test_getqflist()                          in   0.250000 seconds
+Executed Test_getqflist_return_type()              in   0.050000 seconds
+Executed Test_getreg()                             in   0.660000 seconds
+Executed Test_getreg_return_type()                 in   0.060000 seconds
+Executed Test_getreginfo()                         in   0.080000 seconds
+Executed Test_getregion()                          in   0.720000 seconds
+Executed Test_getregionpos()                       in   0.140000 seconds
+Executed Test_getregtype()                         in   0.070000 seconds
+Executed Test_getscriptinfo()                      in   0.520000 seconds
+Executed Test_gettabinfo()                         in   0.310000 seconds
+Executed Test_gettabvar()                          in   0.450000 seconds
+Executed Test_gettabwinvar()                       in   0.780000 seconds
+Executed Test_gettagstack()                        in   0.260000 seconds
+Executed Test_gettext()                            in   0.550000 seconds
+Executed Test_getwininfo()                         in   0.280000 seconds
+Executed Test_getwinpos()                          in   0.280000 seconds
+Executed Test_getwinvar()                          in   0.470000 seconds
+Executed Test_glob()                               in   1.120000 seconds
+Executed Test_glob2regpat()                        in   0.270000 seconds
+Executed Test_globpath()                           in   1.420000 seconds
+Executed Test_has()                                in   0.470000 seconds
+Executed Test_has_key()                            in   0.580000 seconds
+Executed Test_haslocaldir()                        in   0.740000 seconds
+Executed Test_hasmapto()                           in   0.820000 seconds
+Executed Test_histadd()                            in   0.480000 seconds
+Executed Test_histdel()                            in   0.520000 seconds
+Executed Test_histget()                            in   0.480000 seconds
+Executed Test_histnr()                             in   0.250000 seconds
+Executed Test_hlID()                               in   0.300000 seconds
+Executed Test_hlexists()                           in   0.330000 seconds
+Executed Test_hlget()                              in   0.330000 seconds
+Executed Test_hlset()                              in   0.290000 seconds
+Executed Test_iconv()                              in   0.710000 seconds
+Executed Test_indent()                             in   0.910000 seconds
+Executed Test_index()                              in   1.090000 seconds
+Executed Test_indexof()                            in   0.860000 seconds
+Executed Test_input()                              in   1.140000 seconds
+Executed Test_inputdialog()                        in   1.050000 seconds
+Executed Test_inputlist()                          in   0.660000 seconds
+Executed Test_inputsecret()                        in   0.510000 seconds
+Executed Test_insert()                             in   1.090000 seconds
+Executed Test_instanceof()                         in   0.780000 seconds
+Executed Test_internalfunc_arg_error()             in   0.080000 seconds
+Executed Test_invert()                             in   0.330000 seconds
+Executed Test_isdirectory()                        in   0.350000 seconds
+Executed Test_islocked()                           in   0.540000 seconds
+Executed Test_items()                              in   0.270000 seconds
+    Skipped
+Executed Test_job_getchannel()                     in   0.060000 seconds
+    Skipped
+Executed Test_job_info()                           in   0.040000 seconds
+    Skipped
+Executed Test_job_setoptions()                     in   0.060000 seconds
+    Skipped
+Executed Test_job_status()                         in   0.060000 seconds
+    Skipped
+Executed Test_job_stop()                           in   0.050000 seconds
+Executed Test_join()                               in   0.570000 seconds
+Executed Test_js_decode()                          in   0.350000 seconds
+Executed Test_json_decode()                        in   0.310000 seconds
+Executed Test_keys()                               in   0.330000 seconds
+Executed Test_keys_return_type()                   in   0.040000 seconds
+Executed Test_len()                                in   0.330000 seconds
+    Skipped
+Executed Test_libcall()                            in   0.080000 seconds
+    Skipped
+Executed Test_libcallnr()                          in   0.080000 seconds
+Executed Test_line()                               in   0.890000 seconds
+Executed Test_line2byte()                          in   0.530000 seconds
+Executed Test_lispindent()                         in   0.820000 seconds
+Executed Test_list2blob()                          in   0.470000 seconds
+Executed Test_list2str()                           in   0.560000 seconds
+Executed Test_list2str_str2list_utf8()             in   0.040000 seconds
+Executed Test_listener_add()                       in   0.790000 seconds
+Executed Test_listener_flush()                     in   0.330000 seconds
+Executed Test_listener_remove()                    in   0.360000 seconds
+    Skipped
+Executed Test_luaeval()                            in   0.060000 seconds
+Executed Test_map()                                in   0.900000 seconds
+Executed Test_map_const()                          in   0.330000 seconds
+    Skipped
+Executed Test_map_failure()                        in   0.060000 seconds
+Executed Test_map_function_arg()                   in   1.030000 seconds
+Executed Test_map_item_type()                      in   1.390000 seconds
+Executed Test_map_silent_errmsg()                  in   0.250000 seconds
+Executed Test_maparg()                             in   2.400000 seconds
+Executed Test_maparg_mapset()                      in   0.060000 seconds
+Executed Test_mapcheck()                           in   0.910000 seconds
+Executed Test_mapnew()                             in   0.340000 seconds
+Executed Test_mapset()                             in   0.810000 seconds
+Executed Test_match()                              in   1.410000 seconds
+Executed Test_matchadd()                           in   1.470000 seconds
+Executed Test_matchaddpos()                        in   1.470000 seconds
+Executed Test_matcharg()                           in   0.300000 seconds
+Executed Test_matchdelete()                        in   1.000000 seconds
+Executed Test_matchend()                           in   1.340000 seconds
+Executed Test_matchfuzzy()                         in   1.170000 seconds
+Executed Test_matchfuzzypos()                      in   1.300000 seconds
+Executed Test_matchlist()                          in   1.210000 seconds
+Executed Test_matchstr()                           in   1.280000 seconds
+Executed Test_matchstrpos()                        in   1.200000 seconds
+Executed Test_max()                                in   0.410000 seconds
+Executed Test_menu_info()                          in   0.860000 seconds
+Executed Test_min()                                in   0.320000 seconds
+Executed Test_mkdir()                              in   1.170000 seconds
+Executed Test_mode()                               in   0.720000 seconds
+    Skipped
+Executed Test_mzeval()                             in   0.060000 seconds
+Executed Test_nextnonblank()                       in   0.690000 seconds
+Executed Test_nr2char()                            in   0.590000 seconds
+Executed Test_or()                                 in   0.620000 seconds
+Executed Test_passing_type_to_builtin()            in   2.060000 seconds
+Executed Test_pathshorten()                        in   0.690000 seconds
+    Skipped
+Executed Test_perleval()                           in   0.120000 seconds
+Executed Test_popup_atcursor()                     in   0.750000 seconds
+Executed Test_popup_beval()                        in   0.640000 seconds
+Executed Test_popup_clear()                        in   0.670000 seconds
+Executed Test_popup_close()                        in   0.400000 seconds
+Executed Test_popup_create()                       in   0.060000 seconds
+Executed Test_popup_dialog()                       in   0.610000 seconds
+Executed Test_popup_filter_menu()                  in   0.670000 seconds
+Executed Test_popup_filter_yesno()                 in   0.670000 seconds
+Executed Test_popup_getoptions()                   in   0.660000 seconds
+Executed Test_popup_getpos()                       in   0.690000 seconds
+Executed Test_popup_hide()                         in   0.590000 seconds
+Executed Test_popup_locate()                       in   0.610000 seconds
+Executed Test_popup_menu()                         in   0.670000 seconds
+Executed Test_popup_move()                         in   0.690000 seconds
+Executed Test_popup_notification()                 in   0.860000 seconds
+Executed Test_popup_setbuf()                       in   0.850000 seconds
+Executed Test_popup_setoptions()                   in   0.740000 seconds
+Executed Test_popup_settext()                      in   0.690000 seconds
+Executed Test_popup_show()                         in   1.000000 seconds
+Executed Test_prevnonblank()                       in   0.610000 seconds
+Executed Test_printf()                             in   0.340000 seconds
+    Skipped
+Executed Test_prompt_getprompt()                   in   0.060000 seconds
+    Skipped
+Executed Test_prompt_setcallback()                 in   0.080000 seconds
+    Skipped
+Executed Test_prompt_setinterrupt()                in   0.060000 seconds
+    Skipped
+Executed Test_prompt_setprompt()                   in   0.080000 seconds
+Executed Test_prop_add()                           in   0.970000 seconds
+Executed Test_prop_add_list()                      in   0.630000 seconds
+Executed Test_prop_clear()                         in   1.200000 seconds
+Executed Test_prop_find()                          in   0.940000 seconds
+Executed Test_prop_list()                          in   0.680000 seconds
+Executed Test_prop_remove()                        in   1.050000 seconds
+Executed Test_prop_type_add()                      in   0.750000 seconds
+Executed Test_prop_type_change()                   in   0.670000 seconds
+Executed Test_prop_type_delete()                   in   0.930000 seconds
+Executed Test_prop_type_get()                      in   1.050000 seconds
+Executed Test_prop_type_list()                     in   0.640000 seconds
+    Skipped
+Executed Test_py3eval()                            in   0.140000 seconds
+    Skipped
+Executed Test_pyeval()                             in   0.070000 seconds
+    Skipped
+Executed Test_pyxeval()                            in   0.060000 seconds
+Executed Test_rand()                               in   0.540000 seconds
+Executed Test_range()                              in   1.020000 seconds
+Executed Test_readblob()                           in   0.770000 seconds
+Executed Test_readdir()                            in   0.720000 seconds
+Executed Test_readdirex()                          in   0.690000 seconds
+Executed Test_readfile()                           in   1.430000 seconds
+Executed Test_redraw_listener_add()                in   0.390000 seconds
+Executed Test_redraw_listener_remove()             in   0.460000 seconds
+Executed Test_reduce()                             in   0.470000 seconds
+Executed Test_reltime()                            in   1.930000 seconds
+Executed Test_reltimefloat()                       in   0.830000 seconds
+Executed Test_reltimestr()                         in   0.920000 seconds
+    Skipped
+Executed Test_remote_expr()                        in   0.080000 seconds
+    Skipped
+Executed Test_remote_foreground()                  in   0.070000 seconds
+    Skipped
+Executed Test_remote_peek()                        in   0.080000 seconds
+    Skipped
+Executed Test_remote_read()                        in   0.070000 seconds
+    Skipped
+Executed Test_remote_send()                        in   0.060000 seconds
+    Skipped
+Executed Test_remote_serverlist()                  in   0.080000 seconds
+    Skipped
+Executed Test_remote_startserver()                 in   0.070000 seconds
+Executed Test_remove()                             in   2.030000 seconds
+Executed Test_remove_const()                       in   0.590000 seconds
+Executed Test_remove_literal_list()                in   0.040000 seconds
+Executed Test_remove_return_type()                 in   0.060000 seconds
+Executed Test_rename()                             in   0.760000 seconds
+Executed Test_repeat()                             in   1.070000 seconds
+Executed Test_resolve()                            in   0.400000 seconds
+Executed Test_reverse()                            in   0.440000 seconds
+Executed Test_reverse_const()                      in   0.460000 seconds
+Executed Test_reverse_return_type()                in   0.050000 seconds
+    Skipped
+Executed Test_rubyeval()                           in   0.070000 seconds
+Executed Test_screenattr()                         in   0.720000 seconds
+Executed Test_screenchar()                         in   0.830000 seconds
+Executed Test_screenchars()                        in   0.880000 seconds
+Executed Test_screenpos()                          in   1.250000 seconds
+Executed Test_screenstring()                       in   0.890000 seconds
+Executed Test_search()                             in   1.880000 seconds
+Executed Test_searchcount()                        in   0.610000 seconds
+Executed Test_searchdecl()                         in   1.230000 seconds
+Executed Test_searchpair()                         in   6.130000 seconds
+Executed Test_searchpos()                          in   1.860000 seconds
+    Skipped
+Executed Test_server2client()                      in   0.060000 seconds
+Executed Test_set_get_bufline()                    in   0.600000 seconds
+Executed Test_setbufline()                         in   1.570000 seconds
+Executed Test_setbufvar()                          in   0.830000 seconds
+Executed Test_setcellwidths()                      in   0.800000 seconds
+Executed Test_setcharpos()                         in   1.450000 seconds
+Executed Test_setcharsearch()                      in   0.890000 seconds
+Executed Test_setcmdline()                         in   1.190000 seconds
+Executed Test_setcmdpos()                          in   0.400000 seconds
+Executed Test_setcursorcharpos()                   in   1.540000 seconds
+Executed Test_setenv()                             in   0.470000 seconds
+Executed Test_setfperm()                           in   1.560000 seconds
+Executed Test_setline()                            in   1.280000 seconds
+Executed Test_setloclist()                         in   1.640000 seconds
+Executed Test_setmatches()                         in   0.830000 seconds
+Executed Test_setpos()                             in   1.310000 seconds
+Executed Test_setqflist()                          in   1.280000 seconds
+Executed Test_setreg()                             in   0.910000 seconds
+Executed Test_settabvar()                          in   0.780000 seconds
+Executed Test_settabwinvar()                       in   1.110000 seconds
+Executed Test_settagstack()                        in   1.190000 seconds
+Executed Test_setwinvar()                          in   0.930000 seconds
+Executed Test_sha256()                             in   4.790000 seconds
+Executed Test_shellescape()                        in   0.800000 seconds
+Executed Test_shiftwidth()                         in   0.410000 seconds
+Executed Test_sign_define()                        in   1.610000 seconds
+Executed Test_sign_getdefined()                    in   0.830000 seconds
+Executed Test_sign_getplaced()                     in   1.790000 seconds
+Executed Test_sign_jump()                          in   1.140000 seconds
+Executed Test_sign_place()                         in   2.470000 seconds
+Executed Test_sign_placelist()                     in   1.280000 seconds
+Executed Test_sign_undefine()                      in   0.870000 seconds
+Executed Test_sign_unplace()                       in   1.340000 seconds
+Executed Test_sign_unplacelist()                   in   0.830000 seconds
+Executed Test_simplify()                           in   0.480000 seconds
+Executed Test_slice()                              in   1.280000 seconds
+Executed Test_sort_argument()                      in   1.030000 seconds
+Executed Test_sort_compare_func_fails()            in   2.090000 seconds
+Executed Test_sort_const()                         in   0.280000 seconds
+Executed Test_sort_return_type()                   in   0.050000 seconds
+    Skipped
+Executed Test_sound_playevent()                    in   0.060000 seconds
+    Skipped
+Executed Test_sound_playfile()                     in   0.040000 seconds
+    Skipped
+Executed Test_sound_stop()                         in   0.050000 seconds
+Executed Test_soundfold()                          in   0.450000 seconds
+Executed Test_spellbadword()                       in   2.070000 seconds
+Executed Test_spellsuggest()                       in  15.810000 seconds
+Executed Test_split()                              in   1.240000 seconds
+Executed Test_srand()                              in   0.500000 seconds
+Executed Test_state()                              in   0.410000 seconds
+Executed Test_str2blob()                           in   0.430000 seconds
+Executed Test_str2float()                          in   0.440000 seconds
+Executed Test_str2list()                           in   0.770000 seconds
+Executed Test_str2nr()                             in   1.330000 seconds
+Executed Test_strcharlen()                         in   0.490000 seconds
+Executed Test_strcharpart()                        in   1.780000 seconds
+Executed Test_strchars()                           in   0.940000 seconds
+Executed Test_strdisplaywidth()                    in   0.890000 seconds
+Executed Test_strftime()                           in   0.940000 seconds
+Executed Test_strgetchar()                         in   0.790000 seconds
+Executed Test_stridx()                             in   1.290000 seconds
+Executed Test_strlen()                             in   0.510000 seconds
+Executed Test_strpart()                            in   1.730000 seconds
+    Skipped
+Executed Test_strptime()                           in   0.070000 seconds
+Executed Test_strridx()                            in   1.560000 seconds
+Executed Test_strtrans()                           in   0.470000 seconds
+Executed Test_strutf16len()                        in   0.890000 seconds
+Executed Test_strwidth()                           in   0.580000 seconds
+Executed Test_submatch()                           in   1.530000 seconds
+Executed Test_substitute()                         in   3.020000 seconds
+Executed Test_swapinfo()                           in   0.450000 seconds
+Executed Test_swapname()                           in   0.500000 seconds
+Executed Test_synID()                              in   1.740000 seconds
+Executed Test_synIDattr()                          in   1.520000 seconds
+Executed Test_synIDtrans()                         in   0.520000 seconds
+Executed Test_synconcealed()                       in   1.400000 seconds
+Executed Test_synstack()                           in   1.390000 seconds
+Executed Test_system()                             in   0.950000 seconds
+Executed Test_systemlist()                         in   0.970000 seconds
+Executed Test_tabpagebuflist()                     in   0.550000 seconds
+Executed Test_tabpagenr()                          in   0.980000 seconds
+Executed Test_tabpagewinnr()                       in   1.250000 seconds
+Executed Test_taglist()                            in   0.940000 seconds
+    Skipped
+Executed Test_term_dumpdiff()                      in   0.060000 seconds
+    Skipped
+Executed Test_term_dumpload()                      in   0.080000 seconds
+    Skipped
+Executed Test_term_dumpwrite()                     in   0.080000 seconds
+    Skipped
+Executed Test_term_getaltscreen()                  in   0.060000 seconds
+    Skipped
+Executed Test_term_getansicolors()                 in   0.050000 seconds
+    Skipped
+Executed Test_term_getattr()                       in   0.070000 seconds
+    Skipped
+Executed Test_term_getcursor()                     in   0.060000 seconds
+    Skipped
+Executed Test_term_getjob()                        in   0.060000 seconds
+    Skipped
+Executed Test_term_getline()                       in   0.070000 seconds
+    Skipped
+Executed Test_term_getscrolled()                   in   0.060000 seconds
+    Skipped
+Executed Test_term_getsize()                       in   0.060000 seconds
+    Skipped
+Executed Test_term_getstatus()                     in   0.060000 seconds
+    Skipped
+Executed Test_term_gettitle()                      in   0.060000 seconds
+    Skipped
+Executed Test_term_gettty()                        in   0.070000 seconds
+    Skipped
+Executed Test_term_scrape()                        in   0.070000 seconds
+    Skipped
+Executed Test_term_sendkeys()                      in   0.070000 seconds
+    Skipped
+Executed Test_term_setansicolors()                 in   0.070000 seconds
+    Skipped
+Executed Test_term_setapi()                        in   0.060000 seconds
+    Skipped
+Executed Test_term_setkill()                       in   0.060000 seconds
+    Skipped
+Executed Test_term_setrestore()                    in   0.060000 seconds
+    Skipped
+Executed Test_term_setsize()                       in   0.060000 seconds
+    Skipped
+Executed Test_term_start()                         in   0.070000 seconds
+    Skipped
+Executed Test_term_wait()                          in   0.080000 seconds
+Executed Test_test_alloc_fail()                    in   1.430000 seconds
+Executed Test_test_feedinput()                     in   0.860000 seconds
+Executed Test_test_getvalue()                      in   0.490000 seconds
+    Skipped
+Executed Test_test_gui_event()                     in   0.070000 seconds
+Executed Test_test_ignore_error()                  in   0.470000 seconds
+Executed Test_test_option_not_set()                in   0.450000 seconds
+Executed Test_test_override()                      in   0.970000 seconds
+Executed Test_test_setmouse()                      in   1.030000 seconds
+Executed Test_test_settime()                       in   0.480000 seconds
+Executed Test_test_srand_seed()                    in   0.940000 seconds
+Executed Test_timer_info()                         in   0.470000 seconds
+Executed Test_timer_pause()                        in   0.980000 seconds
+Executed Test_timer_paused()                       in   0.080000 seconds
+Executed Test_timer_start()                        in   2.050000 seconds
+Executed Test_timer_stop()                         in   0.520000 seconds
+Executed Test_tolower()                            in   0.480000 seconds
+Executed Test_toupper()                            in   0.540000 seconds
+Executed Test_tr()                                 in   1.390000 seconds
+Executed Test_trim()                               in   1.390000 seconds
+Executed Test_typed_dict_changed_in_legacy()       in   0.160000 seconds
+Executed Test_typename()                           in   0.300000 seconds
+Executed Test_undofile()                           in   0.540000 seconds
+Executed Test_uniq()                               in   1.220000 seconds
+Executed Test_uniq_const()                         in   0.370000 seconds
+Executed Test_utf16idx()                           in   1.850000 seconds
+Executed Test_values()                             in   0.710000 seconds
+Executed Test_virtcol()                            in   1.940000 seconds
+Executed Test_visualmode()                         in   1.000000 seconds
+Executed Test_win_execute()                        in   1.390000 seconds
+Executed Test_win_findbuf()                        in   0.500000 seconds
+Executed Test_win_getid()                          in   1.080000 seconds
+Executed Test_win_gettype()                        in   0.530000 seconds
+Executed Test_win_gotoid()                         in   0.600000 seconds
+    Skipped
+Executed Test_win_gotoid_in_mapping()              in   0.070000 seconds
+Executed Test_win_id2tabwin()                      in   0.470000 seconds
+Executed Test_win_id2win()                         in   0.500000 seconds
+Executed Test_win_screenpos()                      in   0.460000 seconds
+Executed Test_win_splitmove()                      in   1.420000 seconds
+Executed Test_winbufnr()                           in   0.480000 seconds
+Executed Test_winheight()                          in   0.500000 seconds
+Executed Test_winlayout()                          in   0.550000 seconds
+Executed Test_winnr()                              in   1.170000 seconds
+Executed Test_winrestcmd()                         in   0.070000 seconds
+Executed Test_winrestview()                        in   0.510000 seconds
+Executed Test_winsaveview()                        in   0.470000 seconds
+Executed Test_winwidth()                           in   0.530000 seconds
+Executed Test_writefile()                          in   0.530000 seconds
+Executed Test_xor()                                in   0.940000 seconds
+Executed 492 tests                       in 378.000000 seconds
+SKIPPED Test_balloon_show(): only works in the GUI
+SKIPPED Test_balloon_split(): balloon_eval_term feature missing
+SKIPPED Test_browse(): browse feature missing
+SKIPPED Test_ch_canread(): channel feature missing
+SKIPPED Test_ch_close(): channel feature missing
+SKIPPED Test_ch_close_in(): channel feature missing
+SKIPPED Test_ch_evalexpr(): channel feature missing
+SKIPPED Test_ch_evalraw(): channel feature missing
+SKIPPED Test_ch_getbufnr(): channel feature missing
+SKIPPED Test_ch_getjob(): channel feature missing
+SKIPPED Test_ch_info(): channel feature missing
+SKIPPED Test_ch_log(): channel feature missing
+SKIPPED Test_ch_logfile(): channel feature missing
+SKIPPED Test_ch_open(): channel feature missing
+SKIPPED Test_ch_read(): channel feature missing
+SKIPPED Test_ch_readblob(): channel feature missing
+SKIPPED Test_ch_readraw(): channel feature missing
+SKIPPED Test_ch_sendexpr(): channel feature missing
+SKIPPED Test_ch_sendraw(): channel feature missing
+SKIPPED Test_ch_setoptions(): channel feature missing
+SKIPPED Test_ch_status(): channel feature missing
+SKIPPED Test_cscope_connection(): cscope feature missing
+SKIPPED Test_debugbreak(): only works on MS-Windows
+SKIPPED Test_foreach(): job feature missing
+SKIPPED Test_job_getchannel(): job feature missing
+SKIPPED Test_job_info(): job feature missing
+SKIPPED Test_job_setoptions(): job feature missing
+SKIPPED Test_job_status(): job feature missing
+SKIPPED Test_job_stop(): job feature missing
+SKIPPED Test_libcall(): libcall feature missing
+SKIPPED Test_libcallnr(): libcall feature missing
+SKIPPED Test_luaeval(): lua feature missing
+SKIPPED Test_map_failure(): job feature missing
+SKIPPED Test_mzeval(): mzscheme feature missing
+SKIPPED Test_perleval(): perl feature missing
+SKIPPED Test_prompt_getprompt(): channel feature missing
+SKIPPED Test_prompt_setcallback(): channel feature missing
+SKIPPED Test_prompt_setinterrupt(): channel feature missing
+SKIPPED Test_prompt_setprompt(): channel feature missing
+SKIPPED Test_py3eval(): python3 feature missing
+SKIPPED Test_pyeval(): python feature missing
+SKIPPED Test_pyxeval(): python feature missing
+SKIPPED Test_remote_expr(): clientserver feature missing
+SKIPPED Test_remote_foreground(): clientserver feature missing
+SKIPPED Test_remote_peek(): clientserver feature missing
+SKIPPED Test_remote_read(): clientserver feature missing
+SKIPPED Test_remote_send(): clientserver feature missing
+SKIPPED Test_remote_serverlist(): clientserver feature missing
+SKIPPED Test_remote_startserver(): clientserver feature missing
+SKIPPED Test_rubyeval(): ruby feature missing
+SKIPPED Test_server2client(): clientserver feature missing
+SKIPPED Test_sound_playevent(): sound feature missing
+SKIPPED Test_sound_playfile(): sound feature missing
+SKIPPED Test_sound_stop(): sound feature missing
+SKIPPED Test_strptime(): strptime function missing
+SKIPPED Test_term_dumpdiff(): cannot run Vim in a terminal window
+SKIPPED Test_term_dumpload(): cannot run Vim in a terminal window
+SKIPPED Test_term_dumpwrite(): cannot run Vim in a terminal window
+SKIPPED Test_term_getaltscreen(): cannot run Vim in a terminal window
+SKIPPED Test_term_getansicolors(): cannot run Vim in a terminal window
+SKIPPED Test_term_getattr(): cannot run Vim in a terminal window
+SKIPPED Test_term_getcursor(): cannot run Vim in a terminal window
+SKIPPED Test_term_getjob(): cannot run Vim in a terminal window
+SKIPPED Test_term_getline(): cannot run Vim in a terminal window
+SKIPPED Test_term_getscrolled(): cannot run Vim in a terminal window
+SKIPPED Test_term_getsize(): cannot run Vim in a terminal window
+SKIPPED Test_term_getstatus(): cannot run Vim in a terminal window
+SKIPPED Test_term_gettitle(): cannot run Vim in a terminal window
+SKIPPED Test_term_gettty(): terminal feature missing
+SKIPPED Test_term_scrape(): cannot run Vim in a terminal window
+SKIPPED Test_term_sendkeys(): cannot run Vim in a terminal window
+SKIPPED Test_term_setansicolors(): cannot run Vim in a terminal window
+SKIPPED Test_term_setapi(): cannot run Vim in a terminal window
+SKIPPED Test_term_setkill(): cannot run Vim in a terminal window
+SKIPPED Test_term_setrestore(): cannot run Vim in a terminal window
+SKIPPED Test_term_setsize(): cannot run Vim in a terminal window
+SKIPPED Test_term_start(): terminal feature missing
+SKIPPED Test_term_wait(): cannot run Vim in a terminal window
+SKIPPED Test_test_gui_event(): only works in the GUI
+SKIPPED Test_win_gotoid_in_mapping(): cannot make screendumps

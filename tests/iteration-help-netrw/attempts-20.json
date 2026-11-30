@@ -1,0 +1,153 @@
+[
+  {
+    "file": "test_plugin_netrw.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 5.33,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_netrw_parse_regular_usernames()",
+          "Test_netrw_a_empty_buffer_fastpath_wipe()",
+          "Test_netrw_FileUrlEdit_pipe_injection()",
+          "Test_netrw_open_no_dir_arg()",
+          "Test_netrw_forward_slashes()",
+          "Test_netrw_mkdir_powershell()",
+          "Test_netrw_dircopy_rename_default()",
+          "Test_netrw_parse_ssh_config_entries()",
+          "Test_netrw_RFC2396()",
+          "Test_netrw_mkdir_default()",
+          "Test_netrw_unmark_all()",
+          "Test_netrw_dircopy_default()",
+          "Test_netrw_NetrwMaps_CR_dirname()",
+          "Test_netrw_dircopy_pwsh()",
+          "Test_netrw_bookmark_marked_file()",
+          "Test_netrw_tempfile_suffix_injection()",
+          "Test_netrw_injection()",
+          "Test_netrw_markings_match_pattern_rebuild()",
+          "Test_netrw_filecopy_pwsh()",
+          "Test_netrw_filemove_powershell()",
+          "Test_netrw_check_UNC_paths()",
+          "Test_netrw_Home_tilde()",
+          "Test_netrw_hostname()",
+          "Test_netrw_filecopy_powershell()",
+          "Test_netrw_obtain_local()",
+          "Test_netrw_dircopy_rename_powershell()",
+          "Test_netrw_filemove_pwsh()",
+          "Test_netrw_bookmark_goto_delete_prompt()",
+          "Test_netrw_dircopy_rename_pwsh()",
+          "Test_netrw_mf_command_injection()",
+          "Test_netrw_home_setting()",
+          "Test_netrw_local_rm_injection()",
+          "Test_netrw_dircopy_powershell()",
+          "Test_netrw_mkdir_pwsh()",
+          "Test_netrw_obtain_reject_evil_hostname()",
+          "Test_netrw_lcd_failure()",
+          "Test_netrw_filemove_default()",
+          "Test_netrw_reject_evil_hostname()",
+          "Test_netrw_filecopy_default()",
+          "Test_netrw_parse_special_char_user()",
+          "Test_netrw_parse_remote_simple()",
+          "Test_netrw_open_backslash_file()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_netrw_Home_tilde()",
+        "event": "begin"
+      },
+      {
+        "reason": "",
+        "test": "Test_netrw_Home_tilde()",
+        "skipped": false,
+        "errors": [
+          "command line..script M:/src20/testdir/runtest.vim[666]..function RunTheTest[65]..Test_netrw_Home_tilde line 2: Pattern 'Netrw Directory Listing' does not match ''"
+        ],
+        "event": "end"
+      },
+      {
+        "fail": 1,
+        "pending_errors": [],
+        "done": 1,
+        "skipped": [],
+        "errors": [
+          "Found errors in Test_netrw_Home_tilde():",
+          "command line..script M:/src20/testdir/runtest.vim[666]..function RunTheTest[65]..Test_netrw_Home_tilde line 2: Pattern 'Netrw Directory Listing' does not match ''"
+        ],
+        "event": "finish"
+      }
+    ],
+    "res": false,
+    "messages": "\r\n\r\nFrom test_plugin_netrw.vim:\r\nExecuted Test_netrw_Home_tilde()                   in   4.270000 seconds\r\nFiltered 41 tests with $TEST_FILTER and $TEST_SKIP_PAT\r\nExecuted 1 test                          in   5.010000 seconds\r\n1 FAILED:\r\nFound errors in Test_netrw_Home_tilde():\r\ncommand line..script M:/src20/testdir/runtest.vim[666]..function RunTheTest[65]..Test_netrw_Home_tilde line 2: Pattern 'Netrw Directory Listing' does not match ''\r\n",
+    "test.log": "\r\n\r\nFrom test_plugin_netrw.vim:\r\nFound errors in Test_netrw_Home_tilde():\r\ncommand line..script M:/src20/testdir/runtest.vim[666]..function RunTheTest[65]..Test_netrw_Home_tilde line 2: Pattern 'Netrw Directory Listing' does not match ''\r\n"
+  },
+  {
+    "file": "test_plugin_netrw.vim",
+    "attempt": 2,
+    "exit_code": 0,
+    "elapsed": 1.029,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_netrw_parse_regular_usernames()",
+          "Test_netrw_a_empty_buffer_fastpath_wipe()",
+          "Test_netrw_FileUrlEdit_pipe_injection()",
+          "Test_netrw_open_no_dir_arg()",
+          "Test_netrw_forward_slashes()",
+          "Test_netrw_mkdir_powershell()",
+          "Test_netrw_dircopy_rename_default()",
+          "Test_netrw_parse_ssh_config_entries()",
+          "Test_netrw_RFC2396()",
+          "Test_netrw_mkdir_default()",
+          "Test_netrw_unmark_all()",
+          "Test_netrw_dircopy_default()",
+          "Test_netrw_NetrwMaps_CR_dirname()",
+          "Test_netrw_dircopy_pwsh()",
+          "Test_netrw_bookmark_marked_file()",
+          "Test_netrw_tempfile_suffix_injection()",
+          "Test_netrw_injection()",
+          "Test_netrw_markings_match_pattern_rebuild()",
+          "Test_netrw_filecopy_pwsh()",
+          "Test_netrw_filemove_powershell()",
+          "Test_netrw_check_UNC_paths()",
+          "Test_netrw_Home_tilde()",
+          "Test_netrw_hostname()",
+          "Test_netrw_filecopy_powershell()",
+          "Test_netrw_obtain_local()",
+          "Test_netrw_dircopy_rename_powershell()",
+          "Test_netrw_filemove_pwsh()",
+          "Test_netrw_bookmark_goto_delete_prompt()",
+          "Test_netrw_dircopy_rename_pwsh()",
+          "Test_netrw_mf_command_injection()",
+          "Test_netrw_home_setting()",
+          "Test_netrw_local_rm_injection()",
+          "Test_netrw_dircopy_powershell()",
+          "Test_netrw_mkdir_pwsh()",
+          "Test_netrw_obtain_reject_evil_hostname()",
+          "Test_netrw_lcd_failure()",
+          "Test_netrw_filemove_default()",
+          "Test_netrw_reject_evil_hostname()",
+          "Test_netrw_filecopy_default()",
+          "Test_netrw_parse_special_char_user()",
+          "Test_netrw_parse_remote_simple()",
+          "Test_netrw_open_backslash_file()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 0,
+        "skipped": [],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": true,
+    "messages": "\r\n\r\nFrom test_plugin_netrw.vim:\r\nTest_netrw_Home_tilde() matches $TEST_SKIP_PAT\r\nNO tests match $TEST_FILTER: 'Test_netrw_Home_tilde'\r\n"
+  }
+]

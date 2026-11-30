@@ -1,0 +1,24 @@
+
+
+From test_delete.vim:
+Executed Test_delete_errors()
+    Skipped
+Executed Test_delete_ml_get_errors()
+Executed Test_dir_delete()
+Executed Test_file_delete()
+Executed Test_recursive_delete()
+Executed Test_symlink_delete()
+Executed Test_symlink_dir_delete()
+Executed Test_symlink_recursive_delete()
+Executed 8 tests
+4 FAILED:
+Found errors in Test_recursive_delete():
+Caught exception in Test_recursive_delete(): Vim(write):E212: Can't open file for writing (Xrecdel/subdir/Xfile) @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_recursive_delete, line 7
+Found errors in Test_symlink_delete():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_symlink_delete line 7: Expected 0 but got -1
+Found errors in Test_symlink_dir_delete():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_symlink_dir_delete line 5: Expected True but got 0
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_symlink_dir_delete line 7: Expected 0 but got -1
+Found errors in Test_symlink_recursive_delete():
+Caught exception in Test_symlink_recursive_delete(): Vim(write):E212: Can't open file for writing (Xrecdir3/subdir/Xfile) @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_symlink_recursive_delete, line 8
+SKIPPED Test_delete_ml_get_errors(): cannot make screendumps

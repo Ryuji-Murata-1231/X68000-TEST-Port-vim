@@ -1,0 +1,199 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_search_stat_option()",
+      "Test_search_stat_narrow_screen()",
+      "Test_search_stat_foldopen()",
+      "Test_search_stat_screendump()",
+      "Test_searchcount_in_statusline()",
+      "Test_search_stat_option_values()",
+      "Test_search_stat()",
+      "Test_search_stat_then_gd()",
+      "Test_searchcount_fails()",
+      "Test_search_stat_smartcase_ignorecase()",
+      "Test_search_stat_and_incsearch()",
+      "Test_search_stat_backwards()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_search_stat_and_incsearch()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_search_stat_and_incsearch(): cannot make screendumps",
+    "test": "Test_search_stat_and_incsearch()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_search_stat_backwards()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_search_stat_backwards(): cannot make screendumps",
+    "test": "Test_search_stat_backwards()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_search_stat_foldopen()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_search_stat_foldopen(): cannot make screendumps",
+    "test": "Test_search_stat_foldopen()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_search_stat_narrow_screen()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_search_stat_narrow_screen()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_search_stat_option()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_search_stat_option()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 13: Expected {'incomplete': 2, 'total': 1000} but got {'incomplete': 1, 'total': 104} - 3 equal items omitted",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 17: Expected {'incomplete': 2, 'total': 1000} but got {'incomplete': 1, 'total': 143} - 3 equal items omitted",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 21: Expected {'incomplete': 2, 'total': 1000} but got {'incomplete': 1, 'total': 69} - 3 equal items omitted",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 31: Pattern 'fo\\\\*\\\\\\\\(bar\\\\\\\\?\\\\\\\\)\\\\\\\\?\\\\s\\\\+\\\\[2/>999\\\\]' does not match '\\n/fo*\\\\(bar\\\\?\\\\)\\\\?\\[  occurs 51 times]\\n\\n/fo*\\\\(bar\\\\?\\\\)\\\\?\\[  occurs 45 times][?/??]'",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 32: Expected {'incomplete': 2, 'total': 1000} but got {'incomplete': 1, 'total': 52} - 3 equal items omitted",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 48: Pattern '.\\\\s\\\\+\\\\[>999/>999\\\\]' does not match '\\n/.\\[  occurs 64 times]\\n\\n/.\\[  occurs 58 times][?/??]'",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 49: Expected {'current': 1000, 'incomplete': 2, 'total': 1000} but got {'current': 84, 'incomplete': 1, 'total': 84} - 2 equal items omitted",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 52: Expected {'exact_match': 1, 'current': 27992, 'incomplete': 0, 'total': 28000} but got {'exact_match': 0, 'current': 909, 'incomplete': 1, 'total': 909} - 1 equal item omitted",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 55: Expected {'incomplete': 0, 'total': 28000} but got {'incomplete': 1, 'total': 970} - 3 equal items omitted",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 61: Pattern '.\\\\s\\\\+W \\\\[1/>999\\\\]' does not match '\\n/.\\[  occurs 64 times]\\n\\n/.\\[  occurs 56 times]W [?/??]'",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 62: Expected {'total': 1000, 'incomplete': 2} but got {'total': 77, 'incomplete': 1} - 3 equal items omitted",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 65: Expected {'total': 28000, 'incomplete': 0} but got {'total': 1008, 'incomplete': 1} - 3 equal items omitted",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 68: Expected {'exact_match': 1, 'current': 27991, 'total': 28000, 'incomplete': 0} but got {'exact_match': 0, 'current': 985, 'total': 985, 'incomplete': 1} - 1 equal item omitted",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 76: Pattern '.\\\\s\\\\+\\\\[2/>999\\\\]' does not match '\\n/.\\[  occurs 64 times]\\n\\n/.\\[  occurs 58 times][?/??]'",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 80: Pattern '.\\\\s\\\\+\\\\[>999/>999\\\\]' does not match '\\n?.\\[  occurs 64 times]\\n\\n?.\\[  occurs 56 times]W [?/??]'",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 85: Pattern '.\\\\s\\\\+\\\\[2/>500\\\\]' does not match '\\n/.\\[  occurs 64 times]\\n\\n/.\\[  occurs 58 times][?/??]'",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 89: Pattern '.\\\\s\\\\+\\\\[>500/>500\\\\]' does not match '\\n?.\\[  occurs 64 times]\\n\\n?.\\[  occurs 56 times]W [?/??]'",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 133: Pattern '?foobar\\\\s\\\\+W \\\\[>999/>999\\\\]' does not match '\\n?foobar\\[  occurs 59 times]\\n\\n?foobar\\[  occurs 51 times]W [?/??]'",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 134: Pattern 'W \\\\[>999/>999\\\\]' does not match '?foobar\\[  occurs 51 times]W [?/??]'"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_search_stat_option_values()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_search_stat_option_values()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_search_stat_screendump()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_search_stat_screendump(): cannot make screendumps",
+    "test": "Test_search_stat_screendump()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_search_stat_smartcase_ignorecase()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_search_stat_smartcase_ignorecase(): cannot run Vim in a terminal window",
+    "test": "Test_search_stat_smartcase_ignorecase()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_search_stat_then_gd()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_search_stat_then_gd(): cannot make screendumps",
+    "test": "Test_search_stat_then_gd()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_searchcount_fails()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_searchcount_fails()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_searchcount_in_statusline()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_searchcount_in_statusline(): cannot make screendumps",
+    "test": "Test_searchcount_in_statusline()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 1,
+    "pending_errors": [],
+    "done": 11,
+    "skipped": [
+      "SKIPPED Test_search_stat_and_incsearch(): cannot make screendumps",
+      "SKIPPED Test_search_stat_backwards(): cannot make screendumps",
+      "SKIPPED Test_search_stat_foldopen(): cannot make screendumps",
+      "SKIPPED Test_search_stat_screendump(): cannot make screendumps",
+      "SKIPPED Test_search_stat_smartcase_ignorecase(): cannot run Vim in a terminal window",
+      "SKIPPED Test_search_stat_then_gd(): cannot make screendumps",
+      "SKIPPED Test_searchcount_in_statusline(): cannot make screendumps"
+    ],
+    "errors": [
+      "Found errors in Test_search_stat_option():",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 13: Expected {'incomplete': 2, 'total': 1000} but got {'incomplete': 1, 'total': 104} - 3 equal items omitted",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 17: Expected {'incomplete': 2, 'total': 1000} but got {'incomplete': 1, 'total': 143} - 3 equal items omitted",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 21: Expected {'incomplete': 2, 'total': 1000} but got {'incomplete': 1, 'total': 69} - 3 equal items omitted",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 31: Pattern 'fo\\\\*\\\\\\\\(bar\\\\\\\\?\\\\\\\\)\\\\\\\\?\\\\s\\\\+\\\\[2/>999\\\\]' does not match '\\n/fo*\\\\(bar\\\\?\\\\)\\\\?\\[  occurs 51 times]\\n\\n/fo*\\\\(bar\\\\?\\\\)\\\\?\\[  occurs 45 times][?/??]'",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 32: Expected {'incomplete': 2, 'total': 1000} but got {'incomplete': 1, 'total': 52} - 3 equal items omitted",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 48: Pattern '.\\\\s\\\\+\\\\[>999/>999\\\\]' does not match '\\n/.\\[  occurs 64 times]\\n\\n/.\\[  occurs 58 times][?/??]'",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 49: Expected {'current': 1000, 'incomplete': 2, 'total': 1000} but got {'current': 84, 'incomplete': 1, 'total': 84} - 2 equal items omitted",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 52: Expected {'exact_match': 1, 'current': 27992, 'incomplete': 0, 'total': 28000} but got {'exact_match': 0, 'current': 909, 'incomplete': 1, 'total': 909} - 1 equal item omitted",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 55: Expected {'incomplete': 0, 'total': 28000} but got {'incomplete': 1, 'total': 970} - 3 equal items omitted",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 61: Pattern '.\\\\s\\\\+W \\\\[1/>999\\\\]' does not match '\\n/.\\[  occurs 64 times]\\n\\n/.\\[  occurs 56 times]W [?/??]'",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 62: Expected {'total': 1000, 'incomplete': 2} but got {'total': 77, 'incomplete': 1} - 3 equal items omitted",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 65: Expected {'total': 28000, 'incomplete': 0} but got {'total': 1008, 'incomplete': 1} - 3 equal items omitted",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 68: Expected {'exact_match': 1, 'current': 27991, 'total': 28000, 'incomplete': 0} but got {'exact_match': 0, 'current': 985, 'total': 985, 'incomplete': 1} - 1 equal item omitted",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 76: Pattern '.\\\\s\\\\+\\\\[2/>999\\\\]' does not match '\\n/.\\[  occurs 64 times]\\n\\n/.\\[  occurs 58 times][?/??]'",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 80: Pattern '.\\\\s\\\\+\\\\[>999/>999\\\\]' does not match '\\n?.\\[  occurs 64 times]\\n\\n?.\\[  occurs 56 times]W [?/??]'",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 85: Pattern '.\\\\s\\\\+\\\\[2/>500\\\\]' does not match '\\n/.\\[  occurs 64 times]\\n\\n/.\\[  occurs 58 times][?/??]'",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 89: Pattern '.\\\\s\\\\+\\\\[>500/>500\\\\]' does not match '\\n?.\\[  occurs 64 times]\\n\\n?.\\[  occurs 56 times]W [?/??]'",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 133: Pattern '?foobar\\\\s\\\\+W \\\\[>999/>999\\\\]' does not match '\\n?foobar\\[  occurs 59 times]\\n\\n?foobar\\[  occurs 51 times]W [?/??]'",
+      "command line..script E:/X68_DEV/projects/vim/t/src0/testdir/runtest.vim[646]..function RunTheTest[64]..Test_search_stat_option line 134: Pattern 'W \\\\[>999/>999\\\\]' does not match '?foobar\\[  occurs 51 times]W [?/??]'"
+    ],
+    "event": "finish"
+  }
+]

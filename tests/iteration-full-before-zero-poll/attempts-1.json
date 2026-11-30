@@ -1,0 +1,1635 @@
+[
+  {
+    "file": "test20.in",
+    "old_style": true,
+    "exit_code": 0,
+    "elapsed": 1.121,
+    "passed_raw_bytes": false,
+    "passed": true,
+    "expected_sha256": "e504be9b401622d6ca4c6340e82e15d063238a25ee25ef21a6dded1048ac183f",
+    "actual_sha256": "2340892e22a4dca2d1feb85c5ac1bdad43014c801776126257226e3b189066e7"
+  },
+  {
+    "file": "test28.in",
+    "old_style": true,
+    "exit_code": 0,
+    "elapsed": 0.923,
+    "passed_raw_bytes": false,
+    "passed": true,
+    "expected_sha256": "6fdf50c981417569cd38168b635c5790d455d0e9653d78a369f8d84a978bba9f",
+    "actual_sha256": "6cc6a965799cc58b49e7ee0452da452f67ac71b55a7da1c306e749b7d585df77"
+  },
+  {
+    "file": "test_backspace_opt.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 2.443,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_backspace_number_value()",
+          "Test_backspace_ctrl_u()",
+          "Test_backspace_option()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_backspace_ctrl_u()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_backspace_ctrl_u()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_backspace_number_value()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_backspace_number_value()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_backspace_option()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_backspace_option()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 3,
+        "skipped": [],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": true,
+    "messages": "\r\n\r\nFrom test_backspace_opt.vim:\r\nExecuted Test_backspace_ctrl_u()                   in   0.280000 seconds\r\nExecuted Test_backspace_number_value()             in   0.100000 seconds\r\nExecuted Test_backspace_option()                   in   0.130000 seconds\r\nExecuted 3 tests                         in   1.680000 seconds\r\n"
+  },
+  {
+    "file": "test_buffer.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 12.663,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_split_window_in_BufLeave_from_tab_sbuffer()",
+          "Test_buffer_statusmsg()",
+          "Test_buflist_browse()",
+          "Test_sball_with_count()",
+          "Test_bdel_with_confirm()",
+          "Test_buf_pattern_invalid()",
+          "Test_badd_options()",
+          "Test_split_window_in_BufLeave_from_switching_buffer()",
+          "Test_buffer_switch_to_name_with_percent()",
+          "Test_switch_to_previously_viewed_buffer()",
+          "Test_goto_buf_with_confirm()",
+          "Test_bwipe_during_save()",
+          "Test_bdelete_cmd()",
+          "Test_buffer_scheme()",
+          "Test_buffer_switchbuf()",
+          "Test_buffer_edit_altfile()",
+          "Test_buffer_maxmem()",
+          "Test_bnext_bprev_help()",
+          "Test_buffer_sbuf_cleanup()",
+          "Test_bdelete_skip_closing_bufs()",
+          "Test_balt()",
+          "Test_bunload_with_offset()",
+          "Test_load_buf_with_text_locked()",
+          "Test_dialog_changed_keep_modified_on_write_fail()",
+          "Test_bufadd_autocmd_bwipe()",
+          "Test_wipe_other_buffers_in_WinLeave_from_bwipe()",
+          "Test_buflist_alloc_failure()",
+          "Test_buffer_error()",
+          "Test_closed_buffer_still_in_window()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_badd_options()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_badd_options()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_balt()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_balt()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_bdel_with_confirm()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_bdel_with_confirm(): only works on Unix",
+        "test": "Test_bdel_with_confirm()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_bdelete_cmd()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_bdelete_cmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_bdelete_skip_closing_bufs()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_bdelete_skip_closing_bufs()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_bnext_bprev_help()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_bnext_bprev_help()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_buf_pattern_invalid()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_buf_pattern_invalid()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_bufadd_autocmd_bwipe()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_bufadd_autocmd_bwipe()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_buffer_edit_altfile()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_buffer_edit_altfile()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_buffer_error()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_buffer_error()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_buffer_maxmem()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_buffer_maxmem()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_buffer_sbuf_cleanup()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_buffer_sbuf_cleanup()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_buffer_scheme()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_buffer_scheme(): only works on MS-Windows",
+        "test": "Test_buffer_scheme()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_buffer_statusmsg()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_buffer_statusmsg()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_buffer_switch_to_name_with_percent()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_buffer_switch_to_name_with_percent(): only works on MS-Windows",
+        "test": "Test_buffer_switch_to_name_with_percent()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_buffer_switchbuf()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_buffer_switchbuf()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_buflist_alloc_failure()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_buflist_alloc_failure()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_buflist_browse()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_buflist_browse()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_bunload_with_offset()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_bunload_with_offset()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_bwipe_during_save()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_bwipe_during_save()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_closed_buffer_still_in_window()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_closed_buffer_still_in_window()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_dialog_changed_keep_modified_on_write_fail()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_dialog_changed_keep_modified_on_write_fail(): only works on Unix",
+        "test": "Test_dialog_changed_keep_modified_on_write_fail()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_goto_buf_with_confirm()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_goto_buf_with_confirm(): only works on Unix",
+        "test": "Test_goto_buf_with_confirm()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_load_buf_with_text_locked()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_load_buf_with_text_locked()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_sball_with_count()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_sball_with_count()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_split_window_in_BufLeave_from_switching_buffer()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_split_window_in_BufLeave_from_switching_buffer()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_split_window_in_BufLeave_from_tab_sbuffer()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_split_window_in_BufLeave_from_tab_sbuffer()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_switch_to_previously_viewed_buffer()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_switch_to_previously_viewed_buffer()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_wipe_other_buffers_in_WinLeave_from_bwipe()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_wipe_other_buffers_in_WinLeave_from_bwipe()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 29,
+        "skipped": [
+          "SKIPPED Test_bdel_with_confirm(): only works on Unix",
+          "SKIPPED Test_buffer_scheme(): only works on MS-Windows",
+          "SKIPPED Test_buffer_switch_to_name_with_percent(): only works on MS-Windows",
+          "SKIPPED Test_dialog_changed_keep_modified_on_write_fail(): only works on Unix",
+          "SKIPPED Test_goto_buf_with_confirm(): only works on Unix"
+        ],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": true,
+    "messages": "\r\n\r\nFrom test_buffer.vim:\r\nExecuted Test_badd_options()                       in   0.390000 seconds\r\nExecuted Test_balt()                               in   0.120000 seconds\r\n    Skipped\r\nExecuted Test_bdel_with_confirm()                  in   0.080000 seconds\r\nExecuted Test_bdelete_cmd()                        in   0.250000 seconds\r\nExecuted Test_bdelete_skip_closing_bufs()          in   0.780000 seconds\r\nExecuted Test_bnext_bprev_help()                   in   0.470000 seconds\r\nExecuted Test_buf_pattern_invalid()                in   0.250000 seconds\r\nExecuted Test_bufadd_autocmd_bwipe()               in   0.090000 seconds\r\nExecuted Test_buffer_edit_altfile()                in   0.190000 seconds\r\nExecuted Test_buffer_error()                       in   0.120000 seconds\r\nExecuted Test_buffer_maxmem()                      in   0.440000 seconds\r\nExecuted Test_buffer_sbuf_cleanup()                in   0.180000 seconds\r\n    Skipped\r\nExecuted Test_buffer_scheme()                      in   0.080000 seconds\r\nExecuted Test_buffer_statusmsg()                   in   0.160000 seconds\r\n    Skipped\r\nExecuted Test_buffer_switch_to_name_with_percent() in   0.070000 seconds\r\nExecuted Test_buffer_switchbuf()                   in   0.110000 seconds\r\nExecuted Test_buflist_alloc_failure()              in   0.740000 seconds\r\nExecuted Test_buflist_browse()                     in   0.310000 seconds\r\nExecuted Test_bunload_with_offset()                in   0.420000 seconds\r\nExecuted Test_bwipe_during_save()                  in   0.110000 seconds\r\nExecuted Test_closed_buffer_still_in_window()      in   0.360000 seconds\r\n    Skipped\r\nExecuted Test_dialog_changed_keep_modified_on_write_fail() in   0.080000 seconds\r\n    Skipped\r\nExecuted Test_goto_buf_with_confirm()              in   0.080000 seconds\r\nExecuted Test_load_buf_with_text_locked()          in   0.170000 seconds\r\nExecuted Test_sball_with_count()                   in   0.220000 seconds\r\nExecuted Test_split_window_in_BufLeave_from_switching_buffer() in   0.110000 seconds\r\nExecuted Test_split_window_in_BufLeave_from_tab_sbuffer() in   0.160000 seconds\r\nExecuted Test_switch_to_previously_viewed_buffer() in   0.280000 seconds\r\nExecuted Test_wipe_other_buffers_in_WinLeave_from_bwipe() in   0.110000 seconds\r\nExecuted 29 tests                        in  11.860000 seconds\r\nSKIPPED Test_bdel_with_confirm(): only works on Unix\r\nSKIPPED Test_buffer_scheme(): only works on MS-Windows\r\nSKIPPED Test_buffer_switch_to_name_with_percent(): only works on MS-Windows\r\nSKIPPED Test_dialog_changed_keep_modified_on_write_fail(): only works on Unix\r\nSKIPPED Test_goto_buf_with_confirm(): only works on Unix\r\n"
+  },
+  {
+    "file": "test_charsearch.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 2.483,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_charsearch_hkmap()",
+          "Test_charsearch_composing_char()",
+          "Test_csearch_virtualedit()",
+          "Test_charsearch()",
+          "Test_charsearch_latin1()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_charsearch()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_charsearch()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_charsearch_composing_char()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_charsearch_composing_char()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_charsearch_hkmap()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_charsearch_hkmap()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_charsearch_latin1()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_charsearch_latin1()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_csearch_virtualedit()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_csearch_virtualedit()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 5,
+        "skipped": [],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": true,
+    "messages": "\r\n\r\nFrom test_charsearch.vim:\r\nExecuted Test_charsearch()                         in   0.100000 seconds\r\nExecuted Test_charsearch_composing_char()          in   0.070000 seconds\r\nExecuted Test_charsearch_hkmap()                   in   0.080000 seconds\r\nExecuted Test_charsearch_latin1()                  in   0.110000 seconds\r\nExecuted Test_csearch_virtualedit()                in   0.080000 seconds\r\nExecuted 5 tests                         in   1.830000 seconds\r\n"
+  },
+  {
+    "file": "test_cmd_lists.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 14.091,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_cmd_lists()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_cmd_lists()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_cmd_lists()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 1,
+        "skipped": [],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": true,
+    "messages": "\r\n\r\nFrom test_cmd_lists.vim:\r\nExecuted Test_cmd_lists()                          in  12.680000 seconds\r\nExecuted 1 test                          in  13.460000 seconds\r\n"
+  },
+  {
+    "file": "test_conceal.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 6.501,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_conceal_wrapped_cursorline_wincolor_rightleft()",
+          "Test_conceal_linebreak()",
+          "Test_conceal_double_width_wrap()",
+          "Test_conceal_with_cursorline()",
+          "Test_conceal_two_windows()",
+          "Test_conceal_virtualedit_after_eol()",
+          "Test_conceal_double_width()",
+          "Test_conceal_virtualedit_after_eol_rightleft()",
+          "Test_conceal_wrapped_cursorline_wincolor()",
+          "Test_conceal_resize_term()",
+          "Test_conceal_eol()",
+          "Test_conceal_with_cursorcolumn()",
+          "Test_conceal_cursor_pos()",
+          "Test_conceal_mouse_click()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_conceal_cursor_pos()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_conceal_cursor_pos()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_conceal_double_width()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_conceal_double_width(): cannot make screendumps",
+        "test": "Test_conceal_double_width()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_conceal_double_width_wrap()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_conceal_double_width_wrap(): cannot make screendumps",
+        "test": "Test_conceal_double_width_wrap()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_conceal_eol()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_conceal_eol()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_conceal_linebreak()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_conceal_linebreak(): cannot make screendumps",
+        "test": "Test_conceal_linebreak()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_conceal_mouse_click()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_conceal_mouse_click()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_conceal_resize_term()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_conceal_resize_term(): cannot make screendumps",
+        "test": "Test_conceal_resize_term()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_conceal_two_windows()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_conceal_two_windows(): cannot make screendumps",
+        "test": "Test_conceal_two_windows()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_conceal_virtualedit_after_eol()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_conceal_virtualedit_after_eol(): cannot make screendumps",
+        "test": "Test_conceal_virtualedit_after_eol()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_conceal_virtualedit_after_eol_rightleft()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_conceal_virtualedit_after_eol_rightleft(): rightleft feature missing",
+        "test": "Test_conceal_virtualedit_after_eol_rightleft()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_conceal_with_cursorcolumn()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_conceal_with_cursorcolumn(): cannot make screendumps",
+        "test": "Test_conceal_with_cursorcolumn()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_conceal_with_cursorline()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_conceal_with_cursorline(): cannot make screendumps",
+        "test": "Test_conceal_with_cursorline()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_conceal_wrapped_cursorline_wincolor()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_conceal_wrapped_cursorline_wincolor(): cannot make screendumps",
+        "test": "Test_conceal_wrapped_cursorline_wincolor()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_conceal_wrapped_cursorline_wincolor_rightleft()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_conceal_wrapped_cursorline_wincolor_rightleft(): rightleft feature missing",
+        "test": "Test_conceal_wrapped_cursorline_wincolor_rightleft()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 14,
+        "skipped": [
+          "SKIPPED Test_conceal_double_width(): cannot make screendumps",
+          "SKIPPED Test_conceal_double_width_wrap(): cannot make screendumps",
+          "SKIPPED Test_conceal_linebreak(): cannot make screendumps",
+          "SKIPPED Test_conceal_resize_term(): cannot make screendumps",
+          "SKIPPED Test_conceal_two_windows(): cannot make screendumps",
+          "SKIPPED Test_conceal_virtualedit_after_eol(): cannot make screendumps",
+          "SKIPPED Test_conceal_virtualedit_after_eol_rightleft(): rightleft feature missing",
+          "SKIPPED Test_conceal_with_cursorcolumn(): cannot make screendumps",
+          "SKIPPED Test_conceal_with_cursorline(): cannot make screendumps",
+          "SKIPPED Test_conceal_wrapped_cursorline_wincolor(): cannot make screendumps",
+          "SKIPPED Test_conceal_wrapped_cursorline_wincolor_rightleft(): rightleft feature missing"
+        ],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": true,
+    "messages": "\r\n\r\nFrom test_conceal.vim:\r\nExecuted Test_conceal_cursor_pos()                 in   1.760000 seconds\r\n    Skipped\r\nExecuted Test_conceal_double_width()               in   0.070000 seconds\r\n    Skipped\r\nExecuted Test_conceal_double_width_wrap()          in   0.070000 seconds\r\nExecuted Test_conceal_eol()                        in   0.170000 seconds\r\n    Skipped\r\nExecuted Test_conceal_linebreak()                  in   0.060000 seconds\r\nExecuted Test_conceal_mouse_click()                in   1.310000 seconds\r\n    Skipped\r\nExecuted Test_conceal_resize_term()                in   0.060000 seconds\r\n    Skipped\r\nExecuted Test_conceal_two_windows()                in   0.060000 seconds\r\n    Skipped\r\nExecuted Test_conceal_virtualedit_after_eol()      in   0.050000 seconds\r\n    Skipped\r\nExecuted Test_conceal_virtualedit_after_eol_rightleft() in   0.060000 seconds\r\n    Skipped\r\nExecuted Test_conceal_with_cursorcolumn()          in   0.060000 seconds\r\n    Skipped\r\nExecuted Test_conceal_with_cursorline()            in   0.060000 seconds\r\n    Skipped\r\nExecuted Test_conceal_wrapped_cursorline_wincolor() in   0.060000 seconds\r\n    Skipped\r\nExecuted Test_conceal_wrapped_cursorline_wincolor_rightleft() in   0.070000 seconds\r\nExecuted 14 tests                        in   5.740000 seconds\r\nSKIPPED Test_conceal_double_width(): cannot make screendumps\r\nSKIPPED Test_conceal_double_width_wrap(): cannot make screendumps\r\nSKIPPED Test_conceal_linebreak(): cannot make screendumps\r\nSKIPPED Test_conceal_resize_term(): cannot make screendumps\r\nSKIPPED Test_conceal_two_windows(): cannot make screendumps\r\nSKIPPED Test_conceal_virtualedit_after_eol(): cannot make screendumps\r\nSKIPPED Test_conceal_virtualedit_after_eol_rightleft(): rightleft feature missing\r\nSKIPPED Test_conceal_with_cursorcolumn(): cannot make screendumps\r\nSKIPPED Test_conceal_with_cursorline(): cannot make screendumps\r\nSKIPPED Test_conceal_wrapped_cursorline_wincolor(): cannot make screendumps\r\nSKIPPED Test_conceal_wrapped_cursorline_wincolor_rightleft(): rightleft feature missing\r\n"
+  },
+  {
+    "file": "test_curswant.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 1.425,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_curswant()",
+          "Test_normal_gm()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_curswant()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_curswant()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_normal_gm()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_normal_gm(): cannot run Vim in a terminal window",
+        "test": "Test_normal_gm()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 2,
+        "skipped": [
+          "SKIPPED Test_normal_gm(): cannot run Vim in a terminal window"
+        ],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": true,
+    "messages": "\r\n\r\nFrom test_curswant.vim:\r\nExecuted Test_curswant()                           in   0.090000 seconds\r\n    Skipped\r\nExecuted Test_normal_gm()                          in   0.050000 seconds\r\nExecuted 2 tests                         in   0.940000 seconds\r\nSKIPPED Test_normal_gm(): cannot run Vim in a terminal window\r\n"
+  },
+  {
+    "file": "test_erasebackword.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 1.618,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_erasebackword()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_erasebackword()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_erasebackword()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 1,
+        "skipped": [],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": true,
+    "messages": "\r\n\r\nFrom test_erasebackword.vim:\r\nExecuted Test_erasebackword()                      in   0.290000 seconds\r\nExecuted 1 test                          in   1.010000 seconds\r\n"
+  },
+  {
+    "file": "test_excmd.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 9.465,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_read_cmd()",
+          "Test_append_cmd()",
+          "Test_buffers_lastused()",
+          "Test_language_cmd()",
+          "Test_append_cmd_skipped()",
+          "Test_filetype_cmd()",
+          "Test_winsize_cmd()",
+          "Test_using_zero_in_range()",
+          "Test_mode_cmd()",
+          "Test_file_cmd()",
+          "Test_print_cmd()",
+          "Test_redir_cmd_readonly()",
+          "Test_sandbox()",
+          "Test_verbose_cmd()",
+          "Test_run_excmd_with_text_locked()",
+          "Test_drop_modified_file()",
+          "Test_confirm_write_ro()",
+          "Test_insert_cmd()",
+          "Test_confirm_q_wq()",
+          "Test_insert_cmd_empty_buf()",
+          "Test_command_not_implemented_E319()",
+          "Test_append_cmd_empty_buf()",
+          "Test_range_error()",
+          "Test_confirm_cmd_cancel()",
+          "Test_change_cmd()",
+          "Test_write_after_rename()",
+          "Test_ex_address_range_overflow()",
+          "Test_redir_cmd()",
+          "Test_drop_cmd()",
+          "Test_confirm_cmd()",
+          "Test_copy()",
+          "Test_address_line_overflow()",
+          "Test_not_break_expression_register()",
+          "Test_confirm_write_partial_file()",
+          "Test_sleep_cmd()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_address_line_overflow()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_address_line_overflow(): only works with 64 bit long ints",
+        "test": "Test_address_line_overflow()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_append_cmd()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_append_cmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_append_cmd_empty_buf()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_append_cmd_empty_buf(): cannot run Vim in a terminal window",
+        "test": "Test_append_cmd_empty_buf()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_append_cmd_skipped()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_append_cmd_skipped()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_buffers_lastused()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_buffers_lastused()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_change_cmd()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_change_cmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_command_not_implemented_E319()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_command_not_implemented_E319()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_confirm_cmd()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_confirm_cmd(): cannot run Vim in a terminal window",
+        "test": "Test_confirm_cmd()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_confirm_cmd_cancel()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_confirm_cmd_cancel(): cannot run Vim in a terminal window",
+        "test": "Test_confirm_cmd_cancel()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_confirm_q_wq()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_confirm_q_wq(): cannot run Vim in a terminal window",
+        "test": "Test_confirm_q_wq()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_confirm_write_partial_file()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_confirm_write_partial_file(): cannot run Vim in a terminal window",
+        "test": "Test_confirm_write_partial_file()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_confirm_write_ro()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_confirm_write_ro(): cannot run Vim in a terminal window",
+        "test": "Test_confirm_write_ro()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_copy()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_copy()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_drop_cmd()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_drop_cmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_drop_modified_file()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_drop_modified_file(): cannot make screendumps",
+        "test": "Test_drop_modified_file()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_ex_address_range_overflow()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_ex_address_range_overflow()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_file_cmd()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_file_cmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_filetype_cmd()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_filetype_cmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_insert_cmd()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_insert_cmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_insert_cmd_empty_buf()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "SKIPPED Test_insert_cmd_empty_buf(): cannot run Vim in a terminal window",
+        "test": "Test_insert_cmd_empty_buf()",
+        "skipped": true,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_language_cmd()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_language_cmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_mode_cmd()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_mode_cmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_not_break_expression_register()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_not_break_expression_register()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_print_cmd()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_print_cmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_range_error()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_range_error()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_read_cmd()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_read_cmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_redir_cmd()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_redir_cmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_redir_cmd_readonly()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_redir_cmd_readonly()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_run_excmd_with_text_locked()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_run_excmd_with_text_locked()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_sandbox()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_sandbox()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_sleep_cmd()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_sleep_cmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_using_zero_in_range()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_using_zero_in_range()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_verbose_cmd()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_verbose_cmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_winsize_cmd()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_winsize_cmd()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_write_after_rename()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_write_after_rename()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 35,
+        "skipped": [
+          "SKIPPED Test_address_line_overflow(): only works with 64 bit long ints",
+          "SKIPPED Test_append_cmd_empty_buf(): cannot run Vim in a terminal window",
+          "SKIPPED Test_confirm_cmd(): cannot run Vim in a terminal window",
+          "SKIPPED Test_confirm_cmd_cancel(): cannot run Vim in a terminal window",
+          "SKIPPED Test_confirm_q_wq(): cannot run Vim in a terminal window",
+          "SKIPPED Test_confirm_write_partial_file(): cannot run Vim in a terminal window",
+          "SKIPPED Test_confirm_write_ro(): cannot run Vim in a terminal window",
+          "SKIPPED Test_drop_modified_file(): cannot make screendumps",
+          "SKIPPED Test_insert_cmd_empty_buf(): cannot run Vim in a terminal window"
+        ],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": true,
+    "messages": "\r\n\r\nFrom test_excmd.vim:\r\n    Skipped\r\nExecuted Test_address_line_overflow()              in   0.060000 seconds\r\nExecuted Test_append_cmd()                         in   0.130000 seconds\r\n    Skipped\r\nExecuted Test_append_cmd_empty_buf()               in   0.060000 seconds\r\nExecuted Test_append_cmd_skipped()                 in   0.120000 seconds\r\nExecuted Test_buffers_lastused()                   in   0.210000 seconds\r\nExecuted Test_change_cmd()                         in   0.120000 seconds\r\nExecuted Test_command_not_implemented_E319()       in   0.080000 seconds\r\n    Skipped\r\nExecuted Test_confirm_cmd()                        in   0.060000 seconds\r\n    Skipped\r\nExecuted Test_confirm_cmd_cancel()                 in   0.080000 seconds\r\n    Skipped\r\nExecuted Test_confirm_q_wq()                       in   0.080000 seconds\r\n    Skipped\r\nExecuted Test_confirm_write_partial_file()         in   0.060000 seconds\r\n    Skipped\r\nExecuted Test_confirm_write_ro()                   in   0.070000 seconds\r\nExecuted Test_copy()                               in   0.100000 seconds\r\nExecuted Test_drop_cmd()                           in   0.150000 seconds\r\n    Skipped\r\nExecuted Test_drop_modified_file()                 in   0.040000 seconds\r\nExecuted Test_ex_address_range_overflow()          in   0.060000 seconds\r\nExecuted Test_file_cmd()                           in   0.110000 seconds\r\nExecuted Test_filetype_cmd()                       in   0.060000 seconds\r\nExecuted Test_insert_cmd()                         in   0.110000 seconds\r\n    Skipped\r\nExecuted Test_insert_cmd_empty_buf()               in   0.070000 seconds\r\nExecuted Test_language_cmd()                       in   0.060000 seconds\r\nExecuted Test_mode_cmd()                           in   0.060000 seconds\r\nExecuted Test_not_break_expression_register()      in   0.050000 seconds\r\nExecuted Test_print_cmd()                          in   0.080000 seconds\r\nExecuted Test_range_error()                        in   0.100000 seconds\r\nExecuted Test_read_cmd()                           in   0.160000 seconds\r\nExecuted Test_redir_cmd()                          in   0.090000 seconds\r\nExecuted Test_redir_cmd_readonly()                 in   0.060000 seconds\r\nExecuted Test_run_excmd_with_text_locked()         in   0.190000 seconds\r\nExecuted Test_sandbox()                            in   0.170000 seconds\r\nExecuted Test_sleep_cmd()                          in   0.070000 seconds\r\nExecuted Test_using_zero_in_range()                in   0.080000 seconds\r\nExecuted Test_verbose_cmd()                        in   0.080000 seconds\r\nExecuted Test_winsize_cmd()                        in   0.080000 seconds\r\nExecuted Test_write_after_rename()                 in   0.100000 seconds\r\nExecuted 35 tests                        in   8.700000 seconds\r\nSKIPPED Test_address_line_overflow(): only works with 64 bit long ints\r\nSKIPPED Test_append_cmd_empty_buf(): cannot run Vim in a terminal window\r\nSKIPPED Test_confirm_cmd(): cannot run Vim in a terminal window\r\nSKIPPED Test_confirm_cmd_cancel(): cannot run Vim in a terminal window\r\nSKIPPED Test_confirm_q_wq(): cannot run Vim in a terminal window\r\nSKIPPED Test_confirm_write_partial_file(): cannot run Vim in a terminal window\r\nSKIPPED Test_confirm_write_ro(): cannot run Vim in a terminal window\r\nSKIPPED Test_drop_modified_file(): cannot make screendumps\r\nSKIPPED Test_insert_cmd_empty_buf(): cannot run Vim in a terminal window\r\n"
+  },
+  {
+    "file": "test_expand_func.vim",
+    "attempt": 1,
+    "exit_code": 0,
+    "elapsed": 3.581,
+    "events": [
+      {
+        "source_skipped": [],
+        "source_errors": [],
+        "tests": [
+          "Test_expand_SID()",
+          "Test_expand()",
+          "Test_expand_sflnum()",
+          "Test_expand_wildignore()",
+          "Test_expand_sfile_and_stack()",
+          "Test_expand_slnum()",
+          "Test_expand_long_str()"
+        ],
+        "event": "discovered"
+      },
+      {
+        "test": "Test_expand()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_expand()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expand_SID()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_expand_SID()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expand_long_str()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_expand_long_str()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expand_sfile_and_stack()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_expand_sfile_and_stack()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expand_sflnum()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_expand_sflnum()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expand_slnum()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_expand_slnum()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "test": "Test_expand_wildignore()",
+        "regexpengine": 0,
+        "event": "begin",
+        "encoding": "utf-8"
+      },
+      {
+        "reason": "",
+        "test": "Test_expand_wildignore()",
+        "skipped": false,
+        "errors": [],
+        "event": "end"
+      },
+      {
+        "fail": 0,
+        "pending_errors": [],
+        "done": 7,
+        "skipped": [],
+        "errors": [],
+        "event": "finish"
+      }
+    ],
+    "res": true,
+    "messages": "\r\n\r\nFrom test_expand_func.vim:\r\nExecuted Test_expand()                             in   0.070000 seconds\r\nExecuted Test_expand_SID()                         in   0.060000 seconds\r\nExecuted Test_expand_long_str()                    in   0.870000 seconds\r\nExecuted Test_expand_sfile_and_stack()             in   0.160000 seconds\r\nExecuted Test_expand_sflnum()                      in   0.080000 seconds\r\nExecuted Test_expand_slnum()                       in   0.060000 seconds\r\nExecuted Test_expand_wildignore()                  in   0.080000 seconds\r\nExecuted 7 tests                         in   2.960000 seconds\r\n"
+  }
+]

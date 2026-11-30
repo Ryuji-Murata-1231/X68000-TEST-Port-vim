@@ -1,0 +1,16 @@
+[0m[H[2J[>5l[24;1H"test_plus_arg_edit.vim" [unix] 45L, 1284B09:50 Executing Test_binary_arg()
+"Xfile1" [New][24;7H2
+[1m[37m[41mError detected while processing command line..script J:/src2/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[681]..function RunTheTest[65]..Test_binary_arg:[0m
+[33mline    6:[0m
+[1m[37m[41mE474: Invalid argument: edit ++binabc Xfile309:50 Executing Test_edit()
+[0m
+3 buffers wiped out"Xfile1" [24;11H[K[24;10H[unix] 1L, 8B
+foo|bar"Xfile1" [unix] 1L, 11B written[24;7H2[24;10H[K[24;10H[unix] 1L, 8B
+foo/bar"Xfile2" [unix] 1L, 12B written[24;7H1" [New][24;15H[K09:51 Executing Test_edit_bad()
+[24;3Hbadfile" [24;12H[K[24;12H[ILLEGAL BYTE in line 1][unix] 1L, 16B[24;12H[K[24;12H[ILLEGAL BYTE in line 1][unix] 1L, 16B[24;12H[K[24;12H[ILLEGAL BYTE in line 1][unix] 1L, 9B[24;12H[K[24;12H[ILLEGAL BYTE in line 1][unix] 1L, 16B
+[1m[37m[41mError detected while processing command line..script J:/src2/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[681]..function RunTheTest[65]..Test_edit_bad:[0m
+[33mline   18:[0m
+[1m[37m[41mE474: Invalid argument: e! ++enc=utf8[0m"test_plus_arg_edit.res" [New][24;31H[K[24;26H[K[24;26H[New] 0L, 0B written
+[34m^[[0m[1mExecuted 3 tests[24;47Hin   1.730000 seconds[34m^[[0m[0m"messages" [New][24;17H[K[24;12H[K[24;12H[New] 7L, 320B written[>5h[0m

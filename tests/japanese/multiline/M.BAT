@@ -1,0 +1,1 @@
+VIM.X -u NONE -i NONE -n -S A:\JPMULTI\INIT.EX

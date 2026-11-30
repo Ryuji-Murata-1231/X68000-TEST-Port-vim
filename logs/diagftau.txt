@@ -1,0 +1,1303 @@
+--- Autocommands ---
+filetypedetect  BufNewFile
+    ?\+.orig  exe "doau filetypedetect BufRead " . fnameescape(expand("<afile>:r"))
+    ?\+.bak   exe "doau filetypedetect BufRead " . fnameescape(expand("<afile>:r"))
+    ?\+.old   exe "doau filetypedetect BufRead " . fnameescape(expand("<afile>:r"))
+    ?\+.new   exe "doau filetypedetect BufRead " . fnameescape(expand("<afile>:r"))
+    ?\+.dpkg-dist
+              exe "doau filetypedetect BufRead " . fnameescape(expand("<afile>:r"))
+    ?\+.dpkg-old
+              exe "doau filetypedetect BufRead " . fnameescape(expand("<afile>:r"))
+    ?\+.dpkg-new
+              exe "doau filetypedetect BufRead " . fnameescape(expand("<afile>:r"))
+    ?\+.dpkg-bak
+              exe "doau filetypedetect BufRead " . fnameescape(expand("<afile>:r"))
+    ?\+.rpmsave
+              exe "doau filetypedetect BufRead " . fnameescape(expand("<afile>:r"))
+    ?\+.rpmnew
+              exe "doau filetypedetect BufRead " . fnameescape(expand("<afile>:r"))
+    ?\+.pacsave
+              exe "doau filetypedetect BufRead " . fnameescape(expand("<afile>:r"))
+    ?\+.pacnew
+              exe "doau filetypedetect BufRead " . fnameescape(expand("<afile>:r"))
+    *~        let s:name = expand("<afile>") | let s:short = substitute(s:name, '\~\+$', '', '') | if s:name != s:short && s:short != "" |   exe "doau filetypedetect BufRead " . fnameescape(s:short) | endif | unlet! s:name s:short
+    ?\+.in    if expand("<afile>:t") != "configure.in" |   exe "doau filetypedetect BufRead " . fnameescape(expand("<afile>:r")) | endif
+    */doc/*.txt
+              if getline('$') =~ '\%(^\|\s\)vim:\%(.*\%(:\|\s\)\)\?\%(ft\|filetype\)=help\%(:\|\s\|$\)'|   setf help| endif
+    *         call dist#ft#DetectFromName()
+    *.inp     call dist#ft#Check_inp()
+    */etc/a2ps.cfg
+              setf a2ps
+    */etc/a2ps/*.cfg
+              setf a2ps
+    a2psrc    setf a2ps
+    .a2psrc   setf a2ps
+    *.gpr     setf ada
+    .htaccess setf apache
+    */etc/httpd/*.conf
+              setf apache
+    */etc/apache2/sites-*/*.com
+              setf apache
+    .asoundrc setf alsaconf
+    */usr/share/alsa/alsa.conf
+              setf alsaconf
+    */etc/asound.conf
+              setf alsaconf
+    */.aptitude/config
+              setf aptconf
+    *.as      call dist#ft#FTas()
+    *.asa     if exists("g:filetype_asa") |   exe "setf " . g:filetype_asa | else |   setf aspvbs | endif
+    *.asp     if exists("g:filetype_asp") |   exe "setf " . g:filetype_asp | elseif getline(1) . getline(2) . getline(3) =~? "perlscript" |   setf aspperl | else |   setf aspvbs | endif
+    */boot/grub/menu.lst
+              setf grub
+    */boot/grub/grub.conf
+              setf grub
+    */etc/grub.conf
+              setf grub
+    *.mac     call dist#ft#FTmac()
+    */argocd/config
+              setf yaml
+    *.asm     call dist#ft#FTasm()
+    *.[sS]    call dist#ft#FTasm()
+    *.[aA]    call dist#ft#FTasm()
+    *.lst     call dist#ft#FTasm()
+    *.bas     call dist#ft#FTbas()
+    *.bi      call dist#ft#FTbas()
+    *.bm      call dist#ft#FTbas()
+    *.cmd     if join(getline(1, 20), "\n") =~ 'MEMORY\|SECTIONS\|\%(^\|\n\)--\S\|\%(^\|\n\)//'|   setf lnk| elseif getline(1) =~ '^/\*'|   setf rexx| else|   setf dosbatch| endif
+    *.sys     call dist#ft#FTsys()
+    *.sysx    setf rapid
+    *.btm     call dist#ft#FTbtm()
+    named*.conf
+              setf named
+    rndc*.conf
+              setf named
+    rndc*.key setf named
+    *.db      call dist#ft#BindzoneCheck('')
+    *.blade.php
+              setf blade
+    *.bb      setf bitbake
+    *.bbappend
+              setf bitbake
+    *.bbclass setf bitbake
+    */build/conf/*.conf
+              setf bitbake
+    */meta{-*,}/conf/*.conf
+              setf bitbake
+    */project-spec/configs/*.conf
+              setf bitbake
+    */etc/blkid.tab
+              setf xml
+    */etc/blkid.tab.old
+              setf xml
+    *.bzl     setf bzl
+    *.bxl     setf bzl
+    *.bazel   setf bzl
+    WORKSPACE setf bzl
+    WORKSPACE.bzlmod
+              setf bzl
+    */tools/bazel.rc
+              setf bazelrc
+    */.bundle/config
+              setf yaml
+    *.c       call dist#ft#FTlpc()
+    */{m17n,.m17n.d,m17n-db}/*.{ali,cs,dir,flt,fst,lnm,mic,mim,tbl}
+              setf m17ndb
+    *.toc     if getline(1) =~# '\\contentsline' |setf tex|else|setf cdrtoc|endif
+    */etc/cdrdao.conf
+              setf cdrdaoconf
+    */etc/defaults/cdrdao
+              setf cdrdaoconf
+    */etc/default/cdrdao
+              setf cdrdaoconf
+    .cdrdao   setf cdrdaoconf
+    */containers/containers.conf{,.d/*.conf}
+              setf toml
+    */containers/containers.conf.modules/*.conf
+              setf toml
+    */containers/registries.conf{,.d/*.conf}
+              setf toml
+    */containers/storage.conf
+              setf toml
+    *.cc      if exists("cynlib_syntax_for_cc")|setf cynlib|else|setf cpp|endif
+    *.cpp     if exists("cynlib_syntax_for_cpp")|setf cynlib|else|setf cpp|endif
+    *.h       call dist#ft#FTheader()
+    changelog.Debian
+              setf debchangelog
+    changelog.dch
+              setf debchangelog
+    NEWS.Debian
+              setf debchangelog
+    NEWS.dch  setf debchangelog
+    */debian/changelog
+              setf debchangelog
+    [cC]hange[lL]og
+              if getline(1) =~ '; urgency='|   setf debchangelog| else|   setf changelog| endif
+    NEWS      if getline(1) =~ '; urgency='|   setf debchangelog| endif
+    *..ch     setf chill
+    *.ch      call dist#ft#FTchange()
+    *.ent     call dist#ft#FTent()
+    *.prg     call dist#ft#FTprg()
+    CMakeLists.txt
+              setf cmake
+    *.cmake   setf cmake
+    *.cmake.in
+              setf cmake
+    */.cmus/{autosave,rc,command-history,*.theme}
+              setf cmusrc
+    */cmus/{rc,*.theme}
+              setf cmusrc
+    *.cpy     if getline(1) =~ '^##' |   setf python | else |   setf cobol | endif
+    Containerfile
+              setf dockerfile
+    Dockerfile
+              setf dockerfile
+    dockerfile
+              setf dockerfile
+    *enlightenment/*.cfg
+              setf c
+    *Eterm/*.cfg
+              setf eterm
+    *.ex      call dist#ft#ExCheck()
+    *.eu      call dist#ft#EuphoriaCheck()
+    *.ew      call dist#ft#EuphoriaCheck()
+    *.exu     call dist#ft#EuphoriaCheck()
+    *.exw     call dist#ft#EuphoriaCheck()
+    */evcxr/history.txt
+              setf rust
+    *s6*/\(up\|down\|run\|finish\)
+              setf execline
+    *.dsp     call dist#ft#FTdsp()
+    {.,}pylintrc
+              setf dosini
+    */bpython/config
+              setf dosini
+    */mypy/config
+              setf dosini
+    black     if getline(1) =~ 'tool.back'|   setf toml| endif
+    */{lxqt,screengrab}/*.conf
+              setf dosini
+    *baseq[2-3]/*.cfg
+              setf quake
+    *id1/*.cfg
+              setf quake
+    *quake[1-3]/*.cfg
+              setf quake
+    */tex/latex/**.cfg
+              setf tex
+    *.cfg     call dist#ft#FTcfg()
+    */debian/tests/control
+              setf autopkgtest
+    */{debian,DEBIAN}/control
+              setf debcontrol
+    control   if getline(1) =~ '^Source:\|^Package:'|   setf debcontrol| elseif getline(1) =~ '^Tests:\|^Test-Command:'|   setf autopkgtest| endif
+    */debian/copyright
+              setf debcopyright
+    copyright if getline(1) =~ '^Format:'|   setf debcopyright| endif
+    */etc/apt/sources.list
+              setf debsources
+    */etc/apt/sources.list.d/*.list
+              setf debsources
+    */etc/apt/sources.list.d/*.sources
+              setf deb822sources
+    */etc/dnsmasq.conf
+              setf dnsmasq
+    */dtrace/*.d
+              setf dtrace
+    *.d       call dist#ft#DtraceCheck()
+    dictd*.conf
+              setf dictdconf
+    */debian/patches/*
+              call dist#ft#Dep3patch()
+    *.patch   if getline(1) =~# '^From [0-9a-f]\{40,\} Mon Sep 17 00:00:00 2001$' |   setf gitsendemail | else |   setf diff | endif
+    .dir_colors
+              setf dircolors
+    .dircolors
+              setf dircolors
+    */etc/DIR_COLORS
+              setf dircolors
+    *.rul     if getline(1).getline(2).getline(3).getline(4).getline(5).getline(6) =~? 'InstallShield' |   setf ishd | else |   setf diva | endif
+    *.com     call dist#ft#BindzoneCheck('dcl')
+    *.def     call dist#ft#FTdef()
+    *.dsl     if getline(1) =~ '^\s*<\!' |   setf dsl | else |   setf structurizr | endif
+    *.ed\(f\|if\|o\)
+              setf edif
+    *.edn     if getline(1) =~ '^\s*(\s*edif\>' |   setf edif | else |   setf clojure | endif
+    *.e       call dist#ft#FTe()
+    *.E       call dist#ft#FTe()
+    *.app.src setf erlang
+    *.app     call dist#ft#FTapp()
+    *esmtprc  setf esmtprc
+    */flatpak/repo/config
+              setf dosini
+    *.for     setf fortran
+    *.fortran setf fortran
+    *.fpp     setf fortran
+    *.ftn     setf fortran
+    *.f77     setf fortran
+    *.f90     setf fortran
+    *.f95     setf fortran
+    *.f03     setf fortran
+    *.f08     setf fortran
+    *.f       call dist#ft#FTf()
+    *.fs      call dist#ft#FTfs()
+    .gdbinit  setf gdb
+    gdbinit   setf gdb
+    .cuda-gdbinit
+              setf gdb
+    cuda-gdbinit
+              setf gdb
+    .gdbearlyinit
+              setf gdb
+    gdbearlyinit
+              setf gdb
+    *.gdb     setf gdb
+    *.git/config
+              setf gitconfig
+    .gitconfig
+              setf gitconfig
+    */etc/gitconfig
+              setf gitconfig
+    */.config/git/config
+              setf gitconfig
+    *.git/config.worktree
+              setf gitconfig
+    *.git/worktrees/*/config.worktree
+              setf gitconfig
+    .gitmodules
+              setf gitconfig
+    *.git/modules/*/config
+              setf gitconfig
+    .gitattributes
+              setf gitattributes
+    *.git/info/attributes
+              setf gitattributes
+    */.config/git/attributes
+              setf gitattributes
+    */etc/gitattributes
+              setf gitattributes
+    .gitignore
+              setf gitignore
+    *.git/info/exclude
+              setf gitignore
+    */.config/git/ignore
+              setf gitignore
+    *.prettierignore
+              setf gitignore
+    */.config/fd/ignore
+              setf gitignore
+    .fdignore setf gitignore
+    .ignore   setf gitignore
+    .rgignore setf gitignore
+    .dockerignore
+              setf gitignore
+    .containerignore
+              setf gitignore
+    .npmignore
+              setf gitignore
+    .vscodeignore
+              setf gitignore
+    git-rebase-todo
+              setf gitrebase
+    .gitsendemail.msg.??????
+              setf gitsendemail
+    *.git/*   if getline(1) =~# '^\x\{40,\}\>\|^ref: ' |   setf git | endif
+    gkrellmrc setf gkrellmrc
+    gkrellmrc_?
+              setf gkrellmrc
+    */.gnupg/options
+              setf gpg
+    */.gnupg/gpg.conf
+              setf gpg
+    */usr/*/gnupg/options.skel
+              setf gpg
+    {,.}gitolite.rc
+              setf perl
+    example.gitolite.rc
+              setf perl
+    *.grc     if getline(1) =~# '<?xml' |   setf xml | else |   setf yaml | endif
+    */etc/group
+              setf group
+    */etc/group-
+              setf group
+    */etc/group.edit
+              setf group
+    */etc/gshadow
+              setf group
+    */etc/gshadow-
+              setf group
+    */etc/gshadow.edit
+              setf group
+    */var/backups/group.bak
+              setf group
+    */var/backups/gshadow.bak
+              setf group
+    README    call dist#ft#FTharedoc()
+    */{.,}cabal/config
+              setf cabalconfig
+    cabal.config
+              setf cabalconfig
+    *.persistentmodels
+              setf haskellpersistent
+    *.t.html  setf tilde
+    init.trans
+              setf clojure
+    */etc/translate-shell
+              setf clojure
+    .trans    setf clojure
+    *.html    call dist#ft#FThtml()
+    *.htm     call dist#ft#FThtml()
+    *.shtml   call dist#ft#FThtml()
+    *.stm     call dist#ft#FThtml()
+    */etc/host.conf
+              setf hostconf
+    */etc/hosts.allow
+              setf hostsaccess
+    */etc/hosts.deny
+              setf hostsaccess
+    */hypr/*.conf
+              setf hyprlang
+    hypr\(land\|paper\|idle\|lock\).conf
+              setf hyprlang
+    */i3/config
+              setf i3config
+    */.i3/config
+              setf i3config
+    */sway/config
+              setf swayconfig
+    */sway/config.d/*
+              setf swayconfig
+    */.sway/config
+              setf swayconfig
+    *.idl     call dist#ft#FTidl()
+    */.icewm/menu
+              setf icemenu
+    indent.pro
+              call dist#ft#ProtoCheck('indent')
+    *.pro     call dist#ft#ProtoCheck('idlang')
+    */etc/initng/*/*.i
+              setf initng
+    *.ii      setf initng
+    *.int     call dist#ft#FTint()
+    upstream.dat\c
+              setf upstreamdat
+    upstream.*.dat\c
+              setf upstreamdat
+    *.upstream.dat\c
+              setf upstreamdat
+    fdrupstream.log
+              setf upstreamlog
+    upstream.log\c
+              setf upstreamlog
+    upstream.*.log\c
+              setf upstreamlog
+    *.upstream.log\c
+              setf upstreamlog
+    UPSTREAM-*.log\c
+              setf upstreamlog
+    upstreaminstall.log\c
+              setf upstreaminstalllog
+    upstreaminstall.*.log\c
+              setf upstreaminstalllog
+    *.upstreaminstall.log\c
+              setf upstreaminstalllog
+    usserver.log\c
+              setf usserverlog
+    usserver.*.log\c
+              setf usserverlog
+    *.usserver.log\c
+              setf usserverlog
+    usw2kagt.log\c
+              setf usw2kagtlog
+    usw2kagt.*.log\c
+              setf usw2kagtlog
+    *.usw2kagt.log\c
+              setf usw2kagtlog
+    *.properties
+              setf jproperties
+    *.properties_??
+              setf jproperties
+    *.properties_??_??
+              setf jproperties
+    org.eclipse.*.prefs
+              setf jproperties
+    .babelrc  setf jsonc
+    .eslintrc setf jsonc
+    .jsfmtrc  setf jsonc
+    bun.lock  setf jsonc
+    .jshintrc setf jsonc
+    .jscsrc   setf jsonc
+    .vsconfig setf jsonc
+    .hintrc   setf jsonc
+    .swrc     setf jsonc
+    [jt]sconfig*.json
+              setf jsonc
+    J:/src27/testdir/XfakeHOME/*/{Code,VSCodium}/User/*.json
+              setf jsonc
+    \c{,*.}justfile
+              setf just
+    \c*.just  setf just
+    kitty.conf
+              setf kitty
+    */kitty/*.conf
+              setf kitty
+    *.src     call dist#ft#FTsrc()
+    *.dat     call dist#ft#FTdat()
+    *.sub     setf krl
+    *.lalrpop setf lalrpop
+    .lsl      call dist#ft#FTlsl()
+    */etc/limits
+              setf limits
+    */etc/*limits.conf
+              setf limits
+    */etc/*limits.d/*.conf
+              setf limits
+    *.sig     call dist#ft#FTsig()
+    *.ld      setf ld
+    */ldscripts/*
+              setf ld
+    */etc/libao.conf
+              setf libao
+    */.libao  setf libao
+    */etc/sensors.conf
+              setf sensors
+    */etc/sensors3.conf
+              setf sensors
+    lftp.conf setf lftp
+    .lftprc   setf lftp
+    *lftp/rc  setf lftp
+    *.ll      call dist#ft#FTll()
+    *.lsp     setf lisp
+    *.lisp    setf lisp
+    *.asd     setf lisp
+    *.el      setf lisp
+    .emacs    setf lisp
+    .sawfishrc
+              setf lisp
+    *.cl      call dist#ft#FTcl()
+    */LiteStep/*/*.rc
+              setf litestep
+    */etc/login.access
+              setf loginaccess
+    */etc/login.defs
+              setf logindefs
+    *.lot     if getline(1) =~# '\\contentsline' |setf tex|else|setf lotos|endif
+    *.lua     setf lua
+    *.tlu     setf lua
+    .lua_history
+              setf lua
+    *.rockspec
+              setf lua
+    rock_manifest
+              setf lua
+    *.lsl     call dist#ft#FTlsl()
+    *.m4      call dist#ft#FTm4()
+    .m4_history
+              setf m4
+    snd.\d\+  setf mail
+    .letter   setf mail
+    .letter.\d\+
+              setf mail
+    .followup setf mail
+    .article  setf mail
+    .article.\d\+
+              setf mail
+    pico.\d\+ setf mail
+    mutt{ng,}-*-\w\+
+              setf mail
+    mutt[[:alnum:]_-]\\\{6\}
+              setf mail
+    neomutt-*-\w\+
+              setf mail
+    neomutt[[:alnum:]_-]\\\{6\}
+              setf mail
+    ae\d\+.txt
+              setf mail
+    /tmp/SLRN[0-9A-Z.]\+
+              setf mail
+    *.eml     setf mail
+    */etc/mail/aliases
+              setf mailaliases
+    */etc/aliases
+              setf mailaliases
+    *[mM]akefile
+              call dist#ft#FTmake()
+    *.mk      call dist#ft#FTmake()
+    *.mak     call dist#ft#FTmake()
+    Kbuild    setf make
+    */etc/man.conf
+              setf manconf
+    man.config
+              setf manconf
+    *.map     if getline(1) =~ '^\*\+$' |   setf lnkmap | else |   setf map | endif
+    *.markdown
+              if exists("g:filetype_md") |   exe "setf " . g:filetype_md | else |   setf markdown | endif
+    *.mdown   if exists("g:filetype_md") |   exe "setf " . g:filetype_md | else |   setf markdown | endif
+    *.mkd     if exists("g:filetype_md") |   exe "setf " . g:filetype_md | else |   setf markdown | endif
+    *.mkdn    if exists("g:filetype_md") |   exe "setf " . g:filetype_md | else |   setf markdown | endif
+    *.mdwn    if exists("g:filetype_md") |   exe "setf " . g:filetype_md | else |   setf markdown | endif
+    *.md      if exists("g:filetype_md") |   exe "setf " . g:filetype_md | else |   setf markdown | endif
+    *.m       call dist#ft#FTm()
+    *.mbsyncrc
+              setf mbsync
+    isyncrc   setf mbsync
+    hg-editor-*.txt
+              setf hgcommit
+    *.hgrc    setf cfg
+    *hgrc     setf cfg
+    *.mpxl    let b:mp_metafun = 1 | setf mp
+    *.mpiv    let b:mp_metafun = 1 | setf mp
+    *.mpvi    let b:mp_metafun = 1 | setf mp
+    *.mms     call dist#ft#FTmms()
+    *.mod     call dist#ft#FTmod()
+    *.modx    setf rapid
+    */etc/modules.conf
+              setf modconf
+    */etc/modules
+              setf modconf
+    */etc/conf.modules
+              setf modconf
+    mplayer.conf
+              setf mplayerconf
+    */.mplayer/config
+              setf mplayerconf
+    *.mysql   setf mysql
+    .mysql_history
+              setf mysql
+    tclsh.rc  setf tcl
+    vivado*.{jou,log}
+              setf tcl
+    *.rc      if expand("<afile>") !~ "/etc/Muttrc.d/" |   setf rc | endif
+    *.rch     if expand("<afile>") !~ "/etc/Muttrc.d/" |   setf rc | endif
+    Mutt{ng,}rc
+              setf muttrc
+    *.neomuttdebug*
+              setf neomuttlog
+    */etc/nanorc
+              setf nanorc
+    *.nanorc  setf nanorc
+    */neofetch/config.conf
+              setf sh
+    *.nginx   setf nginx
+    nginx*.conf
+              setf nginx
+    *nginx.conf
+              setf nginx
+    */nginx/*.conf
+              setf nginx
+    *.me      if expand("<afile>") != "read.me" && expand("<afile>") != "click.me" |   setf nroff | endif
+    *.tr      setf nroff
+    *.nr      setf nroff
+    *.roff    setf nroff
+    *.tmac    setf nroff
+    *.groff   setf groff
+    *.mom     setf groff
+    *.[0-9]   call dist#ft#FTnroff()
+    *.[013]p  call dist#ft#FTnroff()
+    *.[1-8]x  call dist#ft#FTnroff()
+    *.3{am,perl,pm,posix,type}
+              call dist#ft#FTnroff()
+    *.n       call dist#ft#FTnroff()
+    *.mm      call dist#ft#FTmm()
+    .notmuch-config{,.*}
+              setf dosini
+    J:/src27/testdir/XfakeHOME/.config/notmuch/*/config
+              setf dosini
+    *.mli.cppo
+              setf ocaml
+    *.ml.cppo setf ocaml
+    octave.conf
+              setf octave
+    .octaverc setf octave
+    octaverc  setf octave
+    */octave/history
+              setf octave
+    opam      setf opam
+    *.opam    setf opam
+    *.opam.template
+              setf opam
+    opam.locked
+              setf opam
+    *.opam.locked
+              setf opam
+    fvSchemes call dist#ft#FTfoam()
+    fvSolution
+              call dist#ft#FTfoam()
+    fvConstrains
+              call dist#ft#FTfoam()
+    fvModels  call dist#ft#FTfoam()
+    */constant/g
+              call dist#ft#FTfoam()
+    */.aws/config
+              setf confini
+    */.aws/credentials
+              setf confini
+    */.aws/cli/alias
+              setf confini
+    *.nmconnection
+              setf confini
+    paru.conf setf confini
+    */{,.}gnuradio/*.conf
+              setf confini
+    */gnuradio/conf.d/*.conf
+              setf confini
+    *.hook    if getline(1) == '[Trigger]' |   setf confini | endif
+    {.,}makepkg.conf
+              setf sh
+    */etc/pam.conf
+              setf pamconf
+    */etc/passwd
+              setf passwd
+    */etc/passwd-
+              setf passwd
+    */etc/passwd.edit
+              setf passwd
+    */etc/shadow
+              setf passwd
+    */etc/shadow-
+              setf passwd
+    */etc/shadow.edit
+              setf passwd
+    */var/backups/passwd.bak
+              setf passwd
+    */var/backups/shadow.bak
+              setf passwd
+    *.pp      call dist#ft#FTpp()
+    *.lpr     if getline(1) =~# "<?xml" |   setf xml | else |   setf pascal | endif
+    *.pl      call dist#ft#FTpl()
+    *.plx     setf perl
+    *.psgi    setf perl
+    *.al      call dist#ft#FTal()
+    *.pm      if getline(1) =~ "XPM2" |   setf xpm2 | elseif getline(1) =~ "XPM" |   setf xpm | else |   setf perl | endif
+    *.php     setf php
+    *.php\d   setf php
+    *.phtml   setf php
+    *.ctp     setf php
+    *.phpt    setf php
+    *.theme   setf php
+    */etc/pinforc
+              setf pinfo
+    */.pinforc
+              setf pinfo
+    *-requirements.txt
+              setf requirements
+    requirements-*.txt
+              setf requirements
+    constraints.txt
+              setf requirements
+    requirements.in
+              setf requirements
+    requirements/*.txt
+              setf requirements
+    requires/*.txt
+              setf requirements
+    PklProject
+              setf pkl
+    *.pkl     setf pkl
+    *.pcf     setf pkl
+    pkl-lsp://*
+              setf pkl
+    *.wks     setf wks
+    *.wks.in  setf wks
+    *.wks.inc setf wks
+    */portage/make.conf/*.conf
+              setf sh
+    */portage/make.conf
+              setf sh
+    */portage/{bin,}repos.conf/*.conf
+              setf confini
+    *.inc     call dist#ft#FTinc()
+    *.ps1     setf ps1
+    *.psd1    setf ps1
+    *.psm1    setf ps1
+    *.pssc    setf ps1
+    *.ps1xml  setf ps1xml
+    *.cdxml   setf xml
+    *.psc1    setf xml
+    *printcap let b:ptcap_type = "print" | setf ptcap
+    *termcap  let b:ptcap_type = "term" | setf ptcap
+    *.w       call dist#ft#FTprogress_cweb()
+    *.i       call dist#ft#FTi()
+    *.p       call dist#ft#FTprogress_pascal()
+    INDEX     if getline(1) =~ '^\s*\(distribution\|installed_software\|root\|bundle\|product\)\s*$' |   setf psf | endif
+    INFO      if getline(1) =~ '^\s*\(distribution\|installed_software\|root\|bundle\|product\)\s*$' |   setf psf | endif
+    */etc/protocols
+              setf protocols
+    *.py      setf python
+    *.pyw     setf python
+    .pythonstartup
+              setf python
+    .pythonrc setf python
+    .python_history
+              setf python
+    .jline-jython.history
+              setf python
+    *.ipy     setf python
+    *.ptl     setf python
+    *.pyi     setf python
+    SConstruct
+              setf python
+    *\,v      setf rcs
+    *.reg     if getline(1) =~? '^REGEDIT[0-9]*\s*$\|^Windows Registry Editor Version \d*\.\d*\s*$' | setf registry | endif
+    *.rd      setf rhelp
+    *.rnw     setf rnoweb
+    *.snw     setf rnoweb
+    *.rmd     setf rmd
+    *.smd     setf rmd
+    *.rrst    setf rrst
+    *.srst    setf rrst
+    *.r       call dist#ft#FTr()
+    *.R       call dist#ft#FTr()
+    .reminders
+              setf remind
+    *.remind  setf remind
+    *.rem     setf remind
+    Cargo.lock
+              setf toml
+    */.cargo/config
+              setf toml
+    */.cargo/credentials
+              setf toml
+    *.sa      call dist#ft#FTsa()
+    *.sc      call dist#ft#FTsc()
+    *.quark   setf supercollider
+    *.scd     call dist#ft#FTscd()
+    *.mc      call dist#ft#McSetf()
+    */etc/services
+              setf services
+    */etc/slp.conf
+              setf slpconf
+    */etc/slp.reg
+              setf slpreg
+    */etc/slp.spi
+              setf slpspi
+    */etc/serial.conf
+              setf setserial
+    *.sgm     if getline(1).getline(2).getline(3).getline(4).getline(5) =~? 'linuxdoc' |   setf sgmllnx | elseif getline(1) =~ '<!DOCTYPE.*DocBook' || getline(2) =~ '<!DOCTYPE.*DocBook' |   let b:docbk_type = "sgml" |   let b:docbk_ver = 4 |   setf docbk | else |   setf sgml | endif
+    *.sgml    if getline(1).getline(2).getline(3).getline(4).getline(5) =~? 'linuxdoc' |   setf sgmllnx | elseif getline(1) =~ '<!DOCTYPE.*DocBook' || getline(2) =~ '<!DOCTYPE.*DocBook' |   let b:docbk_type = "sgml" |   let b:docbk_ver = 4 |   setf docbk | else |   setf sgml | endif
+    *.decl    if getline(1).getline(2).getline(3) =~? '^<!SGML' |    setf sgmldecl | endif
+    *.dcl     if getline(1).getline(2).getline(3) =~? '^<!SGML' |    setf sgmldecl | endif
+    *.dec     if getline(1).getline(2).getline(3) =~? '^<!SGML' |    setf sgmldecl | endif
+    .bashrc   call dist#ft#SetFileTypeSH("bash")
+    bashrc    call dist#ft#SetFileTypeSH("bash")
+    bash.bashrc
+              call dist#ft#SetFileTypeSH("bash")
+    .bash[_-]profile
+              call dist#ft#SetFileTypeSH("bash")
+    .bash[_-]logout
+              call dist#ft#SetFileTypeSH("bash")
+    .bash[_-]aliases
+              call dist#ft#SetFileTypeSH("bash")
+    .bash[_-]history
+              call dist#ft#SetFileTypeSH("bash")
+    bash-fc[-.]
+              call dist#ft#SetFileTypeSH("bash")
+    *.ebuild  call dist#ft#SetFileTypeSH("bash")
+    *.bash    call dist#ft#SetFileTypeSH("bash")
+    *.eclass  call dist#ft#SetFileTypeSH("bash")
+    PKGBUILD  call dist#ft#SetFileTypeSH("bash")
+    *.cygport call dist#ft#SetFileTypeSH("bash")
+    J:/src27/testdir/XfakeHOME/.x{init,server}rc
+              setf sh
+    /etc/X11/xinit/x{initrc{,.d/*},serverrc}
+              setf sh
+    .kshrc    call dist#ft#SetFileTypeSH("ksh")
+    *.ksh     call dist#ft#SetFileTypeSH("ksh")
+    */etc/profile
+              call dist#ft#SetFileTypeSH(getline(1))
+    .profile  call dist#ft#SetFileTypeSH(getline(1))
+    *.sh      call dist#ft#SetFileTypeSH(getline(1))
+    *.envrc   call dist#ft#SetFileTypeSH(getline(1))
+    .envrc.*  call dist#ft#SetFileTypeSH(getline(1))
+    *.install if getline(1) =~ '<?php' |   setf php | else |   call dist#ft#SetFileTypeSH("bash") | endif
+    .tcshrc   call dist#ft#SetFileTypeShell("tcsh")
+    *.tcsh    call dist#ft#SetFileTypeShell("tcsh")
+    tcsh.tcshrc
+              call dist#ft#SetFileTypeShell("tcsh")
+    tcsh.login
+              call dist#ft#SetFileTypeShell("tcsh")
+    .login    call dist#ft#CSH()
+    .cshrc    call dist#ft#CSH()
+    csh.cshrc call dist#ft#CSH()
+    csh.login call dist#ft#CSH()
+    csh.logout
+              call dist#ft#CSH()
+    *.csh     call dist#ft#CSH()
+    .alias    call dist#ft#CSH()
+    .zprofile setf zsh
+    */etc/zprofile
+              setf zsh
+    .zfbfmarks
+              setf zsh
+    .zshrc    setf zsh
+    .zshenv   setf zsh
+    .zlogin   setf zsh
+    .zlogout  setf zsh
+    .zcompdump
+              setf zsh
+    .zsh_history
+              setf zsh
+    *.zsh     setf zsh
+    *.zsh-theme
+              setf zsh
+    *.zunit   setf zsh
+    *.scm     setf scheme
+    *.ss      setf scheme
+    *.sld     setf scheme
+    *.stwm    setf scheme
+    *.stl     setf scheme
+    *.stxt    setf scheme
+    *.sprite  setf scheme
+    *.strf    setf scheme
+    *.satc    setf scheme
+    *.stcd    setf scheme
+    *.stf     setf scheme
+    *.stcp    setf scheme
+    *.music   setf scheme
+    *.stsg    setf scheme
+    */supertux2/config
+              setf scheme
+    */supertux2/*/info
+              setf scheme
+    .lips_repl_history
+              setf scheme
+    .guile    setf scheme
+    *.sst.meta
+              setf sisu
+    *.-sst.meta
+              setf sisu
+    *._sst.meta
+              setf sisu
+    *.cls     call dist#ft#FTcls()
+    *.smil    if getline(1) =~ '<?\s*xml.*?>' |   setf xml | else |   setf smil | endif
+    *.smi     if getline(1) =~ '\<smil\>' |   setf smil | else |   setf mib | endif
+    Snakefile setf snakemake
+    *.smk     setf snakemake
+    *.hog     setf hog
+    snort.conf
+              setf hog
+    vision.conf
+              setf hog
+    *.rules   call dist#ft#FTRules()
+    *.typ     call dist#ft#FTtyp()
+    *.sql     call dist#ft#SQL()
+    .sqlite_history
+              setf sql
+    ssh_config
+              setf sshconfig
+    */.ssh/config
+              setf sshconfig
+    */.ssh/*.conf
+              setf sshconfig
+    */etc/ssh/ssh_config.d/*.conf
+              setf sshconfig
+    */etc/ssh/sshd_config.d/*.conf
+              setf sshdconfig
+    */.ssh/?*.pub
+              setf sshpublickey
+    /etc/ssh/?*.pub
+              setf sshpublickey
+    */.ssh/authorized_keys
+              setf sshauthorizedkeys
+    */.ssh/known_hosts
+              setf sshknownhosts
+    /etc/ssh/ssh_known_hosts
+              setf sshknownhosts
+    allowed_signers
+              setf sshallowedsigners
+    *.allowed_signers
+              setf sshallowedsigners
+    */openvpn/*/*.conf
+              setf openvpn
+    *.class   if getline(1) !~ "^\xca\xfe\xba\xbe" | setf stata | endif
+    */pipewire/*.conf
+              setf spajson
+    */wireplumber/*.conf
+              setf spajson
+    *.swift.gyb
+              setf swiftgyb
+    *.sil     call dist#ft#FTsil()
+    */etc/sysctl.conf
+              setf sysctl
+    */etc/sysctl.d/*.conf
+              setf sysctl
+    */systemd/*.{automount,dnssd,link,mount,netdev,network,nspawn,path,service,slice,socket,swap,target,timer}
+              setf systemd
+    */etc/systemd/*.conf.d/*.conf
+              setf systemd
+    */etc/systemd/system/*.d/*.conf
+              setf systemd
+    */.config/systemd/user/*.d/*.conf
+              setf systemd
+    */etc/systemd/system/*.d/.#*
+              setf systemd
+    */etc/systemd/system/.#*
+              setf systemd
+    */.config/systemd/user/*.d/.#*
+              setf systemd
+    */.config/systemd/user/.#*
+              setf systemd
+    */containers/systemd/*.{artifact,build,container,image,kube,network,pod,volume}
+              setf systemd
+    */etc/containers/systemd/users/*/*.{artifact,build,container,image,kube,network,pod,volume}
+              setf systemd
+    */etc/containers/systemd/users/*.{artifact,build,container,image,kube,network,pod,volume}
+              setf systemd
+    */containers/systemd/*.d/*.conf
+              setf systemd
+    */etc/containers/systemd/users/*/*.d/*.conf
+              setf systemd
+    */etc/containers/systemd/users/*.d/*.conf
+              setf systemd
+    */etc/sudoers
+              setf sudoers
+    sudoers.tmp
+              setf sudoers
+    *.t       if !dist#ft#FTnroff() && !dist#ft#FTperl() | setf tads | endif
+    {pending,completed,undo}.data
+              setf taskdata
+    *.task    setf taskedit
+    *.tcl     setf tcl
+    *.tm      setf tcl
+    *.tk      setf tcl
+    *.itcl    setf tcl
+    *.itk     setf tcl
+    *.jacl    setf tcl
+    .tclshrc  setf tcl
+    .wishrc   setf tcl
+    .tclsh-history
+              setf tcl
+    *.ttl     if getline(1) =~ '^@\?\(prefix\|base\)' |   setf turtle | else |   setf teraterm | endif
+    *.tex     call dist#ft#FTtex()
+    texdoc.cnf
+              setf conf
+    *.{pgf,nlo,nls,thm,eps_tex,pygtex,pygstyle,clo,aux,brf,ind,lof,loe,nav,vrb,ins,tikz,bbx,cbx,beamer}
+              setf tex
+    *.tf      call dist#ft#FTtf()
+    {.,}tmux*.conf
+              setf tmux
+    *.ts      if getline(1) =~ '<?xml' |   setf xml | else |   setf typescript | endif
+    .ts_node_repl_history
+              setf typescript
+    */etc/udev/udev.conf
+              setf udevconf
+    */etc/udev/permissions.d/*.permissions
+              setf udevperm
+    */etc/udev/cdsymlinks.conf
+              setf sh
+    */etc/updatedb.conf
+              setf updatedb
+    */usr/share/upstart/*.conf
+              setf upstart
+    */usr/share/upstart/*.override
+              setf upstart
+    */etc/init/*.conf
+              setf upstart
+    */etc/init/*.override
+              setf upstart
+    */.init/*.conf
+              setf upstart
+    */.init/*.override
+              setf upstart
+    */.config/upstart/*.conf
+              setf upstart
+    */.config/upstart/*.override
+              setf upstart
+    *.v       call dist#ft#FTv()
+    *.hw      if getline(1) =~ '<?php' |   setf php | else |   setf virata | endif
+    *.module  if getline(1) =~ '<?php' |   setf php | else |   setf virata | endif
+    *.pkg     if getline(1) =~ '<?php' |   setf php | else |   setf virata | endif
+    *.frm     call dist#ft#FTfrm()
+    *.vba     call dist#ft#FTvba()
+    */waybar/config
+              setf jsonc
+    cvs\d\+   setf cvs
+    *.web     if getline(1)[0].getline(2)[0].getline(3)[0].getline(4)[0].getline(5)[0] =~ "%" |   setf web | else |   setf winbatch | endif
+    *.xpm     if getline(1) =~ "XPM2" |   setf xpm2 | else |   setf xpm | endif
+    *.xpm2    setf xpm2
+    XF86Config
+              if getline(1) =~ '\<XConfigurator\>' |   let b:xf86conf_xfree86_version = 3 | endif | setf xf86conf
+    */xorg.conf.d/*.conf
+              let b:xf86conf_xfree86_version = 4 | setf xf86conf
+    xorg.conf let b:xf86conf_xfree86_version = 4 | setf xf86conf
+    xorg.conf-4
+              let b:xf86conf_xfree86_version = 4 | setf xf86conf
+    */etc/xinetd.conf
+              setf xinetd
+    .Xdefaults
+              setf xdefaults
+    .Xpdefaults
+              setf xdefaults
+    .Xresources
+              setf xdefaults
+    xdm-config
+              setf xdefaults
+    *.ad      setf xdefaults
+    *.ms      if !dist#ft#FTnroff() | setf xmath | endif
+    *.xml     call dist#ft#FTxml()
+    *.csproj  setf xml
+    *.csproj.user
+              setf xml
+    *.fsproj  setf xml
+    *.fsproj.user
+              setf xml
+    *.vbproj  setf xml
+    *.vbproj.user
+              setf xml
+    */etc/xdg/menus/*.menu
+              setf xml
+    *Xmodmap  setf xmodmap
+    *.y       call dist#ft#FTy()
+    buf.lock  setf yaml
+    */.kube/config
+              setf yaml
+    */.kube/kuberc
+              setf yaml
+    */etc/yum.conf
+              setf dosini
+    *.dtml    call dist#ft#FThtml()
+    *.pt      call dist#ft#FThtml()
+    *.cpt     call dist#ft#FThtml()
+    *.zsql    call dist#ft#SQL()
+    *         call dist#ft#DetectFromExt()
+              if !did_filetype() && expand("<amatch>") !~ g:ft_ignore_pat | runtime! scripts.vim | endif
+    *.text    setf text
+    README    setf text
+    LICENSE   setf text
+    COPYING   setf text
+    AUTHORS   setf text
+    */etc/proftpd/*.conf*
+              call s:StarSetf('apachestyle')
+    */etc/proftpd/conf.*/*
+              call s:StarSetf('apachestyle')
+    proftpd.conf*
+              call s:StarSetf('apachestyle')
+    access.conf*
+              call s:StarSetf('apache')
+    apache.conf*
+              call s:StarSetf('apache')
+    apache2.conf*
+              call s:StarSetf('apache')
+    httpd.conf*
+              call s:StarSetf('apache')
+    httpd-*.conf*
+              call s:StarSetf('apache')
+    srm.conf* call s:StarSetf('apache')
+    proxy-html.conf*
+              call s:StarSetf('apache')
+    */etc/apache2/*.conf*
+              call s:StarSetf('apache')
+    */etc/apache2/conf.*/*
+              call s:StarSetf('apache')
+    */etc/apache2/mods-*/*
+              call s:StarSetf('apache')
+    */etc/apache2/sites-*/*
+              call s:StarSetf('apache')
+    */etc/httpd/conf.*/*
+              call s:StarSetf('apache')
+    */etc/httpd/mods-*/*
+              call s:StarSetf('apache')
+    */etc/httpd/sites-*/*
+              call s:StarSetf('apache')
+    */etc/httpd/conf.d/*.conf*
+              call s:StarSetf('apache')
+    */etc/apt/apt.conf.d/{[-_[:alnum:]]\+,[-_.[:alnum:]]\+.conf}
+              call s:StarSetf('aptconf')
+    *asterisk/*.conf*
+              call s:StarSetf('asterisk')
+    *asterisk*/*voicemail.conf*
+              call s:StarSetf('asteriskvm')
+    bzr_log.* setf bzr
+    *.BUILD   setf bzl
+    BUILD     setf bzl
+    BUCK      setf bzl
+    */named/db.*
+              call s:StarSetf('bindzone')
+    */bind/db.*
+              call s:StarSetf('bindzone')
+    cabal.project.*
+              call s:StarSetf('cabalproject')
+    */.calendar/*
+              call s:StarSetf('calendar')
+    */share/calendar/*/calendar.*
+              call s:StarSetf('calendar')
+    */share/calendar/calendar.*
+              call s:StarSetf('calendar')
+    [cC]hange[lL]og*
+              if getline(1) =~ '; urgency='|  call s:StarSetf('debchangelog')|else|  call s:StarSetf('changelog')|endif
+    crontab   call s:StarSetf('crontab')
+    crontab.* call s:StarSetf('crontab')
+    crontabs.*
+              call s:StarSetf('crontab')
+    */etc/cron.d/*
+              call s:StarSetf('crontab')
+    */etc/dnsmasq.d/*
+              call s:StarSetf('dnsmasq')
+    Dockerfile.*
+              call s:StarSetf('dockerfile')
+    Containerfile.*
+              call s:StarSetf('dockerfile')
+    drac.*    call s:StarSetf('dracula')
+    s6-*      call s:StarSetf('execline')
+    *.env     setf env
+    .env{.*,} setf env
+    */.fvwm/* call s:StarSetf('fvwm')
+    *fvwmrc*  let b:fvwm_version = 1 | call s:StarSetf('fvwm')
+    *fvwm95*.hook
+              let b:fvwm_version = 1 | call s:StarSetf('fvwm')
+    *fvwm2rc* let b:fvwm_version = 2 | call s:StarSetf('fvwm')
+    */tmp/lltmp*
+              call s:StarSetf('gedcom')
+    */.gitconfig.d/*
+              call s:StarSetf('gitconfig')
+    */etc/gitconfig.d/*
+              call s:StarSetf('gitconfig')
+    */gitolite-admin/conf/*
+              call s:StarSetf('gitolite')
+    .gtkrc*   call s:StarSetf('gtkrc')
+    gtkrc*    call s:StarSetf('gtkrc')
+    Prl*.*    call s:StarSetf('jam')
+    JAM*.*    call s:StarSetf('jam')
+    *jarg*    if getline(1).getline(2).getline(3).getline(4).getline(5) =~? 'THIS IS THE JARGON FILE'|  call s:StarSetf('jargon')|endif
+    *.properties_??_??_*
+              call s:StarSetf('jproperties')
+    Kconfig.* call s:StarSetf('kconfig')
+    Config.in.*
+              call s:StarSetf('kconfig')
+    lilo.conf*
+              call s:StarSetf('lilo')
+    */etc/sensors.d/[^.]*
+              call s:StarSetf('sensors')
+    */etc/logcheck/*.d*/*
+              call s:StarSetf('logcheck')
+    [mM]akefile*
+              if expand('<afile>:t') !~ g:ft_ignore_pat | call dist#ft#FTmake() | endif
+    [rR]akefile*
+              call s:StarSetf('ruby')
+    {neo,}mutt[[:alnum:]._-]\\\{6\}
+              setf mail
+    reportbug-*
+              call s:StarSetf('mail')
+    */log/{auth,cron,daemon,debug,kern,lpr,mail,messages,news/news,syslog,user}{,.log,.err,.info,.warn,.crit,.notice}{,.[0-9]*,-[0-9]*}
+              call s:StarSetf('messages')
+    */etc/modutils/*
+              if executable(expand("<afile>")) != 1|  call s:StarSetf('modconf')|endif
+    */etc/modprobe.*
+              call s:StarSetf('modconf')
+    */etc/Muttrc.d/*
+              call s:StarSetf('muttrc')
+    .mutt{ng,}rc*
+              call s:StarSetf('muttrc')
+    */.mutt{ng,}/mutt{ng,}rc*
+              call s:StarSetf('muttrc')
+    mutt{ng,}rc*
+              call s:StarSetf('muttrc')
+    Mutt{ng,}rc*
+              call s:StarSetf('muttrc')
+    .neomuttrc*
+              call s:StarSetf('neomuttrc')
+    */.neomutt/neomuttrc*
+              call s:StarSetf('neomuttrc')
+    neomuttrc*
+              call s:StarSetf('neomuttrc')
+    Neomuttrc*
+              call s:StarSetf('neomuttrc')
+    */etc/nginx/*
+              call s:StarSetf('nginx')
+    */usr/local/nginx/conf/*
+              call s:StarSetf('nginx')
+    tmac.*    call s:StarSetf('nroff')
+    */etc/hostname.*
+              call s:StarSetf('config')
+    [a-zA-Z0-9]*Dict{,.*}
+              if expand("<amatch>") !~ g:ft_ignore_pat|  call dist#ft#FTfoam()|endif
+    [a-zA-Z]*Properties{,.*}
+              if expand("<amatch>") !~ g:ft_ignore_pat|  call dist#ft#FTfoam()|endif
+    *Transport.*
+              if expand("<amatch>") !~ g:ft_ignore_pat|  call dist#ft#FTfoam()|endif
+    */0{,.orig}/*
+              if expand("<amatch>") !~ g:ft_ignore_pat|  call dist#ft#FTfoam()|endif
+    */etc/pam.d/*
+              call s:StarSetf('pamconf')
+    *.pandoc  setf pandoc
+    *.pdk     setf pandoc
+    *.pd      setf pandoc
+    *.pdc     setf pandoc
+    php.ini-* call s:StarSetf('dosini')
+    php-fpm.conf*
+              call s:StarSetf('dosini')
+    www.conf* call s:StarSetf('dosini')
+    *printcap*
+              if !did_filetype()|  let b:ptcap_type = "print" | call s:StarSetf('ptcap')|endif
+    *termcap* if !did_filetype()|  let b:ptcap_type = "term" | call s:StarSetf('ptcap')|endif
+    *.rdf     call dist#ft#Redif()
+    .reminders*
+              call s:StarSetf('remind')
+    sgml.catalog*
+              call s:StarSetf('catalog')
+    */doc/{,.}bash[_-]completion{,.d,.sh}{,/*}
+              setf text
+    .bashrc*  call dist#ft#SetFileTypeSH("bash")
+    .bash[_-]profile*
+              call dist#ft#SetFileTypeSH("bash")
+    .bash[_-]logout*
+              call dist#ft#SetFileTypeSH("bash")
+    .bash[_-]aliases*
+              call dist#ft#SetFileTypeSH("bash")
+    bash-fc[-.]*
+              call dist#ft#SetFileTypeSH("bash")
+    PKGBUILD* call dist#ft#SetFileTypeSH("bash")
+    APKBUILD* call dist#ft#SetFileTypeSH("bash")
+    */{,.}bash[_-]completion{,.d,.sh}{,/*}
+              call dist#ft#SetFileTypeSH("bash")
+    .kshrc*   call dist#ft#SetFileTypeSH("ksh")
+    .profile* call dist#ft#SetFileTypeSH(getline(1))
+    */etc/sudoers.d/*
+              call s:StarSetf('sudoers')
+    .tcshrc*  call dist#ft#SetFileTypeShell("tcsh")
+    .login*   call dist#ft#CSH()
+    .cshrc*   call dist#ft#CSH()
+    Tiltfile.*
+              call s:StarSetf('tiltfile')
+    {.,}tmux*.conf*
+              call s:StarSetf('tmux')
+    */etc/config/*
+              if dist#ft#Detect_UCI_statements() | call s:StarSetf('uci') | endif
+    *.vhdl_[0-9]*
+              call s:StarSetf('vhdl')
+    *vimrc*   call s:StarSetf('vim')
+    svn-commit*.tmp
+              setf svn
+    */etc/wireguard/*.conf
+              setf dosini
+    Xresources*
+              call s:StarSetf('xdefaults')
+    */app-defaults/*
+              call s:StarSetf('xdefaults')
+    */Xresources/*
+              call s:StarSetf('xdefaults')
+    XF86Config-4*
+              let b:xf86conf_xfree86_version = 4 | call s:StarSetf('xf86conf')
+    XF86Config*
+              if getline(1) =~ '\<XConfigurator\>'|  let b:xf86conf_xfree86_version = 3|endif|call s:StarSetf('xf86conf')
+    */{,.}xkb/{compat,geometry,keycodes,symbols,types}/*
+              call s:StarSetf('xkb')
+    *xmodmap* call s:StarSetf('xmodmap')
+    */etc/xinetd.d/*
+              call s:StarSetf('xinetd')
+    */etc/yum.repos.d/*
+              call s:StarSetf('dosini')
+    .zsh*     call s:StarSetf('zsh')
+    .zlog*    call s:StarSetf('zsh')
+    .zcompdump*
+              call s:StarSetf('zsh')
+    zsh*      call s:StarSetf('zsh')
+    zlog*     call s:StarSetf('zsh')
+    *.txt     if getline('$') !~ 'vim:.*ft=help'|   setf text| endif
+    */ghostty/config
+              setf ghostty
+    */ghostty/themes/*
+              call s:StarSetf('ghostty')
+    */com.mitchellh.ghostty/config
+              setf ghostty
+    *         if !did_filetype() && expand("<amatch>") !~ g:ft_ignore_pat    && (expand("<amatch>") =~# '\.conf$'^I|| getline(1) =~ '^#' || getline(2) =~ '^#'^I|| getline(3) =~ '^#' || getline(4) =~ '^#'^I|| getline(5) =~ '^#') |   setf FALLBACK conf | endif

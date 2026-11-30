@@ -1,0 +1,26 @@
+[0m[H[2J[>5l[31;1H"test10.in" 21L, 286B[1;1HTest that vim9script also works without the +eval feature.
+
+STARTTEST
+:/^START/+1,/^END/-1:w! Xvim9
+:so Xvim9
+ENDTEST
+
+START
+vim9script
+
+if 1
+  echo 'this is skipped without +eval'
+endif
+
+# colon required for a range
+:$-1,$w! test.out
+qa!
+END
+
+first line
+last line
+[1m[34m~                                                                                               [23;1H~                                                                                               [24;1H~                                                                                               [25;1H~                                                                                               [26;1H~                                                                                               [27;1H~                                                                                               [28;1H~                                                                                               [29;1H~                                                                                               [30;1H~                                                                                               [0m[31;79H1,1[31;93HAll[>5h[1;1H[>5l[31;1H[K[31;1H:s[>5het cp[>5l[>5h[1;1H[>5l[31;1H[K[31;1H:[>5hmap dotest /^STARTTEST^[34m^M[0mj:set ff=unix cpo-=A^[34m^M[0m:.,/ENDTEST/-1w! Xdotest^[34m^M[0m:set ff& cpo+=A^[34m^M[0mnj0:s
+[30;96Ho[31;1H! Xdotest^[34m^M[0mdotest[>5l[0m[1;1HTest that vim9script also works without the +eval feature.[1;59H[K[2;1H[K[3;1HSTARTTEST[3;10H[K[4;1H:/^START/+1,/^END/-1:w! Xvim9[4;30H[K[5;1H:so Xvim9[5;10H[K[6;1HENDTEST[6;8H[K[7;1H[K[8;1HSTART[8;6H[K[9;1Hvim9script[9;11H[K[10;1H[K[11;1Hif 1[11;5H[K[12;1H  echo 'this is skipped without +eval'[12;39H[K[13;1Hendif[13;6H[K[14;1H[K[15;1H# colon required for a range[15;29H[K[16;1H:$-1,$w! test.out[16;18H[K[17;1Hqa![17;4H[K[18;1HEND[18;4H[K[19;1H[K[20;1Hfirst line[20;11H[K[21;1Hlast line[21;10H[K[22;1H[1m[34m~                                                                                               [23;1H~                                                                                               [24;1H~                                                                                               [25;1H~                                                                                               [26;1H~                                                                                               [27;1H~                                                                                               [28;1H~                                                                                               [29;1H~                                                                                               [30;1H~                                                                                               [0m[31;1H[K[>5h[1;1H[>5l[31;1H/^STARTTEST[>5h[3;1H
+[>5l[31;1H[K[31;1H:set ff=unix cpo-=A[>5h[4;1H[>5l[31;1H[K[31;1H:.,/ENDTEST/-1w! Xdotest"Xdotest" [31;11H[K[31;11H[New File][unix format] 2 lines, 40 bytes written[4;1H[>5h[>5l[31;1H[K[31;1H:set ff& cpo+=A[>5h[4;1H[>5l[31;1H/ENDTEST[31;10H[K[31;1H[6;1H[>5h
+[>5l[31;1H[K[31;1H:so! Xdotest[7;1H[>5h[>5l[31;1H[K[31;1H:[>5h/^START/+1,/^END/-1:w! Xvim9[>5l"Xvim9" [31;9H[K[31;9H[New File] 9 lines, 123 bytes written[7;1H[>5h[>5l[31;1H[K[31;1H:[>5hso Xvim9[>5lthis is skipped without +eval
+"test.out" [New File] 2 lines, 23 bytes written[>5h[0m

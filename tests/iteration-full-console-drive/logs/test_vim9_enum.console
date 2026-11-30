@@ -1,0 +1,1734 @@
+[0m[H[2J[>5l[31;1H"test_vim9_enum.vim" [unix] 3558L, 89035B20:22 Executing Test_basic_enum()
+
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_basic_enum[54]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFail[0m
+[30;96H[1m[37m[41mu[31;1Hre[6]..script :source buffer=6:[0m
+[33mline    6:[0m
+[1m[37m[41mE1422: Enum value "pear" not found in enum "Foo"[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_basic_enum[82]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFail[0m
+[30;96H[1m[37m[41mu[31;1Hre[6]..script :source buffer=8:[0m
+[33mline    9:[0m
+[1m[37m[41mE1013: Argument 1: type mismatch, expected enum<Foo> but got dict<any>[0m[31;69H[K[31;1H
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_basic_enum[96]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFailu[0m
+[30;96H[1m[37m[41mr[31;1He[6]..script :source buffer=9[9]..function <SNR>16_Fn:[0m
+[33mline    1:[0m
+[1m[37m[41mE1012: Type mismatch; expected number but got enum<Foo>[0m
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_basic_enum[110]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFail[0m
+[30;96H[1m[37m[41mu[31;1Hre[6]..script :source buffer=10[9]..function <SNR>17_Fn:[0m
+[33mline    1:[0m
+[1m[37m[41mE1012: Type mismatch; expected enum<Foo> but got number[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_basic_enum[138]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFai[0m
+[30;96H[1m[37m[41ml[31;1Hure[6]..script :source buffer=12:[0m
+[33mline    6:[0m
+[1m[37m[41mE1421: Enum "Fruit" cannot be used as a value20:23 Executing Test_enum_as_class_member()
+[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_as_class_member[46]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSource[0m
+[30;96H[1m[37m[41mS[31;1HcriptFailure[6]..script :source buffer=14:[0m
+[33mline   11:[0m
+[1m[37m[41mE1013: Argument 1: type mismatch, expected enum<Color> but got enum<Fruit>20:23 Executing Test_enum_builtin_functions()
+[0m[31;69H[K20:23 Executing Test_enum_class_variable()
+20:23 Executing Test_enum_class_variable_change()
+[31;1H
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_class_variable_change[22]..<SNR>9_CheckSourceFailure[1]..<SNR>9_Check[0m
+[30;96H[1m[37m[41mS[31;1HourceScriptFailure[6]..script :source buffer=18:[0m
+[33mline    6:[0m
+[1m[37m[41mE1335: Variable "level" in class "Color" is not writable20:24 Executing Test_enum_comments()
+[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_comments[60]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptF[0m
+[30;96H[1m[37m[41ma[31;1Hilure[6]..script :source buffer=23:[0m
+[33mline    4:[0m
+[1m[37m[41mE1170: Cannot use #{ to start a comment20:24 Executing Test_enum_compare()
+20:24 Executing Test_enum_comparison_variants()
+[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_comparison_variants[24]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSo[0m
+[30;96H[1m[37m[41mu[31;1HrceScriptFailure[6]..script :source buffer=26:[0m
+[33mline    5:[0m
+[1m[37m[41mE1072: Cannot compare object with string20:24 Executing Test_enum_container_equality()
+20:24 Executing Test_enum_container_type_check()
+[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_container_type_check[26]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckS[0m
+[30;96H[1m[37m[41mo[31;1HurceScriptFailure[6]..script :source buffer=29:[0m
+[33mline    8:[0m
+[1m[37m[41mE1012: Type mismatch; expected tuple<enum<Color>, enum<Color>> but got tuple<enum<Color>, enum<[0m
+[30;96H[1m[37m[41mF[31;1Hruit>>[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_container_type_check[38]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckS[0m
+[30;96H[1m[37m[41mo[31;1HurceScriptFailure[6]..script :source buffer=30:[0m
+[33mline    8:[0m
+[1m[37m[41mE1012: Type mismatch; expected dict<list<enum<Color>>> but got dict<list<enum<Fruit>>>20:25 Executing Test_enum_control_flow()
+[0m[31;69H[K[31;1H
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_control_flow[68]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScr[0m
+[30;96H[1m[37m[41mi[31;1HptFailure[6]..script :source buffer=32:[0m
+[33mline    5:[0m
+[1m[37m[41mE1425: Using an Enum "Light" as a String[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_control_flow[68]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScr[0m
+[30;96H[1m[37m[41mi[31;1HptFailure[6]..script :source buffer=32[5]..command line..script L:/src1/testdir/runtest.vim[666[0m
+[30;96H[1m[37m[41m][31;1H..function RunTheTest[65]..Test_enum_control_flow[68]..<SNR>9_CheckSourceFailure[1]..<SNR>9_Che[0m
+[30;96H[1m[37m[41mc[31;1HkSourceScriptFailure[6]..script :source buffer=32:[0m
+[33mline    5:[0m
+[1m[37m[41mE605: Exception not caught: [0m
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_enum_control_flow[81]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScri[0m
+[30;96H[1m[37m[41mp[31;1HtFailure[6]..script :source buffer=33[8]..function <SNR>40_Fn:[0m
+[33mline    1:[0m
+[1m[37m[41mE1105: Cannot convert object to string20:25 Executing Test_enum_custom_constructor()
+[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_custom_constructor[13]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSou[0m
+[30;96H[1m[37m[41mr[31;1HceScriptFailure[6]..script :source buffer=34:[0m
+[33mline    4:[0m
+[1m[37m[41mE1068: No white space allowed before '(': Orange (20)[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_custom_constructor[27]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSou[0m
+[30;96H[1m[37m[41mr[31;1HceScriptFailure[6]..script :source buffer=35:[0m
+[33mline    4:[0m
+[1m[37m[41mE1068: No white space allowed before '(': Orange (20[0m
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_custom_constructor[79]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSou[0m
+[30;96H[1m[37m[41mr[31;1HceScriptFailure[6]..script :source buffer=38[5]..function <SNR>45_Color.new:[0m
+[33mline    1:[0m
+[1m[37m[41mE1325: Method "new" not found in class "Color"[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_custom_constructor[95]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSou[0m
+[30;96H[1m[37m[41mr[31;1HceScriptFailure[6]..script :source buffer=39[12]..function <SNR>46_Color.Make[2]..<SNR>46_Color[0m
+[30;96H[1m[37m[41m.[31;1H:[0m
+[33mline    1:[0m
+[1m[37m[41mE1325: Method "new" not found in class "Color"[0m
+[1m[37m[41mE1325: Method "new" not found in class "Color"20:25 Executing Test_enum_declaration_order()
+[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_declaration_order[24]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSour[0m
+[30;96H[1m[37m[41mc[31;1HeScriptFailure[6]..script :source buffer=42:[0m
+[33mline    2:[0m
+[1m[37m[41mE1010: Type not recognized: Color20:25 Executing Test_enum_default_arg()
+20:26 Executing Test_enum_defined_in_function()
+[0m
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_enum_defined_in_function[11]..<SNR>9_CheckScriptFailure[6]..script L:/src1/[0m
+[30;96H[1m[37m[41mt[31;1Hestdir/XScriptFailure1[8]..function <SNR>51_Fn:[0m
+[33mline    2:[0m
+[1m[37m[41mE1435: Enum can only be used in a script20:26 Executing Test_enum_echo()
+20:26 Executing Test_enum_enhanced()
+20:26 Executing Test_enum_eval()
+[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_eval[13]..<SNR>9_CheckSourceSuccess[1]..<SNR>9_CheckSourceScriptSucce[0m
+[30;96H[1m[37m[41ms[31;1Hs[6]..script :source buffer=46:[0m
+[33mline    9:[0m
+[1m[37m[41mE1422: Enum value "Green" not found in enum "Color"[0m
+[1m[37m[41mE15: Invalid expression: "Color.Green"[0m
+[33mline   10:[0m
+[1m[37m[41mE1421: Enum "Color" cannot be used as a value20:26 Executing Test_enum_expr()
+[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_expr[8]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFailur[0m
+[30;96H[1m[37m[41me[31;1H[6]..script :source buffer=47:[0m
+[33mline    5:[0m
+[1m[37m[41mE1421: Enum "Color" cannot be used as a value[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_expr[17]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFailu[0m
+[30;96H[1m[37m[41mr[31;1He[6]..script :source buffer=48:[0m
+[33mline    5:[0m
+[1m[37m[41mE1424: Using an Enum "Color" as a Number[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_expr[26]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFailu[0m
+[30;96H[1m[37m[41mr[31;1He[6]..script :source buffer=49:[0m
+[33mline    5:[0m
+[1m[37m[41mE1421: Enum "Color" cannot be used as a value[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_expr[35]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFailu[0m
+[30;96H[1m[37m[41mr[31;1He[6]..script :source buffer=50:[0m
+[33mline    5:[0m
+[1m[37m[41mE1425: Using an Enum "Color" as a String20:27 Executing Test_enum_function_types()
+[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_function_types[49]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceS[0m
+[30;96H[1m[37m[41mc[31;1HriptFailure[6]..script :source buffer=52:[0m
+[33mline    8:[0m
+[1m[37m[41mE1012: Type mismatch; expected func(enum<Color>): enum<Color> but got func(enum<Fruit>): enum<C[0m
+[30;96H[1m[37m[41mo[31;1Hlor>20:27 Executing Test_enum_garbagecollect()
+20:27 Executing Test_enum_gc_after_resource()
+20:27 Executing Test_enum_gc_class_and_interface()
+20:27 Executing Test_enum_gc_class_var_self_ref()
+20:28 Executing Test_enum_gc_closure()
+20:28 Executing Test_enum_gc_containers()
+20:28 Executing Test_enum_gc_cycle()
+20:28 Executing Test_enum_gc_import()
+20:28 Executing Test_enum_gc_object_vars()
+20:28 Executing Test_enum_generic_function()
+[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_generic_function[39]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourc[0m
+[30;96H[1m[37m[41me[31;1HScriptFailure[6]..script :source buffer=65:[0m
+[33mline   11:[0m
+[1m[37m[41mE1013: Argument 1: type mismatch, expected enum<Color> but got enum<Fruit>20:29 Executing Test_enum_implements_interface()
+[0m[31;69H[K[31;1H
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_implements_interface[52]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckS[0m
+[30;96H[1m[37m[41mo[31;1HurceScriptFailure[6]..script :source buffer=67:[0m
+[33mline    7:[0m
+[1m[37m[41mE1349: Method "Area" of interface "HasArea" is not implemented[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_implements_interface[64]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckS[0m
+[30;96H[1m[37m[41mo[31;1HurceScriptFailure[6]..script :source buffer=68:[0m
+[33mline    7:[0m
+[1m[37m[41mE1348: Variable "sides" of interface "HasArea" is not implemented20:29 Executing Test_enum_import()
+20:29 Executing Test_enum_imported_same_name()
+[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_imported_same_name[19]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSou[0m
+[30;96H[1m[37m[41mr[31;1HceScriptFailure[6]..script :source buffer=69:[0m
+[33mline    8:[0m
+[1m[37m[41mE1012: Type mismatch; expected enum<Color> but got enum<Color>[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_imported_same_name[33]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSou[0m
+[30;96H[1m[37m[41mr[31;1HceScriptFailure[6]..script :source buffer=70:[0m
+[33mline   10:[0m
+[1m[37m[41mE1013: Argument 1: type mismatch, expected enum<Color> but got enum<Color>20:30 Executing Test_enum_in_legacy_script()
+[0m[31;69H[K[31;1H
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_in_legacy_script[21]..<SNR>9_CheckSourceScriptSuccess[6]..script :sou[0m
+[30;96H[1m[37m[41mr[31;1Hce buffer=71:[0m
+[33mline    9:[0m
+[1m[37m[41mE1423: Enum value "Color.Red" cannot be modified[0m
+[1m[37m[41mE1409: Cannot change read-only variable "Red" in class "Color"20:30 Executing Test_enum_invalid_operations()
+[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_invalid_operations[9]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSour[0m
+[30;96H[1m[37m[41mc[31;1HeScriptFailure[6]..script :source buffer=72:[0m
+[33mline    5:[0m
+[1m[37m[41mE1153: Invalid operation for object[0m
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_enum_invalid_operations[21]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSour[0m
+[30;96H[1m[37m[41mc[31;1HeScriptFailure[6]..script :source buffer=73[8]..function <SNR>88_Fn:[0m
+[33mline    1:[0m
+[1m[37m[41mE1153: Invalid operation for object[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_invalid_operations[31]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSou[0m
+[30;96H[1m[37m[41mr[31;1HceScriptFailure[6]..script :source buffer=74:[0m
+[33mline    5:[0m
+[1m[37m[41mE1072: Cannot compare object with number[0m
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_enum_invalid_operations[43]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSour[0m
+[30;96H[1m[37m[41mc[31;1HeScriptFailure[6]..script :source buffer=75[8]..function <SNR>90_Fn:[0m
+[33mline    1:[0m
+[1m[37m[41mE1072: Cannot compare object with string[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_invalid_operations[53]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSou[0m
+[30;96H[1m[37m[41mr[31;1HceScriptFailure[6]..script :source buffer=76:[0m
+[33mline    5:[0m
+[1m[37m[41mE1424: Using an Enum "Color" as a Number[0m
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_enum_invalid_operations[66]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSour[0m
+[30;96H[1m[37m[41mc[31;1HeScriptFailure[6]..script :source buffer=77[9]..function <SNR>92_Fn:[0m
+[33mline    1:[0m
+[1m[37m[41mE1012: Type mismatch; expected bool but got enum<Color>[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_invalid_operations[76]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSou[0m
+[30;96H[1m[37m[41mr[31;1HceScriptFailure[6]..script :source buffer=78:[0m
+[33mline    5:[0m
+[1m[37m[41mE1425: Using an Enum "Color" as a String[0m
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_enum_invalid_operations[90]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSour[0m
+[30;96H[1m[37m[41mc[31;1HeScriptFailure[6]..script :source buffer=79[8]..function <SNR>94_Fn:[0m
+[33mline    1:[0m
+[1m[37m[41mE1051: Wrong argument type for +[0m
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_enum_invalid_operations[102]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSou[0m
+[30;96H[1m[37m[41mr[31;1HceScriptFailure[6]..script :source buffer=80[8]..function <SNR>95_Fn:[0m
+[33mline    1:[0m
+[1m[37m[41mE1105: Cannot convert object to string[0m
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_enum_invalid_operations[114]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSou[0m
+[30;96H[1m[37m[41mr[31;1HceScriptFailure[6]..script :source buffer=81[8]..function <SNR>96_Fn:[0m
+[33mline    1:[0m
+[1m[37m[41mE1012: Type mismatch; expected number but got enum<Color>20:30 Executing Test_enum_invalid_type_name()
+[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_invalid_type_name[8]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourc[0m
+[30;96H[1m[37m[41me[31;1HScriptFailure[6]..script :source buffer=82:[0m
+[33mline    5:[0m
+[1m[37m[41mE1010: Type not recognized: enum<Color>[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_invalid_type_name[17]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSour[0m
+[30;96H[1m[37m[41mc[31;1HeScriptFailure[6]..script :source buffer=83:[0m
+[33mline    5:[0m
+[1m[37m[41mE1010: Type not recognized: Colr[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_invalid_type_name[26]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSour[0m
+[30;96H[1m[37m[41mc[31;1HeScriptFailure[6]..script :source buffer=84:[0m
+[33mline    5:[0m
+[1m[37m[41mE1010: Type not recognized: Colr20:30 Executing Test_enum_invoke_constructor()
+[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_invoke_constructor[7]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSour[0m
+[30;96H[1m[37m[41mc[31;1HeScriptFailure[6]..script :source buffer=85:[0m
+[33mline    4:[0m
+[1m[37m[41mE1325: Method "new" not found in class "Foo"[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_invoke_constructor[17]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSou[0m
+[30;96H[1m[37m[41mr[31;1HceScriptFailure[6]..script :source buffer=86:[0m
+[33mline    6:[0m
+[1m[37m[41mE1325: Method "new" not found in class "Fruit"[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_invoke_constructor[29]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSou[0m
+[30;96H[1m[37m[41mr[31;1HceScriptFailure[6]..script :source buffer=87:[0m
+[33mline    8:[0m
+[1m[37m[41mE1325: Method "newFruit" not found in class "Fruit"[0m
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_enum_invoke_constructor[42]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSour[0m
+[30;96H[1m[37m[41mc[31;1HeScriptFailure[6]..script :source buffer=88[9]..function <SNR>103_Fn:[0m
+[33mline    1:[0m
+[1m[37m[41mE1325: Method "new" not found in class "Fruit"[0m
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_enum_invoke_constructor[54]..<SNR>9_CheckSourceFailureList[1]..<SNR>9_Check[0m
+[30;96H[1m[37m[41mS[31;1HourceScriptFailureList[6]..script :source buffer=89[7]..function <SNR>104_Planet.new:[0m
+[33mline    1:[0m
+[1m[37m[41mE1100: Command not supported in Vim9 script (missing :var?): x = 123[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_invoke_constructor[68]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSou[0m
+[30;96H[1m[37m[41mr[31;1HceScriptFailure[6]..script :source buffer=90:[0m
+[33mline    9:[0m
+[1m[37m[41mE121: Undefined variable: g:enum_no_such_var[0m
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_enum_invoke_constructor[70]..EnumNewAfterInitFailure:[0m
+[33mline    1:[0m
+[1m[37m[41mE1325: Method "new" not found in class "Planet"20:31 Executing Test_enum_lambda()
+20:31 Executing Test_enum_list_functions()
+[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_list_functions[32]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceS[0m
+[30;96H[1m[37m[41mc[31;1HriptFailure[6]..script :source buffer=93:[0m
+[33mline    5:[0m
+[1m[37m[41mE1425: Using an Enum "Color" as a String20:31 Executing Test_enum_many_values()
+20:31 Executing Test_enum_member_lookup_errors()
+[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_member_lookup_errors[24]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckS[0m
+[30;96H[1m[37m[41mo[31;1HurceScriptFailure[6]..script :source buffer=95:[0m
+[33mline   11:[0m
+[1m[37m[41mE1376: Object variable "name" accessible only using class "Color" object[0m[31;69H[K[31;1H
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_enum_member_lookup_errors[27]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSo[0m
+[30;96H[1m[37m[41mu[31;1HrceScriptFailure[6]..script :source buffer=96[14]..function <SNR>111_Fn:[0m
+[33mline    1:[0m
+[1m[37m[41mE1376: Object variable "name" accessible only using class "Color" object[0m[31;69H[K[31;1H
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_member_lookup_errors[24]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckS[0m
+[30;96H[1m[37m[41mo[31;1HurceScriptFailure[6]..script :source buffer=97:[0m
+[33mline   11:[0m
+[1m[37m[41mE1375: Class variable "values" accessible only using class "Color"[0m
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_enum_member_lookup_errors[27]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSo[0m
+[30;96H[1m[37m[41mu[31;1HrceScriptFailure[6]..script :source buffer=98[14]..function <SNR>113_Fn:[0m
+[33mline    1:[0m
+[1m[37m[41mE1375: Class variable "values" accessible only using class "Color"[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_member_lookup_errors[24]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckS[0m
+[30;96H[1m[37m[41mo[31;1HurceScriptFailure[6]..script :source buffer=99:[0m
+[33mline   11:[0m
+[1m[37m[41mE1375: Class variable "Green" accessible only using class "Color"[0m
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_enum_member_lookup_errors[27]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSo[0m
+[30;96H[1m[37m[41mu[31;1HrceScriptFailure[6]..script :source buffer=100[14]..function <SNR>115_Fn:[0m
+[33mline    1:[0m
+[1m[37m[41mE1375: Class variable "Green" accessible only using class "Color"[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_member_lookup_errors[24]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckS[0m
+[30;96H[1m[37m[41mo[31;1HurceScriptFailure[6]..script :source buffer=101:[0m
+[33mline   11:[0m
+[1m[37m[41mE1385: Class method "Count" accessible only using class "Color"[0m
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_enum_member_lookup_errors[27]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSo[0m
+[30;96H[1m[37m[41mu[31;1HrceScriptFailure[6]..script :source buffer=102[14]..function <SNR>117_Fn:[0m
+[33mline    1:[0m
+[1m[37m[41mE1385: Class method "Count" accessible only using class "Color"[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_member_lookup_errors[24]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckS[0m
+[30;96H[1m[37m[41mo[31;1HurceScriptFailure[6]..script :source buffer=103:[0m
+[33mline   11:[0m
+[1m[37m[41mE1386: Object method "Describe" accessible only using class "Color" object[0m[31;69H[K[31;1H
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_enum_member_lookup_errors[27]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSo[0m
+[30;96H[1m[37m[41mu[31;1HrceScriptFailure[6]..script :source buffer=104[14]..function <SNR>119_Fn:[0m
+[33mline    1:[0m
+[1m[37m[41mE1386: Object method "Describe" accessible only using class "Color" object[0m[31;69H[K[31;1H
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_member_lookup_errors[24]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckS[0m
+[30;96H[1m[37m[41mo[31;1HurceScriptFailure[6]..script :source buffer=105:[0m
+[33mline   11:[0m
+[1m[37m[41mE1422: Enum value "red" not found in enum "Color"[0m
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_enum_member_lookup_errors[27]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSo[0m
+[30;96H[1m[37m[41mu[31;1HrceScriptFailure[6]..script :source buffer=106[14]..function <SNR>121_Fn:[0m
+[33mline    1:[0m
+[1m[37m[41mE1422: Enum value "red" not found in enum "Color"[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_member_lookup_errors[24]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckS[0m
+[30;96H[1m[37m[41mo[31;1HurceScriptFailure[6]..script :source buffer=107:[0m
+[33mline   11:[0m
+[1m[37m[41mE1326: Variable "nosuch" not found in object "Color"[0m
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_enum_member_lookup_errors[27]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSo[0m
+[30;96H[1m[37m[41mu[31;1HrceScriptFailure[6]..script :source buffer=108[14]..function <SNR>123_Fn:[0m
+[33mline    1:[0m
+[1m[37m[41mE1326: Variable "nosuch" not found in object "Color"[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_member_lookup_errors[32]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckS[0m
+[30;96H[1m[37m[41mo[31;1HurceScriptFailure[6]..script :source buffer=109:[0m
+[33mline   11:[0m
+[1m[37m[41mE121: Undefined variable: Colr[0m
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_enum_member_lookup_errors[35]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSo[0m
+[30;96H[1m[37m[41mu[31;1HrceScriptFailure[6]..script :source buffer=110[14]..function <SNR>125_Fn:[0m
+[33mline    1:[0m
+[1m[37m[41mE1001: Variable not found: Colr20:32 Executing Test_enum_modify()
+[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_modify[9]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFail[0m
+[30;96H[1m[37m[41mu[31;1Hre[6]..script :source buffer=111:[0m
+[33mline    5:[0m
+[1m[37m[41mE1012: Type mismatch; expected enum<Foo> but got number[0m
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_enum_modify[22]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFail[0m
+[30;96H[1m[37m[41mu[31;1Hre[6]..script :source buffer=112[8]..function <SNR>127_Fn:[0m
+[33mline    1:[0m
+[1m[37m[41mE1012: Type mismatch; expected enum<Foo> but got number[0m
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_modify[33]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFai[0m
+[30;96H[1m[37m[41ml[31;1Hure[6]..script :source buffer=113:[0m
+[33mline    6:[0m
+[1m[37m[41mE1421: Enum "Foo" cannot be used as a value[0m
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_enum_modify[46]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFail[0m
+[30;96H[1m[37m[41mu[31;1Hre[6]..script :source buffer=114[8]..function <SNR>129_Fn:[0m
+[33mline    1:[0m
+[1m[37m[41mE1012: Type mismatch; expected enum<Foo> but got number[0m
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_modify[56]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFai[0m
+[30;96H[1m[37m[41ml[31;1Hure[6]..script :source buffer=115:[0m
+[33mline    5:[0m
+[1m[37m[41mE1423: Enum value "Foo.apple" cannot be modified[0m
+[1m[37m[41mE1409: Cannot change read-only variable "apple" in class "Foo"[0m
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_enum_modify[69]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFail[0m
+[30;96H[1m[37m[41mu[31;1Hre[6]..script :source buffer=116[8]..function <SNR>131_Fn:[0m
+[33mline    1:[0m
+[1m[37m[41mE1423: Enum value "Foo.apple" cannot be modified[0m
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_modify[80]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFai[0m
+[30;96H[1m[37m[41ml[31;1Hure[6]..script :source buffer=117:[0m
+[33mline    6:[0m
+[1m[37m[41mE1421: Enum "Bar" cannot be used as a value[0m
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_enum_modify[94]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFail[0m
+[30;96H[1m[37m[41mu[31;1Hre[6]..script :source buffer=118[9]..function <SNR>133_Fn:[0m
+[33mline    1:[0m
+[1m[37m[41mE1421: Enum "Bar" cannot be used as a value[0m
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_modify[107]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFa[0m
+[30;96H[1m[37m[41mi[31;1Hlure[6]..script :source buffer=119:[0m
+[33mline    8:[0m
+[1m[37m[41mE1423: Enum value "Foo.Apple" cannot be modified[0m
+[1m[37m[41mE1409: Cannot change read-only variable "Apple" in class "Foo"[0m
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_enum_modify[123]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFai[0m
+[30;96H[1m[37m[41ml[31;1Hure[6]..script :source buffer=120[11]..function <SNR>135_Fn:[0m
+[33mline    1:[0m
+[1m[37m[41mE1423: Enum value "Foo.Apple" cannot be modified[0m
+Function Bar. does not need compiling
+Function Foo. does not need compiling
+Function Bar. does not need compiling
+Function Foo. does not need compiling
+Function Bar. does not need compiling
+Function Foo. does not need compiling
+Function Bar. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling
+Function Foo. does not need compiling20:33 Executing Test_enum_name()
+
+Function Planet. does not need compiling
+Function Planet. does not need compiling
+Function Planet. does not need compiling
+Function Planet. does not need compiling
+Function Planet. does not need compiling
+Function Planet. does not need compiling
+Function Planet. does not need compiling
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_name[40]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFailu[0m
+[30;96H[1m[37m[41mr[31;1He[6]..script :source buffer=123:[0m
+[33mline    5:[0m
+[1m[37m[41mE1427: Enum "Fruit" name cannot be modified[0m
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_enum_name[53]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFailur[0m
+[30;96H[1m[37m[41me[31;1H[6]..script :source buffer=124[8]..function <SNR>139_Fn:[0m
+[33mline    1:[0m
+[1m[37m[41mE1427: Enum "Fruit" name cannot be modified[0m
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_enum_name[67]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFailur[0m
+[30;96H[1m[37m[41me[31;1H[6]..script :source buffer=125[9]..function <SNR>140_Planet.new:[0m
+[33mline    1:[0m
+[1m[37m[41mE1427: Enum "Planet" name cannot be modified[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_name[77]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFailu[0m
+[30;96H[1m[37m[41mr[31;1He[6]..script :source buffer=126:[0m
+[33mline    4:[0m
+[1m[37m[41mE1369: Duplicate variable: name20:33 Executing Test_enum_name_conflict()
+[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_name_conflict[10]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceSc[0m
+[30;96H[1m[37m[41mr[31;1HiptFailure[6]..script :source buffer=127:[0m
+[33mline    4:[0m
+[1m[37m[41mE1041: Redefining script item: "Color"[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_name_conflict[10]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceSc[0m
+[30;96H[1m[37m[41mr[31;1HiptFailure[6]..script :source buffer=128:[0m
+[33mline    4:[0m
+[1m[37m[41mE1041: Redefining script item: "Color"[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_name_conflict[10]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceSc[0m
+[30;96H[1m[37m[41mr[31;1HiptFailure[6]..script :source buffer=129:[0m
+[33mline    4:[0m
+[1m[37m[41mE1041: Redefining script item: "Color"[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_name_conflict[10]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceSc[0m
+[30;96H[1m[37m[41mr[31;1HiptFailure[6]..script :source buffer=130:[0m
+[33mline    5:[0m
+[1m[37m[41mE1041: Redefining script item: "Color"[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_name_conflict[20]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceSc[0m
+[30;96H[1m[37m[41mr[31;1HiptFailure[6]..script :source buffer=131:[0m
+[33mline    5:[0m
+[1m[37m[41mE1041: Redefining script item: "Color"[0m
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_enum_name_conflict[34]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScr[0m
+[30;96H[1m[37m[41mi[31;1HptFailure[6]..script :source buffer=132[8]..function <SNR>147_Fn:[0m
+[33mline    1:[0m
+[1m[37m[41mE1054: Variable already declared in the script: Color[0m
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color.Name does not need compiling
+Function Color.Getter does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color.GetName does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color.Make does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling20:34 Executing Test_enum_not_exported()
+
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_not_exported[18]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScr[0m
+[30;96H[1m[37m[41mi[31;1HptFailure[6]..script :source buffer=134:[0m
+[33mline    4:[0m
+[1m[37m[41mE1049: Item not exported in script: Hidden[0m
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_enum_not_exported[28]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScri[0m
+[30;96H[1m[37m[41mp[31;1HtFailure[6]..script :source buffer=135[6]..function <SNR>151_Fn:[0m
+[33mline    1:[0m
+[1m[37m[41mE1049: Item not exported in script: Hidden20:34 Executing Test_enum_not_implementing_interface()
+[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_not_implementing_interface[10]..<SNR>9_CheckSourceFailure[1]..<SNR>9_[0m
+[30;96H[1m[37m[41mC[31;1HheckSourceScriptFailure[6]..script :source buffer=136:[0m
+[33mline    7:[0m
+[1m[37m[41mE1012: Type mismatch; expected object<HasArea> but got enum<Color>[0m
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_enum_not_implementing_interface[24]..<SNR>9_CheckSourceFailure[1]..<SNR>9_C[0m
+[30;96H[1m[37m[41mh[31;1HeckSourceScriptFailure[6]..script :source buffer=137[10]..function <SNR>153_Fn:[0m
+[33mline    1:[0m
+[1m[37m[41mE1012: Type mismatch; expected object<HasArea> but got enum<Color>[0m
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color.new does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function HasArea.Area does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color.Name does not need compiling
+Function Color.Getter does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color.GetName does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color.Make does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling20:34 Executing Test_enum_object_variable()
+
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_object_variable[86]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSource[0m
+[30;96H[1m[37m[41mS[31;1HcriptFailure[6]..script :source buffer=143:[0m
+[33mline    5:[0m
+[1m[37m[41mE118: Too many arguments for function: new[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_object_variable[101]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourc[0m
+[30;96H[1m[37m[41me[31;1HScriptFailure[6]..script :source buffer=144:[0m
+[33mline    8:[0m
+[1m[37m[41mE119: Not enough arguments for function: new20:34 Executing Test_enum_ordinal()
+[0m
+Function Planet. does not need compiling
+Function Planet. does not need compiling
+Function Planet. does not need compiling
+Function Planet. does not need compiling
+Function Planet. does not need compiling
+Function Planet. does not need compiling
+Function Planet. does not need compiling
+Function Planet. does not need compiling
+Function Planet. does not need compiling
+Function Planet. does not need compiling
+Function Planet. does not need compiling
+Function Planet. does not need compiling
+Function Planet. does not need compiling
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_ordinal[40]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFa[0m
+[30;96H[1m[37m[41mi[31;1Hlure[6]..script :source buffer=147:[0m
+[33mline    5:[0m
+[1m[37m[41mE1426: Enum "Fruit" ordinal value cannot be modified[0m
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_enum_ordinal[53]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFai[0m
+[30;96H[1m[37m[41ml[31;1Hure[6]..script :source buffer=148[8]..function <SNR>164_Fn:[0m
+[33mline    1:[0m
+[1m[37m[41mE1426: Enum "Fruit" ordinal value cannot be modified[0m
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_enum_ordinal[67]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFai[0m
+[30;96H[1m[37m[41ml[31;1Hure[6]..script :source buffer=149[9]..function <SNR>165_Planet.new:[0m
+[33mline    1:[0m
+[1m[37m[41mE1426: Enum "Planet" ordinal value cannot be modified[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_ordinal[77]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFa[0m
+[30;96H[1m[37m[41mi[31;1Hlure[6]..script :source buffer=150:[0m
+[33mline    4:[0m
+[1m[37m[41mE1369: Duplicate variable: ordinal20:35 Executing Test_enum_parse()
+[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_parse[6]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFailu[0m
+[30;96H[1m[37m[41mr[31;1He[6]..script :source buffer=151:[0m
+[33mline    1:[0m
+[1m[37m[41mE1414: Enum can only be defined in Vim9 script[0m
+[33mline    2:[0m
+[1m[37m[41mE476: Invalid command: endenum: endenum[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_parse[24]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFail[0m
+[30;96H[1m[37m[41mu[31;1Hre[6]..script :source buffer=153:[0m
+[33mline    2:[0m
+[1m[37m[41mE1415: Enum name must start with an uppercase letter: foo[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_parse[32]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFail[0m
+[30;96H[1m[37m[41mu[31;1Hre[6]..script :source buffer=154:[0m
+[33mline    2:[0m
+[1m[37m[41mE1315: White space required after name: Foo@bar[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_parse[40]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFail[0m
+[30;96H[1m[37m[41mu[31;1Hre[6]..script :source buffer=155:[0m
+[33mline    2:[0m
+[1m[37m[41mE492: Not an editor command: noenum Something[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_parse[48]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFail[0m
+[30;96H[1m[37m[41mu[31;1Hre[6]..script :source buffer=156:[0m
+[33mline    2:[0m
+[1m[37m[41mE492: Not an editor command: enums Something[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_parse[56]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFail[0m
+[30;96H[1m[37m[41mu[31;1Hre[6]..script :source buffer=157:[0m
+[33mline    2:[0m
+[1m[37m[41mE1065: Command cannot be shortened: enu Nah[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_parse[64]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFail[0m
+[30;96H[1m[37m[41mu[31;1Hre[6]..script :source buffer=158:[0m
+[33mline    3:[0m
+[1m[37m[41mE1065: Command cannot be shortened: enden[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_parse[72]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFail[0m
+[30;96H[1m[37m[41mu[31;1Hre[6]..script :source buffer=159:[0m
+[33mline    3:[0m
+[1m[37m[41mE1065: Command cannot be shortened: endenu[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_parse[80]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFail[0m
+[30;96H[1m[37m[41mu[31;1Hre[6]..script :source buffer=160:[0m
+[33mline    4:[0m
+[1m[37m[41mE1420: Missing :endenum[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_parse[88]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFail[0m
+[30;96H[1m[37m[41mu[31;1Hre[6]..script :source buffer=161:[0m
+[33mline    2:[0m
+[1m[37m[41mE492: Not an editor command: Enum Something[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_parse[96]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFail[0m
+[30;96H[1m[37m[41mu[31;1Hre[6]..script :source buffer=162:[0m
+[33mline    4:[0m
+[1m[37m[41mE1420: Missing :endenum[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_parse[104]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFai[0m
+[30;96H[1m[37m[41ml[31;1Hure[6]..script :source buffer=163:[0m
+[33mline    3:[0m
+[1m[37m[41mE488: Trailing characters: school's out[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_parse[112]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFai[0m
+[30;96H[1m[37m[41ml[31;1Hure[6]..script :source buffer=164:[0m
+[33mline    3:[0m
+[1m[37m[41mE488: Trailing characters: | echo 'done'[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_parse[119]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFai[0m
+[30;96H[1m[37m[41ml[31;1Hure[6]..script :source buffer=165:[0m
+[33mline    2:[0m
+[1m[37m[41mE488: Trailing characters: | endenum[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_parse[128]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFai[0m
+[30;96H[1m[37m[41ml[31;1Hure[6]..script :source buffer=166:[0m
+[33mline    2:[0m
+[1m[37m[41mE488: Trailing characters: | var x = 10[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_parse[137]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFai[0m
+[30;96H[1m[37m[41ml[31;1Hure[6]..script :source buffer=167:[0m
+[33mline    3:[0m
+[1m[37m[41mE1041: Redefining script item: "Something"[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_parse[147]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFai[0m
+[30;96H[1m[37m[41ml[31;1Hure[6]..script :source buffer=168:[0m
+[33mline    4:[0m
+[1m[37m[41mE1123: Missing comma before argument: : 20[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_parse[157]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFai[0m
+[30;96H[1m[37m[41ml[31;1Hure[6]..script :source buffer=169:[0m
+[33mline    4:[0m
+[1m[37m[41mE1123: Missing comma before argument: = 2[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_parse[168]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFai[0m
+[30;96H[1m[37m[41ml[31;1Hure[6]..script :source buffer=170:[0m
+[33mline    4:[0m
+[1m[37m[41mE1123: Missing comma before argument: = 'second'[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_parse[178]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFai[0m
+[30;96H[1m[37m[41ml[31;1Hure[6]..script :source buffer=171:[0m
+[33mline    4:[0m
+[1m[37m[41mE1123: Missing comma before argument: = [][0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_parse[190]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFai[0m
+[30;96H[1m[37m[41ml[31;1Hure[6]..script :source buffer=172:[0m
+[33mline    5:[0m
+[1m[37m[41mE1123: Missing comma before argument: :[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_parse[200]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFai[0m
+[30;96H[1m[37m[41ml[31;1Hure[6]..script :source buffer=173:[0m
+[33mline    3:[0m
+[1m[37m[41mE1123: Missing comma before argument: == 1[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_parse[210]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFai[0m
+[30;96H[1m[37m[41ml[31;1Hure[6]..script :source buffer=174:[0m
+[33mline    4:[0m
+[1m[37m[41mE1419: Not a valid command in an Enum: venus[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_parse[220]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFai[0m
+[30;96H[1m[37m[41ml[31;1Hure[6]..script :source buffer=175:[0m
+[33mline    4:[0m
+[1m[37m[41mE1419: Not a valid command in an Enum: ,venus[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_parse[229]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFai[0m
+[30;96H[1m[37m[41ml[31;1Hure[6]..script :source buffer=176:[0m
+[33mline    3:[0m
+[1m[37m[41mE1068: No white space allowed before ',': mercury ,[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_parse[238]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFai[0m
+[30;96H[1m[37m[41ml[31;1Hure[6]..script :source buffer=177:[0m
+[33mline    3:[0m
+[1m[37m[41mE1069: White space required after ',': mercury,venus[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_parse[248]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFai[0m
+[30;96H[1m[37m[41ml[31;1Hure[6]..script :source buffer=178:[0m
+[33mline    3:[0m
+[1m[37m[41mE1123: Missing comma before argument: venus earth[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_parse[260]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFai[0m
+[30;96H[1m[37m[41ml[31;1Hure[6]..script :source buffer=179:[0m
+[33mline    6:[0m
+[1m[37m[41mE1419: Not a valid command in an Enum: venus[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_parse[287]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFai[0m
+[30;96H[1m[37m[41ml[31;1Hure[6]..script :source buffer=181:[0m
+[33mline    4:[0m
+[1m[37m[41mE1418: Invalid enum value declaration: $%@[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_parse[296]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFai[0m
+[30;96H[1m[37m[41ml[31;1Hure[6]..script :source buffer=182:[0m
+[33mline    3:[0m
+[1m[37m[41mE1418: Invalid enum value declaration: _Apple, Orange[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_parse[306]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFai[0m
+[30;96H[1m[37m[41ml[31;1Hure[6]..script :source buffer=183:[0m
+[33mline    3:[0m
+[1m[37m[41mE1418: Invalid enum value declaration: | var y = 10[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_parse[317]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFai[0m
+[30;96H[1m[37m[41ml[31;1Hure[6]..script :source buffer=184:[0m
+[33mline    5:[0m
+[1m[37m[41mE1428: Duplicate enum value: Foo[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_parse[327]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFai[0m
+[30;96H[1m[37m[41ml[31;1Hure[6]..script :source buffer=185:[0m
+[33mline    3:[0m
+[1m[37m[41mE1428: Duplicate enum value: Foo[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_parse[336]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFai[0m
+[30;96H[1m[37m[41ml[31;1Hure[6]..script :source buffer=186:[0m
+[33mline    3:[0m
+[1m[37m[41mE1369: Duplicate variable: values[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_parse[345]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFai[0m
+[30;96H[1m[37m[41ml[31;1Hure[6]..script :source buffer=187:[0m
+[33mline    4:[0m
+[1m[37m[41mE1369: Duplicate variable: values[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_parse[355]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFai[0m
+[30;96H[1m[37m[41ml[31;1Hure[6]..script :source buffer=188:[0m
+[33mline    4:[0m
+[1m[37m[41mE1416: Enum cannot extend a class or enum[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_parse[365]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFai[0m
+[30;96H[1m[37m[41ml[31;1Hure[6]..script :source buffer=189:[0m
+[33mline    4:[0m
+[1m[37m[41mE1416: Enum cannot extend a class or enum[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_parse[375]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFai[0m
+[30;96H[1m[37m[41ml[31;1Hure[6]..script :source buffer=190:[0m
+[33mline    5:[0m
+[1m[37m[41mE1354: Cannot extend Foo[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_parse[385]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFai[0m
+[30;96H[1m[37m[41ml[31;1Hure[6]..script :source buffer=191:[0m
+[33mline    5:[0m
+[1m[37m[41mE1347: Not a valid interface: Foo[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_parse[395]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFai[0m
+[30;96H[1m[37m[41ml[31;1Hure[6]..script :source buffer=192:[0m
+[33mline    4:[0m
+[1m[37m[41mE1417: Abstract cannot be used in an Enum[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_parse[404]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScriptFai[0m
+[30;96H[1m[37m[41ml[31;1Hure[6]..script :source buffer=193:[0m
+[33mline    3:[0m
+[1m[37m[41mE1123: Missing comma before argument: n: number = 1020:37 Executing Test_enum_protected_members()
+[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_protected_members[26]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSour[0m
+[30;96H[1m[37m[41mc[31;1HeScriptFailure[6]..script :source buffer=195:[0m
+[33mline    6:[0m
+[1m[37m[41mE1333: Cannot access protected variable "_secret" in class "Color"[0m
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_enum_protected_members[39]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourc[0m
+[30;96H[1m[37m[41me[31;1HScriptFailure[6]..script :source buffer=196[9]..function <SNR>212_Fn:[0m
+[33mline    1:[0m
+[1m[37m[41mE1333: Cannot access protected variable "_secret" in class "Color"[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_protected_members[49]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSour[0m
+[30;96H[1m[37m[41mc[31;1HeScriptFailure[6]..script :source buffer=197:[0m
+[33mline    6:[0m
+[1m[37m[41mE1333: Cannot access protected variable "_count" in class "Color"[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_protected_members[61]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSour[0m
+[30;96H[1m[37m[41mc[31;1HeScriptFailure[6]..script :source buffer=198:[0m
+[33mline    8:[0m
+[1m[37m[41mE1366: Cannot access protected method: _Helper20:37 Executing Test_enum_public_variable_in_def()
+[0m
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_enum_public_variable_in_def[41]..<SNR>9_CheckSourceFailure[1]..<SNR>9_Check[0m
+[30;96H[1m[37m[41mS[31;1HourceScriptFailure[6]..script :source buffer=200[9]..function <SNR>216_Fn:[0m
+[33mline    1:[0m
+[1m[37m[41mE1335: Variable "level" in class "Shape" is not writable[0m
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_enum_public_variable_in_def[55]..<SNR>9_CheckSourceFailure[1]..<SNR>9_Check[0m
+[30;96H[1m[37m[41mS[31;1HourceScriptFailure[6]..script :source buffer=201[9]..function <SNR>217_Fn:[0m
+[33mline    1:[0m
+[1m[37m[41mE1335: Variable "first" in class "Shape" is not writable[0m
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_enum_public_variable_in_def[69]..<SNR>9_CheckSourceFailure[1]..<SNR>9_Check[0m
+[30;96H[1m[37m[41mS[31;1HourceScriptFailure[6]..script :source buffer=202[9]..function <SNR>218_Fn:[0m
+[33mline    1:[0m
+[1m[37m[41mE1335: Variable "tag" in class "Shape" is not writable[0m
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_enum_public_variable_in_def[83]..<SNR>9_CheckSourceFailure[1]..<SNR>9_Check[0m
+[30;96H[1m[37m[41mS[31;1HourceScriptFailure[6]..script :source buffer=203[9]..function <SNR>219_Fn:[0m
+[33mline    1:[0m
+[1m[37m[41mE1333: Cannot access protected variable "_tag" in class "Shape"20:37 Executing Test_enum_refcount()
+20:38 Executing Test_enum_runtime_type_check()
+[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_runtime_type_check[13]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSou[0m
+[30;96H[1m[37m[41mr[31;1HceScriptFailure[6]..script :source buffer=206[11]..function <SNR>222_Fn:[0m
+[33mline    1:[0m
+[1m[37m[41mE1012: Type mismatch; expected enum<Color> but got enum<Light>[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_runtime_type_check[18]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSou[0m
+[30;96H[1m[37m[41mr[31;1HceScriptFailure[6]..script :source buffer=207[14]..function <SNR>223_Fn:[0m
+[33mline    2:[0m
+[1m[37m[41mE1013: Argument 1: type mismatch, expected enum<Color> but got enum<Light>[0m[31;69H[K[31;1H
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_runtime_type_check[22]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSou[0m
+[30;96H[1m[37m[41mr[31;1HceScriptFailure[6]..script :source buffer=208:[0m
+[33mline   11:[0m
+[1m[37m[41mE1013: Argument 1: type mismatch, expected enum<Color> but got enum<Light>[0m[31;69H[K20:38 Executing Test_enum_same_member_names()
+[31;1H
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_same_member_names[30]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSour[0m
+[30;96H[1m[37m[41mc[31;1HeScriptFailure[6]..script :source buffer=211:[0m
+[33mline    8:[0m
+[1m[37m[41mE1012: Type mismatch; expected enum<Color> but got enum<Light>[0m
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_enum_same_member_names[33]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourc[0m
+[30;96H[1m[37m[41me[31;1HScriptFailure[6]..script :source buffer=212[11]..function <SNR>228_Fn:[0m
+[33mline    1:[0m
+[1m[37m[41mE1012: Type mismatch; expected enum<Color> but got enum<Light>[0m
+Function Light. does not need compiling
+Function Color. does not need compiling
+Function Light. does not need compiling
+Function Color. does not need compiling
+Function Light. does not need compiling
+Function Color. does not need compiling
+Function Light. does not need compiling
+Function Color. does not need compiling
+Function Light. does not need compiling
+Function Color. does not need compiling
+Function Light. does not need compiling
+Function Color. does not need compiling
+Function Light. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color.Peek does not need compiling
+Function Color._Helper does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color.new does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color.Name does not need compiling
+Function Color.Getter does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color.GetName does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color.Make does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Light. does not need compiling
+Function Light. does not need compiling
+Function Light. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Light. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_same_member_names[37]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSour[0m
+[30;96H[1m[37m[41mc[31;1HeScriptFailure[6]..script :source buffer=213:[0m
+[33mline    9:[0m
+[1m[37m[41mE1012: Type mismatch; expected enum<Color> but got enum<Light>[0m
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_enum_same_member_names[40]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourc[0m
+[30;96H[1m[37m[41me[31;1HScriptFailure[6]..script :source buffer=214[12]..function <SNR>230_Fn:[0m
+[33mline    2:[0m
+[1m[37m[41mE1012: Type mismatch; expected enum<Color> but got enum<Light>[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_same_member_names[43]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSour[0m
+[30;96H[1m[37m[41mc[31;1HeScriptFailure[6]..script :source buffer=215:[0m
+[33mline    9:[0m
+[1m[37m[41mE1013: Argument 2: type mismatch, expected list<enum<Color>> but got list<enum<Light>> in exten[0m
+[30;96H[1m[37m[41md[31;1H()20:38 Executing Test_enum_selfref_gc()
+20:39 Executing Test_enum_string()
+20:39 Executing Test_enum_this_in_constructor()
+[0m
+Function A. does not need compiling
+Function A.new does not need compiling
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_this_in_constructor[22]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSo[0m
+[30;96H[1m[37m[41mu[31;1HrceScriptFailure[6]..script :source buffer=220[9]..function <SNR>236_Color.new:[0m
+[33mline    2:[0m
+[1m[37m[41mE1440: Class variable "Green" used before it is initialized[0m
+[1m[37m[41mE1440: Class variable "values" used before it is initialized20:39 Executing Test_enum_type()
+20:39 Executing Test_enum_type_mismatch()
+[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_type_mismatch[12]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceSc[0m
+[30;96H[1m[37m[41mr[31;1HiptFailure[6]..script :source buffer=224:[0m
+[33mline    8:[0m
+[1m[37m[41mE1012: Type mismatch; expected enum<Color> but got enum<Fruit>[0m
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_enum_type_mismatch[29]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScr[0m
+[30;96H[1m[37m[41mi[31;1HptFailure[6]..script :source buffer=225[12]..function <SNR>241_Fn:[0m
+[33mline    2:[0m
+[1m[37m[41mE1012: Type mismatch; expected enum<Color> but got enum<Fruit>[0m
+Function Fruit. does not need compiling
+Function Color. does not need compiling
+Function Fruit. does not need compiling
+Function Color. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color._Helper does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color.Peek does not need compiling
+Function Color._Helper does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color.new does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Fruit. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color.Name does not need compiling
+Function Color.Getter does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color.GetName does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Fruit. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color.Make does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Color. does not need compiling
+Function Fruit. does not need compiling
+Function Color. does not need compiling
+Function Fruit. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Fruit. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Fruit. does not need compiling
+Function Color. does not need compiling
+Function Fruit. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Fruit. does not need compiling
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_type_mismatch[44]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceSc[0m
+[30;96H[1m[37m[41mr[31;1HiptFailure[6]..script :source buffer=226:[0m
+[33mline   10:[0m
+[1m[37m[41mE1013: Argument 1: type mismatch, expected enum<Color> but got enum<Fruit>[0m[31;69H[K[31;1H
+[1m[37m[41mError detected while compiling command line..script L:/src1/testdir/runtest.vim[666]..function [0m
+[30;96H[1m[37m[41mR[31;1HunTheTest[65]..Test_enum_type_mismatch[60]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScr[0m
+[30;96H[1m[37m[41mi[31;1HptFailure[6]..script :source buffer=227[11]..function <SNR>243_Fn:[0m
+[33mline    1:[0m
+[1m[37m[41mE1012: Type mismatch; expected enum<Color> but got enum<Fruit>[0m
+Function Fruit. does not need compiling
+Function Color. does not need compiling
+Function Fruit. does not need compiling
+Function Color. does not need compiling
+Function Fruit. does not need compiling
+Function Color. does not need compiling
+Function Fruit. does not need compiling
+Function Color. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color._Helper does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color.Peek does not need compiling
+Function Color._Helper does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color.new does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color.Count does not need compiling
+Function Color. does not need compiling
+Function Color.Describe does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Fruit. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color.Name does not need compiling
+Function Color.Getter does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color.GetName does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Fruit. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color.Make does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Fruit. does not need compiling
+Function Color. does not need compiling
+Function Fruit. does not need compiling
+Function Color. does not need compiling
+Function Fruit. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Fruit. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Fruit. does not need compiling
+Function Color. does not need compiling
+Function Fruit. does not need compiling
+Function Color. does not need compiling
+Function Color. does not need compiling
+Function Fruit. does not need compiling
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_type_mismatch[77]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceSc[0m
+[30;96H[1m[37m[41mr[31;1HiptFailure[6]..script :source buffer=228[12]..function <SNR>244_Fn:[0m
+[33mline    2:[0m
+[1m[37m[41mE1012: Type mismatch; expected enum<Color> but got enum<Fruit>[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_type_mismatch[91]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceSc[0m
+[30;96H[1m[37m[41mr[31;1HiptFailure[6]..script :source buffer=229:[0m
+[33mline    9:[0m
+[1m[37m[41mE1012: Type mismatch; expected enum<Color> but got enum<Fruit>20:40 Executing Test_enum_typealias()
+[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_typealias[32]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSourceScript[0m
+[30;96H[1m[37m[41mF[31;1Hailure[6]..script :source buffer=231:[0m
+[33mline    9:[0m
+[1m[37m[41mE1012: Type mismatch; expected enum<Color> but got enum<Fruit>20:40 Executing Test_enum_uninitialized_variable()
+[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_uninitialized_variable[30]..<SNR>9_CheckSourceFailure[1]..<SNR>9_Chec[0m
+[30;96H[1m[37m[41mk[31;1HSourceScriptFailure[6]..script :source buffer=233:[0m
+[33mline    6:[0m
+[1m[37m[41mE1360: Using a null object[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_uninitialized_variable[43]..<SNR>9_CheckSourceFailure[1]..<SNR>9_Chec[0m
+[30;96H[1m[37m[41mk[31;1HSourceScriptFailure[6]..script :source buffer=234[9]..function <SNR>250_Fn:[0m
+[33mline    2:[0m
+[1m[37m[41mE1360: Using a null object20:41 Executing Test_enum_value_not_in_values()
+[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_value_not_in_values[17]..script L:/src1/testdir/Xenumheld.vim:[0m
+[33mline   12:[0m
+[1m[37m[41mE121: Undefined variable: g:arg20:41 Executing Test_enum_values()
+20:41 Executing Test_enum_values_list_locked()
+[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_values_list_locked[24]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSou[0m
+[30;96H[1m[37m[41mr[31;1HceScriptFailure[6]..script :source buffer=244:[0m
+[33mline    5:[0m
+[1m[37m[41mE741: Value is locked: add() argument[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_values_list_locked[36]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSou[0m
+[30;96H[1m[37m[41mr[31;1HceScriptFailure[6]..script :source buffer=245[8]..function <SNR>262_Fn:[0m
+[33mline    1:[0m
+[1m[37m[41mE741: Value is locked: add() argument[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_values_list_locked[45]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSou[0m
+[30;96H[1m[37m[41mr[31;1HceScriptFailure[6]..script :source buffer=246:[0m
+[33mline    5:[0m
+[1m[37m[41mE741: Value is locked: Color.values[0] = Color.Green[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_values_list_locked[57]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSou[0m
+[30;96H[1m[37m[41mr[31;1HceScriptFailure[6]..script :source buffer=247[8]..function <SNR>264_Fn:[0m
+[33mline    1:[0m
+[1m[37m[41mE1119: Cannot change locked list item[0m
+[1m[37m[41mError detected while processing command line..script L:/src1/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_enum_values_list_locked[66]..<SNR>9_CheckSourceFailure[1]..<SNR>9_CheckSou[0m
+[30;96H[1m[37m[41mr[31;1HceScriptFailure[6]..script :source buffer=248:[0m
+[33mline    5:[0m
+[1m[37m[41mE1335: Variable "values" in class "Color" is not writable20:42 Executing Test_enum_whitespace()
+20:42 Executing Test_lambda_block_in_enum()
+20:42 Executing Test_use_enum_values_in_class_variable()
+[0m"test_vim9_enum.res" [New][31;27H[K[31;22H[K[31;22H[New] 0L, 0B written
+[34m^[[0m[1mExecuted 67 tests[31;47Hin  20.620000 seconds[34m^[[0m[0m"messages" [New][31;18H[K[31;12H[K[31;12H[New] 71L, 5052B written[>5h[0m

@@ -1,0 +1,47 @@
+VIM - Vi IMproved 9.2 (2026 Feb 14, compiled Nov 30 2026 00:10:39)
+Included patches: 1-1428
+Compiled by X68000 port@Human68k / elf2x68k
+Normal version without GUI.  Features included (+) or not (-):
+-acl                +find_in_path       +multi_byte         -termguicolors
+-arabic             +float              +multi_lang         -terminal
++autochdir          +folding            -mzscheme           -terminfo
++autocmd            -footer             -netbeans_intg      -termresponse
+-autoservername     -gettext            +num64              +textobjects
+-balloon_eval       -hangul_input       +packages           +textprop
+-balloon_eval_term  -iconv              -pango              -timers
+-browse             -image              +path_extra         +title
+++builtin_terms     -image_popup        -perl               -toolbar
++byte_offset        +insert_expand      +persistent_undo    +user_commands
+-channel            -ipv6               +popupwin           -vartabs
++cindent            -job                -printer            +vertsplit
+-clientserver       +jumplist           -profile            +vim9script
+-clipboard          -keymap             -python             +viminfo
++clipboard_provider +lambda             -python3            +virtualedit
++cmdline_compl      -langmap            +quickfix           +visual
++cmdline_hist       -libcall            -reltime            +visualextra
++cmdline_info       +linebreak          -rightleft          +vreplace
++comments           +lispindent         -ruby               -wayland
++conceal            +listcmds           +scrollbind         -wayland_clipboard
++cryptv             +localmap           +signs              +wildignore
+-cscope             -lua                +smartindent        +wildmenu
++cursorbind         +menu               -socketserver       +windows
++cursorshape        +mksession          -sodium             +writebackup
++dialog_con         +modify_fname       -sound              -X11
++diff               +mouse              +spell              -xattr
++digraphs           -mouse_dec          -startuptime        -xfontset
+-dnd                -mouse_gpm          +statusline         -xim
+-ebcdic             -mouse_jsbterm      -sun_workshop       -xpm
+-emacs_tags         -mouse_netterm      +syntax             -xsmp
++eval               +mouse_sgr          -tabpanel           -xterm_clipboard
++ex_extra           -mouse_sysmouse     -tag_any_white      -xterm_save
++extra_search       -mouse_urxvt        +tag_binary         
+-farsi              +mouse_xterm        -tag_old_static     
++file_in_path       -mouseshape         -tcl                
+   system vimrc file: "$VIM/vimrc"
+     user vimrc file: "$HOME/_vimrc"
+ 2nd user vimrc file: "~/.vim/vimrc"
+ 3rd user vimrc file: "~/.config/vim/vimrc"
+      user exrc file: "$HOME/.exrc"
+       defaults file: "$VIMRUNTIME/defaults.vim"
+Compilation: m68k-xelf-gcc -m68000 -O2 -g Newlib
+Linking: elf2x68k Newlib -lm

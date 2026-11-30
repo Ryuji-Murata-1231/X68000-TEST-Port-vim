@@ -1,0 +1,14 @@
+
+
+From test_filter_cmd.vim:
+Executed Test_filter()                             in   0.180000 seconds
+Executed Test_filter_cmd_completion()              in   0.250000 seconds
+Executed Test_filter_cmd_with_filter()             in   0.090000 seconds
+Executed Test_filter_commands()                    in   0.330000 seconds
+Executed Test_filter_display()                     in   0.130000 seconds
+Executed Test_filter_fails()                       in   0.090000 seconds
+Executed Test_filter_scriptnames()                 in   0.070000 seconds
+Executed 7 tests                         in   2.790000 seconds
+1 FAILED:
+Found errors in Test_filter_commands():
+command line..script L:/src2/testdir/runtest.vim[666]..function RunTheTest[65]..Test_filter_commands line 22: Expected ['helplang=en', 'helpfile=L:/runtime/doc/help.txt'] but got ['helplang=en']

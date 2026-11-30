@@ -1,0 +1,50 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_File_Read_Write()",
+      "Test_File_Size()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_File_Read_Write()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_File_Read_Write()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_File_Read_Write line 20: Expected 'This is the middle' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_File_Read_Write line 21: Expected 'This is the end' but got ''"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_File_Size()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_File_Size(): cksum program not executable",
+    "test": "Test_File_Size()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 1,
+    "pending_errors": [],
+    "done": 2,
+    "skipped": [
+      "SKIPPED Test_File_Size(): cksum program not executable"
+    ],
+    "errors": [
+      "Found errors in Test_File_Read_Write():",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_File_Read_Write line 20: Expected 'This is the middle' but got ''",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_File_Read_Write line 21: Expected 'This is the end' but got ''"
+    ],
+    "event": "finish"
+  }
+]

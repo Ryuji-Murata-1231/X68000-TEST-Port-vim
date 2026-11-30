@@ -1,0 +1,51 @@
+[0m[H[2J[>5l[24;1H"test_history.vim" [unix] 318L, 10558B28:52 Executing Test_History()
+
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_History:[0m
+[33mline    8:[0m
+[1m[37m[41mE730: Using a List as a String[0m
+[33mline   10:[0m
+[1m[37m[41mE730: Using a List as a String[0m
+[33mline   12:[0m
+[1m[37m[41mE730: Using a List as a String[0m
+[33mline   13:[0m
+[1m[37m[41mE488: Trailing characters: xyz[0m
+[33mline   14:[0m
+[1m[37m[41mE488: Trailing characters: abc[0m
+[33mline   15:[0m
+[1m[37m[41mE53: Unmatched \%(28:53 Executing Test_Search_history_window()
+[0m[24;1H[K[24;1H/a[24;1H[K[24;1H/b[24;1H[K[24;1H/[0m[H[2J[1;1Ha
+b
+a
+b
+[1m[34m~                                                                               [6;1H~                                                                               [7;1H~                                                                               [8;1H~                                                                               [9;1H~                                                                               [10;1H~                                                                               [11;1H~                                                                               [0m[12;1H[7m[No Name] [+]                                                 1,1            All[0m[14;1H[1m[34m~                                                                               [0m[15;1H[7m[No Name]                                                     0,0-1          All[0m[16;1H[1m[34m/[0mtext_2
+[1m[34m/[0mtext_3
+[1m[34m/[0mtext_4
+[1m[34m/[0ma
+[1m[34m/[0mb
+[1m[34m/
+~                                                                               [0m[23;1H[1m[7m[Command Line]                                                6,0-1          All[>5h[21;2H[>5l[23;63H5,1  [20;2H[>5h[>5l[23;63H4[19;2H[>5h[>5l[0m[24;70H^M[19;2H[24;70H  [19;2H[24;1H/a28:53 Executing Test_history_completion()
+[24;1H[K[24;1H:history .../ : = > ? @ all cmd debug expr input search:"history / : = > ? @ all cmd debug expr input search:"28:53 Executing Test_history_crypt_key()
+[24;1H[K[24;1H:set bs=2 key=abc ts=8[24;1H[K[24;1H:set bs=2 key-=abc ts=8
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_history_crypt_key:[0m
+[33mline    6:[0m
+[1m[37m[41mE474: Invalid argument: key-=abc 28:53 Executing Test_history_max_val()
+[0m
+[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_history_max_val:[0m
+[33mline    3:[0m
+[1m[37m[41mE1510: Value too large: 214748364828:53 Executing Test_history_search()
+[0m[24;1H[K[24;1H/pat2[24;1H[K[24;1H=SavePat()/[24;2H[K[24;2Hpat1[24;1H[K[24;1H=SavePat()/[24;2H[K[24;2Hpat2[24;2H[K[24;2H[24;1H[K[24;1H=SavePat()/[24;2H[K[24;2H[24;1H[K[24;1H/a1b2[31msearch hit BOTTOM, continuing at TOP[0m[1m[37m[41mError detected while processing command line..script J:/src0/testdir/runtest.vi[0m
+[23;80H[1m[37m[41mm[24;1H[696]..function RunTheTest[65]..Test_history_search:[0m
+[33mline   17:[0m
+[1m[37m[41mE486: Pattern not found: a1b2[0m[24;1H[K[24;1H//abc[31msearch hit BOTTOM, continuing at TOP[0m[33mline   23:[0m[24;11H[K[24;1H
+[1m[37m[41mE486: Pattern not found: abc[0m[24;1H[K[24;1H/pat21[24;2H[K[24;2H/abc[31msearch hit BOTTOM, continuing at TOP[0m[33mline   32:[0m[24;11H[K[24;1H
+[1m[37m[41mE486: Pattern not found: abc[0m[24;1H[K[24;1H/<cr>[24;1H[K[24;1H/pat7654[31msearch hit BOTTOM, continuing at TOP[0m[24;1H[K[24;1H/pat4765674[24;2H[K[24;2H/pat4[31msearch hit BOTTOM, continuing at TOP[0m[24;1H[K[24;1H/def//def [31msearch hit BOTTOM, continuing at TOP[0m[33mline   53:[0m[24;11H[K[24;1H
+[1m[37m[41mE486: Pattern not found: def[0m[24;1H[K[24;1H?def??def [31msearch hit TOP, continuing at BOTTOM[0m[33mline   54:[0m[24;11H[K[24;1H
+[1m[37m[41mE486: Pattern not found: def[0m[24;1H[K[24;1H/ghi?[31msearch hit BOTTOM, continuing at TOP[0m[33mline   57:[0m[24;11H[K[24;1H
+[1m[37m[41mE486: Pattern not found: ghi?[0m[24;1H[K[24;1H?ghi\??ghi? [31msearch hit TOP, continuing at BOTTOM[0m[33mline   58:[0m[24;11H[K[24;1H
+[1m[37m[41mE486: Pattern not found: ghi?28:54 Executing Test_history_size()
+[0m[24;1H[K[24;1H:history'[24;9H' option is zero28:54 Executing Test_history_truncates_long_entry()
+"test_history.res" [New][24;20H[K[24;20H[New] 0L, 0B written
+[34m^[[0m[1mExecuted 8 tests[24;47Hin   2.380000 seconds[34m^[[0m[0m"messages" [New][24;17H[K[24;12H[K[24;12H[New] 12L, 684B written[>5h[0m

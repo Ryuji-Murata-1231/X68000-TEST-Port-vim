@@ -1,0 +1,230 @@
+[0m[H[2J[>5l[31;1H"test_spell.vim" [unix] 1635L, 52029BExecuting Test_compl_with_CTRL_X_CTRL_K_using_spell()
+Executing Test_compl_with_CTRL_X_s()
+Executing Test_curswant()
+Executing Test_region_error()
+
+Reading word file Xtest.latin1.add...
+Invalid region nr in Xtest.latin1.add line 2: 0
+Compressing word tree...
+Compressed case-folded: 0 of 18 nodes; 18 (100%) remaining
+Writing spell file Xtest.latin1.add.spl...
+Done!
+Estimated runtime memory use: 90 bytesExecuting Test_spell_camelcase()
+Executing Test_spell_compatible()
+Executing Test_spell_dump_word_length()
+Executing Test_spell_file_missing()
+Executing Test_spell_file_missing_bwipe()
+
+Warning: Cannot find word list "ab.utf-8.spl" or "ab.ascii.spl""0" [New][31;10H[K[31;1H
+Warning: Cannot find word list "xy.utf-8.spl" or "xy.ascii.spl""somefile" [New][31;17H[K[31;2H0" [New] --No lines in buffer--"somefile" [New][31;17H[KExecuting Test_spell_file_missing_z_equal()
+Executing Test_spell_good_word_invalid()
+Executing Test_spell_good_word_slash()
+Executing Test_spell_long_word()
+Executing Test_spell_screendump()
+Executing Test_spell_screendump_spellcap()
+Executing Test_spellbadword()
+Executing Test_spelldump()
+Executing Test_spelldump_bang()
+[31;1H
+Warning: Cannot find word list "xy.utf-8.spl" or "xy.ascii.spl"
+Warning: Cannot find word list "xy.utf-8.spl" or "xy.ascii.spl"Word 'foo' added to E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968792/2[31;69H[K[0m[H[2J[1;1HThis is a sample sentence.
+[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[1m[7m[No Name] [+]                                                                 1,1            All[0m[17;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7m[No Name]                                                                     0,0-1          All[>5h[1;1H[0mExecuting Test_spelldump_prefixtree_overflow()
+Executing Test_spellfile_value()
+Executing Test_spellinfo()
+Executing Test_spelllang_inv_region()
+Executing Test_spellrepall()
+Executing Test_spellsuggest()
+Executing Test_spellsuggest_expr_errors()
+Executing Test_spellsuggest_option_expr()
+Executing Test_spellsuggest_option_file()
+Executing Test_spellsuggest_option_methods()
+Executing Test_spellsuggest_option_number()
+Executing Test_spellsuggest_timeout()
+[>5l[31;1H[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_spellsuggest_timeout:[0m
+line    4:
+[7mE474: Invalid argument: spellsuggest=timeout[0m
+line    5:
+[7mE474: Invalid argument: spellsuggest=timeout:x[0m
+line    6:
+[7mE474: Invalid argument: spellsuggest=timeout:-x[0m
+line    7:
+[7mE474: Invalid argument: spellsuggest=timeout:--9Executing Test_spellsuggest_too_deep()
+Executing Test_spellsuggest_visual_end_of_line()
+[0m[31;69H1x11    Sorry, no suggestions[31;22H[KExecuting Test_suggest_spell_restore()
+Executing Test_wrap_search()
+Executing Test_z_equal_on_invalid_utf8_word()
+Executing Test_z_equal_on_single_character()
+[31;1HWord 'Ê' added to E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968792/5Executing Test_z_equal_with_large_count()
+[31;69H[KExecuting Test_zeq_crash()
+Executing Test_zeq_no_spelllang()
+[31;1H[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_zeq_no_spelllang:[0m
+line    4:
+[7mE756: Spell checking is not possibleExecuting Test_zeq_nospell()
+Executing Test_zz_NOSLITSUGS()
+[0m
+Reading affix file Xtest.aff...
+Reading dictionary file Xtest.dic...
+line      2, word      0 - fooCompressing word tree...[31;26H[K[31;1H
+Compressed case-folded: 8 of 26 nodes; 18 (69%) remaining
+Writing spell file Xtest.latin1.spl...
+Done!
+Estimated runtime memory use: 90 bytesExecuting Test_zz_Numbers()
+
+4 lines yanked
+[7msearch hit BOTTOM, continuing at TOP[0m2 buffers wiped out[31;20H[K[31;1H
+Reading affix file Xtest.aff...
+Reading dictionary file Xtest.dic...
+line      2, word      0 - fooCompressing word tree...[31;26H[K[31;1H
+Compressed case-folded: 2 of 15 nodes; 13 (86%) remaining
+Writing spell file Xtest.latin1.spl...
+Done!
+Estimated runtime memory use: 65 bytesExecuting Test_zz_affix()
+
+Reading affix file Xtest.aff...
+Reading dictionary file Xtest.dic...
+line      2, word      0 - fooCompressing word tree...[31;26H[K[31;1H
+Compressed case-folded: 19 of 105 nodes; 86 (81%) remaining
+Writing spell file Xtest.latin1.spl...
+Done!
+Estimated runtime memory use: 440 bytes
+10 lines yanked
+[7msearch hit BOTTOM, continuing at TOP[0mReading affix file Xtest.aff...[31;32H[K[31;1H
+Reading dictionary file Xtest.dic...
+line      2, word      0 - meeCompressing word tree...[31;26H[K[31;1H
+Compressed case-folded: 19 of 87 nodes; 68 (78%) remaining
+Writing spell file Xtest.latin1.spl...
+Done!
+Estimated runtime memory use: 350 bytes
+9 lines yanked
+[7msearch hit BOTTOM, continuing at TOP[0mReading affix file Xtest.aff...[31;32H[K[31;1H
+Reading dictionary file Xtest.dic...
+line      2, word      0 - meeCompressing word tree...[31;26H[K[31;1H
+Compressed case-folded: 21 of 98 nodes; 77 (78%) remaining
+Writing spell file Xtest.latin1.spl...
+Done!
+Estimated runtime memory use: 395 bytesExecuting Test_zz_affix_flags()
+
+10 lines yanked
+[7msearch hit BOTTOM, continuing at TOP[0m4 buffers wiped out[31;20H[K[31;1H
+Reading affix file Xtest.aff...
+Reading dictionary file Xtest.dic...
+line      2, word      0 - drinkCompressing word tree...[31;26H[K[31;1H
+Compressed case-folded: 0 of 39 nodes; 39 (100%) remaining
+Writing spell file Xtest.latin1.spl...
+Done!
+Estimated runtime memory use: 195 bytesExecuting Test_zz_basic()
+
+5 lines yanked
+[7msearch hit BOTTOM, continuing at TOP[0m2 buffers wiped out[31;20H[K[31;1H
+Reading affix file Xtest.aff...
+Reading dictionary file Xtest.dic...
+line      2, word      0 - testCompressing word tree...[31;26H[K[31;1H
+Compressed case-folded: 29 of 127 nodes; 98 (77%) remaining
+Writing spell file Xtest.latin1.spl...
+Done!
+Estimated runtime memory use: 490 bytes
+Reading back spell file...
+Performing soundfolding...
+Total number of words: 16
+Number of words after soundfolding: 16
+Compressing word tree...
+Compressed case-folded: 39 of 104 nodes; 65 (62%) remaining
+Writing suggestion file Xtest.latin1.sug...
+Estimated runtime memory use: 357 bytesExecuting Test_zz_compound()
+
+17 lines yanked
+[7msearch hit BOTTOM, continuing at TOP[0m2 buffers wiped out[31;20H[K[31;1H
+Reading affix file Xtest.aff...
+Reading dictionary file Xtest.dic...
+line      2, word      0 - fooCompressing word tree...[31;26H[K[31;1H
+Compressed case-folded: 6 of 29 nodes; 23 (79%) remaining
+Writing spell file Xtest.latin1.spl...
+Done!
+Estimated runtime memory use: 115 bytes
+3 lines yanked
+[7msearch hit BOTTOM, continuing at TOP[0mReading affix file Xtest.aff...[31;32H[K[31;1H
+Reading dictionary file Xtest.dic...
+line      2, word      0 - wordCompressing word tree...[31;26H[K[31;1H
+Compressed case-folded: 2 of 91 nodes; 89 (97%) remaining
+Compressed prefixes: 0 of 15 nodes; 15 (100%) remaining
+Writing spell file Xtest.latin1.spl...
+Done!
+Estimated runtime memory use: 520 bytesExecuting Test_zz_prefixes()
+
+12 lines yanked
+[7msearch hit BOTTOM, continuing at TOP[0m3 buffers wiped out[31;20H[K[31;1H
+Reading affix file Xtest.aff...
+Reading dictionary file Xtest.dic...
+line      2, word      0 - testCompressing word tree...[31;26H[K[31;1H
+Compressed case-folded: 10 of 98 nodes; 88 (89%) remaining
+Compressed prefixes: 0 of 13 nodes; 13 (100%) remaining
+Writing spell file Xtest.latin1.spl...
+Done!
+Estimated runtime memory use: 505 bytesExecuting Test_zz_sal_and_addition()
+
+Reading affix file Xtest.aff...
+Reading dictionary file Xtest.dic...
+line      2, word      0 - testCompressing word tree...[31;26H[K[31;1H
+Compressed case-folded: 29 of 127 nodes; 98 (77%) remaining
+Writing spell file Xtest.latin1.spl...
+Done!
+Estimated runtime memory use: 490 bytes
+Reading back spell file...
+Performing soundfolding...
+Total number of words: 16
+Number of words after soundfolding: 15
+Compressing word tree...
+Compressed case-folded: 33 of 75 nodes; 42 (56%) remaining
+Writing suggestion file Xtest.latin1.sug...
+Estimated runtime memory use: 241 bytes
+Reading word file Xtest.latin1.add...
+Compressing word tree...
+Compressed case-folded: 0 of 29 nodes; 29 (100%) remaining
+Writing spell file Xtest.latin1.add.spl...
+Done!
+Estimated runtime memory use: 145 bytes[31;1H[K[31;1H/^start:[7msearch hit BOTTOM, continuing at TOP[0m[31;1H[K[31;1H/^start:[7msearch hit BOTTOM, continuing at TOP[0m[31;1H[K[31;1H/^start:[7msearch hit BOTTOM, continuing at TOP[0m[31;1H[K[31;1H/^start:[7msearch hit BOTTOM, continuing at TOP[0m[31;1H[K[31;1H/^start:[7msearch hit BOTTOM, continuing at TOPError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[699]..function FinishTesting[3]..Delete_Xtest_Files:[0m
+line   12:
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968792/9"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968792/10"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968792/11"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968792/12"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968792/13"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968792/14"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968792/15"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968792/16"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968792/17"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968792/18"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968792/19"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968792/20"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968792/21"[0m[31;69H[K[31;1H"test.log" [New][31;17H[K[31;12H[K[31;12H[New] 69L, 13832B written
+Executed 48 tests
+32 FAILED:"messages" [New][31;12H[K[31;12H[New] 125L, 15814B written[>5h[0m

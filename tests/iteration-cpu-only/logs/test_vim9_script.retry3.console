@@ -1,0 +1,31 @@
+[0m[H[2J[>5l[31;1H"test_vim9_script.vim" [unix] 7158L, 162435BExecuting Test_for_loop_with_try_continue()
+Executing Test_for_outside_of_function()
+Executing Test_for_skipped_block()
+Executing Test_for_stmt_space_before_type()
+
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_for_stmt_space_before_type[10]..<SNR>9_CheckSourceFa[0m
+[30;96H[7mi[31;1Hlure[1]..<SNR>9_CheckSourceScriptFailure[6]..script :source buffer=4[7]..function <SNR>18_Foo:[0m
+line    2:
+[7mE1059: No white space allowed before colon: :number in range(10)Executing Test_forward_declaration()
+Executing Test_free_type_before_use()
+Executing Test_func_redefine_error()
+Executing Test_func_redefine_fails()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir1/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_func_redefine_fails[10]..<SNR>9_CheckScriptFailure[[0m
+[30;96H[7m6[31;1H]..script E:/X68_DEV/projects/vim/t/src/testdir1/XScriptFailure8:[0m
+line    5:
+[7mE1073: Name already defined: <SNR>22_Func[0m
+[7mError detected while compiling command line..script E:/X68_DEV/projects/vim/t/src/testdir1/runt[0m
+[30;96H[7me[31;1Hst.vim[646]..function RunTheTest[64]..Test_func_redefine_fails[22]..<SNR>9_CheckScriptFailure[6[0m
+[30;96H[7m][31;1H..script E:/X68_DEV/projects/vim/t/src/testdir1/XScriptFailure9[8]..function <SNR>23_Func:[0m
+line    1:
+[7mE1073: Name already defined: FooExecuting Test_function_shadows_script_var()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir1/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_function_shadows_script_var[8]..<SNR>9_CheckScriptF[0m
+[30;96H[7ma[31;1Hilure[6]..script E:/X68_DEV/projects/vim/t/src/testdir1/XScriptFailure10:[0m
+line    3:
+[7mE1041: Redefining script item: "Func"Executing Test_g_variable_not_shadowed_by_function()
+Executing Test_g_variable_shadow_multi_context()

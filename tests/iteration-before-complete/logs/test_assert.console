@@ -1,0 +1,211 @@
+[0m[H[2J[>5l[31;1H"test_assert.vim" [unix] 527L, 17111B22:22 Executing Test_assert_beeps()
+22:22 Executing Test_assert_equal()
+22:22 Executing Test_assert_equal_dict()
+22:22 Executing Test_assert_equal_typed()
+[>5h[31;1H[0m[H[2J[>5l[2;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m[8;40HVIM - Vi IMproved[10;41Hversion 9.2.1428[11;37Hby Bram Moolenaar et al.[12;27HVim is open source and freely distributable[14;34HHelp poor children in Uganda![15;26Htype  :help Kuwasha<Enter>    for information[17;26Htype  :q<Enter>[17;56Hto exit[18;26Htype  :help<Enter>  or  <F1>  for on-line help[19;26Htype  :help version9<Enter>   for version info[21;34HRunning in Vi compatible mode[22;26Htype  :set nocp<Enter>[22;56Hfor Vim defaults[23;26Htype  :help cp-default<Enter> for info on this[>5h[1;1H[>5l[31;1H:call assert_equal(0, 1)[1;1H[>5h[>5l[31;1H[K[31;1H:call writefile(v:errors, 'Xerrors')[1;1H[>5h[>5l[31;1H[K[31;1H:qa![>5h[0m22:23 Executing Test_assert_equalfile()
+22:23 Executing Test_assert_exception()
+22:23 Executing Test_assert_fail_fails()
+[31;1H
+[>5l[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_assert_fail_fails:[0m
+line    1:
+[7mE492: Not an editor command: xxx[0m
+line    5:
+[7mE492: Not an editor command: xxx[0m
+line    9:
+[7mE492: Not an editor command: xxx[0m
+line   13:
+[7mE492: Not an editor command: xxx[0m[31;1H[K[31;1H
+line   26:
+[7mE492: Not an editor command: xxx[0m
+line   33:
+[7mE492: Not an editor command: xxx[0m
+line   40:
+[7mE492: Not an editor command: xxx[0m
+line   47:
+[7mE492: Not an editor command: xxx[0m
+line   61:
+[7mE492: Not an editor command: xxx[0m
+line   69:
+[7mE492: Not an editor command: xxx[0m
+line   89:
+[7mE939: Positive count required: c0[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_assert_fail_fails[95]..script E:/X68_DEV/projects/v[0m
+[30;96H[7mi[31;1Hm/t/src1/testdir/Xassertfails.vim:[0m
+line    2:
+[7mE117: Unknown function: Xnonexisting[0m
+[7mE117: Unknown function: Xnonexisting22:23 Executing Test_assert_fails_in_timer()
+22:23 Executing Test_assert_fails_in_try_block()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_assert_fails_in_try_block[2]..command line..script [0m
+[30;96H[7mE[31;1H:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_assert_fa[0m
+[30;96H[7mi[31;1Hls_in_try_block:[0m
+line    2:
+[7mE605: Exception not caught: error22:23 Executing Test_assert_false()
+22:24 Executing Test_assert_inrange()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_assert_inrange:[0m
+line   19:
+[7mE119: Not enough arguments for function: assert_inrange[0m
+line   44:
+[7mE1219: Float or Number required for argument 1[0m
+line   45:
+[7mE1219: Float or Number required for argument 2[0m
+line   46:
+[7mE1219: Float or Number required for argument 322:24 Executing Test_assert_nobeep()
+22:24 Executing Test_assert_notequal()
+22:24 Executing Test_assert_report()
+22:24 Executing Test_assert_true()
+22:24 Executing Test_assert_with_msg()
+22:25 Executing Test_assert_wrong_arg_emsg_off()
+[0m[H[2J[1;1H[7m0-----------------------------------------------------------------------------------------------[0m[2;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[1m[7m[No Name] [+]                                                                 1,1            All[0m[17;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7m[No Name]                                                                     0,0-1          All[>5h[1;1H[0m[>5l[0m[H[2J[1;1H[7m0-----------------------------------------------------------------------------------------------[0m[2;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[1m[7m[No Name] [+]                                                                 1,1            All[0m[17;1H[1m~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~[0m
+[7m[No Name]                                                                     0,0-1          All[>5h[1;1H[0m22:25 Executing Test_compare_fail()
+22:25 Executing Test_match()
+22:25 Executing Test_mouse_position()
+[>5l[31;1H[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_mouse_position:[0m
+line   15:
+[7mE474: Invalid argument[0m
+line   16:
+[7mE474: Invalid argument22:26 Executing Test_notmatch()
+22:26 Executing Test_override()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_override:[0m
+line    4:
+[7mE475: Invalid argument: xxx[0m
+line    5:
+[7mE1210: Number required for argument 222:26 Executing Test_test_alloc_fail()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_test_alloc_fail:[0m
+line    1:
+[7mE474: Invalid argument[0m
+line    2:
+[7mE474: Invalid argument[0m
+line    3:
+[7mE474: Invalid argument[0m
+line    4:
+[7mE474: Invalid argument22:26 Executing Test_test_option_not_set()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src1/testdir/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_test_option_not_set:[0m
+line    1:
+[7mE475: Invalid argument: Xinvalidopt22:26 Executing Test_user_is_happy()
+[0m
+
+[31;29H[7moooo$$$$$$$$$$$$oooo[0m
+[31;25H[7moo$$$$$$$$$$$$$$$$$$$$$$$$o[0m
+[31;22H[7moo$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$o[31;64Ho$[0m   [7m$$[0m [7mo$[0m
+     [7mo[0m [7m$[0m [7moo[31;20Ho$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$o[31;65H$$[0m [7m$$[0m [7m$$o$[0m
+  [7moo[0m [7m$[0m [7m$[0m "[7m$[0m      [7mo$$$$$$$$$[0m    [7m$$$$$$$$$$$$$[0m    [7m$$$$$$$$$o[31;66H$$$o$$o$[0m
+  "[7m$$$$$$o$[0m     [7mo$$$$$$$$$[0m      [7m$$$$$$$$$$$[0m      [7m$$$$$$$$$$o[0m    [7m$$$$$$$$[0m
+    [7m$$$$$$$[0m    [7m$$$$$$$$$$$[0m      [7m$$$$$$$$$$$[0m      [7m$$$$$$$$$$$$$$$$$$$$$$$[0m
+    [7m$$$$$$$$$$$$$$$$$$$$$$$[0m    [7m$$$$$$$$$$$$$[0m    [7m$$$$$$$$$$$$$$[0m  """[7m$$$[0m
+     "[7m$$$[0m""""[7m$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$[0m     "[7m$$$[0m
+      [7m$$$[0m   [7mo$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$[0m     "[7m$$$o[0m
+     [7mo$$[0m"   [7m$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$[31;71H$$$o[0m
+     [7m$$$[0m    [7m$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$[0m" "[7m$$$$$$ooooo$$$$o[0m
+    [7mo$$$oooo$$$$$[0m  [7m$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$[0m   [7mo$$$$$$$$$$$$$$$$$[0m
+    [7m$$$$$$$$[0m"[7m$$$$[0m   [7m$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$[0m     [7m$$$$[0m""""""""
+   """"[31;15H[7m$$$$[0m    "[7m$$$$$$$$$$$$$$$$$$$$$$$$$$$$[0m"      [7mo$$$[0m
+[31;15H"[7m$$$o[0m     """[7m$$$$$$$$$$$$$$$$$$[0m"[7m$$[0m"[31;59H[7m$$$[0m
+[31;17H[7m$$$o[0m[31;31H"[7m$$[0m""[7m$$$$$$[0m""""[31;57H[7mo$$$[0m
+[31;18H[7m$$$$o[31;55Ho$$$[0m"
+[31;19H"[7m$$$$o[0m      [7mo$$$$$$o[0m"[7m$$$$o[31;53Ho$$$$[0m
+[31;21H"[7m$$$$$oo[0m     ""[7m$$$$o$$$$$o[0m   [7mo$$$$[0m""
+[31;24H""[7m$$$$$oooo[0m  "[7m$$$o$$$$$$$$$[0m"""
+[31;27H""[7m$$$$$$$oo[0m [7m$$$$$$$$$$[0m
+[31;35H""""[7m$$$$$$$$$$$[0m
+[31;39H[7m$$$$$$$$$$$$[0m
+[31;40H[7m$$$$$$$$$$[0m"
+[31;41H"[7m$$$[0m""""
+[>5h22:27 Executing Test_wrong_error_type()
+22:27 Executing Test_zz_quit_detected()
+[>5l"test_assert.res" [New]
+"test_assert.res" [New] 0L, 0B written
+^[[1mExecuted 26 tests[31;47Hin   5.420000 seconds^[[0m
+"messages" [New]
+"messages" [New] 32L, 2103B written[>5h[0m

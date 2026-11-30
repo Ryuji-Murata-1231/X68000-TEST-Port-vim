@@ -1,0 +1,26 @@
+
+
+From test_source.vim:
+Executed Test_different_script()
+    Skipped
+Executed Test_nested_script()
+Executed Test_source_autocmd()
+Executed Test_source_autocmd_sfile()
+Executed Test_source_buffer()
+Executed Test_source_buffer_line_after_long_line()
+Executed Test_source_buffer_long_line()
+Executed Test_source_buffer_vim9()
+Executed Test_source_buffer_with_NUL_char()
+Executed Test_source_cmd()
+Executed Test_source_cmd_full_path()
+Executed Test_source_cmd_patterns()
+Executed Test_source_error()
+Executed Test_source_file_ignores_modifiers()
+Executed Test_source_ignore_shebang()
+Executed Test_source_sandbox()
+Executed 16 tests
+1 FAILED:
+Found errors in Test_source_buffer():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_source_buffer line 269: Expected ':source buffer=3' but got 'E::source buffer=3'
+command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_source_buffer line 270: Expected ':source buffer=3' but got 'E::source buffer=3'
+SKIPPED Test_nested_script(): cannot run Vim in a terminal window

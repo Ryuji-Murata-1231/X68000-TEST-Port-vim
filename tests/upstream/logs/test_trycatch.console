@@ -1,0 +1,132 @@
+[0m[H[2J[>5l[31;1H"test_trycatch.vim" [unix] 2405L, 53227BExecuting Test_BufEnter_exception()
+"Xfile1" [New]
+2 buffers wiped out"Xfile1" [New][31;15H[KExecuting Test_after_exception_no_endif_error()
+[31;1H
+2 buffers wiped out
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_after_exception_no_endif_error[10[0m
+[30;96H[7m][31;1H..Foo[2]..Throw[1]..command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdi[0m
+[30;96H[7mr[31;1H1/runtest.vim[646]..function RunTheTest[64]..Test_after_exception_no_endif_error[10]..Foo[2]..T[0m
+[30;96H[7mh[31;1Hrow:[0m
+line    1:
+[7mE605: Exception not caught: FailureExecuting Test_builtin_func_error()
+Executing Test_catch_from_nested_try()
+Executing Test_catch_number_string()
+Executing Test_empty_catch()
+Executing Test_error_in_catch_and_finally()
+Executing Test_finally()
+Executing Test_finally_after_continue()
+Executing Test_finally_after_throw()
+Executing Test_finally_cmd_return()
+Executing Test_finally_return()
+Executing Test_leave_block_in_endtry_not_called()
+Executing Test_multi_catch()
+Executing Test_reload_in_try_catch()
+[0m"Xreload" [31;11H[K[31;11H[unix] 1L, 2B[31;11H[K[31;11H[unix] 1L, 3BExecuting Test_throw_across_commands()
+Executing Test_throw_builtin_func()
+
+3 buffers wiped out<DEV/projects/vim/tests/upstream/work/src/testdir1/v969208/0" [New][31;60H1Executing Test_throw_echo()
+Executing Test_throw_from_catch()
+Executing Test_throw_from_finally()
+Executing Test_throw_func()
+Executing Test_throw_ifelsewhile()
+Executing Test_throw_inactive_cond()
+Executing Test_throw_let()
+Executing Test_throwreturn()
+Executing Test_try_catch_errors()
+[31;1H[K[31;1H
+   function F0()
+   endfunction
+   function F1()
+   endfunction
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_try_catch_errors:[0m
+line    1:
+[7mE471: Argument required[0m
+line    2:
+[7mE471: Argument required[0m
+line    3:
+[7mE654: Missing delimiter after search pattern: bc[0m
+line    4:
+[7mE604: :catch after :finally:  catch | endtry[0m
+line    5:
+[7mE606: :finally without :try: finally[0m
+line    6:
+[7mE607: Multiple :finally:  finally [0m
+line    7:
+[7mE580: :endif without :if:  endif [0m
+[7mE170: Missing :endfor:  endtry[0m
+line    8:
+[7mE170: Missing :endwhile:  endtry[0m
+line    9:
+[7mE171: Missing :endif:  endtry[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_try_catch_errors[20]..<SNR>9_Chec[0m
+[30;96H[7mk[31;1HScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/XScriptFailur[0m
+[30;96H[7me[31;1H1:[0m
+line    2:
+[7mE690: Missing "in" after :for[0m
+line    5:
+[7mE15: Invalid expression: ""[0m
+line    7:
+[7mE171: Missing :endif[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_try_catch_errors[30]..<SNR>9_Chec[0m
+[30;96H[7mk[31;1HScriptFailure[6]..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/XScriptFailur[0m
+[30;96H[7me[31;1H2:[0m
+line    2:
+[7mE690: Missing "in" after :for[0m
+line    5:
+[7mE15: Invalid expression: ""[0m
+line    7:
+[7mE171: Missing :endifExecuting Test_try_catch_nextcmd()
+Executing Test_try_catch_verbose()
+[0m[31;1H[KExecuting Test_try_endtry_inside_block()
+Executing Test_user_command_function_call_with_endtry()
+Executing Test_user_command_throw_in_function_call()
+Executing Test_user_command_try_catch()
+[31;1H
+Exception thrown: Vim(echo):E121: Undefined variable: i
+Exception caught: Vim(echo):E121: Undefined variable: i
+Exception finished: Vim(echo):E121: Undefined variable: i
+Exception thrown: abc
+Exception made pending: abc
+Exception thrown: xyz
+Exception discarded: abc
+Exception caught: xyz
+Exception finished: xyz
+Exception thrown: abc
+Exception made pending: abc
+Exception resumed: abc
+Exception caught: abc
+Exception finished: abc
+:break made pending
+:break resumed
+:continue made pending
+:continue resumed
+calling Xtest()
+:return vim made pending
+:return vim resumed
+Xtest returning 'vim'
+continuing in Test_try_catch_verbose
+line 104: sourcing "Xscript"
+:finish made pending
+:finish resumed
+finished sourcing Xscript
+continuing in Test_try_catch_verbose
+:continue made pending
+Exception thrown: abc
+:continue discarded
+Exception caught: abc
+Exception finished: abc
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir1/runtest.vim[699]..function FinishTesting[3]..Delete_Xtest_Files:[0m
+line   12:
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/v969208/2"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/v969208/3"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/v969208/4"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/v969208/5"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/v969208/6"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/v969208/7"[0m[31;69H[K[31;1H"test.log" [New][31;17H[K[31;12H[K[31;12H[New] 5L, 355B written
+Executed 32 tests
+1 FAILED:"messages" [New][31;12H[K[31;12H[New] 39L, 1563B written[>5h[0m

@@ -1,0 +1,346 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_arg_all_expand()",
+      "Test_crash_arglist_uaf()",
+      "Test_all_command()",
+      "Test_argpos()",
+      "Test_arglist_w_locked_unlock()",
+      "Test_argadd_empty_curbuf()",
+      "Test_args_with_quote()",
+      "Test_list_arguments()",
+      "Test_argument()",
+      "Test_arglist_autocmd()",
+      "Test_argdelete()",
+      "Test_argv()",
+      "Test_argc()",
+      "Test_zero_argadd()",
+      "Test_argdedupe()",
+      "Test_arglistid()",
+      "Test_argdelete_completion()",
+      "Test_argdo()",
+      "Test_argidx()",
+      "Test_crash_arglist_uaf2()",
+      "Test_argedit()",
+      "Test_large_arg()",
+      "Test_clear_arglist_in_all()",
+      "Test_quit_with_arglist()",
+      "Test_all_not_allowed_from_cmdwin()",
+      "Test_argadd()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_all_command()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_all_command()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_all_not_allowed_from_cmdwin()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_all_not_allowed_from_cmdwin()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_arg_all_expand()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_arg_all_expand()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_argadd()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_argadd()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_argadd line 57: Expected 'E479:' but got 'E282: Cannot read from \"E:/X68_DEV/projects/vim/t/src/testdir0/v969040/0\"': argadd `Xdoes_not_exist`"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_argadd_empty_curbuf()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_argadd_empty_curbuf()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_argc()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_argc()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_argdedupe()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_argdedupe()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_argdelete()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_argdelete()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_argdelete_completion()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_argdelete_completion()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_argdo()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_argdo()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_argedit()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_argedit()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_argidx()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_argidx()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_arglist_autocmd()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_arglist_autocmd()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_arglist_w_locked_unlock()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_arglist_w_locked_unlock()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_arglistid()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_arglistid()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_argpos()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_argpos()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_args_with_quote()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_args_with_quote()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_args_with_quote(): Vim(args):E303: Unable to open swap file for \"\"foobar\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_args_with_quote, line 4"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_argument()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_argument()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_argument[69]..SwapExists Autocommands for \"*\"..function HandleSwapExists line 13: Unexpected swap file: .XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX.swp",
+      "Caught exception in Test_argument(): Vim(args):E303: Unable to open swap file for \"XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_argument, line 69"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_argv()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_argv()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_clear_arglist_in_all()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_clear_arglist_in_all()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_crash_arglist_uaf()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_crash_arglist_uaf()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_crash_arglist_uaf2()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_crash_arglist_uaf2()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_large_arg()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_large_arg()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_list_arguments()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_list_arguments()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_quit_with_arglist()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_quit_with_arglist(): cannot run Vim in a terminal window",
+    "test": "Test_quit_with_arglist()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_zero_argadd()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_zero_argadd()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 3,
+    "pending_errors": [],
+    "done": 26,
+    "skipped": [
+      "SKIPPED Test_quit_with_arglist(): cannot run Vim in a terminal window"
+    ],
+    "errors": [
+      "Found errors in Test_argadd():",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_argadd line 57: Expected 'E479:' but got 'E282: Cannot read from \"E:/X68_DEV/projects/vim/t/src/testdir0/v969040/0\"': argadd `Xdoes_not_exist`",
+      "Found errors in Test_args_with_quote():",
+      "Caught exception in Test_args_with_quote(): Vim(args):E303: Unable to open swap file for \"\"foobar\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_args_with_quote, line 4",
+      "Found errors in Test_argument():",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_argument[69]..SwapExists Autocommands for \"*\"..function HandleSwapExists line 13: Unexpected swap file: .XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX.swp",
+      "Caught exception in Test_argument(): Vim(args):E303: Unable to open swap file for \"XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX\", recovery impossible @ command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_argument, line 69"
+    ],
+    "event": "finish"
+  }
+]

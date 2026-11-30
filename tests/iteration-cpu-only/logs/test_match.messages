@@ -1,0 +1,42 @@
+
+
+From test_match.vim:
+Executed Test_match()
+Executed Test_match_error()
+    Skipped
+Executed Test_match_in_linebreak()
+    Skipped
+Executed Test_match_tab_with_linebreak()
+    Skipped
+Executed Test_match_with_incsearch()
+Executed Test_matchadd_error()
+    Skipped
+Executed Test_matchadd_other_window()
+Executed Test_matchaddpos()
+    Skipped
+Executed Test_matchaddpos_dump()
+Executed Test_matchaddpos_error()
+Executed Test_matchaddpos_otherwin()
+Executed Test_matchaddpos_out_of_range()
+Executed Test_matchaddpos_range_position()
+Executed Test_matchaddpos_using_negative_priority()
+    Skipped
+Executed Test_matchclear_other_window()
+Executed Test_matchdelete_error()
+    Skipped
+Executed Test_matchdelete_other_window()
+Executed Test_matchdelete_redraw()
+Executed Test_setmatches_pos_refcount()
+Executed 19 tests
+2 FAILED:
+Found errors in Test_matchaddpos_otherwin():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_matchaddpos_otherwin line 14: Expected not equal to 1
+Found errors in Test_matchaddpos_using_negative_priority():
+command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_matchaddpos_using_negative_priority line 20: Match with negative priority is incorrectly highlighted with Search highlight.: Expected not equal to 1
+SKIPPED Test_match_in_linebreak(): cannot make screendumps
+SKIPPED Test_match_tab_with_linebreak(): cannot make screendumps
+SKIPPED Test_match_with_incsearch(): cannot make screendumps
+SKIPPED Test_matchadd_other_window(): cannot make screendumps
+SKIPPED Test_matchaddpos_dump(): cannot make screendumps
+SKIPPED Test_matchclear_other_window(): cannot make screendumps
+SKIPPED Test_matchdelete_other_window(): cannot make screendumps

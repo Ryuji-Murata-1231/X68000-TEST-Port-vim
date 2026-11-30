@@ -1,0 +1,113 @@
+[0m[H[2J[>5l[31;1H[7mE303: Unable to open swap file for "test_eval_stuff.vim", recovery impossible[0m"test_eval_stuff.vim" [31;23H[KExecuting Test_E963()
+[31;23H[unix] 1449L, 45027B
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_E963:[0m
+line    4:
+[7mE963: Setting v:errors to value with wrong type[0m
+line    6:
+[7mE963: Setting v:oldfiles to value with wrong typeExecuting Test_catch_return_with_error()
+Executing Test_clipboard_provider_accessed_once()
+[0m
+[1mType Name Content[0m
+  c  "q   ^Jfunction Test_clipboard_provider_accessed_once()^Jfunction Test_clipboard_provider_
+  c  "*   hello
+  c  "+   hello
+[1mType Name Content[0m
+  c  "q   ^Jfunction Test_clipboard_provider_accessed_once()^Jfunction Test_clipboard_provider_
+  c  "*   hello
+  c  "+   hello
+[1mType Name Content[0m
+  c  "q   ^Jfunction Test_clipboard_provider_accessed_once()^Jfunction Test_clipboard_provider_
+  c  "*   hello
+  c  "+   hello
+[1mType Name Content[0m
+  c  "q   ^Jfunction Test_clipboard_provider_accessed_once()^Jfunction Test_clipboard_provider_
+  c  "*   hello
+  c  "+   hello
+[1mType Name Content[0m
+  c  "q   ^Jfunction Test_clipboard_provider_accessed_once()^Jfunction Test_clipboard_provider_
+  c  "*   hello
+  c  "+   hello
+[1mType Name Content[0m
+  c  "q   ^Jfunction Test_clipboard_provider_accessed_once()^Jfunction Test_clipboard_provider_
+  c  "*   hello
+  c  "+   hello
+[1mType Name Content[0m
+  c  "q   ^Jfunction Test_clipboard_provider_accessed_once()^Jfunction Test_clipboard_provider_
+  c  "*   hello
+  c  "+   hello
+[1mType Name Content[0m
+  c  "q   ^Jfunction Test_clipboard_provider_accessed_once()^Jfunction Test_clipboard_provider_
+  c  "*   hello
+  c  "+   hello
+[1mType Name Content[0m
+  c  "q   ^Jfunction Test_clipboard_provider_accessed_once()^Jfunction Test_clipboard_provider_
+  c  "*   hello
+  c  "+   hello
+[1mType Name Content[0m
+  c  "q   ^Jfunction Test_clipboard_provider_accessed_once()^Jfunction Test_clipboard_provider_
+  c  "*   hello
+  c  "+   helloExecuting Test_clipboard_provider_available()
+Executing Test_clipboard_provider_clipboard_option()
+
+Could not find a way to access the clipboard.
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_clipboard_provider_available:[0m
+line   18:
+[7mE474: Invalid argument: clipmethod=test[0m
+Switched to clipboard method 'test'.
+3 more lines
+3 more lines
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_clipboard_provider_clipboard_option:[0m
+line   69:
+[7mE474: Invalid argument: clipboard=autoselectExecuting Test_clipboard_provider_copy()
+Executing Test_clipboard_provider_copy_paste_independent()
+Executing Test_clipboard_provider_no_clipboard()
+[0m
+W24: Clipboard register not available. See :h W24
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_clipboard_provider_no_clipboard:[0m
+line   15:
+[7mE354: Invalid register name: '+'[0m
+line   16:
+[7mE354: Invalid register name: '*'Executing Test_clipboard_provider_no_unamedplus()
+Executing Test_clipboard_provider_paste()
+Executing Test_clipboard_provider_recursive()
+Executing Test_clipboard_provider_redir_execute()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/t/src/testdir3/run[0m
+[30;96H[7mt[31;1Hest.vim[646]..function RunTheTest[64]..Test_clipboard_provider_paste:[0m
+line   28:
+[7mE474: Invalid argument[0m
+line   29:
+[7mE474: Invalid argument[0m
+line   32:
+[7mE730: Using a List as a String[0m
+line   33:
+[7mE730: Using a List as a String[0m
+3 more lines
+3 more lines
+testingExecuting Test_clipboard_provider_sys_clipboard()
+Executing Test_curly_assignment()
+Executing Test_deep_recursion()
+run68 exec error: ñΩóﬂì«Ç›çûÇ›éûÇ…ÉoÉXÉGÉâÅ[Ç™î≠ê∂ÇµÇ‹ÇµÇΩ PC=000000
+** EXECUTED INSTRUCTION HISTORY **
+ADDRESS OPCODE                    MNEMONIC
+-------------------------------------------------------
+$0028a538 76f8                    moveq.l #-8,d3
+$0028a53a c680                    and.l   d0,d3
+$0028a53c 4a80                    tst.l   d0
+$0028a53e 0000 0002               or.b    #$02,d0
+$0028a542 0000 0000               or.b    #$00,d0
+$0028a546 200b                    move.l  a3,d0
+$0028a548 4cdf 78f8               movem.l (a7)+,d3-d7/a3-a6
+$0028a54c 588f                    addq.l  #4,a7
+$0028a54e 4e75                    rts
+$00000000 (read error)            or.b    #$00,d0
+ÉAÉhÉåÉXÅF$00000000
+D0-D7=0028A4F8,00000016,00000001,0002837E,0000001C,00000001,000436DC,000B90BE
+A0-A7=000BA6D4,0099B230,0034D505,0000001C,00000000,000436DC,0002885C,003270A8
+  PC=00000000    SR=0000
+$00000000 0000 0000               or.b    #$00,d0
+(run68)quit

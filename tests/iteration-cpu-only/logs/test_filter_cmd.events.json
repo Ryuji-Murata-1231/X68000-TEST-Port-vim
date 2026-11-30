@@ -1,0 +1,114 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_filter_cmd_with_filter()",
+      "Test_filter_display()",
+      "Test_filter_fails()",
+      "Test_filter()",
+      "Test_filter_commands()",
+      "Test_filter_scriptnames()",
+      "Test_filter_cmd_completion()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_filter()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_filter()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_filter_cmd_completion()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_filter_cmd_completion()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_filter_cmd_with_filter()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_filter_cmd_with_filter()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_filter_cmd_with_filter(): Vim(!):E485: Can't read file E:/X68_DEV/projects/vim/t/src/testdir2/v969361/1 @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_filter_cmd_with_filter, line 3"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_filter_commands()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_filter_commands()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_filter_commands line 28: Expected [' 1 /path/vim.c:  '] but got [' 1 E:/path/vim.c:  ']"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_filter_display()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_filter_display()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_filter_fails()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_filter_fails()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_filter_fails(): Vim(filter):E64: \\@ follows nothing @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_filter_fails, line 9"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_filter_scriptnames()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_filter_scriptnames()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 3,
+    "pending_errors": [],
+    "done": 7,
+    "skipped": [],
+    "errors": [
+      "Found errors in Test_filter_cmd_with_filter():",
+      "Caught exception in Test_filter_cmd_with_filter(): Vim(!):E485: Can't read file E:/X68_DEV/projects/vim/t/src/testdir2/v969361/1 @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_filter_cmd_with_filter, line 3",
+      "Found errors in Test_filter_commands():",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_filter_commands line 28: Expected [' 1 /path/vim.c:  '] but got [' 1 E:/path/vim.c:  ']",
+      "Found errors in Test_filter_fails():",
+      "Caught exception in Test_filter_fails(): Vim(filter):E64: \\@ follows nothing @ command line..script E:/X68_DEV/projects/vim/t/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_filter_fails, line 9"
+    ],
+    "event": "finish"
+  }
+]

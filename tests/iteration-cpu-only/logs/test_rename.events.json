@@ -1,0 +1,116 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_rename_dir_to_dir()",
+      "Test_rename_same_dir()",
+      "Test_rename_same_file()",
+      "Test_rename_file_ignore_case()",
+      "Test_rename_fails()",
+      "Test_rename_copy()",
+      "Test_rename_file_to_file()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_rename_copy()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_rename_copy()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_rename_copy(): Vim(elseif):E282: Cannot read from \"E:/X68_DEV/projects/vim/t/src/testdir0/v969734/0\" @ command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_rename_copy[9]..IsRoot, line 3"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_rename_dir_to_dir()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_rename_dir_to_dir()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_rename_fails()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_rename_fails()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_rename_file_ignore_case()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_rename_file_ignore_case()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_rename_file_to_file()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_rename_file_to_file()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_rename_same_dir()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_rename_same_dir()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_rename_same_dir(): Vim(call):E739: Cannot create directory: Xrenamedir @ command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_rename_same_dir, line 1"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_rename_same_file()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_rename_same_file()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_rename_same_file line 8: Expected 0 but got -1",
+      "Caught exception in Test_rename_same_file(): Vim(call):E484: Can't open file Xrename @ command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_rename_same_file, line 9"
+    ],
+    "event": "end"
+  },
+  {
+    "fail": 3,
+    "pending_errors": [],
+    "done": 7,
+    "skipped": [],
+    "errors": [
+      "Found errors in Test_rename_copy():",
+      "Caught exception in Test_rename_copy(): Vim(elseif):E282: Cannot read from \"E:/X68_DEV/projects/vim/t/src/testdir0/v969734/0\" @ command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_rename_copy[9]..IsRoot, line 3",
+      "Found errors in Test_rename_same_dir():",
+      "Caught exception in Test_rename_same_dir(): Vim(call):E739: Cannot create directory: Xrenamedir @ command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_rename_same_dir, line 1",
+      "Found errors in Test_rename_same_file():",
+      "command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_rename_same_file line 8: Expected 0 but got -1",
+      "Caught exception in Test_rename_same_file(): Vim(call):E484: Can't open file Xrename @ command line..script E:/X68_DEV/projects/vim/t/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_rename_same_file, line 9"
+    ],
+    "event": "finish"
+  }
+]

@@ -1,0 +1,53 @@
+[0m[H[2J[>5l[31;1H"test_random.vim" [unix] 53L, 1488BExecuting Test_Rand()
+
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[646]..function RunTheTest[64]..Test_Rand:[0m
+line   18:
+[7mE805: Using a Float as a Number[0m
+[][31;1H[K[31;1H
+line   19:
+[7mE745: Using a List as a Number[0m
+[][31;1H[K[31;1H
+line   20:
+[7mE475: Invalid argument: burp[0m
+-1[31;1H[K[31;1H
+line   21:
+[7mE730: Using a List as a String[0m
+[7mE475: Invalid argument: [0m
+-1[31;1H[K[31;1H
+line   22:
+[7mE730: Using a List as a String[0m
+[7mE475: Invalid argument: [0m
+-1[31;1H[K[31;1H
+line   23:
+[7mE730: Using a List as a String[0m
+[7mE475: Invalid argument: [0m
+-1[31;1H[K[31;1H
+line   24:
+[7mE730: Using a List as a String[0m
+[7mE475: Invalid argument: [0m
+-1[31;1H[K[31;1H
+line   25:
+[7mE730: Using a List as a String[0m
+[7mE475: Invalid argument: [0m
+-1Executing Test_issue_5587()
+Executing Test_srand()
+
+../vim.x -u NONE --not-a-term --gui-dialog-file guidialogfile -V -es -c "echo rand()" -c qa!
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir0/runtest.vim[699]..function FinishTesting[3]..Delete_Xtest_Files:[0m
+line   12:
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968653/1"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968653/2"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968653/3"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968653/4"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968653/5"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968653/6"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968653/7"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968653/8"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968653/9"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968653/10"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968653/11"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir0/v968653/12"[0m[31;69H[K[31;1H"test.log" [New][31;17H[K[31;12H[K[31;12H[New] 7L, 578B written
+Executed 3 tests
+2 FAILED:"messages" [New][31;12H[K[31;12H[New] 12L, 680B written[>5h[0m

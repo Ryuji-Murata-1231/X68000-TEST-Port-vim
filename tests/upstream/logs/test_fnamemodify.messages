@@ -1,0 +1,17 @@
+
+
+From test_fnamemodify.vim:
+Executed Test_fnamemodify()
+Executed Test_fnamemodify_er()
+Executed Test_fnamemodify_fail()
+Executed 3 tests
+1 FAILED:
+Found errors in Test_fnamemodify():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify line 9: Expected 'r' but got '2'
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify line 12: Expected 'E:/X68_DEV/projects/vim/tests/upstream/work/' but got 'E:/X68_DEV/projects/vim/tests/upstream/work/src/../'
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify line 14: Expected 'E:/X68_DEV/projects/vim/tests/upstream/work/src/' but got 'E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/../'
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify line 17: Expected 'a' but got '../testdir/a'
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify line 18: Expected '~/testdir/test.out' but got '~/testdir2/test.out'
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify line 19: Expected '~/testdir/a' but got '~/testdir2/../testdir/a'
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify line 28: Expected 'testdir/abc.fb2' but got 'E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/abc.fb2'
+Caught exception in Test_fnamemodify(): Vim(call):E344: Can't find directory "E:/X68_DEV/projects/vim/tests/upstream/work/src/XXXXXXXX/a/" in cdpath @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_fnamemodify, line 42

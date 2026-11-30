@@ -1,0 +1,46 @@
+[0m[H[2J[>5l[31;1H"test_random.vim" [unix] 53L, 1488B06:48 Executing Test_Rand()
+
+[1m[37m[41mError detected while processing command line..script J:/src4/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_Rand:[0m
+[33mline   18:[0m
+[1m[37m[41mE805: Using a Float as a Number[0m
+[][31;1H[K[31;1H
+[33mline   19:[0m
+[1m[37m[41mE745: Using a List as a Number[0m
+[][31;1H[K[31;1H
+[33mline   20:[0m
+[1m[37m[41mE475: Invalid argument: burp[0m
+-1[31;1H[K[31;1H
+[33mline   21:[0m
+[1m[37m[41mE730: Using a List as a String[0m
+[1m[37m[41mE475: Invalid argument: [0m
+-1[31;1H[K[31;1H
+[33mline   22:[0m
+[1m[37m[41mE730: Using a List as a String[0m
+[1m[37m[41mE475: Invalid argument: [0m
+-1[31;1H[K[31;1H
+[33mline   23:[0m
+[1m[37m[41mE730: Using a List as a String[0m
+[1m[37m[41mE475: Invalid argument: [0m
+-1[31;1H[K[31;1H
+[33mline   24:[0m
+[1m[37m[41mE730: Using a List as a String[0m
+[1m[37m[41mE475: Invalid argument: [0m
+-1[31;1H[K[31;1H
+[33mline   25:[0m
+[1m[37m[41mE730: Using a List as a String[0m
+[1m[37m[41mE475: Invalid argument: [0m
+-106:49 Executing Test_issue_5587()
+06:49 Executing Test_srand()
+
+..\vim.x -u NONE --not-a-term --gui-dialog-file guidialogfile -V -es -c "echo rand()" -c qa!
+..\vim.x -u NONE --not-a-term --gui-dialog-file guidialogfile -V -es -c "echo rand()" -c qa!
+..\vim.x -u NONE --not-a-term --gui-dialog-file guidialogfile -V -es -c "echo rand()" -c qa!
+..\vim.x -u NONE --not-a-term --gui-dialog-file guidialogfile -V -es -c "echo rand()" -c qa!
+..\vim.x -u NONE --not-a-term --gui-dialog-file guidialogfile -V -es -c "echo rand()" -c qa!
+..\vim.x -u NONE --not-a-term --gui-dialog-file guidialogfile -V -es -c "echo rand()" -c qa!
+..\vim.x -u NONE --not-a-term --gui-dialog-file guidialogfile -V -es -c "echo rand()" -c qa!
+..\vim.x -u NONE --not-a-term --gui-dialog-file guidialogfile -V -es -c "echo rand()" -c qa!
+..\vim.x -u NONE --not-a-term --gui-dialog-file guidialogfile -V -es -c "echo rand()" -c qa!
+..\vim.x -u NONE --not-a-term --gui-dialog-file guidialogfile -V -es -c "echo rand()" -c qa![31;70H[K[31;1H"test_random.res" [New][31;24H[K[31;19H[K[31;19H[New] 0L, 0B written
+[34m^[[0m[1mExecuted 3 tests[31;47Hin   3.870000 seconds[34m^[[0m[0m"messages" [New][31;17H[K[31;12H[K[31;12H[New] 7L, 313B written[>5h[0m

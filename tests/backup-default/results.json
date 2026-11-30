@@ -1,0 +1,265 @@
+{
+  "date": "2026-11-30",
+  "timezone": "Asia/Tokyo",
+  "status": "PASS",
+  "vim_x_sha256": "93de591254edf4f6cd32637cb914569b099a2b49b2af7a618985fbeaefb4843d",
+  "old_vim_x_sha256": "c2e520f1016e1cab8ecdb00c5a7e3c19c42981e92adfd75d5e258218474d83d6",
+  "fix": "buf_modname: ptrlen - (e - retval) -> ptrlen - (e - ptr)",
+  "regression": {
+    "before": "FAIL: three.txt~ in all three backupcopy modes",
+    "after": "PASS",
+    "cases": 12,
+    "backupcopy": [
+      "auto",
+      "yes",
+      "no"
+    ],
+    "extension_lengths": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "make_check": {
+    "status": "PASS",
+    "count": 19
+  },
+  "upstream_related": {
+    "status": "PASS",
+    "files": [
+      {
+        "file": "test_ex_undo.vim",
+        "exit_code": 0,
+        "completed": 1,
+        "skipped": []
+      },
+      {
+        "file": "test_writefile.vim",
+        "exit_code": 0,
+        "completed": 35,
+        "skipped": [
+          {
+            "test": "Test_backupcopy()",
+            "reason": "SKIPPED Test_backupcopy(): only works on Unix"
+          },
+          {
+            "test": "Test_backupcopy_auto_restrictive_umask()",
+            "reason": "SKIPPED Test_backupcopy_auto_restrictive_umask(): only works on Unix"
+          },
+          {
+            "test": "Test_write_backup_symlink()",
+            "reason": "SKIPPED Test_write_backup_symlink(): only works on Unix"
+          },
+          {
+            "test": "Test_write_file_encoding()",
+            "reason": "SKIPPED Test_write_file_encoding(): only works on MS-Windows"
+          },
+          {
+            "test": "Test_write_file_mtime()",
+            "reason": "SKIPPED Test_write_file_mtime(): cannot run Vim in a terminal window"
+          },
+          {
+            "test": "Test_write_pipe_to_cmd()",
+            "reason": "SKIPPED Test_write_pipe_to_cmd(): only works on Unix"
+          },
+          {
+            "test": "Test_write_readonly_dir()",
+            "reason": "SKIPPED Test_write_readonly_dir(): only works on Unix"
+          },
+          {
+            "test": "Test_write_with_xattr_support()",
+            "reason": "SKIPPED Test_write_with_xattr_support(): only works on Linux"
+          },
+          {
+            "test": "Test_writefile_sync_dev_stdout()",
+            "reason": "SKIPPED Test_writefile_sync_dev_stdout(): only works on Unix"
+          }
+        ]
+      },
+      {
+        "file": "test_backup.vim",
+        "exit_code": 0,
+        "completed": 5,
+        "skipped": []
+      },
+      {
+        "file": "test_substitute.vim",
+        "exit_code": 0,
+        "completed": 62,
+        "skipped": [
+          {
+            "test": "Test_sub_highlight_zero_match()",
+            "reason": "SKIPPED Test_sub_highlight_zero_match(): cannot make screendumps"
+          }
+        ]
+      },
+      {
+        "file": "test_undo.vim",
+        "exit_code": 0,
+        "completed": 44,
+        "skipped": [
+          {
+            "test": "Test_undo_after_write()",
+            "reason": "SKIPPED Test_undo_after_write(): cannot make screendumps"
+          }
+        ]
+      }
+    ],
+    "cases": {
+      "PASS": 136,
+      "SKIP": 11
+    },
+    "full_suite_rerun": false
+  },
+  "xm6": {
+    "status": "PASS",
+    "environment": "XM6 TypeG 3.38 / EXPERT / 10MHz / 12MiB / Human68k 3.02 / ASK68K 3.02",
+    "backupext": "~ (unchanged default)",
+    "writebackup": true,
+    "backup": false,
+    "mappings": false,
+    "init_script": false,
+    "autocmd": false,
+    "key_script_input": false,
+    "clipboard": false,
+    "input": "Native software keyboard clicks; all Japanese words newly entered via ASK68K",
+    "checks": [
+      {
+        "file": "N01.TXT",
+        "bytes": 16,
+        "sha256": "a1aee50d2a800b8e88c09401bfc20d25aebaf9ce9b0133dc2c2e22ee4007d0a0",
+        "status": "PASS"
+      },
+      {
+        "file": "N02.TXT",
+        "bytes": 12,
+        "sha256": "751e9e31c367cbb6bd4806e11ae0f49908c9b7347bb0daf7ea7e7b44314a3232",
+        "status": "PASS"
+      },
+      {
+        "file": "N03.TXT",
+        "bytes": 16,
+        "sha256": "a1aee50d2a800b8e88c09401bfc20d25aebaf9ce9b0133dc2c2e22ee4007d0a0",
+        "status": "PASS"
+      },
+      {
+        "file": "N04.TXT",
+        "bytes": 12,
+        "sha256": "751e9e31c367cbb6bd4806e11ae0f49908c9b7347bb0daf7ea7e7b44314a3232",
+        "status": "PASS"
+      },
+      {
+        "file": "N05.TXT",
+        "bytes": 12,
+        "sha256": "751e9e31c367cbb6bd4806e11ae0f49908c9b7347bb0daf7ea7e7b44314a3232",
+        "status": "PASS"
+      },
+      {
+        "file": "OUT.TXT",
+        "bytes": 12,
+        "sha256": "751e9e31c367cbb6bd4806e11ae0f49908c9b7347bb0daf7ea7e7b44314a3232",
+        "status": "PASS"
+      }
+    ],
+    "key_log_bytes": 78,
+    "key_log_sha256": "3e964af576c5c325cd5f0d18d189018542c7497e9bcc0b59a76a8f15791904be",
+    "key_sequence": "PASS",
+    "ignored_internal_events": 1,
+    "e509_observed": false,
+    "screenshots": [
+      {
+        "file": "xm6-e509-body-reading1.jpg",
+        "sha256": "9b84cb73f6ae313ce2c7eee22ad57f3ad34d0a2a39608f4cc42a87a9d28fa8b3"
+      },
+      {
+        "file": "xm6-e509-body-reading2.jpg",
+        "sha256": "49f169e42f80d58898aad69a3b2472e9dca025f660a37ae7564ed45be207a190"
+      },
+      {
+        "file": "xm6-e509-default-bex.jpg",
+        "sha256": "2c47751ee70d9ee5d129c93824b36ad9f623dbb0f6b1098b1008be208ca7226e"
+      },
+      {
+        "file": "xm6-e509-empty.jpg",
+        "sha256": "cd628ef46dc33637649a52aef8c31521b44caf2cb8d66fe8caee1c7dc84e9302"
+      },
+      {
+        "file": "xm6-e509-finished.jpg",
+        "sha256": "e2ca858456d719ab71b3a6114aafadf850f9ccd0f7857c5b534aaf12287691c3"
+      },
+      {
+        "file": "xm6-e509-original-saved.jpg",
+        "sha256": "b1d10a2118d085ecf35afed396a9bb565fa4a6050eaa97d21431ead275c3d168"
+      },
+      {
+        "file": "xm6-e509-redo-saved.jpg",
+        "sha256": "5e04e06026ced005556d50d50ecd3a1b351dd1d0bba1abbd27a99385feb563f0"
+      },
+      {
+        "file": "xm6-e509-redone.jpg",
+        "sha256": "25d17c5edadb674dca1369e3dc61180504872c6cd58edc1238f0630b016cc76f"
+      },
+      {
+        "file": "xm6-e509-reopened-saved.jpg",
+        "sha256": "5e04e06026ced005556d50d50ecd3a1b351dd1d0bba1abbd27a99385feb563f0"
+      },
+      {
+        "file": "xm6-e509-reopened.jpg",
+        "sha256": "fee3a70f731ef6f0330360f3278f79108740d4ead60f5fe8300560a2403d7cd5"
+      },
+      {
+        "file": "xm6-e509-replaced-saved.jpg",
+        "sha256": "ca8ff5ee0bbc3ac63514fcd5b2f5ffb6c46c260af8f1250a26310b8d8dbde75f"
+      },
+      {
+        "file": "xm6-e509-replaced.jpg",
+        "sha256": "b763647c4a73d2f6c7d0d6e9d6e65b4ff49c5176eeb49abff783a3732650fe3e"
+      },
+      {
+        "file": "xm6-e509-replacement-conversion.jpg",
+        "sha256": "c202208885fe099d20c58f68a09c30203fb52fee758b9d423d36b6529143adf1"
+      },
+      {
+        "file": "xm6-e509-replacement-reading.jpg",
+        "sha256": "291af2eef8b4277bccbd8b03ec48420c7c98aa5087cfc7b71174cb9fd02d186d"
+      },
+      {
+        "file": "xm6-e509-search-command.jpg",
+        "sha256": "e353beed82fd7ee9eac6eda0773dd10242602fd70163a30c3533e8fed70cd361"
+      },
+      {
+        "file": "xm6-e509-search-first.jpg",
+        "sha256": "b4b41ee9d129197a46316b749b64934be418f69972fe86aa17545f27c1bea012"
+      },
+      {
+        "file": "xm6-e509-search-next.jpg",
+        "sha256": "0b539e5460b23defe31753b9a941875053d07b7efefddf3d41993140d99d9425"
+      },
+      {
+        "file": "xm6-e509-search-reading.jpg",
+        "sha256": "4d3e767c94999991bc98e08da12ffb55110468d69722d3320b53f935631f3012"
+      },
+      {
+        "file": "xm6-e509-substitute-command.jpg",
+        "sha256": "8ebf85dc6a107085c036325cebdd839696a4696fe8662e5fbc13492e168d783a"
+      },
+      {
+        "file": "xm6-e509-substitute-reading.jpg",
+        "sha256": "1ec171287ab21ec840a9a7a0b90469852e511590179a941798ca23eef0369b07"
+      },
+      {
+        "file": "xm6-e509-undo-saved.jpg",
+        "sha256": "a6dcfcd18eceab51d6c929a31e00e112fa3c17e966f61cef5a8981f17a07ef58"
+      },
+      {
+        "file": "xm6-e509-undone.jpg",
+        "sha256": "92d29943bcc3f96ceff88e2cad99524783e554ca381a4f3d4d51b070248dbe6d"
+      }
+    ]
+  },
+  "limits": [
+    "Two short CP932/CRLF lines; not physical hardware or a cross-line regular expression",
+    "Full 323-file suite result remains the earlier binary result; five related upstream files rerun here"
+  ]
+}

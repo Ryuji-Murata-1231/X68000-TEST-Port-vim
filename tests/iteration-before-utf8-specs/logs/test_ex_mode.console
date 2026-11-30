@@ -1,0 +1,334 @@
+[0m[H[2J[>5l[31;1H"test_ex_mode.vim" [unix] 403L, 12380B01:08 Executing Test_Ex_append()
+Entering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:append!
+           pqr
+           xyz
+           .
+:visual
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:append
+a\
+.
+01:09 Executing Test_Ex_append_in_loop()
+01:09 Executing Test_Ex_emptybuf()
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:
+[>5l[1m[37m[41mError detected while processing command line..script J:/src6/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_Ex_emptybuf:[0m
+[33mline    2:[0m
+[1m[37m[41mE749: Empty buffer[0mEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:
+[>5l[33mline    4:[0m
+[1m[37m[41mE501: At end-of-file[0mEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:%d
+[>5l[33mline    5:[0m
+[1m[37m[41mE749: Empty buffer01:09 Executing Test_Ex_escape_enter()
+[0mEntering Ex mode.  Type "visual" to go to Normal mode.
+:let l = "a\[34m^M[0mb"
+:vi01:09 Executing Test_Ex_global()
+Entering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:g/bar/visual
+[>5l[0m[H[2J[2;1Hfoo
+bar
+foo
+bar
+foo
+[1m[34m~                                                                                               [8;1H~                                                                                               [9;1H~                                                                                               [10;1H~                                                                                               [11;1H~                                                                                               [12;1H~                                                                                               [13;1H~                                                                                               [14;1H~                                                                                               [0m[15;1H[1m[7m[No Name] [+]                                                                 3,1            All[0m[17;1H[1m[34m~                                                                                               [18;1H~                                                                                               [19;1H~                                                                                               [20;1H~                                                                                               [21;1H~                                                                                               [22;1H~                                                                                               [23;1H~                                                                                               [24;1H~                                                                                               [25;1H~                                                                                               [26;1H~                                                                                               [27;1H~                                                                                               [28;1H~                                                                                               [29;1H~                                                                                               [0m[30;1H[7m[No Name]                                                                     0,0-1          All[>5h[3;1H[>5l[0m[15;81H[1m[7m3[3;3H[>5h[>5l[0mx[>5h[>5l[0m[H[2J[2;1Hfoo
+bax
+foo
+bar
+foo
+[1m[34m~                                                                                               [8;1H~                                                                                               [9;1H~                                                                                               [10;1H~                                                                                               [11;1H~                                                                                               [12;1H~                                                                                               [13;1H~                                                                                               [14;1H~                                                                                               [0m[15;1H[1m[7m[No Name] [+]                                                                 5,1            All[0m[17;1H[1m[34m~                                                                                               [18;1H~                                                                                               [19;1H~                                                                                               [20;1H~                                                                                               [21;1H~                                                                                               [22;1H~                                                                                               [23;1H~                                                                                               [24;1H~                                                                                               [25;1H~                                                                                               [26;1H~                                                                                               [27;1H~                                                                                               [28;1H~                                                                                               [29;1H~                                                                                               [0m[30;1H[7m[No Name]                                                                     0,0-1          All[>5h[5;1H[>5l[0m[15;81H[1m[7m3[5;3H[>5h[>5l[0my[>5h[31;1Hbay
+:visual
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:g/./i\
+a\
+.\
+a\
+b\
+.
+
+[>5l4 more lines01:10 Executing Test_Ex_shell()
+01:10 Executing Test_Ex_substitute()
+01:10 Executing Test_backslash_multiline()
+Entering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:g/enum/i\
+\
+.
+01:11 Executing Test_backslash_multiline2()
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:a
+X \\
+Y
+.
+01:11 Executing Test_empty_command_visual_mode()
+[31;1Hr<sfile>
+0norm0V:^[
+01:11 Executing Test_ex_empty_command_newline()
+[>5l[31;1HEntering Ex mode.  Type "visual" to go to Normal mode.
+:execute "\nlet g:var = 1"Entering Ex mode.  Type "visual" to go to Normal mode.
+:execute "  \nlet g:var = 2"Entering Ex mode.  Type "visual" to go to Normal mode.
+:execute "\t \nlet g:var = 3"Entering Ex mode.  Type "visual" to go to Normal mode.
+:execute "\"?!\nlet g:var = 4"Entering Ex mode.  Type "visual" to go to Normal mode.
+:execute "  \"?!\nlet g:var = 5"01:12 Executing Test_ex_mode()
+Entering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:let s:test_ex =<< END
+foo bar[31;1H[K[31;1Hbar
+END
+:visual
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.
+:foo bar:[31;2H[K[31;2Hbar:"barEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:let s:test_ex =<< END
+1[34m^U[0m2
+END
+:visual
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.
+:1^[34m^U[0m2:"1[34m^U[0m2:"Entering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:let s:test_ex =<< END
+1[34m^B[0m2[34m^E[0m3
+END
+:visual
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.
+:12113:"213Entering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:let s:test_ex =<< END
+0123
+END
+:visual
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.
+:01201013:"2013:"Entering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:let s:test_ex =<< END
+0123
+END
+:visual
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.
+:012113:"0213:"3 lines changedEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:let s:test_ex =<< END
+01234
+END
+:visual
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.
+:0123242:"0342:"4 lines changedEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:let s:test_ex =<< END
+foo bar[34m^W[0m
+END
+:visual
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.
+:foo bar:foo [31;6H[K[31;6H:"foo :"5 lines changedEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:let s:test_ex =<< END
+foobafoob[31;5H[K[31;5Hfoo[31;4H[K[31;4H
+END
+:visual
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.
+:fooba:foob[31;6H[K[31;6H:foo[31;5H[K[31;5H:"foo6 lines changedEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:let s:test_ex =<< END
+foo     bar
+END
+:visual
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.
+:foo...:foo[31;5H[K[31;5Hbar:"foobar:"7 lines changedEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:let s:test_ex =<< END
+abbrev  
+END
+:visual
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.
+:abbrev...:abbreviate:"abbreviate:"8 lines changedEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:let s:test_ex =<< END
+1  1    1
+END
+:visual
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.
+:1[34m^T^T[0m:"1[34m^T^T[0m:"9 lines changedEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:let s:test_ex =<< END
+1  1    1  1[31;5H[K[31;4H
+END
+:visual
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.
+:1[34m^T^T[0m:1[34m^T^T[0m:"1[34m^T^T[0m:"10 lines changedEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:let s:test_ex =<< END
+    foo  foo[31;6H[K[31;6H
+END
+:visual
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.
+:    foo
+:    foo:"    foo:"11 lines changedEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:let s:test_ex =<< END
+    foo0foo[31;5H[K[31;4H
+END
+:visual
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.
+:    foo0:    foo0:"    foo0:"12 lines changedEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:let s:test_ex =<< END
+    foo^foo[31;5H[K[31;4H
+END
+:visual
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.
+:    foo^:    foo^:"    foo^:"13 lines changedEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:let s:test_ex =<< END
+foo
+END
+:visual
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.
+:foo:"foo14 lines changedEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:let s:test_ex =<< END
+a               a       b
+END
+:visual
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.
+:a[34m^I^I[0m:a[34m^I[0m[31;5H[K[31;5Hb:"a[34m^I[0mb:"15 lines changedEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:let s:test_ex =<< END
+        m          mn
+END
+:visual
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.
+:[34m^I[0mm[34m^T[0mn:"[34m^I[0mm[34m^T[0mn:"16 lines changedEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:let s:test_ex =<< END
+foo bar[31;1H[K[31;1Hbar
+END
+:visual
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.
+:foo bar:[31;2H[K[31;2Hbar:"bar17 lines changedEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:let s:test_ex =<< END
+1[34m^U[0m2
+END
+:visual
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.
+:1^[34m^U[0m2:"1[34m^U[0m2:"18 lines changedEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:let s:test_ex =<< END
+1[34m^B[0m2[34m^E[0m3
+END
+:visual
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.
+:12113:"21319 lines changedEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:let s:test_ex =<< END
+0123
+END
+:visual
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.
+:01201013:"2013:"20 lines changedEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:let s:test_ex =<< END
+0123
+END
+:visual
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.
+:012113:"0213:"21 lines changedEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:let s:test_ex =<< END
+01234
+END
+:visual
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.
+:0123242:"0342:"22 lines changedEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:let s:test_ex =<< END
+foo bar[34m^W[0m
+END
+:visual
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.
+:foo bar:foo [31;6H[K[31;6H:"foo :"23 lines changedEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:let s:test_ex =<< END
+foobafoob[31;5H[K[31;5Hfoo[31;4H[K[31;4H
+END
+:visual
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.
+:fooba:foob[31;6H[K[31;6H:foo[31;5H[K[31;5H:"foo24 lines changedEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:let s:test_ex =<< END
+foo     bar
+END
+:visual
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.
+:foo...:foo[31;5H[K[31;5Hbar:"foobar:"25 lines changedEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:let s:test_ex =<< END
+abbrev  
+END
+:visual
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.
+:abbrev...:abbreviate:"abbreviate:"26 lines changedEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:let s:test_ex =<< END
+1  1    1
+END
+:visual
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.
+:1[34m^T^T[0m:"1[34m^T^T[0m:"27 lines changedEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:let s:test_ex =<< END
+1  1    1  1[31;5H[K[31;4H
+END
+:visual
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.
+:1[34m^T^T[0m:1[34m^T^T[0m:"1[34m^T^T[0m:"28 lines changedEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:let s:test_ex =<< END
+    foo  foo[31;6H[K[31;6H
+END
+:visual
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.
+:    foo
+:    foo:"    foo:"29 lines changedEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:let s:test_ex =<< END
+    foo0foo[31;5H[K[31;4H
+END
+:visual
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.
+:    foo0:    foo0:"    foo0:"30 lines changedEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:let s:test_ex =<< END
+    foo^foo[31;5H[K[31;4H
+END
+:visual
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.
+:    foo^:    foo^:"    foo^:"31 lines changedEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:let s:test_ex =<< END
+foo
+END
+:visual
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.
+:foo:"foo32 lines changedEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:let s:test_ex =<< END
+a               a       b
+END
+:visual
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.
+:a[34m^I^I[0m:a[34m^I[0m[31;5H[K[31;5Hb:"a[34m^I[0mb:"33 lines changedEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:let s:test_ex =<< END
+        m          mn
+END
+:visual
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.
+:[34m^I[0mm[34m^T[0mn:"[34m^I[0mm[34m^T[0mn:"01:14 Executing Test_ex_mode_count_overflow()
+34 lines changed[>5h[31;1H01:15 Executing Test_ex_mode_errors()
+[31;1H
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.
+:viEntering Ex mode.  Type "visual" to go to Normal mode.
+:echo 1
+101:15 Executing Test_ex_mode_large_indent()
+
+2 buffers wiped outEntering Ex mode.  Type "visual" to go to Normal mode.
+:i
+.[31;1H[K01:15 Executing Test_ex_mode_with_global()
+[31;1H[>5h[31;1H01:16 Executing Test_global_insert_newline()
+[>5l[31;1HEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:g/foo/i\
+
+01:16 Executing Test_implicit_print()
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+::let a=execute(":1,2")
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+::let b=execute(":3")
+01:17 Executing Test_insert_after_trailing_bar()
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:i|
+foo
+.
+:a|bar
+bar
+.
+:c|baz
+.
+01:17 Executing Test_open_command()
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:open
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:open /bar/
+[>5lEntering Ex mode.  Type "visual" to go to Normal mode.[>5h
+:open /baz/
+[>5l[1m[37m[41mError detected while processing command line..script J:/src6/testdir/runtest.vim[666]..function[0m
+[30;96H[1m[37m[41m [31;1HRunTheTest[65]..Test_open_command:[0m
+[33mline    7:[0m
+[1m[37m[41mE479: No match01:17 Executing Test_open_command_flush_line()
+[0m"test_ex_mode.res" [New][31;20H[K[31;20H[New] 0L, 0B written
+[34m^[[0m[1mExecuted 21 tests[31;47Hin  10.310000 seconds[34m^[[0m[0m"messages" [New][31;18H[K[31;12H[K[31;12H[New] 31L, 1868B written[>5h[0m

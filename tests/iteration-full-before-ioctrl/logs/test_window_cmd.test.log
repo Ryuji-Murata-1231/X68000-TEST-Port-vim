@@ -1,0 +1,31 @@
+
+
+From test_window_cmd.vim:
+Found errors in Test_abort_in_wincmd_f():
+command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_abort_in_wincmd_f line 20: Expected 1 but got 2
+Found errors in Test_split_cmds_with_no_room():
+command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_split_cmds_with_no_room[1]..Run_noroom_for_newwindow_test line 41: Expected 'E36:' but got 'E480: No match: window': helpgrep window
+command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_split_cmds_with_no_room[2]..Run_noroom_for_newwindow_test line 41: Expected 'E36:' but got 'E480: No match: window': vert helpgrep window
+Found errors in Test_splitkeep_options():
+Caught exception in Test_splitkeep_options(): Vim(call):E303: Unable to open swap file for "[No Name]", recovery impossible @ command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_splitkeep_options, line 19
+Found errors in Test_splitkeep_phantom_jump():
+command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_splitkeep_phantom_jump line 19: Expected 4 but got 3
+command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_splitkeep_phantom_jump line 22: Expected [0, 6, 1, 0, 1] but got [0, 7, 1, 0, 1]
+Found errors in Test_window_cmd_wincmd_gf():
+command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_window_cmd_wincmd_gf line 26: Expected 1 but got 2
+command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_window_cmd_wincmd_gf line 27: Expected not equal to 'test_gf.txt'
+Found errors in Test_window_contents():
+command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_window_contents line 15: Expected 50 but got 44
+command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_window_contents line 22: Expected 59 but got 53
+command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_window_contents line 23: Expected '59 ' but got '53 '
+Found errors in Test_window_height():
+Caught exception in Test_window_height(): Vim(split):E36: Not enough room @ command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_window_height, line 27
+Found errors in Test_window_split_no_room():
+Caught exception in Test_window_split_no_room(): Vim(split):E36: Not enough room @ command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_window_split_no_room, line 11
+Found errors in Test_window_width():
+Caught exception in Test_window_width(): Vim(vsplit):E36: Not enough room @ command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_window_width, line 27
+Found errors in Test_winfixsize_positions():
+command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_winfixsize_positions line 49: command did not fail: wincmd J
+command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_winfixsize_positions line 50: Expected {'layout': ['col', [['leaf', 1529], ['row', [['leaf', 1533], ['leaf', 1532], ['leaf', 1531], ['leaf', 1530], ['leaf', 1528]]], ['leaf', 1527], ['leaf', 1526], ['leaf', 1523]]], 'pos_sizes': [{'id': 1523, 'col': 1, 'row': 16, 'width': 96, 'height': 14}, {'id': 1526, 'col': 1, 'row': 9, 'width': 96, 'height': 6}, {'id': 1527, 'col': 1, 'row': 5, 'width': 96, 'height': 3}, {'id': 1528, 'col': 96, 'row': 3, 'width': 1, 'height': 1}, {'id': 1529, 'col': 1, 'row': 1, 'width': 96, 'height': 1}, {'id': 1530, 'col': 53, 'row': 3, 'width': 42, 'height': 1}, {'id': 1531, 'col': 28, 'row': 3, 'width': 24, 'height': 1}, {'id': 1532, 'col': 7, 'row': 3, 'width': 20, 'height': 1}, {'id': 1533, 'col': 1, 'row': 3, 'width': 5, 'height': 1}]} but got {'layout': ['col', [['leaf', 1529], ['row', [['leaf', 1533], ['leaf', 1531], ['leaf', 1530], ['leaf', 1528]]], ['leaf', 1527], ['leaf', 1526], ['leaf', 1523], ['leaf', 1532]]], 'pos_sizes': [{'id': 1523, 'col': 1, 'row': 21, 'width': 96, 'height': 7}, {'id': 1526, 'col': 1, 'row': 16, 'width': 96, 'height': 4}, {'id': 1527, 'col': 1, 'row': 11, 'width': 96, 'height': 4}, {'id': 1528, 'col': 75, 'row': 6, 'width': 22, 'height': 4}, {'id': 1529, 'col': 1, 'row': 1, 'width': 96, 'height': 4}, {'id': 1530, 'col': 32, 'row': 6, 'width': 42, 'height': 4}, {'id': 1531, 'col': 7, 'row': 6, 'width': 24, 'height': 4}, {'id': 1532, 'col': 1, 'row': 29, 'width': 96, 'height': 1}, {'id': 1533, 'col': 1, 'row': 6, 'width': 5, 'height': 4}]}
+Found errors in Test_winnr():
+Caught exception in Test_winnr(): Vim(new):E36: Not enough room @ command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_winnr, line 11

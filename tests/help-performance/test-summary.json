@@ -1,0 +1,278 @@
+{
+  "upstream-budget": {
+    "manifest": {
+      "arguments": [
+        "--prepare",
+        "--jobs",
+        "4",
+        "--timeout",
+        "600",
+        "test_regexp_latin",
+        "test_regexp_utf8",
+        "test_syntax",
+        "test_help",
+        "test_filetype"
+      ],
+      "vim_x_sha256": "377292e716bbfa5a8bd32dd290241f12db173a1a4146bab3ab1588d6b6967350",
+      "run68_sha256": "6364bf90b5dce827e78ac2104ad4982eced062460b81b9703d06a601cc840d81",
+      "runtime_sha256": {
+        "syntax/help.vim": "9b39af395008951b952ac7dcc711b1344c6a11e9d3aaefb6e360f753dd589be7",
+        "syntax/helpcode.vim": "07c09c3d7426efe4353b3e8ccfc2304bcb34a5dd5e640cd77dbeec0f36d42194",
+        "filetype.vim": "14f95fc189a604b43728609c521c9741563c2cdd345c3846b5341046ade662dc"
+      }
+    },
+    "files": [
+      {
+        "file": "test_syntax.vim",
+        "passed": 30,
+        "skipped": 3,
+        "reasons": [
+          {
+            "test": "Test_syntax_c()",
+            "reason": "SKIPPED Test_syntax_c(): cannot make screendumps"
+          },
+          {
+            "test": "Test_syntime()",
+            "reason": "SKIPPED Test_syntime(): profile feature missing"
+          },
+          {
+            "test": "Test_syntime_completion()",
+            "reason": "SKIPPED Test_syntime_completion(): profile feature missing"
+          }
+        ]
+      },
+      {
+        "file": "test_help.vim",
+        "passed": 15,
+        "skipped": 1,
+        "reasons": [
+          {
+            "test": "Test_helptag_cmd_readonly()",
+            "reason": "SKIPPED Test_helptag_cmd_readonly(): only works on Unix"
+          }
+        ]
+      },
+      {
+        "file": "test_regexp_utf8.vim",
+        "passed": 30,
+        "skipped": 0,
+        "reasons": []
+      },
+      {
+        "file": "test_regexp_latin.vim",
+        "passed": 36,
+        "skipped": 0,
+        "reasons": []
+      },
+      {
+        "file": "test_filetype.vim",
+        "passed": 78,
+        "skipped": 3,
+        "reasons": [
+          {
+            "test": "Test_backup_strip()",
+            "reason": "SKIPPED Test_backup_strip(): This test writes an extension with eleven trailing tildes, exceeding the Human68k three-byte extension limit"
+          },
+          {
+            "test": "Test_cucumber_code_injection()",
+            "reason": "SKIPPED Test_cucumber_code_injection(): ruby feature missing"
+          },
+          {
+            "test": "Test_pacmanlog_long_extension()",
+            "reason": "SKIPPED Test_pacmanlog_long_extension(): Human68k cannot create the eleven-byte extension log-20250123; supported pacman.log forms are tested separately"
+          }
+        ]
+      }
+    ]
+  },
+  "upstream-final": {
+    "manifest": {
+      "arguments": [
+        "--prepare",
+        "--jobs",
+        "4",
+        "--timeout",
+        "600",
+        "test_regexp_latin",
+        "test_regexp_utf8",
+        "test_syntax",
+        "test_help",
+        "test_filetype"
+      ],
+      "vim_x_sha256": "2bced8d7680ee9de57e23fda96d81a8e777fa405b8929ba3d87391df48141786",
+      "run68_sha256": "6364bf90b5dce827e78ac2104ad4982eced062460b81b9703d06a601cc840d81",
+      "runtime_sha256": {
+        "syntax/help.vim": "c985535edbf42a9031bfb5ba289ba63d59138261b0885b6d5c35bc3011eab9fa",
+        "syntax/helpcode.vim": "8c7d03788c13c1217c2c79bba94342082b8ec3a7f1e8c92355ac4bdec5a14d91",
+        "filetype.vim": "14f95fc189a604b43728609c521c9741563c2cdd345c3846b5341046ade662dc"
+      }
+    },
+    "files": [
+      {
+        "file": "test_syntax.vim",
+        "passed": 30,
+        "skipped": 3,
+        "reasons": [
+          {
+            "test": "Test_syntax_c()",
+            "reason": "SKIPPED Test_syntax_c(): cannot make screendumps"
+          },
+          {
+            "test": "Test_syntime()",
+            "reason": "SKIPPED Test_syntime(): profile feature missing"
+          },
+          {
+            "test": "Test_syntime_completion()",
+            "reason": "SKIPPED Test_syntime_completion(): profile feature missing"
+          }
+        ]
+      },
+      {
+        "file": "test_help.vim",
+        "passed": 15,
+        "skipped": 1,
+        "reasons": [
+          {
+            "test": "Test_helptag_cmd_readonly()",
+            "reason": "SKIPPED Test_helptag_cmd_readonly(): only works on Unix"
+          }
+        ]
+      },
+      {
+        "file": "test_regexp_utf8.vim",
+        "passed": 30,
+        "skipped": 0,
+        "reasons": []
+      },
+      {
+        "file": "test_regexp_latin.vim",
+        "passed": 36,
+        "skipped": 0,
+        "reasons": []
+      },
+      {
+        "file": "test_filetype.vim",
+        "passed": 78,
+        "skipped": 3,
+        "reasons": [
+          {
+            "test": "Test_backup_strip()",
+            "reason": "SKIPPED Test_backup_strip(): This test writes an extension with eleven trailing tildes, exceeding the Human68k three-byte extension limit"
+          },
+          {
+            "test": "Test_cucumber_code_injection()",
+            "reason": "SKIPPED Test_cucumber_code_injection(): ruby feature missing"
+          },
+          {
+            "test": "Test_pacmanlog_long_extension()",
+            "reason": "SKIPPED Test_pacmanlog_long_extension(): Human68k cannot create the eleven-byte extension log-20250123; supported pacman.log forms are tested separately"
+          }
+        ]
+      }
+    ]
+  },
+  "upstream-runtime": {
+    "manifest": {
+      "arguments": [
+        "--prepare",
+        "--jobs",
+        "2",
+        "--timeout",
+        "600",
+        "test_syntax",
+        "test_help"
+      ],
+      "vim_x_sha256": "2bced8d7680ee9de57e23fda96d81a8e777fa405b8929ba3d87391df48141786",
+      "run68_sha256": "6364bf90b5dce827e78ac2104ad4982eced062460b81b9703d06a601cc840d81",
+      "runtime_sha256": {
+        "syntax/help.vim": "9b39af395008951b952ac7dcc711b1344c6a11e9d3aaefb6e360f753dd589be7",
+        "syntax/helpcode.vim": "07c09c3d7426efe4353b3e8ccfc2304bcb34a5dd5e640cd77dbeec0f36d42194",
+        "filetype.vim": "14f95fc189a604b43728609c521c9741563c2cdd345c3846b5341046ade662dc"
+      }
+    },
+    "files": [
+      {
+        "file": "test_syntax.vim",
+        "passed": 30,
+        "skipped": 3,
+        "reasons": [
+          {
+            "test": "Test_syntax_c()",
+            "reason": "SKIPPED Test_syntax_c(): cannot make screendumps"
+          },
+          {
+            "test": "Test_syntime()",
+            "reason": "SKIPPED Test_syntime(): profile feature missing"
+          },
+          {
+            "test": "Test_syntime_completion()",
+            "reason": "SKIPPED Test_syntime_completion(): profile feature missing"
+          }
+        ]
+      },
+      {
+        "file": "test_help.vim",
+        "passed": 15,
+        "skipped": 1,
+        "reasons": [
+          {
+            "test": "Test_helptag_cmd_readonly()",
+            "reason": "SKIPPED Test_helptag_cmd_readonly(): only works on Unix"
+          }
+        ]
+      }
+    ]
+  },
+  "upstream-color": {
+    "manifest": {
+      "arguments": [
+        "--prepare",
+        "--jobs",
+        "2",
+        "--timeout",
+        "600",
+        "test_help",
+        "test_syntax"
+      ],
+      "vim_x_sha256": "377292e716bbfa5a8bd32dd290241f12db173a1a4146bab3ab1588d6b6967350",
+      "run68_sha256": "6364bf90b5dce827e78ac2104ad4982eced062460b81b9703d06a601cc840d81",
+      "runtime_sha256": {
+        "syntax/help.vim": "7484b65ea86594794f8984a264f07fd66e10a18127c1df8c9c2fc71f4ea4dfe8",
+        "syntax/helpcode.vim": "375777604b5e0cf9df2520f1cc42996358f61283ba425c655b7038265c099a39",
+        "filetype.vim": "14f95fc189a604b43728609c521c9741563c2cdd345c3846b5341046ade662dc"
+      }
+    },
+    "files": [
+      {
+        "file": "test_syntax.vim",
+        "passed": 30,
+        "skipped": 3,
+        "reasons": [
+          {
+            "test": "Test_syntax_c()",
+            "reason": "SKIPPED Test_syntax_c(): cannot make screendumps"
+          },
+          {
+            "test": "Test_syntime()",
+            "reason": "SKIPPED Test_syntime(): profile feature missing"
+          },
+          {
+            "test": "Test_syntime_completion()",
+            "reason": "SKIPPED Test_syntime_completion(): profile feature missing"
+          }
+        ]
+      },
+      {
+        "file": "test_help.vim",
+        "passed": 15,
+        "skipped": 1,
+        "reasons": [
+          {
+            "test": "Test_helptag_cmd_readonly()",
+            "reason": "SKIPPED Test_helptag_cmd_readonly(): only works on Unix"
+          }
+        ]
+      }
+    ]
+  }
+}

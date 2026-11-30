@@ -1,0 +1,1300 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_import_autoload_postponed()",
+      "Test_use_autoload_import_in_mapping()",
+      "Test_import_autloaded_script()",
+      "Test_import_in_patchexpr()",
+      "Test_vim9script_autoload()",
+      "Test_autoload_name_wrong()",
+      "Test_autoload_import_relative_autoload_dir()",
+      "Test_defer_imported_func()",
+      "Test_script_reload_from_function()",
+      "Test_vim9_import_and_class_extends_2()",
+      "Test_export_fails()",
+      "Test_import_fails_without_script()",
+      "Test_import_absolute()",
+      "Test_vim9script_autoload_call()",
+      "Test_vim9script_autoload_duplicate()",
+      "Test_import_locked_var()",
+      "Test_autoload_missing_function_name()",
+      "Test_import_member_initializer()",
+      "Test_export_in_conditional_block()",
+      "Test_autoload_import_relative_from_buffer_in_dir()",
+      "Test_vim9_reload_noclear_error()",
+      "Test_import_very_long_name()",
+      "Test_use_imported_class_as_type()",
+      "Test_vim9_aucmd_autoload()",
+      "Test_vim9_reload_import()",
+      "Test_import_in_lambda_method()",
+      "Test_vim9_import_symlink()",
+      "Test_import_export_expr_map()",
+      "Test_import_rtp()",
+      "Test_import_in_charconvert()",
+      "Test_import_autoload_override()",
+      "Test_vim9_funcref_other_script()",
+      "Test_import_in_findfunc()",
+      "Test_import_compile_error()",
+      "Test_vim9_autoload_case_sensitive()",
+      "Test_vim9_autoload_error()",
+      "Test_use_autoload_import_in_insert_completion()",
+      "Test_import_funcref()",
+      "Test_import_from_vimrc()",
+      "Test_autoload_import_dict_func()",
+      "Test_vim_reload_noclear_arg_count()",
+      "Test_autoload_reload_export_var()",
+      "Test_import_in_diffexpr()",
+      "Test_vim9script_autoload_fails()",
+      "Test_import_duplicate_function()",
+      "Test_use_import_with_funcref_in_command_completion()",
+      "Test_import_autoload_not_exported()",
+      "Test_import_in_includeexpr()",
+      "Test_import_in_spellsuggest_expr()",
+      "Test_vim9script_noclear_autoload()",
+      "Test_import_in_printexpr()",
+      "Test_imported_class_as_def_func_rettype()",
+      "Test_set_imported_dict_item()",
+      "Test_use_autoload_import_partial_in_opfunc()",
+      "Test_vim9_import_and_class_extends()",
+      "Test_autoload_import_deleted()",
+      "Test_autoload_import_var()",
+      "Test_import_name_conflict_with_local_variable()",
+      "Test_class_from_auloaded_script()",
+      "Test_autoload_reload_export_class()",
+      "Test_export_value_sources_autoload_script()",
+      "Test_import_gone_when_sourced_twice()",
+      "Test_import_autoload_func_as_value()",
+      "Test_enum_from_auloaded_script()",
+      "Test_autoload_export_variables()",
+      "Test_import_in_filetype()",
+      "Test_autoload_import_using_const()",
+      "Test_import_in_formatexpr()",
+      "Test_source_vim9_from_legacy()",
+      "Test_cmdline_win()",
+      "Test_use_relative_autoload_import_in_mapping()",
+      "Test_import_fails()",
+      "Test_set_opfunc_to_autoload_func_directly()",
+      "Test_func_overrules_import_fails()",
+      "Test_use_autoload_import_in_fold_expression()",
+      "Test_vim9_autoload_full_name()",
+      "Test_use_import_in_mapping()",
+      "Test_autoload_import_relative()",
+      "Test_import_autoload_fails()",
+      "Test_autoload_import_relative_compiled_buffer()",
+      "Test_vim9_funcref()",
+      "Test_export_shadows_global_function()",
+      "Test_import_vim9_from_legacy()",
+      "Test_export_closure()",
+      "Test_use_import_in_command_completion()",
+      "Test_vim9_reload_noclear()",
+      "Test_set_imported_class_member()",
+      "Test_vim9_import_export()",
+      "Test_script_reload_change_type()",
+      "Test_autoload_mapping()",
+      "Test_import_in_indentexpr()",
+      "Test_vim9_autoload_disass()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_autoload_export_variables()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_autoload_export_variables()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_autoload_export_variables(): Vim(call):E482: Can't create file Xautoload_vars/autoload/Xauto_vars_f2.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_autoload_export_variables, line 11"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_autoload_import_deleted()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_autoload_import_deleted()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_autoload_import_dict_func()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_autoload_import_dict_func()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_autoload_import_dict_func(): Vim(call):E482: Can't create file Xdir/autoload/Xdictfunc.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_autoload_import_dict_func, line 10"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_autoload_import_relative()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_autoload_import_relative()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_autoload_import_relative_autoload_dir()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_autoload_import_relative_autoload_dir()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_autoload_import_relative_compiled_buffer()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_autoload_import_relative_compiled_buffer()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_autoload_import_relative_compiled_buffer(): Vim(call):E482: Can't create file Ximportrelativebuffer.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_autoload_import_relative_compiled_buffer, line 8"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_autoload_import_relative_from_buffer_in_dir()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_autoload_import_relative_from_buffer_in_dir()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_autoload_import_relative_from_buffer_in_dir(): Vim(call):E482: Can't create file Ximportrelative/dir1/dir2/Ximport.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_autoload_import_relative_from_buffer_in_dir, line 9"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_autoload_import_using_const()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_autoload_import_using_const()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_autoload_import_using_const(): Vim(call):E482: Can't create file Xdir/autoload/exp.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_autoload_import_using_const, line 7"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_autoload_import_var()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_autoload_import_var()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_autoload_mapping()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_autoload_mapping()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_autoload_mapping(): Vim(call):E482: Can't create file Xmapdir/autoload/toggle.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_autoload_mapping, line 17"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_autoload_missing_function_name()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_autoload_missing_function_name()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_autoload_missing_function_name(): Vim(call):E482: Can't create file Xmisdir/autoload/loadme.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_autoload_missing_function_name, line 9"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_autoload_name_wrong()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_autoload_name_wrong()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_autoload_name_wrong(): Vim(call):E482: Can't create file Xwrodir/autoload/somescript.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_autoload_name_wrong, line 14"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_autoload_reload_export_class()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_autoload_reload_export_class()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_autoload_reload_export_class(): Vim(call):E482: Can't create file Xreloadcldir/autoload/Xcls.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_autoload_reload_export_class, line 11"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_autoload_reload_export_var()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_autoload_reload_export_var()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_autoload_reload_export_var(): Vim(call):E482: Can't create file Xreloaddir/autoload/Xreload.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_autoload_reload_export_var, line 13"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_class_from_auloaded_script()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_class_from_auloaded_script()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_class_from_auloaded_script(): Vim(call):E482: Can't create file Xdir/autoload/SomeClass/bar/baz.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_class_from_auloaded_script, line 19"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_cmdline_win()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_cmdline_win()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_cmdline_win(): Vim(call):E482: Can't create file rtp/syntax/Xexport.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_cmdline_win, line 8"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_defer_imported_func()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_defer_imported_func()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_defer_imported_func(): Vim(call):E482: Can't create file Xdeferdir/import/probe/lib.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_defer_imported_func, line 9"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_enum_from_auloaded_script()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_enum_from_auloaded_script()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_enum_from_auloaded_script(): Vim(call):E482: Can't create file Xdir/autoload/color.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_enum_from_auloaded_script, line 16"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_export_closure()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_export_closure()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_export_fails()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_export_fails()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_export_in_conditional_block()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_export_in_conditional_block()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_export_shadows_global_function()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_export_shadows_global_function()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_export_shadows_global_function(): Vim(call):E482: Can't create file Xglobdir/autoload/shadow.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_export_shadows_global_function, line 11"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_export_value_sources_autoload_script()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_export_value_sources_autoload_script()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_export_value_sources_autoload_script(): Vim(call):E482: Can't create file Xexportvalue_const1.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_export_value_sources_autoload_script, line 9"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_func_overrules_import_fails()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_func_overrules_import_fails()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_import_absolute()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_import_absolute()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_import_autloaded_script()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_import_autloaded_script()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_import_autloaded_script(): Vim(call):E482: Can't create file Ximporttwice/autoload/hello.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_import_autloaded_script, line 14"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_import_autoload_fails()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_import_autoload_fails()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_import_autoload_func_as_value()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_import_autoload_func_as_value()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_import_autoload_not_exported()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_import_autoload_not_exported()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_import_autoload_not_exported(): Vim(call):E482: Can't create file Xnimdir/autoload/notExport1.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_import_autoload_not_exported, line 13"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_import_autoload_override()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_import_autoload_override()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_import_autoload_override(): Vim(call):E482: Can't create file Xoverdir/autoload/override.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_import_autoload_override, line 15"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_import_autoload_postponed()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_import_autoload_postponed()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_import_autoload_postponed(): Vim(call):E482: Can't create file Xpostdir/autoload/postponed.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_import_autoload_postponed, line 14"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_import_compile_error()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_import_compile_error()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_import_duplicate_function()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_import_duplicate_function()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_import_export_expr_map()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_import_export_expr_map()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_import_fails()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_import_fails()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_import_fails_without_script()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_import_fails_without_script(): cannot run Vim in a terminal window",
+    "test": "Test_import_fails_without_script()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_import_from_vimrc()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_import_from_vimrc()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_import_from_vimrc(): Vim(call):E482: Can't create file Ximport/pack/foobar/start/foo/autoload/foo.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_import_from_vimrc, line 8"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_import_funcref()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_import_funcref()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_import_gone_when_sourced_twice()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_import_gone_when_sourced_twice()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_import_in_charconvert()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_import_in_charconvert()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_import_in_diffexpr()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_import_in_diffexpr(): diff program not executable",
+    "test": "Test_import_in_diffexpr()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_import_in_filetype()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_import_in_filetype()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_import_in_filetype(): Vim(call):E121: Undefined variable: g:did_load_mytpe @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_import_in_filetype, line 23"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_import_in_findfunc()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_import_in_findfunc()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_import_in_formatexpr()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_import_in_formatexpr()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_import_in_includeexpr()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_import_in_includeexpr()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_import_in_includeexpr(): Vim(normal):E447: Can't find file \"Xthisfile\" in path @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_import_in_includeexpr, line 20"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_import_in_indentexpr()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_import_in_indentexpr()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_import_in_lambda_method()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_import_in_lambda_method()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_import_in_patchexpr()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_import_in_patchexpr()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_import_in_printexpr()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_import_in_printexpr(): postscript feature missing",
+    "test": "Test_import_in_printexpr()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_import_in_spellsuggest_expr()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_import_in_spellsuggest_expr()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_import_in_spellsuggest_expr[2]..Run_Test_import_in_spellsuggest_expr line 17: Expected ['Fox', 'Fop'] but got ['Foxo', 'Fopo']"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_import_locked_var()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_import_locked_var()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_import_member_initializer()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_import_member_initializer()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_import_name_conflict_with_local_variable()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_import_name_conflict_with_local_variable()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_import_rtp()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_import_rtp()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_import_very_long_name()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_import_very_long_name()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_import_vim9_from_legacy()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_import_vim9_from_legacy()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_imported_class_as_def_func_rettype()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_imported_class_as_def_func_rettype()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_imported_class_as_def_func_rettype(): Vim(call):E482: Can't create file Ximportclassrettype1.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_imported_class_as_def_func_rettype, line 8"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_script_reload_change_type()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_script_reload_change_type()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_script_reload_from_function()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_script_reload_from_function()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_set_imported_class_member()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_set_imported_class_member()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_set_imported_dict_item()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_set_imported_dict_item()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_set_opfunc_to_autoload_func_directly()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_set_opfunc_to_autoload_func_directly()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_set_opfunc_to_autoload_func_directly(): Vim(call):E482: Can't create file Xdirdir/autoload/opfunc.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_set_opfunc_to_autoload_func_directly, line 11"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_source_vim9_from_legacy()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_source_vim9_from_legacy()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_use_autoload_import_in_fold_expression()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_use_autoload_import_in_fold_expression()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_use_autoload_import_in_fold_expression(): Vim(call):E482: Can't create file Xfolddir/autoload/fold.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_use_autoload_import_in_fold_expression, line 15"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_use_autoload_import_in_insert_completion()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_use_autoload_import_in_insert_completion()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_use_autoload_import_in_insert_completion(): Vim(call):E482: Can't create file Xinsdir/autoload/completion.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_use_autoload_import_in_insert_completion, line 20"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_use_autoload_import_in_mapping()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_use_autoload_import_in_mapping()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_use_autoload_import_in_mapping(): Vim(call):E482: Can't create file Ximpdir/autoload/XautoloadExport.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_use_autoload_import_in_mapping, line 8"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_use_autoload_import_partial_in_opfunc()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_use_autoload_import_partial_in_opfunc()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_use_autoload_import_partial_in_opfunc(): Vim(call):E482: Can't create file Xpartdir/autoload/opfunc.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_use_autoload_import_partial_in_opfunc, line 11"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_use_import_in_command_completion()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_use_import_in_command_completion()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_use_import_in_mapping()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_use_import_in_mapping()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_use_import_with_funcref_in_command_completion()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_use_import_with_funcref_in_command_completion()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_use_imported_class_as_type()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_use_imported_class_as_type()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_use_imported_class_as_type(): Vim(call):E482: Can't create file Xdir/autoload/b.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_use_imported_class_as_type, line 13"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_use_relative_autoload_import_in_mapping()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_use_relative_autoload_import_in_mapping()",
+    "skipped": false,
+    "errors": [
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_use_relative_autoload_import_in_mapping line 16: Pattern '\\\\d\\\\+ A: .*XrelautoloadExport.vim' does not match '135: E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/XrelautoloadExport.vim'",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_use_relative_autoload_import_in_mapping line 19: Expected True but got false"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_vim9_aucmd_autoload()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_vim9_aucmd_autoload()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_vim9_aucmd_autoload(): Vim(call):E482: Can't create file Xauldir/autoload/foo.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_vim9_aucmd_autoload, line 9"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_vim9_autoload_case_sensitive()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_vim9_autoload_case_sensitive()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_vim9_autoload_case_sensitive(): Vim(call):E482: Can't create file Xcasedir/autoload/CaseSensitive.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_vim9_autoload_case_sensitive, line 9"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_vim9_autoload_disass()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_vim9_autoload_disass()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_vim9_autoload_disass(): Vim(call):E482: Can't create file Xdasdir/autoload/debugit.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_vim9_autoload_disass, line 11"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_vim9_autoload_error()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_vim9_autoload_error()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_vim9_autoload_error(): Vim(call):E482: Can't create file Xruntime/autoload/crash.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_vim9_autoload_error, line 20"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_vim9_autoload_full_name()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_vim9_autoload_full_name()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_vim9_autoload_full_name(): Vim(call):E482: Can't create file Xfulldir/autoload/some.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_vim9_autoload_full_name, line 15"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_vim9_funcref()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_vim9_funcref()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_vim9_funcref_other_script()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_vim9_funcref_other_script()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_vim9_import_and_class_extends()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_vim9_import_and_class_extends()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_vim9_import_and_class_extends_2()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_vim9_import_and_class_extends_2()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_vim9_import_export()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_vim9_import_export()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_vim9_import_export(): Vim(call):E482: Can't create file Ximport_lbr_before_dot.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_vim9_import_export, line 118"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_vim9_import_symlink()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_vim9_import_symlink()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_vim9_import_symlink(): Vim(call):E482: Can't create file Xto/plugin/foo.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_vim9_import_symlink, line 14"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_vim9_reload_import()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_vim9_reload_import()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_vim9_reload_noclear()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_vim9_reload_noclear()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_vim9_reload_noclear_error()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_vim9_reload_noclear_error()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_vim9script_autoload()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_vim9script_autoload()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_vim9script_autoload(): Vim(call):E482: Can't create file Xaldir/autoload/prefixed.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_vim9script_autoload, line 27"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_vim9script_autoload_call()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_vim9script_autoload_call()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_vim9script_autoload_call(): Vim(call):E482: Can't create file Xcalldir/autoload/another.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_vim9script_autoload_call, line 16"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_vim9script_autoload_duplicate()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_vim9script_autoload_duplicate()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_vim9script_autoload_duplicate(): Vim(call):E482: Can't create file Xdupdir/autoload/dupfunc.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_vim9script_autoload_duplicate, line 12"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_vim9script_autoload_fails()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_vim9script_autoload_fails()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_vim9script_noclear_autoload()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_vim9script_noclear_autoload()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_vim9script_noclear_autoload(): Vim(call):E482: Can't create file Xnocdir/autoload/double.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_vim9script_noclear_autoload, line 12"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_vim_reload_noclear_arg_count()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_vim_reload_noclear_arg_count()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 43,
+    "pending_errors": [],
+    "done": 92,
+    "skipped": [
+      "SKIPPED Test_import_fails_without_script(): cannot run Vim in a terminal window",
+      "SKIPPED Test_import_in_diffexpr(): diff program not executable",
+      "SKIPPED Test_import_in_printexpr(): postscript feature missing"
+    ],
+    "errors": [
+      "Found errors in Test_autoload_export_variables():",
+      "Caught exception in Test_autoload_export_variables(): Vim(call):E482: Can't create file Xautoload_vars/autoload/Xauto_vars_f2.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_autoload_export_variables, line 11",
+      "Found errors in Test_autoload_import_dict_func():",
+      "Caught exception in Test_autoload_import_dict_func(): Vim(call):E482: Can't create file Xdir/autoload/Xdictfunc.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_autoload_import_dict_func, line 10",
+      "Found errors in Test_autoload_import_relative_compiled_buffer():",
+      "Caught exception in Test_autoload_import_relative_compiled_buffer(): Vim(call):E482: Can't create file Ximportrelativebuffer.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_autoload_import_relative_compiled_buffer, line 8",
+      "Found errors in Test_autoload_import_relative_from_buffer_in_dir():",
+      "Caught exception in Test_autoload_import_relative_from_buffer_in_dir(): Vim(call):E482: Can't create file Ximportrelative/dir1/dir2/Ximport.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_autoload_import_relative_from_buffer_in_dir, line 9",
+      "Found errors in Test_autoload_import_using_const():",
+      "Caught exception in Test_autoload_import_using_const(): Vim(call):E482: Can't create file Xdir/autoload/exp.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_autoload_import_using_const, line 7",
+      "Found errors in Test_autoload_mapping():",
+      "Caught exception in Test_autoload_mapping(): Vim(call):E482: Can't create file Xmapdir/autoload/toggle.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_autoload_mapping, line 17",
+      "Found errors in Test_autoload_missing_function_name():",
+      "Caught exception in Test_autoload_missing_function_name(): Vim(call):E482: Can't create file Xmisdir/autoload/loadme.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_autoload_missing_function_name, line 9",
+      "Found errors in Test_autoload_name_wrong():",
+      "Caught exception in Test_autoload_name_wrong(): Vim(call):E482: Can't create file Xwrodir/autoload/somescript.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_autoload_name_wrong, line 14",
+      "Found errors in Test_autoload_reload_export_class():",
+      "Caught exception in Test_autoload_reload_export_class(): Vim(call):E482: Can't create file Xreloadcldir/autoload/Xcls.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_autoload_reload_export_class, line 11",
+      "Found errors in Test_autoload_reload_export_var():",
+      "Caught exception in Test_autoload_reload_export_var(): Vim(call):E482: Can't create file Xreloaddir/autoload/Xreload.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_autoload_reload_export_var, line 13",
+      "Found errors in Test_class_from_auloaded_script():",
+      "Caught exception in Test_class_from_auloaded_script(): Vim(call):E482: Can't create file Xdir/autoload/SomeClass/bar/baz.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_class_from_auloaded_script, line 19",
+      "Found errors in Test_cmdline_win():",
+      "Caught exception in Test_cmdline_win(): Vim(call):E482: Can't create file rtp/syntax/Xexport.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_cmdline_win, line 8",
+      "Found errors in Test_defer_imported_func():",
+      "Caught exception in Test_defer_imported_func(): Vim(call):E482: Can't create file Xdeferdir/import/probe/lib.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_defer_imported_func, line 9",
+      "Found errors in Test_enum_from_auloaded_script():",
+      "Caught exception in Test_enum_from_auloaded_script(): Vim(call):E482: Can't create file Xdir/autoload/color.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_enum_from_auloaded_script, line 16",
+      "Found errors in Test_export_shadows_global_function():",
+      "Caught exception in Test_export_shadows_global_function(): Vim(call):E482: Can't create file Xglobdir/autoload/shadow.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_export_shadows_global_function, line 11",
+      "Found errors in Test_export_value_sources_autoload_script():",
+      "Caught exception in Test_export_value_sources_autoload_script(): Vim(call):E482: Can't create file Xexportvalue_const1.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_export_value_sources_autoload_script, line 9",
+      "Found errors in Test_import_autloaded_script():",
+      "Caught exception in Test_import_autloaded_script(): Vim(call):E482: Can't create file Ximporttwice/autoload/hello.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_import_autloaded_script, line 14",
+      "Found errors in Test_import_autoload_not_exported():",
+      "Caught exception in Test_import_autoload_not_exported(): Vim(call):E482: Can't create file Xnimdir/autoload/notExport1.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_import_autoload_not_exported, line 13",
+      "Found errors in Test_import_autoload_override():",
+      "Caught exception in Test_import_autoload_override(): Vim(call):E482: Can't create file Xoverdir/autoload/override.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_import_autoload_override, line 15",
+      "Found errors in Test_import_autoload_postponed():",
+      "Caught exception in Test_import_autoload_postponed(): Vim(call):E482: Can't create file Xpostdir/autoload/postponed.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_import_autoload_postponed, line 14",
+      "Found errors in Test_import_from_vimrc():",
+      "Caught exception in Test_import_from_vimrc(): Vim(call):E482: Can't create file Ximport/pack/foobar/start/foo/autoload/foo.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_import_from_vimrc, line 8",
+      "Found errors in Test_import_in_filetype():",
+      "Caught exception in Test_import_in_filetype(): Vim(call):E121: Undefined variable: g:did_load_mytpe @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_import_in_filetype, line 23",
+      "Found errors in Test_import_in_includeexpr():",
+      "Caught exception in Test_import_in_includeexpr(): Vim(normal):E447: Can't find file \"Xthisfile\" in path @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_import_in_includeexpr, line 20",
+      "Found errors in Test_import_in_spellsuggest_expr():",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_import_in_spellsuggest_expr[2]..Run_Test_import_in_spellsuggest_expr line 17: Expected ['Fox', 'Fop'] but got ['Foxo', 'Fopo']",
+      "Found errors in Test_imported_class_as_def_func_rettype():",
+      "Caught exception in Test_imported_class_as_def_func_rettype(): Vim(call):E482: Can't create file Ximportclassrettype1.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_imported_class_as_def_func_rettype, line 8",
+      "Found errors in Test_set_opfunc_to_autoload_func_directly():",
+      "Caught exception in Test_set_opfunc_to_autoload_func_directly(): Vim(call):E482: Can't create file Xdirdir/autoload/opfunc.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_set_opfunc_to_autoload_func_directly, line 11",
+      "Found errors in Test_use_autoload_import_in_fold_expression():",
+      "Caught exception in Test_use_autoload_import_in_fold_expression(): Vim(call):E482: Can't create file Xfolddir/autoload/fold.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_use_autoload_import_in_fold_expression, line 15",
+      "Found errors in Test_use_autoload_import_in_insert_completion():",
+      "Caught exception in Test_use_autoload_import_in_insert_completion(): Vim(call):E482: Can't create file Xinsdir/autoload/completion.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_use_autoload_import_in_insert_completion, line 20",
+      "Found errors in Test_use_autoload_import_in_mapping():",
+      "Caught exception in Test_use_autoload_import_in_mapping(): Vim(call):E482: Can't create file Ximpdir/autoload/XautoloadExport.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_use_autoload_import_in_mapping, line 8",
+      "Found errors in Test_use_autoload_import_partial_in_opfunc():",
+      "Caught exception in Test_use_autoload_import_partial_in_opfunc(): Vim(call):E482: Can't create file Xpartdir/autoload/opfunc.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_use_autoload_import_partial_in_opfunc, line 11",
+      "Found errors in Test_use_imported_class_as_type():",
+      "Caught exception in Test_use_imported_class_as_type(): Vim(call):E482: Can't create file Xdir/autoload/b.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_use_imported_class_as_type, line 13",
+      "Found errors in Test_use_relative_autoload_import_in_mapping():",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_use_relative_autoload_import_in_mapping line 16: Pattern '\\\\d\\\\+ A: .*XrelautoloadExport.vim' does not match '135: E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/XrelautoloadExport.vim'",
+      "command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_use_relative_autoload_import_in_mapping line 19: Expected True but got false",
+      "Found errors in Test_vim9_aucmd_autoload():",
+      "Caught exception in Test_vim9_aucmd_autoload(): Vim(call):E482: Can't create file Xauldir/autoload/foo.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_vim9_aucmd_autoload, line 9",
+      "Found errors in Test_vim9_autoload_case_sensitive():",
+      "Caught exception in Test_vim9_autoload_case_sensitive(): Vim(call):E482: Can't create file Xcasedir/autoload/CaseSensitive.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_vim9_autoload_case_sensitive, line 9",
+      "Found errors in Test_vim9_autoload_disass():",
+      "Caught exception in Test_vim9_autoload_disass(): Vim(call):E482: Can't create file Xdasdir/autoload/debugit.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_vim9_autoload_disass, line 11",
+      "Found errors in Test_vim9_autoload_error():",
+      "Caught exception in Test_vim9_autoload_error(): Vim(call):E482: Can't create file Xruntime/autoload/crash.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_vim9_autoload_error, line 20",
+      "Found errors in Test_vim9_autoload_full_name():",
+      "Caught exception in Test_vim9_autoload_full_name(): Vim(call):E482: Can't create file Xfulldir/autoload/some.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_vim9_autoload_full_name, line 15",
+      "Found errors in Test_vim9_import_export():",
+      "Caught exception in Test_vim9_import_export(): Vim(call):E482: Can't create file Ximport_lbr_before_dot.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_vim9_import_export, line 118",
+      "Found errors in Test_vim9_import_symlink():",
+      "Caught exception in Test_vim9_import_symlink(): Vim(call):E482: Can't create file Xto/plugin/foo.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_vim9_import_symlink, line 14",
+      "Found errors in Test_vim9script_autoload():",
+      "Caught exception in Test_vim9script_autoload(): Vim(call):E482: Can't create file Xaldir/autoload/prefixed.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_vim9script_autoload, line 27",
+      "Found errors in Test_vim9script_autoload_call():",
+      "Caught exception in Test_vim9script_autoload_call(): Vim(call):E482: Can't create file Xcalldir/autoload/another.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_vim9script_autoload_call, line 16",
+      "Found errors in Test_vim9script_autoload_duplicate():",
+      "Caught exception in Test_vim9script_autoload_duplicate(): Vim(call):E482: Can't create file Xdupdir/autoload/dupfunc.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_vim9script_autoload_duplicate, line 12",
+      "Found errors in Test_vim9script_noclear_autoload():",
+      "Caught exception in Test_vim9script_noclear_autoload(): Vim(call):E482: Can't create file Xnocdir/autoload/double.vim @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir2/runtest.vim[646]..function RunTheTest[64]..Test_vim9script_noclear_autoload, line 12"
+    ],
+    "event": "finish"
+  }
+]

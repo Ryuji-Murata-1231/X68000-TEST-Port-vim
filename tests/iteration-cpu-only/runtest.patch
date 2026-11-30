@@ -1,0 +1,46 @@
+--- upstream/runtest.vim
++++ x68k/runtest.vim
+@@ -101,7 +101,9 @@
+ endif
+ 
+ " Always use forward slashes.
+-set shellslash
++if exists('+shellslash')
++  set shellslash
++endif
+ 
+ " Common with all tests on all systems.
+ source util/setup.vim
+@@ -250,6 +252,7 @@
+ let g:timeout_start = 0
+ 
+ func RunTheTest(test)
++  call writefile([json_encode({'event': 'begin', 'test': a:test})], g:x68_events, 'a')
+   let prefix = ''
+   if has('reltime')
+     let prefix = strftime('%M:%S', localtime() - s:test_start_time) .. ' '
+@@ -435,6 +438,7 @@
+       endfor
+     endif
+   endif
++  call writefile([json_encode({'event': 'end', 'test': a:test, 'errors': copy(v:errors), 'skipped': skipped, 'reason': skipped ? get(s:skipped, -1, '') : ''})], g:x68_events, 'a')
+ endfunc
+ 
+ function Delete_Xtest_Files()
+@@ -482,6 +486,7 @@
+ 
+ " This function can be called by a test if it wants to abort testing.
+ func FinishTesting()
++  call writefile([json_encode({'event': 'finish', 'done': s:done, 'fail': s:fail, 'errors': copy(s:errors), 'pending_errors': copy(v:errors), 'skipped': copy(s:skipped)})], g:x68_events, 'a')
+   call AfterTheTest('')
+   call Delete_Xtest_Files()
+ 
+@@ -586,6 +591,8 @@
+ redir END
+ let s:tests = split(substitute(@q, '\(function\|def\) \(\k*()\)', '\2', 'g'))
+ 
++call writefile([json_encode({'event': 'discovered', 'tests': s:tests, 'source_errors': copy(s:errors), 'source_skipped': copy(s:skipped)})], g:x68_events, 'a')
++
+ " If there is an extra argument filter the function names against it.
+ if argc() > 1
+   let s:tests = filter(s:tests, 'v:val =~ argv(1)')

@@ -1,0 +1,204 @@
+[0m[H[2J[>5l[31;1H"test_json.vim" [unix] 402L, 15986BExecuting Test_js_decode()
+
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_js_decode:[0m
+line    9:
+[7mE491: JSON decode error at '"\ud83c\u00a0"'[0m
+[7mE474: Invalid argument[0m
+line   62:
+[7mE491: JSON decode error at '"'[0m
+[7mE474: Invalid argument[0m
+line   63:
+[7mE491: JSON decode error at 'blah'[0m
+[7mE474: Invalid argument[0m
+line   64:
+[7mE488: Trailing characters: blah[0m
+[7mE474: Invalid argument[0m
+line   65:
+[7mE491: JSON decode error at '<foobar>'[0m
+[7mE474: Invalid argument[0m
+line   67:
+[7mE491: JSON decode error at '{'[0m
+[7mE474: Invalid argument[0m
+line   68:
+[7mE491: JSON decode error at '{foobar}'[0m
+[7mE474: Invalid argument[0m
+line   69:
+[7mE491: JSON decode error at ','[0m
+[7mE474: Invalid argument[0m
+line   70:
+[7mE491: JSON decode error at '{"n":'[0m
+[7mE474: Invalid argument[0m
+line   71:
+[7mE491: JSON decode error at '{"n":1'[0m
+[7mE474: Invalid argument[0m
+line   72:
+[7mE491: JSON decode error at '{"n":1,'[0m
+[7mE474: Invalid argument[0m
+line   73:
+[7mE491: JSON decode error at ',1}'[0m
+[7mE474: Invalid argument[0m
+line   74:
+[7mE491: JSON decode error at '{-}'[0m
+[7mE474: Invalid argument[0m
+line   76:
+[7mE491: JSON decode error at 'foobar]'[0m
+[7mE474: Invalid argument[0m
+line   77:
+[7mE491: JSON decode error at '['[0m
+[7mE474: Invalid argument[0m
+line   78:
+[7mE491: JSON decode error at '[1'[0m
+[7mE474: Invalid argument[0m
+line   79:
+[7mE491: JSON decode error at '[1,'[0m
+[7mE474: Invalid argument[0m
+line   80:
+[7mE491: JSON decode error at '2]'[0m
+[7mE474: Invalid argumentExecuting Test_js_encode()
+[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_js_encode:[0m
+line   28:
+[7mE1161: Cannot json encode a func[0m
+line   29:
+[7mE1161: Cannot json encode a func[0m
+Executing Test_json_decode()
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_json_decode:[0m
+line    9:
+[7mE491: JSON decode error at '"\ud83c\u00a0"'[0m
+line   35:
+[7mE491: JSON decode error at 'True'[0m
+line   36:
+[7mE491: JSON decode error at 'FALSE'[0m
+line   37:
+[7mE491: JSON decode error at 'Null'[0m
+line   38:
+[7mE491: JSON decode error at 'NULL'[0m
+line   39:
+[7mE491: JSON decode error at 'nan'[0m
+line   40:
+[7mE491: JSON decode error at 'NAN'[0m
+line   41:
+[7mE491: JSON decode error at 'infinity'[0m
+line   42:
+[7mE491: JSON decode error at 'INFINITY'[0m
+line   43:
+[7mE491: JSON decode error at '-infinity'[0m
+line   44:
+[7mE491: JSON decode error at '-INFINITY'[0m
+line   58:
+[7mE938: Duplicate key in JSON: ""[0m
+line   61:
+[7mE491: JSON decode error at '"\uD800"'[0m
+line   62:
+[7mE491: JSON decode error at '"\uDC00"'[0m
+line   63:
+[7mE491: JSON decode error at '"\uD800\uD800"'[0m
+line   64:
+[7mE491: JSON decode error at '"\uDC00\uDC00"'[0m
+line   67:
+[7mE491: JSON decode error at ''n':'1',}'[0m
+[7mE491: JSON decode error at ''n':'1',}'[0m
+line   68:
+[7mE491: JSON decode error at ''n''[0m
+[7mE491: JSON decode error at ''n''[0m
+line   70:
+[7mE491: JSON decode error at '"'[0m
+line   71:
+[7mE491: JSON decode error at 'blah'[0m
+line   72:
+[7mE488: Trailing characters: blah[0m
+line   73:
+[7mE491: JSON decode error at '<foobar>'[0m
+line   74:
+[7mE938: Duplicate key in JSON: "a"[0m
+line   76:
+[7mE491: JSON decode error at '{'[0m
+line   77:
+[7mE491: JSON decode error at 'foobar}'[0m
+line   78:
+[7mE491: JSON decode error at ','[0m
+line   79:
+[7mE491: JSON decode error at '{"n":'[0m
+line   80:
+[7mE491: JSON decode error at '{"n":1'[0m
+line   81:
+[7mE491: JSON decode error at '{"n":1,'[0m
+line   82:
+[7mE491: JSON decode error at ',1}'[0m
+line   83:
+[7mE491: JSON decode error at '-}'[0m
+line   84:
+[7mE806: Using a Float as a String[0m
+line   86:
+[7mE491: JSON decode error at 'foobar]'[0m
+line   87:
+[7mE491: JSON decode error at '['[0m
+line   88:
+[7mE491: JSON decode error at '[1'[0m
+line   89:
+[7mE491: JSON decode error at '[1,'[0m
+line   90:
+[7mE491: JSON decode error at '2]'[0m
+line   92:
+[7mE491: JSON decode error at ',2]'[0m
+[7mE491: JSON decode error at ',2]'[0m
+line   94:
+[7mE491: JSON decode error at '{}:42}'[0m
+line   95:
+[7mE491: JSON decode error at '[]:42}'[0m
+line   96:
+[7mE491: JSON decode error at '{'[0m
+line   98:
+[7mE491: JSON decode error at '-'[0m
+line   99:
+[7mE491: JSON decode error at '-1x'[0m
+line  100:
+[7mE491: JSON decode error at 'infinit'[0m
+line  102:
+[7mE491: JSON decode error at '"\u111Z"'[0m
+line  106:
+[7mE491: JSON decode error at '{"":{"":{'Executing Test_json_decode_depth()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_json_decode_depth:[0m
+line    5:
+[7mE132: Function call depth is higher than 'maxfuncdepth'[0m
+[7mE491: JSON decode error at '[[[[[[[[[[1]]]]]]]]]]]]]]]]]]]]'[0m
+line    8:
+[7mE132: Function call depth is higher than 'maxfuncdepth'[0m
+[7mE491: JSON decode error at '{"a":{"a":{"a":{"a":{"a":{"a":{"a":{"a":{"a":{"a":1}}}}}}}}}}}}}}}}[0m
+[30;96H[7m}[31;1H}}}'Executing Test_json_encode()
+[0m[31;1H[K[31;1H
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_json_encode:[0m
+line   37:
+[7mE1161: Cannot json encode a func[0m
+line   38:
+[7mE1161: Cannot json encode a func[0m
+Executing Test_json_encode_control_text()
+Executing Test_json_encode_depth()
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[646]..function RunTheTest[64]..Test_json_encode_depth:[0m
+line   11:
+[7mE132: Function call depth is higher than 'maxfuncdepth'[0m
+line   12:
+[7mE132: Function call depth is higher than 'maxfuncdepth'Executing Test_json_encode_long()
+[0m
+[7mError detected while processing command line..script E:/X68_DEV/projects/vim/tests/upstream/wor[0m
+[30;96H[7mk[31;1H/src/testdir3/runtest.vim[699]..function FinishTesting[3]..Delete_Xtest_Files:[0m
+line   12:
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/v968451/0"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/v968451/1"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/v968451/2"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/v968451/3"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/v968451/4"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/v968451/5"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/v968451/6"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/v968451/7"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/v968451/8"[0m
+[7mE282: Cannot read from "E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir3/v968451/9"[0m[31;69H[K[31;1H"test.log" [New][31;17H[K[31;12H[K[31;12H[New] 7L, 465B written
+Executed 8 tests
+2 FAILED:"messages" [New][31;12H[K[31;12H[New] 17L, 752B written[>5h[0m

@@ -1,0 +1,452 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_read_cmd()",
+      "Test_append_cmd()",
+      "Test_buffers_lastused()",
+      "Test_language_cmd()",
+      "Test_append_cmd_skipped()",
+      "Test_filetype_cmd()",
+      "Test_winsize_cmd()",
+      "Test_using_zero_in_range()",
+      "Test_mode_cmd()",
+      "Test_file_cmd()",
+      "Test_print_cmd()",
+      "Test_redir_cmd_readonly()",
+      "Test_sandbox()",
+      "Test_verbose_cmd()",
+      "Test_run_excmd_with_text_locked()",
+      "Test_drop_modified_file()",
+      "Test_confirm_write_ro()",
+      "Test_insert_cmd()",
+      "Test_confirm_q_wq()",
+      "Test_insert_cmd_empty_buf()",
+      "Test_command_not_implemented_E319()",
+      "Test_append_cmd_empty_buf()",
+      "Test_range_error()",
+      "Test_confirm_cmd_cancel()",
+      "Test_change_cmd()",
+      "Test_write_after_rename()",
+      "Test_ex_address_range_overflow()",
+      "Test_redir_cmd()",
+      "Test_drop_cmd()",
+      "Test_confirm_cmd()",
+      "Test_copy()",
+      "Test_address_line_overflow()",
+      "Test_not_break_expression_register()",
+      "Test_confirm_write_partial_file()",
+      "Test_sleep_cmd()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_address_line_overflow()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_address_line_overflow(): only works with 64 bit long ints",
+    "test": "Test_address_line_overflow()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_append_cmd()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_append_cmd()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_append_cmd_empty_buf()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_append_cmd_empty_buf(): cannot run Vim in a terminal window",
+    "test": "Test_append_cmd_empty_buf()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_append_cmd_skipped()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_append_cmd_skipped()",
+    "skipped": false,
+    "errors": [
+      "Caught exception in Test_append_cmd_skipped(): Vim(call):E482: Can't create file Xappend_skipped_vim9 @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_append_cmd_skipped, line 42"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_buffers_lastused()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_buffers_lastused()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_change_cmd()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_change_cmd()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_command_not_implemented_E319()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_command_not_implemented_E319()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_confirm_cmd()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_confirm_cmd(): cannot run Vim in a terminal window",
+    "test": "Test_confirm_cmd()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_confirm_cmd_cancel()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_confirm_cmd_cancel(): cannot run Vim in a terminal window",
+    "test": "Test_confirm_cmd_cancel()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_confirm_q_wq()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_confirm_q_wq(): cannot run Vim in a terminal window",
+    "test": "Test_confirm_q_wq()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_confirm_write_partial_file()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_confirm_write_partial_file(): cannot run Vim in a terminal window",
+    "test": "Test_confirm_write_partial_file()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_confirm_write_ro()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_confirm_write_ro(): cannot run Vim in a terminal window",
+    "test": "Test_confirm_write_ro()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_copy()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_copy()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_drop_cmd()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_drop_cmd()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_drop_modified_file()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_drop_modified_file(): cannot make screendumps",
+    "test": "Test_drop_modified_file()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_ex_address_range_overflow()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_ex_address_range_overflow()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_file_cmd()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_file_cmd()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_filetype_cmd()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_filetype_cmd()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_insert_cmd()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_insert_cmd()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_insert_cmd_empty_buf()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_insert_cmd_empty_buf(): cannot run Vim in a terminal window",
+    "test": "Test_insert_cmd_empty_buf()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_language_cmd()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_language_cmd()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_mode_cmd()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_mode_cmd()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_not_break_expression_register()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_not_break_expression_register()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_print_cmd()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_print_cmd()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_range_error()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_range_error()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_read_cmd()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_read_cmd()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_redir_cmd()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_redir_cmd()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_redir_cmd_readonly()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_redir_cmd_readonly()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_run_excmd_with_text_locked()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_run_excmd_with_text_locked()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_sandbox()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_sandbox()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_sleep_cmd()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_sleep_cmd()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_using_zero_in_range()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_using_zero_in_range()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_verbose_cmd()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_verbose_cmd()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_winsize_cmd()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_winsize_cmd()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_write_after_rename()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_write_after_rename()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 1,
+    "pending_errors": [],
+    "done": 35,
+    "skipped": [
+      "SKIPPED Test_address_line_overflow(): only works with 64 bit long ints",
+      "SKIPPED Test_append_cmd_empty_buf(): cannot run Vim in a terminal window",
+      "SKIPPED Test_confirm_cmd(): cannot run Vim in a terminal window",
+      "SKIPPED Test_confirm_cmd_cancel(): cannot run Vim in a terminal window",
+      "SKIPPED Test_confirm_q_wq(): cannot run Vim in a terminal window",
+      "SKIPPED Test_confirm_write_partial_file(): cannot run Vim in a terminal window",
+      "SKIPPED Test_confirm_write_ro(): cannot run Vim in a terminal window",
+      "SKIPPED Test_drop_modified_file(): cannot make screendumps",
+      "SKIPPED Test_insert_cmd_empty_buf(): cannot run Vim in a terminal window"
+    ],
+    "errors": [
+      "Found errors in Test_append_cmd_skipped():",
+      "Caught exception in Test_append_cmd_skipped(): Vim(call):E482: Can't create file Xappend_skipped_vim9 @ command line..script E:/X68_DEV/projects/vim/t/src1/testdir/runtest.vim[646]..function RunTheTest[64]..Test_append_cmd_skipped, line 42"
+    ],
+    "event": "finish"
+  }
+]

@@ -1,0 +1,31 @@
+[0m[H[2J[>5l[31;1H"test_plugin_vimball.vim" [unix] 126L, 3484B09:04 Executing Test_vimball_VimballRecord_filenames()
+"XVimball/Xtest.txt" [unix] 2L, 18B"Xtest.vmb" [31;13H[K[31;13H[New][unix] 7L, 104B written
+Vimball<Xtest.vmb> created"Xtest.vmb" [31;13H[K[31;13H[unix] 7L, 104B[0m[H[2J[1;1H" Vimball Archiver by Charles E. Campbell
+UseVimball
+finish
+[34m[47m+--  4 lines: XVimball/Xtest.txt ---------------------------------------------------------------[0m[5;1H[1m[34m~                                                                                               [6;1H~                                                                                               [7;1H~                                                                                               [8;1H~                                                                                               [9;1H~                                                                                               [10;1H~                                                                                               [11;1H~                                                                                               [12;1H~                                                                                               [13;1H~                                                                                               [14;1H~                                                                                               [0m[15;1H[1m[7mXtest.vmb                                                                                       [0m[17;1H[1m[34m~                                                                                               [18;1H~                                                                                               [19;1H~                                                                                               [20;1H~                                                                                               [21;1H~                                                                                               [22;1H~                                                                                               [23;1H~                                                                                               [24;1H~                                                                                               [25;1H~                                                                                               [26;1H~                                                                                               [27;1H~                                                                                               [28;1H~                                                                                               [29;1H~                                                                                               [0m[30;1H[7m[No Name]                                                                                       [>5h[1;1H[0m[>5l[31;1H***vimball*** Source this file to extract it! (:so %)
+[35mVimball Archive[0m
+(Vimball) Forbidding .VimballRecord filename, aborting...09:05 Executing Test_vimball_basic()
+"XVimball/Xtest.txt"[31;22H[K[31;22H[unix] 2L, 18B"Xtest.vmb" [31;13H[K[31;13H[New][unix] 7L, 104B written
+Vimball<Xtest.vmb> created"Xtest.vmb" [31;13H[K[31;13H[unix] 7L, 104B
+[35mVimball Archive[0m
+extracted <XVimball/Xtest.txt>: 2 lines
+wrote W:/src0/testdir/XVimball/Xtest.txt
+09:05 Executing Test_vimball_evil_filenames()
+"XVimball/Xtest.txt" [unix] 2L, 18B"Xtest.vmb" [31;13H[K[31;13H[New][unix] 7L, 104B written
+Vimball<Xtest.vmb> created"Xtest.vmb" [31;13H[K[31;13H[unix] 7L, 104B
+[35mVimball Archive[0m
+(Vimball) Forbidding strange filename: 'pwn')/Xtest.txt', aborting...09:06 Executing Test_vimball_path_traversal()
+[31;69H[K[31;1H"XVimball/Xtest.txt"[31;22H[K[31;22H[unix] 2L, 18B"Xtest.vmb" [31;13H[K[31;13H[New][unix] 7L, 104B written
+Vimball<Xtest.vmb> created"Xtest.vmb" [31;13H[K[31;13H[unix] 7L, 104B
+[35mVimball Archive[0m
+(Vimball) Path Traversal Attack detected, aborting...09:06 Executing Test_vimball_path_traversal_drive_letter()
+"XVimball/Xtest.txt" [31;22H[K[31;22H[unix] 2L, 18B"Xtest.vmb" [31;13H[K[31;13H[New][unix] 7L, 104B written
+Vimball<Xtest.vmb> created"Xtest.vmb" [31;13H[K[31;13H[unix] 7L, 104B
+[35mVimball Archive[0m
+(Vimball) Path Traversal Attack detected, aborting..."test_plugin_vimball.res" [New][31;33H[K[31;27H[K[31;1H
+[1m[37m[41mError detected while processing command line..script W:/src0/testdir/runtest.vim[699]..function[0m
+[30;96H[1m[37m[41m [31;1HFinishTesting:[0m
+[33mline   11:[0m
+[1m[37m[41m"test_plugin_vimball.res" E212: Can't open file for writing[0m
+[34m^[[0m[1mExecuted 5 tests[31;47Hin   3.040000 seconds[34m^[[0m[0m"messages" [New][31;17H[K[31;12H[K[31;12H[New] 9L, 470B written[>5h[0m

@@ -1,0 +1,211 @@
+[
+  {
+    "source_skipped": [],
+    "source_errors": [],
+    "tests": [
+      "Test_shell_filter_buffer_with_nul_bytes()",
+      "Test_shellescape()",
+      "Test_shell()",
+      "Test_shellxquote()",
+      "Test_shell_repeat()",
+      "Test_shellquote()",
+      "Test_shellslash()",
+      "Test_shell_options()",
+      "Test_shell_no_prevcmd()",
+      "Test_silent_shell_output_kept()",
+      "Test_set_shell()"
+    ],
+    "event": "discovered"
+  },
+  {
+    "test": "Test_set_shell()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_set_shell()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_shell()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_shell(): only works on Unix",
+    "test": "Test_shell()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_shell_filter_buffer_with_nul_bytes()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_shell_filter_buffer_with_nul_bytes(): only works on Unix",
+    "test": "Test_shell_filter_buffer_with_nul_bytes()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_shell_no_prevcmd()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_shell_no_prevcmd()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_shell_options()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_shell_options()",
+    "skipped": false,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_shell_repeat()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_shell_repeat(): only works on Unix",
+    "test": "Test_shell_repeat()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_shellescape()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_shellescape()",
+    "skipped": false,
+    "errors": [
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 3: Expected '''text''' but got '\"text\"'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 4: Expected '''te\"xt''' but got '\"te\"\"xt\"'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 5: Expected '''te''\\\\''''xt''' but got '\"te''xt\"'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 7: Expected '''te%xt''' but got '\"te%xt\"'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 8: Expected '''te\\\\%xt''' but got '\"te\\\\%xt\"'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 9: Expected '''te#xt''' but got '\"te#xt\"'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 10: Expected '''te\\\\#xt''' but got '\"te\\\\#xt\"'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 11: Expected '''te!xt''' but got '\"te!xt\"'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 12: Expected '''te\\\\!xt''' but got '\"te\\\\!xt\"'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 13: Expected '''te<cword>xt''' but got '\"te<cword>xt\"'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 14: Expected '''te\\\\<cword>xt''' but got '\"te\\\\<cword>xt\"'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 15: Expected '''te<cword>%xt''' but got '\"te<cword>%xt\"'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 16: Expected '''te\\\\<cword>\\\\%xt''' but got '\"te\\\\<cword>\\\\%xt\"'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 18: Expected '''te\\nxt''' but got '\"te\\nxt\"'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 19: Expected '''te\\\\\\nxt''' but got '\"te\\\\\\nxt\"'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 21: Expected '''te\\\\!xt''' but got '\"te\\\\!xt\"'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 22: Expected '''te\\\\\\\\!xt''' but got '\"te\\\\\\\\!xt\"'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 23: Expected '''te\\\\\\nxt''' but got '\"te\\\\\\nxt\"'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 24: Expected '''te\\\\\\\\\\nxt''' but got '\"te\\\\\\\\\\nxt\"'"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_shellquote()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_shellquote(): only works on Unix",
+    "test": "Test_shellquote()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_shellslash()",
+    "event": "begin"
+  },
+  {
+    "reason": "",
+    "test": "Test_shellslash()",
+    "skipped": false,
+    "errors": [
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellslash line 18: cmd /c ssl: Pattern '^.\\\\+/[^/]\\\\+$' does not match 'L:\\\\src1\\\\testdir\\\\v152697\\\\1'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellslash line 18: powershell -Command ssl: Pattern '^.\\\\+/[^/]\\\\+$' does not match 'L:\\\\src1\\\\testdir\\\\v152697\\\\3'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellslash line 18: pwsh -Command ssl: Pattern '^.\\\\+/[^/]\\\\+$' does not match 'L:\\\\src1\\\\testdir\\\\v152697\\\\5'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellslash line 18: pwsh -c ssl: Pattern '^.\\\\+/[^/]\\\\+$' does not match 'L:\\\\src1\\\\testdir\\\\v152697\\\\7'",
+      "command line..script L:\\src1\\testdir\\runtest.vim[666]..function RunTheTest[65]..Test_shellslash line 15: sh -c nossl: Pattern '^.\\\\+/[^/]\\\\+$' does not match 'L:\\\\src1\\\\testdir\\\\v152697\\\\8'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellslash line 18: sh -c ssl: Pattern '^.\\\\+/[^/]\\\\+$' does not match 'L:\\\\src1\\\\testdir\\\\v152697\\\\9'"
+    ],
+    "event": "end"
+  },
+  {
+    "test": "Test_shellxquote()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_shellxquote(): only works on Unix",
+    "test": "Test_shellxquote()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "test": "Test_silent_shell_output_kept()",
+    "event": "begin"
+  },
+  {
+    "reason": "SKIPPED Test_silent_shell_output_kept(): cannot make screendumps",
+    "test": "Test_silent_shell_output_kept()",
+    "skipped": true,
+    "errors": [],
+    "event": "end"
+  },
+  {
+    "fail": 2,
+    "pending_errors": [],
+    "done": 11,
+    "skipped": [
+      "SKIPPED Test_shell(): only works on Unix",
+      "SKIPPED Test_shell_filter_buffer_with_nul_bytes(): only works on Unix",
+      "SKIPPED Test_shell_repeat(): only works on Unix",
+      "SKIPPED Test_shellquote(): only works on Unix",
+      "SKIPPED Test_shellxquote(): only works on Unix",
+      "SKIPPED Test_silent_shell_output_kept(): cannot make screendumps"
+    ],
+    "errors": [
+      "Found errors in Test_shellescape():",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 3: Expected '''text''' but got '\"text\"'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 4: Expected '''te\"xt''' but got '\"te\"\"xt\"'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 5: Expected '''te''\\\\''''xt''' but got '\"te''xt\"'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 7: Expected '''te%xt''' but got '\"te%xt\"'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 8: Expected '''te\\\\%xt''' but got '\"te\\\\%xt\"'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 9: Expected '''te#xt''' but got '\"te#xt\"'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 10: Expected '''te\\\\#xt''' but got '\"te\\\\#xt\"'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 11: Expected '''te!xt''' but got '\"te!xt\"'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 12: Expected '''te\\\\!xt''' but got '\"te\\\\!xt\"'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 13: Expected '''te<cword>xt''' but got '\"te<cword>xt\"'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 14: Expected '''te\\\\<cword>xt''' but got '\"te\\\\<cword>xt\"'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 15: Expected '''te<cword>%xt''' but got '\"te<cword>%xt\"'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 16: Expected '''te\\\\<cword>\\\\%xt''' but got '\"te\\\\<cword>\\\\%xt\"'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 18: Expected '''te\\nxt''' but got '\"te\\nxt\"'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 19: Expected '''te\\\\\\nxt''' but got '\"te\\\\\\nxt\"'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 21: Expected '''te\\\\!xt''' but got '\"te\\\\!xt\"'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 22: Expected '''te\\\\\\\\!xt''' but got '\"te\\\\\\\\!xt\"'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 23: Expected '''te\\\\\\nxt''' but got '\"te\\\\\\nxt\"'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellescape line 24: Expected '''te\\\\\\\\\\nxt''' but got '\"te\\\\\\\\\\nxt\"'",
+      "Found errors in Test_shellslash():",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellslash line 18: cmd /c ssl: Pattern '^.\\\\+/[^/]\\\\+$' does not match 'L:\\\\src1\\\\testdir\\\\v152697\\\\1'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellslash line 18: powershell -Command ssl: Pattern '^.\\\\+/[^/]\\\\+$' does not match 'L:\\\\src1\\\\testdir\\\\v152697\\\\3'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellslash line 18: pwsh -Command ssl: Pattern '^.\\\\+/[^/]\\\\+$' does not match 'L:\\\\src1\\\\testdir\\\\v152697\\\\5'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellslash line 18: pwsh -c ssl: Pattern '^.\\\\+/[^/]\\\\+$' does not match 'L:\\\\src1\\\\testdir\\\\v152697\\\\7'",
+      "command line..script L:\\src1\\testdir\\runtest.vim[666]..function RunTheTest[65]..Test_shellslash line 15: sh -c nossl: Pattern '^.\\\\+/[^/]\\\\+$' does not match 'L:\\\\src1\\\\testdir\\\\v152697\\\\8'",
+      "command line..script L:/src1/testdir/runtest.vim[666]..function RunTheTest[65]..Test_shellslash line 18: sh -c ssl: Pattern '^.\\\\+/[^/]\\\\+$' does not match 'L:\\\\src1\\\\testdir\\\\v152697\\\\9'"
+    ],
+    "event": "finish"
+  }
+]

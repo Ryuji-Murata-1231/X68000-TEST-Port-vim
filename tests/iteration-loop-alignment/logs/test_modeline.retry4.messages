@@ -1,0 +1,31 @@
+
+
+From test_modeline.vim:
+Test_modeline_colon() matches $TEST_SKIP_PAT
+Test_modeline_complete_uses_sandbox() matches $TEST_SKIP_PAT
+Test_modeline_default() matches $TEST_SKIP_PAT
+Test_modeline_diff_buffer() matches $TEST_SKIP_PAT
+Test_modeline_disable() matches $TEST_SKIP_PAT
+Test_modeline_fails_always() matches $TEST_SKIP_PAT
+Test_modeline_fails_modelineexpr() matches $TEST_SKIP_PAT
+Test_modeline_filetype() matches $TEST_SKIP_PAT
+Test_modeline_filetype_fails() matches $TEST_SKIP_PAT
+Test_modeline_invalid() matches $TEST_SKIP_PAT
+Test_modeline_keymap() matches $TEST_SKIP_PAT
+Test_modeline_keymap_fails() matches $TEST_SKIP_PAT
+Test_modeline_nomodeline_skips_trailing_modelines() matches $TEST_SKIP_PAT
+Test_modeline_nomodeline_with_modelinestrict() matches $TEST_SKIP_PAT
+Test_modeline_nowrap_lcs_extends() matches $TEST_SKIP_PAT
+Test_modeline_setoption_verbose() matches $TEST_SKIP_PAT
+Test_modeline_strict_allowed() matches $TEST_SKIP_PAT
+Test_modeline_strict_blocked() matches $TEST_SKIP_PAT
+Test_modeline_strict_cannot_be_set_from_modeline() matches $TEST_SKIP_PAT
+Test_modeline_strict_off() matches $TEST_SKIP_PAT
+Test_modeline_syntax() matches $TEST_SKIP_PAT
+Executed Test_modeline_syntax_fails()              in   0.060000 seconds
+Executed Test_modeline_version()                   in   0.470000 seconds
+Filtered 21 tests with $TEST_FILTER and $TEST_SKIP_PAT
+Executed 2 tests                         in   1.630000 seconds
+1 FAILED:
+Found errors in Test_modeline_syntax_fails():
+Caught exception in Test_modeline_syntax_fails(): Vim(call):E482: Can't create file Xmodeline_fails_syntax @ command line..script E:/X68_DEV/projects/vim/t/src3/testdir/runtest.vim[646]..function RunTheTest[64]..Test_modeline_syntax_fails[1]..<SNR>8_modeline_fails, line 7

@@ -1,0 +1,42 @@
+
+
+From test_spellfile.vim:
+Executed Test_NOBREAK()                            in   0.940000 seconds
+Executed Test_aff_file_format_error()              in   0.660000 seconds
+Executed Test_init_spellfile()                     in   0.120000 seconds
+Executed Test_mkspell()                            in   0.100000 seconds
+Executed Test_mkspell_empty_dic()                  in   0.070000 seconds
+Executed Test_mkspell_no_affixlist_overflow()      in   0.060000 seconds
+Executed Test_mkspell_no_buffer_overflow()         in   0.090000 seconds
+Executed Test_mkspell_no_compflag_overflow()       in   0.060000 seconds
+Executed Test_mkspellmem_opt()                     in   0.060000 seconds
+Executed Test_soundfold_overflow()                 in   0.110000 seconds
+Executed Test_spell_add_long_word()                in   1.000000 seconds
+Executed Test_spell_add_word()                     in   0.060000 seconds
+Executed Test_spell_normal()                       in   1.280000 seconds
+Executed Test_spell_sal_sofo_truncated()           in   0.040000 seconds
+Executed Test_spell_sug_tree_count_words_index_overflow() in   0.080000 seconds
+Executed Test_spell_sug_tree_count_words_overflow() in   0.070000 seconds
+Executed Test_spellfile_CHECKCOMPOUNDPATTERN()     in   0.050000 seconds
+Executed Test_spellfile_CIRCUMFIX()                in   0.080000 seconds
+Executed Test_spellfile_COMMON()                   in   0.110000 seconds
+Executed Test_spellfile_NOCOMPOUNDSUGS()           in   0.040000 seconds
+Executed Test_spellfile_NOSUGGEST()                in   0.060000 seconds
+Executed Test_spellfile_SFX_strip()                in   0.160000 seconds
+Executed Test_spellfile_allow_at_character()       in   0.050000 seconds
+Executed Test_spellfile_format_error()             in   0.900000 seconds
+Executed Test_spellfile_soundfold_sal_overflow()   in   0.090000 seconds
+Executed Test_spellfile_truncated_prefcondnr()     in   0.580000 seconds
+Executed Test_spellfile_verbose()                  in   0.930000 seconds
+Executed Test_sugfile_format_error()               in   0.200000 seconds
+Executed Test_wordlist_dic()                       in   0.150000 seconds
+Executed 29 tests                        in  11.320000 seconds
+4 FAILED:
+Found errors in Test_spellfile_CHECKCOMPOUNDPATTERN():
+Caught exception in Test_spellfile_CHECKCOMPOUNDPATTERN(): Vim(call):E482: Can't create file XtestCHECKCOMPOUNDPATTERN.dic @ command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_spellfile_CHECKCOMPOUNDPATTERN, line 1
+Found errors in Test_spellfile_CIRCUMFIX():
+Caught exception in Test_spellfile_CIRCUMFIX(): Vim(mkspell):E484: Can't open file XtestCIRCUMFIX-utf8.spl @ command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_spellfile_CIRCUMFIX, line 20
+Found errors in Test_spellfile_NOCOMPOUNDSUGS():
+Caught exception in Test_spellfile_NOCOMPOUNDSUGS(): Vim(call):E482: Can't create file XtestNOCOMPOUNDSUGS.dic @ command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_spellfile_NOCOMPOUNDSUGS, line 1
+Found errors in Test_spellfile_NOSUGGEST():
+Caught exception in Test_spellfile_NOSUGGEST(): Vim(mkspell):E484: Can't open file XtestNOSUGGEST-utf8.spl @ command line..script W:/src2/testdir/runtest.vim[646]..function RunTheTest[64]..Test_spellfile_NOSUGGEST, line 4

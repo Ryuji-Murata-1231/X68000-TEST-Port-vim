@@ -1,0 +1,114 @@
+
+
+From test_termcodes.vim:
+Test_1xterm_mouse_wheel() matches $TEST_SKIP_PAT
+Test_CSIu_keys_without_modifiers() matches $TEST_SKIP_PAT
+Test_Keycode_Translation() matches $TEST_SKIP_PAT
+Test_avoid_keypad_if_ambiguous() matches $TEST_SKIP_PAT
+Test_cell_size_response_keeps_intro() matches $TEST_SKIP_PAT
+Test_cmdline_literal() matches $TEST_SKIP_PAT
+Test_da1_handling() matches $TEST_SKIP_PAT
+Test_focus_events() matches $TEST_SKIP_PAT
+Test_get_termcode() matches $TEST_SKIP_PAT
+Test_home_is_not_khome() matches $TEST_SKIP_PAT
+Test_home_key_works() matches $TEST_SKIP_PAT
+Test_ignore_dec_mouse() matches $TEST_SKIP_PAT
+Test_insert_literal() matches $TEST_SKIP_PAT
+Test_list_builtin_terminals() matches $TEST_SKIP_PAT
+Test_mapping_esc() matches $TEST_SKIP_PAT
+Test_mapping_kitty_function_keys() matches $TEST_SKIP_PAT
+Test_mapping_kitty_function_keys2() matches $TEST_SKIP_PAT
+Test_mapping_kitty_shift_enter() matches $TEST_SKIP_PAT
+Test_mapping_works_with_alt() matches $TEST_SKIP_PAT
+Test_mapping_works_with_alt_and_shift() matches $TEST_SKIP_PAT
+Test_mapping_works_with_ctrl() matches $TEST_SKIP_PAT
+Test_mapping_works_with_ctrl_alt() matches $TEST_SKIP_PAT
+Test_mapping_works_with_shift() matches $TEST_SKIP_PAT
+Test_mapping_works_with_shift_alt() matches $TEST_SKIP_PAT
+Test_mapping_works_with_shift_ctrl() matches $TEST_SKIP_PAT
+Test_mapping_works_with_shift_ctrl_alt() matches $TEST_SKIP_PAT
+Test_mapping_works_with_shift_plain() matches $TEST_SKIP_PAT
+Test_mapping_works_with_unknown_modifiers() matches $TEST_SKIP_PAT
+Test_modifyOtherKeys_after_partial_mapping() matches $TEST_SKIP_PAT
+Test_modifyOtherKeys_ambiguous_mapping() matches $TEST_SKIP_PAT
+Test_modifyOtherKeys_basic() matches $TEST_SKIP_PAT
+Test_modifyOtherKeys_mapped() matches $TEST_SKIP_PAT
+Test_modifyOtherKeys_no_mapping() matches $TEST_SKIP_PAT
+Test_modifyOtherKeys_shift_tab() matches $TEST_SKIP_PAT
+Test_mouse_alt_leftclick() matches $TEST_SKIP_PAT
+Test_mouse_cmdwin_resize() matches $TEST_SKIP_PAT
+Test_mouse_termcodes() matches $TEST_SKIP_PAT
+Test_raw_codes_in_mappings() matches $TEST_SKIP_PAT
+Test_special_term_keycodes() matches $TEST_SKIP_PAT
+Test_term_mouse_click_X_to_close_tab() matches $TEST_SKIP_PAT
+Test_term_mouse_click_in_cmdline_to_set_pos() matches $TEST_SKIP_PAT
+Test_term_mouse_click_tab() matches $TEST_SKIP_PAT
+Test_term_mouse_double_click_to_create_tab() matches $TEST_SKIP_PAT
+Test_term_mouse_drag_beyond_window() matches $TEST_SKIP_PAT
+Test_term_mouse_drag_statusline() matches $TEST_SKIP_PAT
+Test_term_mouse_drag_to_move_tab() matches $TEST_SKIP_PAT
+Test_term_mouse_drag_window_separator() matches $TEST_SKIP_PAT
+Test_term_mouse_help_window() matches $TEST_SKIP_PAT
+Test_term_mouse_left_click() matches $TEST_SKIP_PAT
+Test_term_mouse_middle_click() matches $TEST_SKIP_PAT
+Test_term_mouse_middle_click_in_cmdline_to_paste() matches $TEST_SKIP_PAT
+Test_term_mouse_middle_click_insert_mode() matches $TEST_SKIP_PAT
+Test_term_mouse_middle_click_no_clipboard() matches $TEST_SKIP_PAT
+Test_term_mouse_multiple_clicks_to_visually_select() matches $TEST_SKIP_PAT
+Test_term_mouse_popup_menu() matches $TEST_SKIP_PAT
+Test_term_mouse_popup_menu_setpos() matches $TEST_SKIP_PAT
+Test_term_mouse_quickfix_window() matches $TEST_SKIP_PAT
+Test_term_mouse_search() matches $TEST_SKIP_PAT
+Test_term_mouse_shift_middle_click() matches $TEST_SKIP_PAT
+Test_term_mouse_side_buttons() matches $TEST_SKIP_PAT
+Test_term_mouse_switch_win_insert_mode() matches $TEST_SKIP_PAT
+Test_term_mouse_visual_mode() matches $TEST_SKIP_PAT
+Test_term_response_osc() matches $TEST_SKIP_PAT
+Test_term_response_osc_startup_timer() matches $TEST_SKIP_PAT
+Test_term_response_xosc_key() matches $TEST_SKIP_PAT
+Test_term_rgb_response() matches $TEST_SKIP_PAT
+Test_term_win_resize() matches $TEST_SKIP_PAT
+Test_terminal_builtin_without_gui() matches $TEST_SKIP_PAT
+Test_terminalprops_rgb() matches $TEST_SKIP_PAT
+Test_xterm_direct_enables_termguicolors() matches $TEST_SKIP_PAT
+Test_xterm_direct_no_termguicolors() matches $TEST_SKIP_PAT
+Test_xterm_mouse_click_in_fold_columns() matches $TEST_SKIP_PAT
+Test_xterm_mouse_right_click_extends_visual() matches $TEST_SKIP_PAT
+Executed Test_xterm_mouse_tagjump()
+Executed Test_xx01_term_style_response()
+Executed Test_xx02_iTerm2_response()
+Executed Test_xx03_libvterm_konsole_response()
+Executed Test_xx04_Mac_Terminal_response()
+Executed Test_xx05_mintty_response()
+Executed Test_xx06_screen_response()
+Executed Test_xx07_xterm_response()
+Executed Test_xx08_kitty_response()
+Executed Test_xx09_undercurl_response()
+Filtered 73 tests with $TEST_FILTER and $TEST_SKIP_PAT
+Executed 10 tests
+10 FAILED:
+Found errors in Test_xterm_mouse_tagjump():
+Caught exception in Test_xterm_mouse_tagjump(): Vim:E486: Pattern not found: usr_02.txt @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_xterm_mouse_tagjump, line 11
+Found errors in Test_xx01_term_style_response():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_xx01_term_style_response line 14: Expected {'mouse': 's', 'decrqm': 'u', 'kitty': 'u', 'undercurl': 'u', 'cursor_style': 'u', 'rgb': 'u', 'underline_rgb': 'u', 'cursor_blink_mode': 'u'} but got {}
+Found errors in Test_xx02_iTerm2_response():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_xx02_iTerm2_response line 20: Expected {'mouse': 's', 'decrqm': 'y', 'kitty': 'u', 'undercurl': 'u', 'cursor_style': 'n', 'rgb': 'u', 'underline_rgb': 'u', 'cursor_blink_mode': 'u'} but got {}
+Found errors in Test_xx03_libvterm_konsole_response():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_xx03_libvterm_konsole_response[6]..Run_libvterm_konsole_response line 8: Expected {'mouse': 's', 'decrqm': 'u', 'kitty': 'u', 'undercurl': 'u', 'cursor_style': 'n', 'rgb': 'u', 'underline_rgb': 'u', 'cursor_blink_mode': 'u'} but got {}
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_xx03_libvterm_konsole_response[8]..Run_libvterm_konsole_response line 8: Expected {'mouse': 's', 'decrqm': 'u', 'kitty': 'u', 'undercurl': 'u', 'cursor_style': 'n', 'rgb': 'u', 'underline_rgb': 'u', 'cursor_blink_mode': 'u'} but got {}
+Found errors in Test_xx04_Mac_Terminal_response():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_xx04_Mac_Terminal_response line 14: Expected {'mouse': 's', 'decrqm': 'n', 'kitty': 'u', 'undercurl': 'u', 'cursor_style': 'n', 'rgb': 'u', 'underline_rgb': 'y', 'cursor_blink_mode': 'u'} but got {}
+Found errors in Test_xx05_mintty_response():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_xx05_mintty_response line 12: Expected {'mouse': 's', 'decrqm': 'u', 'kitty': 'u', 'undercurl': 'u', 'cursor_style': 'n', 'rgb': 'u', 'underline_rgb': 'y', 'cursor_blink_mode': 'u'} but got {}
+Found errors in Test_xx06_screen_response():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_xx06_screen_response line 21: Expected {'mouse': 's', 'decrqm': 'n', 'kitty': 'u', 'undercurl': 'u', 'cursor_style': 'n', 'rgb': 'u', 'underline_rgb': 'y', 'cursor_blink_mode': 'n'} but got {}
+Found errors in Test_xx07_xterm_response():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_xx07_xterm_response line 26: Expected {'mouse': 'u', 'decrqm': 'u', 'kitty': 'u', 'undercurl': 'u', 'cursor_style': 'n', 'rgb': 'u', 'underline_rgb': 'y', 'cursor_blink_mode': 'u'} but got {}
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_xx07_xterm_response line 45: Expected {'mouse': '2', 'decrqm': 'u', 'kitty': 'u', 'undercurl': 'u', 'cursor_style': 'n', 'rgb': 'u', 'underline_rgb': 'u', 'cursor_blink_mode': 'u'} but got {}
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_xx07_xterm_response line 64: Expected {'mouse': 's', 'decrqm': 'u', 'kitty': 'u', 'undercurl': 'u', 'cursor_style': 'n', 'rgb': 'u', 'underline_rgb': 'u', 'cursor_blink_mode': 'u'} but got {}
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_xx07_xterm_response[77]..Do_check_t_8u_set_reset line 13: Expected {'mouse': 's', 'decrqm': 'u', 'kitty': 'u', 'undercurl': 'u', 'cursor_style': 'u', 'rgb': 'u', 'underline_rgb': 'u', 'cursor_blink_mode': 'u'} but got {}
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_xx07_xterm_response[78]..Do_check_t_8u_set_reset line 13: Expected {'mouse': 's', 'decrqm': 'u', 'kitty': 'u', 'undercurl': 'u', 'cursor_style': 'u', 'rgb': 'u', 'underline_rgb': 'u', 'cursor_blink_mode': 'u'} but got {}
+Found errors in Test_xx08_kitty_response():
+command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_xx08_kitty_response line 12: Expected {'mouse': 's', 'decrqm': 'y', 'kitty': 'y', 'undercurl': 'u', 'cursor_style': 'u', 'rgb': 'u', 'underline_rgb': 'y', 'cursor_blink_mode': 'u'} but got {}
+Found errors in Test_xx09_undercurl_response():
+Caught exception in Test_xx09_undercurl_response(): Vim(call):E716: Key not present in Dictionary: "undercurl" @ command line..script E:/X68_DEV/projects/vim/tests/upstream/work/src/testdir1/runtest.vim[646]..function RunTheTest[64]..Test_xx09_undercurl_response, line 13
