@@ -217,7 +217,7 @@ cmd=[str((root/'../../tools/msys64/mingw64/bin/gcc.exe').resolve()),'-std=gnu11'
 subprocess.run(cmd,check=True)
 commit=source_commit(up)
 (root/'tools'/'run68-source.json').write_text(json.dumps({'repository':'https://github.com/kg68k/run68x','commit':commit,'changes':['DOS WRITE length=0 truncates at current offset','DOS_FILES/NFILES basename and extension fields plus search handle cleanup','CMPA.W computes longword flags after sign extension','DOS EXEC saves parent registers and independently duplicated descriptor tables','DOS_DUP/DUP2/CLOSE support standard handles; ALLCLOSE preserves standard descriptors, EXEC exit releases their private copies','IOCTRL preserves guest CON through DUP/EXEC and identifies redirected disk/pipe/NUL handles','NAMESTS preserves explicit/current drive and supports 18-byte basenames','CHGDRV returns available drive count on success, not the selected index'],'license':'GPL-2.0-or-later'},indent=2)+'\n')
-(root/'tools'/'run68-truncate.patch').write_text(''.join(difflib.unified_diff((up/'src/doscall.c').read_text(encoding='utf-8').splitlines(True),s.splitlines(True),fromfile='a/src/doscall.c',tofile='b/src/doscall.c')))
+(root/'tools'/'run68-truncate.patch').write_text(''.join(difflib.unified_diff((up/'src/doscall.c').read_text(encoding='utf-8').splitlines(True),s.splitlines(True),fromfile='a/src/doscall.c',tofile='b/src/doscall.c')),encoding='utf-8')
 patch=''
 for name in ['doscall.c','line_b.c','host_win32.c','run68.h','run68.c','dos_file.c']:
     patch+=''.join(difflib.unified_diff((up/'src'/name).read_text(encoding='utf-8').splitlines(True),(dst/'src'/name).read_text(encoding='utf-8').splitlines(True),fromfile='a/src/'+name,tofile='b/src/'+name))

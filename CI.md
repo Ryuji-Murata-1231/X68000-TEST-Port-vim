@@ -25,6 +25,8 @@ Windows固有のドライブ割り当てとMinGW版Pythonを使用する起動�
 初回のクリーンビルドで、prepare_iconv.pyがlibiconvのlib/だけを直接ビルドし、
 libcharset由来のlocalcharset.hを生成・配置する上位ターゲットを省略していたことが
 分かりました。先に公式の`make lib/localcharset.h`を実行するよう修正しています。
+また、run68xの日本語コメントを含むパッチ出力にUTF-8を明示しました。CIでもPythonの
+UTF-8モードを指定し、ホストの既定文字コードに依存しないようにしています。
 
 成功時は今回生成したresults.json（項目数・バイナリSHA256・上流版）、実行ファイル、
 デバッグELF、マップ、ログをActionsのArtifactから取得できます。失敗時も生成済みのログと
