@@ -1,5 +1,9 @@
 # Vim 9.2.1428 for X68000 / Human68k
 
+[![X68000 build and check](https://github.com/Ryuji-Murata-1231/X68000-TEST-Port-vim/actions/workflows/x68k.yml/badge.svg)](https://github.com/Ryuji-Murata-1231/X68000-TEST-Port-vim/actions/workflows/x68k.yml)
+
+GitHub Actionsでソースからのビルドと `make check` を自動実行します。[実行条件・取得できるログ・手動検証の範囲](CI.md)を参照してください。XM6の実操作確認は手動で行います。
+
 公開リポジトリの[資材構成・実行用パッケージ・ソース展開と再ビルド手順](REPOSITORY.md)を参照してください。現行の実行用ZIPとデバッグ資材は[dist/](dist/)に格納しています。
 
 Vim 公式の最新ソースを 2026-11-29 に取得し、elf2x68k Newlib 向けに移植したテキスト画面版です。

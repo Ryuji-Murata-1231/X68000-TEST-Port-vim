@@ -1,0 +1,115 @@
+name: X68000 build and check
+
+on:
+  push:
+    branches: [main, 'codex/**']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: x68k-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-check:
+    runs-on: windows-2025
+    timeout-minutes: 30
+    steps:
+      - name: Check out sources
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up MSYS2 and host tools
+        id: msys2
+        uses: msys2/setup-msys2@3c51bf698df1e37b2261f53cb67797b97761185c # v2.34.0
+        with:
+          msystem: MINGW64
+          update: true
+          install: >-
+            make python git diffutils patch tar gzip bzip2 unzip curl
+            mingw-w64-x86_64-gcc mingw-w64-x86_64-python
+
+      - name: Stage a fresh X68_DEV layout
+        shell: pwsh
+        env:
+          MSYS2_LOCATION: ${{ steps.msys2.outputs.msys2-location }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          # A short path also exercises the Human68k path limits consistently.
+          $root = Join-Path $env:RUNNER_TEMP 'x68'
+          if (Test-Path -LiteralPath $root) { throw "Expected an empty CI root: $root" }
+          $project = Join-Path $root 'projects/vim'
+          New-Item -ItemType Directory -Path $project, "$root/tools", "$root/ci-output" | Out-Null
+          # Existing host-tool scripts use ../../tools/msys64/mingw64/bin.
+          New-Item -ItemType Junction -Path "$root/tools/msys64" -Target $env:MSYS2_LOCATION | Out-Null
+          $archive = Join-Path $env:RUNNER_TEMP 'vim-ci-source.tar'
+          git archive --format=tar -o $archive HEAD
+          if ($LASTEXITCODE -ne 0) { throw 'git archive failed' }
+          tar -xf $archive -C $project
+          if ($LASTEXITCODE -ne 0) { throw 'Source staging failed' }
+          # Do not report the checked-in historical result as a CI result.
+          Remove-Item -LiteralPath "$project/tests/results.json"
+          "X68_DEV=$root" >> $env:GITHUB_ENV
+          "Source commit: $env:GITHUB_SHA" | Set-Content "$root/ci-output/environment.txt"
+
+      - name: Install pinned elf2x68k Newlib and unpack sources
+        shell: msys2 {0}
+        run: |
+          set -euo pipefail
+          export X68_DEV="$(cygpath -u "$X68_DEV")"
+          export PATH="$X68_DEV/tools/m68k-xelf/bin:/usr/bin:/mingw64/bin:$PATH"
+          cd "$X68_DEV/projects/vim"
+          {
+            archive="$X68_DEV/elf2x68k-MINGW64-20261024.tar.bz2"
+            curl --fail --location --retry 3 \
+              https://github.com/yunkya2/elf2x68k/releases/download/20261024/elf2x68k-MINGW64-20261024.tar.bz2 \
+              --output "$archive"
+            echo "b84950f4d8184ab3a767ee6bdb1258a1fb83b2211692beb7b51f34b4789a5dee  $archive" | sha256sum --check --strict
+            tar -xjf "$archive" -C "$X68_DEV/tools"
+            python3 --version
+            /mingw64/bin/python.exe --version
+            /mingw64/bin/gcc.exe --version
+            m68k-xelf-gcc --version
+            python3 bootstrap_sources.py
+          } 2>&1 | tee "$X68_DEV/ci-output/setup.log"
+
+      - name: Build vim.x and helpers from source
+        shell: msys2 {0}
+        run: |
+          set -euo pipefail
+          export X68_DEV="$(cygpath -u "$X68_DEV")"
+          export PATH="$X68_DEV/tools/m68k-xelf/bin:/usr/bin:/mingw64/bin:$PATH"
+          cd "$X68_DEV/projects/vim"
+          make -j4 2>&1 | tee "$X68_DEV/ci-output/build.log"
+
+      - name: Run make check on run68x
+        shell: msys2 {0}
+        run: |
+          set -euo pipefail
+          export X68_DEV="$(cygpath -u "$X68_DEV")"
+          export PATH="$X68_DEV/tools/m68k-xelf/bin:/usr/bin:/mingw64/bin:$PATH"
+          cd "$X68_DEV/projects/vim"
+          make check 2>&1 | tee "$X68_DEV/ci-output/check.log"
+          cp tests/results.json "$X68_DEV/ci-output/results.json"
+          sha256sum vim.x vim.x.elf tools/run68.exe > "$X68_DEV/ci-output/SHA256SUMS"
+          printf 'Build and make check succeeded. XM6 operation remains a manual check.\n' >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Preserve binaries and diagnostic logs
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: x68k-build-check-${{ github.run_id }}-${{ github.run_attempt }}
+          retention-days: 14
+          if-no-files-found: warn
+          path: |
+            ${{ runner.temp }}/x68/ci-output/
+            ${{ runner.temp }}/x68/projects/vim/vim.x
+            ${{ runner.temp }}/x68/projects/vim/vim.x.elf
+            ${{ runner.temp }}/x68/projects/vim/build/vim.map
+            ${{ runner.temp }}/x68/projects/vim/tools/*.x
+            ${{ runner.temp }}/x68/projects/vim/tools/run68.exe
+            ${{ runner.temp }}/x68/projects/vim/tests/work/
