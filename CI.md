@@ -22,6 +22,10 @@ Human68kのパス長制限を考慮し、ランナーの一時領域に短いX68
 既存スクリプトが参照するtools/msys64はセットアップしたMSYS2へのジャンクションです。
 Windows固有のドライブ割り当てとMinGW版Pythonを使用する起動確認も省略しません。
 
+初回のクリーンビルドで、prepare_iconv.pyがlibiconvのlib/だけを直接ビルドし、
+libcharset由来のlocalcharset.hを生成・配置する上位ターゲットを省略していたことが
+分かりました。先に公式の`make lib/localcharset.h`を実行するよう修正しています。
+
 成功時は今回生成したresults.json（項目数・バイナリSHA256・上流版）、実行ファイル、
 デバッグELF、マップ、ログをActionsのArtifactから取得できます。失敗時も生成済みのログと
 tests/work/を保存します。保存期間は14日です。既存のReleaseやshared/への配置は行いません。
